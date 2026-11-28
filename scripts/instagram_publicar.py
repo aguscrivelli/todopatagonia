@@ -63,6 +63,17 @@ def esperar_listo(contenedor, token):
     raise RuntimeError("Instagram tardó demasiado en procesar las imágenes")
 
 
+def publicar_contenedor(contenedor, token, ig_id):
+    """media_publish con reintentos: a veces Meta tarda unos segundos más (error 9007)."""
+    for intento in range(6):
+        try:
+            return llamar("POST", f"{ig_id}/media_publish", token, creation_id=contenedor)["id"]
+        except RuntimeError as e:
+            if "9007" not in str(e) or intento == 5:
+                raise
+            time.sleep(10)
+
+
 def publicar(post, medio, token, ig_id):
     urls = [f"{SITIO}/{r}" for r in medio["imagenes"]]
     texto = armar_texto(post, medio)
@@ -77,14 +88,14 @@ def publicar(post, medio, token, ig_id):
         contenedor = llamar("POST", f"{ig_id}/media", token, media_type="CAROUSEL",
                             children=",".join(hijos), caption=texto)["id"]
     esperar_listo(contenedor, token)
-    return llamar("POST", f"{ig_id}/media_publish", token, creation_id=contenedor)["id"]
+    return publicar_contenedor(contenedor, token, ig_id)
 
 
 def publicar_historia(medio, token, ig_id):
     url = f"{SITIO}/{medio['historia']}"
     contenedor = llamar("POST", f"{ig_id}/media", token, image_url=url, media_type="STORIES")["id"]
     esperar_listo(contenedor, token)
-    return llamar("POST", f"{ig_id}/media_publish", token, creation_id=contenedor)["id"]
+    return publicar_contenedor(contenedor, token, ig_id)
 
 
 def main():
