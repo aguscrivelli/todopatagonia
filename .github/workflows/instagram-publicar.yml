@@ -17,6 +17,10 @@ on:
         description: 'Modo prueba (muestra el post sin publicarlo)'
         type: boolean
         default: true
+      forzar:
+        description: 'Publicar aunque ya haya salido un post en este turno'
+        type: boolean
+        default: false
 
 concurrency:
   group: instagram-publicar
@@ -48,6 +52,8 @@ jobs:
           if [ "$(date -u +%H)" -ge 20 ]; then export HISTORIA=true; fi
           if [ "${{ github.event.inputs.prueba }}" = "true" ]; then
             python scripts/instagram_publicar.py --prueba
+          elif [ "${{ github.event.inputs.forzar }}" = "true" ]; then
+            python scripts/instagram_publicar.py --forzar
           else
             python scripts/instagram_publicar.py
           fi
