@@ -189,7 +189,7 @@ def get_template_articulo(idioma_cfg, slug, css_prefix="../"):
         </div>
 
         <div class="article-booking-cta">
-          <h3>{idioma_cfg['cta_booking'].replace('{dest}', '{{destination}}')}</h3>
+          <h3>{idioma_cfg['cta_booking'].replace('{dest}', '{destination}')}</h3>
           <p>{idioma_cfg['cta_booking_sub']}</p>
           <a href="https://www.booking.com/searchresults.html?ss={{destination_encoded}}&aid={{booking_affiliate}}"
              target="_blank" rel="noopener sponsored" class="btn-booking">
@@ -198,7 +198,7 @@ def get_template_articulo(idioma_cfg, slug, css_prefix="../"):
         </div>
 
         <div class="article-tours-cta">
-          <h3>{idioma_cfg['cta_tours'].replace('{dest}', '{{destination}}')}</h3>
+          <h3>{idioma_cfg['cta_tours'].replace('{dest}', '{destination}')}</h3>
           <a href="https://www.getyourguide.com/s/?q={{destination_encoded}}&partner_id={{gyg_affiliate}}"
              target="_blank" rel="noopener sponsored" class="btn-primary">
             {idioma_cfg['cta_tours_btn']}
