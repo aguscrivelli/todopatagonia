@@ -4,5 +4,10 @@
     "ultimo_error": "API de Meta: Error validating access token: Session has expired on Friday, 27-Nov-26 09:00:00 PST. The current time is Friday, 27-Nov-26 19:52:03 PST. (código 190)",
     "media_id": "18062349833562163",
     "fecha": "2026-11-28T20:13:35+00:00"
+  },
+  "02-fitz-roy": {
+    "media_id": "18083855141768346",
+    "fecha": "2026-11-28T20:17:11+00:00",
+    "historia_id": "18251139877314314"
   }
 }
