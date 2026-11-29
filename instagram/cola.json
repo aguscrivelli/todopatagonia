@@ -148,13 +148,12 @@
   },
   {
     "id": "04-ballena-valdes",
-    "tipo": "foto",
+    "tipo": "carrusel",
     "link": "/destinos/peninsula-valdes.html",
     "foto": {
       "archivo": "Tail_of_a_whale_near_Valdes_Peninsula.jpg"
     },
-    "rotulo": "Península Valdés",
-    "texto": "🐋 La cola de una ballena franca austral frente a Península Valdés.\n\nCada año llegan a los golfos de Chubut para reproducirse y criar. La temporada de avistaje va, aproximadamente, de junio a diciembre, y se sale en embarcaciones desde Puerto Pirámides.\n\n👉 Guía de Península Valdés en todopatagonia.com (link en la bio).",
+    "texto": "🐋 La cola de una ballena franca austral frente a Península Valdés.\n\nCada año llegan a los golfos de Chubut para reproducirse y criar. La temporada de avistaje va, aproximadamente, de junio a diciembre, y se sale en embarcaciones desde Puerto Pirámides.\n\n👉 Guía de Península Valdés en todopatagonia.com (link en la bio).\n\n💾 Guardalo para tu viaje.",
     "hashtags": [
       "PeninsulaValdes",
       "BallenaFranca",
@@ -163,7 +162,38 @@
       "Patagonia",
       "AvistajeDeBallenas",
       "Wildlife"
-    ]
+    ],
+    "slides": [
+      {
+        "antetitulo": "Península Valdés",
+        "titulo": "Ballenas: lo que conviene saber",
+        "texto": "La guía rápida para planificar el avistaje."
+      },
+      {
+        "numero": 1,
+        "titulo": "Temporada: junio a diciembre",
+        "texto": "Es aproximada: los ciclos de las ballenas cambian un poco cada año. Consultá antes de viajar."
+      },
+      {
+        "numero": 2,
+        "titulo": "En barco, desde Puerto Pirámides",
+        "texto": "Las salidas embarcadas parten del único pueblo de la península."
+      },
+      {
+        "numero": 3,
+        "titulo": "También desde la costa",
+        "texto": "En sectores del golfo, como cerca de Puerto Madryn, se acercan mucho a la orilla."
+      },
+      {
+        "numero": 4,
+        "titulo": "Calculá al menos dos días",
+        "texto": "Uno para el avistaje embarcado y otro para recorrer la península con calma."
+      }
+    ],
+    "cierre": {
+      "titulo": "Guía de Península Valdés",
+      "texto": "Cómo llegar, dónde dormir y qué más ver."
+    }
   },
   {
     "id": "05-cuando-viajar",
@@ -216,13 +246,12 @@
   },
   {
     "id": "06-torres-del-paine",
-    "tipo": "foto",
+    "tipo": "carrusel",
     "link": "/destinos/torres-del-paine.html",
     "foto": {
-      "buscar": "Cuernos del Paine Lago Pehoé"
+      "archivo": "Cuernos_del_Paine_(Lago_Pehoé)_-_panoramio.jpg"
     },
-    "rotulo": "Torres del Paine · Chile",
-    "texto": "🗻 Torres del Paine, del lado chileno de la Patagonia.\n\nSe combina muy bien con El Calafate: se cruza por tierra hasta Puerto Natales, la base para entrar al parque. El circuito W es el trekking más famoso, aunque también se puede recorrer en excursiones de un día.\n\n👉 Guía de Torres del Paine en todopatagonia.com (link en la bio).",
+    "texto": "🗻 Torres del Paine, del lado chileno de la Patagonia.\n\nSe combina muy bien con El Calafate: se cruza por tierra hasta Puerto Natales, la base para entrar al parque. El circuito W es el trekking más famoso, aunque también se puede recorrer en excursiones de un día.\n\n👉 Guía de Torres del Paine en todopatagonia.com (link en la bio).\n\n💾 Guardalo para tu viaje.",
     "hashtags": [
       "TorresDelPaine",
       "PatagoniaChilena",
@@ -231,7 +260,38 @@
       "CircuitoW",
       "Trekking",
       "Chile"
-    ]
+    ],
+    "slides": [
+      {
+        "antetitulo": "Chile",
+        "titulo": "Torres del Paine desde Argentina",
+        "texto": "Cómo sumarlo a un viaje a El Calafate."
+      },
+      {
+        "numero": 1,
+        "titulo": "Por tierra a Puerto Natales",
+        "texto": "Lo más común es cruzar desde El Calafate. Natales es la base para entrar al parque."
+      },
+      {
+        "numero": 2,
+        "titulo": "Del pueblo al parque",
+        "texto": "Hay buses, excursiones de día y autos de alquiler. El ingreso se paga y se gestiona antes de viajar."
+      },
+      {
+        "numero": 3,
+        "titulo": "¿Vas a dormir adentro?",
+        "texto": "Necesitás reservas confirmadas en refugios, campings u hoteles del parque."
+      },
+      {
+        "numero": 4,
+        "titulo": "Documentación al día",
+        "texto": "Vas a cruzar la frontera: revisala antes de salir."
+      }
+    ],
+    "cierre": {
+      "titulo": "Guía de Torres del Paine",
+      "texto": "Circuito W, miradores y fauna."
+    }
   },
   {
     "id": "07-chalten-senderos",
@@ -284,13 +344,12 @@
   },
   {
     "id": "08-bariloche-lago",
-    "tipo": "foto",
+    "tipo": "carrusel",
     "link": "/destinos/bariloche.html",
     "foto": {
-      "buscar": "Nahuel Huapi Bariloche"
+      "archivo": "NahuelHuapiyBariloche.jpg"
     },
-    "rotulo": "Bariloche · Nahuel Huapi",
-    "texto": "🏔️ Bariloche y el lago Nahuel Huapi.\n\nEn verano es base para lagos, playas de agua fría, cerros y trekking. En invierno, para la nieve. Por eso funciona todo el año.\n\n👉 Guía de Bariloche en todopatagonia.com (link en la bio).\n\n¿Verano o invierno? 👇",
+    "texto": "🏔️ Bariloche y el lago Nahuel Huapi.\n\nEn verano es base para lagos, playas de agua fría, cerros y trekking. En invierno, para la nieve. Por eso funciona todo el año.\n\n👉 Guía de Bariloche en todopatagonia.com (link en la bio).\n\n¿Verano o invierno? 👇\n\n💾 Guardalo para tu viaje.",
     "hashtags": [
       "Bariloche",
       "NahuelHuapi",
@@ -299,7 +358,43 @@
       "PatagoniaArgentina",
       "Lagos",
       "ViajarPorArgentina"
-    ]
+    ],
+    "slides": [
+      {
+        "antetitulo": "Bariloche",
+        "titulo": "5 planes alrededor del Nahuel Huapi",
+        "texto": "Para armar tus días en el lago."
+      },
+      {
+        "numero": 1,
+        "titulo": "Circuito Chico",
+        "texto": "Por la costa del lago hasta la península Llao Llao, en auto, bici o excursión."
+      },
+      {
+        "numero": 2,
+        "titulo": "Cerro Campanario",
+        "texto": "Una aerosilla sube en pocos minutos a una de las mejores vistas de la zona."
+      },
+      {
+        "numero": 3,
+        "titulo": "Isla Victoria y Arrayanes",
+        "texto": "Navegación desde Puerto Pañuelo al bosque de arrayanes, de corteza color canela."
+      },
+      {
+        "numero": 4,
+        "titulo": "Cerro Catedral",
+        "texto": "Esquí en invierno; en verano, medios de elevación y senderos como el del Refugio Frey."
+      },
+      {
+        "numero": 5,
+        "titulo": "Cerro Tronador",
+        "texto": "Día completo a la montaña más alta de la zona y al Ventisquero Negro."
+      }
+    ],
+    "cierre": {
+      "titulo": "Guía de Bariloche",
+      "texto": "Cuándo ir, cómo llegar y dónde dormir."
+    }
   },
   {
     "id": "09-como-llegar",
@@ -352,13 +447,12 @@
   },
   {
     "id": "10-flamencos-calafate",
-    "tipo": "foto",
+    "tipo": "carrusel",
     "link": "/blog/fauna-de-el-calafate-guia-completa-de-animales.html",
     "foto": {
-      "buscar": "flamingos Laguna Nimez El Calafate"
+      "archivo": "Wildlife_in_and_around_Reserva_Laguna_Nimez_in_El_Calafate,_Argentina_-_Chilaen_Flamingo_(Phoenicopterus_chilensis)_-_(25068581522).jpg"
     },
-    "rotulo": "Fauna de El Calafate",
-    "texto": "🦩 Sí, en El Calafate hay flamencos.\n\nLa Reserva Laguna Nimez, a pasos del centro, es uno de los mejores lugares para ver aves. Y en la zona también se pueden avistar cóndores, guanacos y zorros.\n\n👉 Guía de fauna de El Calafate en todopatagonia.com (link en la bio).",
+    "texto": "🦩 Sí, en El Calafate hay flamencos.\n\nLa Reserva Laguna Nimez, a pasos del centro, es uno de los mejores lugares para ver aves. Y en la zona también se pueden avistar cóndores, guanacos y zorros.\n\n👉 Guía de fauna de El Calafate en todopatagonia.com (link en la bio).\n\n💾 Guardalo para tu viaje.",
     "hashtags": [
       "ElCalafate",
       "Flamencos",
@@ -367,7 +461,38 @@
       "FaunaPatagonica",
       "Patagonia",
       "Birdwatching"
-    ]
+    ],
+    "slides": [
+      {
+        "antetitulo": "El Calafate",
+        "titulo": "Flamencos a pasos del centro",
+        "texto": "Qué ver en la Reserva Laguna Nimez."
+      },
+      {
+        "numero": 1,
+        "titulo": "A pocas cuadras del centro",
+        "texto": "Un sendero señalizado rodea lagunas y humedales, con más de un centenar de especies de aves en el año."
+      },
+      {
+        "numero": 2,
+        "titulo": "Qué vas a ver",
+        "texto": "Flamenco austral, cisne de cuello negro, cauquenes, macáes y patos silvestres."
+      },
+      {
+        "numero": 3,
+        "titulo": "La mejor hora",
+        "texto": "Temprano por la mañana y al atardecer: más actividad y mejor luz."
+      },
+      {
+        "numero": 4,
+        "titulo": "La mejor época",
+        "texto": "De octubre a marzo, cuando muchas especies llegan a reproducirse. Llevá binoculares."
+      }
+    ],
+    "cierre": {
+      "titulo": "Fauna de El Calafate",
+      "texto": "Cóndores, guanacos, zorros y más."
+    }
   },
   {
     "id": "11-circuito-chico",
@@ -425,13 +550,12 @@
   },
   {
     "id": "12-frente-perito-moreno",
-    "tipo": "foto",
+    "tipo": "carrusel",
     "link": "/destinos/el-calafate.html",
     "foto": {
-      "buscar": "Perito Moreno glacier front"
+      "archivo": "Perito_Moreno_Glacier_Front.jpg"
     },
-    "rotulo": "Glaciar Perito Moreno",
-    "texto": "🧊 Una pared de hielo de varias decenas de metros sobre el lago Argentino.\n\nEl Perito Moreno es uno de los glaciares más visitados del mundo y forma parte del Parque Nacional Los Glaciares, Patrimonio de la Humanidad.\n\n👉 Cómo visitarlo, en todopatagonia.com (link en la bio).",
+    "texto": "🧊 Una pared de hielo de varias decenas de metros sobre el lago Argentino.\n\nEl Perito Moreno es uno de los glaciares más visitados del mundo y forma parte del Parque Nacional Los Glaciares, Patrimonio de la Humanidad.\n\n👉 Cómo visitarlo, en todopatagonia.com (link en la bio).\n\n💾 Guardalo para tu viaje.",
     "hashtags": [
       "PeritoMoreno",
       "ElCalafate",
@@ -440,7 +564,38 @@
       "Glaciar",
       "PatagoniaArgentina",
       "Travel"
-    ]
+    ],
+    "slides": [
+      {
+        "antetitulo": "El Calafate",
+        "titulo": "Cómo visitar el Perito Moreno",
+        "texto": "Las opciones, de la más simple a la más aventurera."
+      },
+      {
+        "numero": 1,
+        "titulo": "Cómo llegar",
+        "texto": "Está a unos 80 km de El Calafate, por camino asfaltado: en excursión, bus regular o auto."
+      },
+      {
+        "numero": 2,
+        "titulo": "Las pasarelas",
+        "texto": "Varios kilómetros de recorridos frente al glaciar. Quedate en un punto para ver los desprendimientos."
+      },
+      {
+        "numero": 3,
+        "titulo": "Navegar el lago",
+        "texto": "Salidas en barco frente al glaciar y excursiones más largas al Upsala y al Spegazzini."
+      },
+      {
+        "numero": 4,
+        "titulo": "Caminar sobre el hielo",
+        "texto": "Con crampones y guías habilitados. Tiene cupos y límites de edad: se agota en temporada alta."
+      }
+    ],
+    "cierre": {
+      "titulo": "Guía de El Calafate",
+      "texto": "Reservá al menos un día completo para el glaciar."
+    }
   },
   {
     "id": "13-que-llevar",
@@ -498,13 +653,12 @@
   },
   {
     "id": "14-puerto-ushuaia",
-    "tipo": "foto",
+    "tipo": "carrusel",
     "link": "/destinos/ushuaia.html",
     "foto": {
       "archivo": "UshuaiaPort.jpg"
     },
-    "rotulo": "Ushuaia · Tierra del Fuego",
-    "texto": "⚓ El puerto de Ushuaia, entre la cordillera y el Canal Beagle.\n\nDe acá salen las navegaciones por el canal y también los barcos que van a la Antártida.\n\n👉 Guía de Ushuaia en todopatagonia.com (link en la bio).",
+    "texto": "⚓ El puerto de Ushuaia, entre la cordillera y el Canal Beagle.\n\nDe acá salen las navegaciones por el canal y también los barcos que van a la Antártida.\n\n👉 Guía de Ushuaia en todopatagonia.com (link en la bio).\n\n💾 Guardalo para tu viaje.",
     "hashtags": [
       "Ushuaia",
       "TierraDelFuego",
@@ -513,7 +667,38 @@
       "Patagonia",
       "ViajarPorArgentina",
       "Travel"
-    ]
+    ],
+    "slides": [
+      {
+        "antetitulo": "Ushuaia",
+        "titulo": "4 planes desde el puerto y alrededores",
+        "texto": "Para aprovechar el fin del mundo."
+      },
+      {
+        "numero": 1,
+        "titulo": "Navegación por el Canal Beagle",
+        "texto": "Islas con lobos marinos, aves y el faro Les Eclaireurs."
+      },
+      {
+        "numero": 2,
+        "titulo": "Parque Nacional Tierra del Fuego",
+        "texto": "Senderos, lagos y la bahía Lapataia, a pocos kilómetros. Por tu cuenta o en excursión."
+      },
+      {
+        "numero": 3,
+        "titulo": "Laguna Esmeralda",
+        "texto": "Trekking de medio día entre bosque y turba hasta una laguna verde intensa."
+      },
+      {
+        "numero": 4,
+        "titulo": "Museo Marítimo y del Presidio",
+        "texto": "En la antigua cárcel: la historia de la ciudad y de la navegación austral."
+      }
+    ],
+    "cierre": {
+      "titulo": "Guía de Ushuaia",
+      "texto": "Cómo llegar, cuándo ir y dónde dormir."
+    }
   },
   {
     "id": "15-valdes-calendario",
@@ -566,13 +751,12 @@
   },
   {
     "id": "16-cerro-torre",
-    "tipo": "foto",
+    "tipo": "carrusel",
     "link": "/destinos/el-chalten.html",
     "foto": {
-      "buscar": "Cerro Torre Laguna Torre"
+      "archivo": "Cerro_torre_laguna_torre.jpg"
     },
-    "rotulo": "Laguna Torre · El Chaltén",
-    "texto": "🏔️ El Cerro Torre, una de las agujas de granito más impresionantes de los Andes.\n\nEl sendero a la Laguna Torre sale desde El Chaltén y es una caminata de día completo, sin grandes desniveles.\n\n👉 Senderos de El Chaltén en todopatagonia.com (link en la bio).",
+    "texto": "🏔️ El Cerro Torre, una de las agujas de granito más impresionantes de los Andes.\n\nEl sendero a la Laguna Torre sale desde El Chaltén y es una caminata de día completo, sin grandes desniveles.\n\n👉 Senderos de El Chaltén en todopatagonia.com (link en la bio).\n\n💾 Guardalo para tu viaje.",
     "hashtags": [
       "CerroTorre",
       "ElChalten",
@@ -581,7 +765,38 @@
       "Patagonia",
       "Montaña",
       "Hiking"
-    ]
+    ],
+    "slides": [
+      {
+        "antetitulo": "El Chaltén",
+        "titulo": "Laguna Torre, paso a paso",
+        "texto": "Una de las caminatas clásicas del pueblo."
+      },
+      {
+        "numero": 1,
+        "titulo": "Sale del pueblo",
+        "texto": "No necesitás auto ni excursión: el sendero empieza en El Chaltén."
+      },
+      {
+        "numero": 2,
+        "titulo": "Día completo",
+        "texto": "Sin grandes subidas, hasta una laguna con el glaciar y el Cerro Torre de fondo."
+      },
+      {
+        "numero": 3,
+        "titulo": "Antes de salir",
+        "texto": "Pasá por el centro de visitantes del parque, a la entrada del pueblo, para informarte."
+      },
+      {
+        "numero": 4,
+        "titulo": "Dejá días de margen",
+        "texto": "El clima cambia rápido. Vestite en capas y llevá rompeviento."
+      }
+    ],
+    "cierre": {
+      "titulo": "Senderos de El Chaltén",
+      "texto": "Laguna de los Tres, Pliegue Tumbado y más."
+    }
   },
   {
     "id": "17-paine-w-vs-o",
@@ -634,13 +849,12 @@
   },
   {
     "id": "18-pinguinos-martillo",
-    "tipo": "foto",
+    "tipo": "carrusel",
     "link": "/destinos/ushuaia.html",
     "foto": {
-      "buscar": "Isla Martillo penguins"
+      "archivo": "Two_Magellanic_Penguin_chicks_(Spheniscus_magellanicus)_molting_At_Isla_Martillo_In_Tierra_del_Fuego_Argentina.jpg"
     },
-    "rotulo": "Isla Martillo · Ushuaia",
-    "texto": "🐧 Pingüinos en Isla Martillo, sobre el Canal Beagle.\n\nLa colonia se visita en temporada, entre la primavera y el final del verano, con excursiones que salen desde Ushuaia. Conviene reservar con tiempo.\n\n👉 Guía de Ushuaia en todopatagonia.com (link en la bio).",
+    "texto": "🐧 Pingüinos en Isla Martillo, sobre el Canal Beagle.\n\nLa colonia se visita en temporada, entre la primavera y el final del verano, con excursiones que salen desde Ushuaia. Conviene reservar con tiempo.\n\n👉 Guía de Ushuaia en todopatagonia.com (link en la bio).\n\n💾 Guardalo para tu viaje.",
     "hashtags": [
       "Pinguinos",
       "IslaMartillo",
@@ -649,7 +863,33 @@
       "TierraDelFuego",
       "Patagonia",
       "Wildlife"
-    ]
+    ],
+    "slides": [
+      {
+        "antetitulo": "Ushuaia",
+        "titulo": "Pingüinos en Isla Martillo",
+        "texto": "Lo que conviene saber antes de reservar."
+      },
+      {
+        "numero": 1,
+        "titulo": "Sobre el Canal Beagle",
+        "texto": "La pingüinera de Isla Martillo se visita en temporada, con salidas desde Ushuaia."
+      },
+      {
+        "numero": 2,
+        "titulo": "Reservá con tiempo",
+        "texto": "En temporada alta las excursiones se llenan."
+      },
+      {
+        "numero": 3,
+        "titulo": "Combinalo",
+        "texto": "El mismo canal tiene islas con lobos marinos, aves y el faro Les Eclaireurs."
+      }
+    ],
+    "cierre": {
+      "titulo": "Guía de Ushuaia",
+      "texto": "Todas las excursiones del fin del mundo."
+    }
   },
   {
     "id": "19-ruta-7-dias",
@@ -707,13 +947,12 @@
   },
   {
     "id": "20-guanacos-paine",
-    "tipo": "foto",
+    "tipo": "carrusel",
     "link": "/blog/fauna-en-torres-del-paine-guia-completa-para-avistar.html",
     "foto": {
-      "buscar": "guanaco Torres del Paine"
+      "archivo": "Guanaco_(Lama_guanicoe)_Leona_Amarga.jpg"
     },
-    "rotulo": "Guanacos · Torres del Paine",
-    "texto": "🦙 Los guanacos son los vecinos más fáciles de encontrar en Torres del Paine.\n\nEl parque también es hogar de pumas, cóndores y ñandúes. Verlos depende de la suerte, la hora y la paciencia.\n\n👉 Guía de fauna de Torres del Paine en todopatagonia.com (link en la bio).",
+    "texto": "🦙 Los guanacos son los vecinos más fáciles de encontrar en Torres del Paine.\n\nEl parque también es hogar de pumas, cóndores y ñandúes. Verlos depende de la suerte, la hora y la paciencia.\n\n👉 Guía de fauna de Torres del Paine en todopatagonia.com (link en la bio).\n\n💾 Guardalo para tu viaje.",
     "hashtags": [
       "Guanaco",
       "TorresDelPaine",
@@ -722,7 +961,38 @@
       "PatagoniaChilena",
       "Wildlife",
       "Naturaleza"
-    ]
+    ],
+    "slides": [
+      {
+        "antetitulo": "Torres del Paine",
+        "titulo": "Fauna: dónde y cuándo verla",
+        "texto": "Guanacos, pumas, cóndores y más."
+      },
+      {
+        "numero": 1,
+        "titulo": "Guanacos",
+        "texto": "Casi imposible no verlos. Buscalos en Laguna Amarga y cerca del lago Sarmiento."
+      },
+      {
+        "numero": 2,
+        "titulo": "Pumas",
+        "texto": "Se mueven al amanecer y al atardecer. Las excursiones con rastreadores suben mucho las chances."
+      },
+      {
+        "numero": 3,
+        "titulo": "Aves",
+        "texto": "Cóndor andino, ñandú petiso, caiquén, flamenco chileno y carpintero gigante."
+      },
+      {
+        "numero": 4,
+        "titulo": "Avistaje responsable",
+        "texto": "Mantené la distancia, no alimentes a ningún animal y manejá despacio."
+      }
+    ],
+    "cierre": {
+      "titulo": "Fauna de Torres del Paine",
+      "texto": "La guía completa para avistar."
+    }
   },
   {
     "id": "21-errores-comunes",
@@ -780,13 +1050,12 @@
   },
   {
     "id": "22-ruta-40",
-    "tipo": "foto",
+    "tipo": "carrusel",
     "link": "/como-llegar.html",
     "foto": {
-      "buscar": "Ruta Nacional 40 Santa Cruz"
+      "archivo": "Ruta_Nacional_40_Santa_Cruz.jpg"
     },
-    "rotulo": "Ruta 40",
-    "texto": "🛣️ La Ruta 40 recorre la Argentina de norte a sur, al pie de la cordillera.\n\nEn la Patagonia une destinos como El Calafate, El Chaltén y Bariloche, con paisajes de estepa infinita entre medio.\n\n👉 Cómo moverse por la Patagonia en todopatagonia.com (link en la bio).",
+    "texto": "🛣️ La Ruta 40 recorre la Argentina de norte a sur, al pie de la cordillera.\n\nEn la Patagonia une destinos como El Calafate, El Chaltén y Bariloche, con paisajes de estepa infinita entre medio.\n\n👉 Cómo moverse por la Patagonia en todopatagonia.com (link en la bio).\n\n💾 Guardalo para tu viaje.",
     "hashtags": [
       "Ruta40",
       "RoadTrip",
@@ -795,7 +1064,38 @@
       "ViajarPorArgentina",
       "Estepa",
       "Travel"
-    ]
+    ],
+    "slides": [
+      {
+        "antetitulo": "Patagonia",
+        "titulo": "Moverse en auto por la Patagonia",
+        "texto": "Lo que conviene saber antes de alquilar."
+      },
+      {
+        "numero": 1,
+        "titulo": "Libertad total",
+        "texto": "Podés parar en miradores y lugares remotos. Conviene para grupos y familias."
+      },
+      {
+        "numero": 2,
+        "titulo": "Distancias largas",
+        "texto": "Las estaciones de servicio están espaciadas: planificá dónde cargar."
+      },
+      {
+        "numero": 3,
+        "titulo": "¿Cruzás a Chile?",
+        "texto": "Pedile a la rentadora la autorización para salir del país."
+      },
+      {
+        "numero": 4,
+        "titulo": "Rumbo a El Chaltén",
+        "texto": "Ruta 40 y ruta provincial 23, con estepa y el Fitz Roy al acercarte."
+      }
+    ],
+    "cierre": {
+      "titulo": "Cómo llegar a la Patagonia",
+      "texto": "Avión, micro o auto, destino por destino."
+    }
   },
   {
     "id": "23-dormir-paine",
@@ -843,13 +1143,12 @@
   },
   {
     "id": "24-campanario",
-    "tipo": "foto",
+    "tipo": "carrusel",
     "link": "/destinos/bariloche.html",
     "foto": {
-      "buscar": "Cerro Campanario view Bariloche"
+      "archivo": "Cerro_Campanario_Bariloche_Argentina_-_panoramio.jpg"
     },
-    "rotulo": "Cerro Campanario · Bariloche",
-    "texto": "🌄 La vista desde el Cerro Campanario, una de las más lindas de Bariloche.\n\nSe sube en aerosilla en pocos minutos y desde arriba se ven los lagos, la península Llao Llao y los cerros que rodean la ciudad.\n\n👉 Qué hacer en Bariloche en todopatagonia.com (link en la bio).",
+    "texto": "🌄 La vista desde el Cerro Campanario, una de las más lindas de Bariloche.\n\nSe sube en aerosilla en pocos minutos y desde arriba se ven los lagos, la península Llao Llao y los cerros que rodean la ciudad.\n\n👉 Qué hacer en Bariloche en todopatagonia.com (link en la bio).\n\n💾 Guardalo para tu viaje.",
     "hashtags": [
       "Bariloche",
       "CerroCampanario",
@@ -858,7 +1157,33 @@
       "RioNegro",
       "ViajarPorArgentina",
       "Paisajes"
-    ]
+    ],
+    "slides": [
+      {
+        "antetitulo": "Bariloche",
+        "titulo": "Cerro Campanario",
+        "texto": "Una de las vistas más lindas de Bariloche."
+      },
+      {
+        "numero": 1,
+        "titulo": "Sube en aerosilla",
+        "texto": "En pocos minutos estás arriba."
+      },
+      {
+        "numero": 2,
+        "titulo": "Qué se ve",
+        "texto": "Los lagos, la península Llao Llao y los cerros que rodean la ciudad."
+      },
+      {
+        "numero": 3,
+        "titulo": "Bariloche, todo el año",
+        "texto": "Verano para lagos y trekking; invierno para la nieve. Enero y julio son los meses de mayor demanda."
+      }
+    ],
+    "cierre": {
+      "titulo": "Guía de Bariloche",
+      "texto": "Qué hacer, cuándo ir y dónde dormir."
+    }
   },
   {
     "id": "25-san-martin-andes",
@@ -911,13 +1236,12 @@
   },
   {
     "id": "26-faro-eclaireurs",
-    "tipo": "foto",
+    "tipo": "carrusel",
     "link": "/destinos/ushuaia.html",
     "foto": {
-      "buscar": "Les Eclaireurs lighthouse"
+      "archivo": "Les_Eclaireurs_Lighthouse.jpg"
     },
-    "rotulo": "Faro Les Eclaireurs · Canal Beagle",
-    "texto": "🗼 El faro Les Eclaireurs, en el Canal Beagle.\n\nEs una de las paradas de las navegaciones que salen desde Ushuaia, junto con islas con lobos marinos y cormoranes.\n\n👉 Excursiones en Ushuaia en todopatagonia.com (link en la bio).",
+    "texto": "🗼 El faro Les Eclaireurs, en el Canal Beagle.\n\nEs una de las paradas de las navegaciones que salen desde Ushuaia, junto con islas con lobos marinos y cormoranes.\n\n👉 Excursiones en Ushuaia en todopatagonia.com (link en la bio).\n\n💾 Guardalo para tu viaje.",
     "hashtags": [
       "Ushuaia",
       "LesEclaireurs",
@@ -926,7 +1250,38 @@
       "TierraDelFuego",
       "Patagonia",
       "Faro"
-    ]
+    ],
+    "slides": [
+      {
+        "antetitulo": "Ushuaia",
+        "titulo": "Navegar el Canal Beagle",
+        "texto": "La excursión clásica de Ushuaia."
+      },
+      {
+        "numero": 1,
+        "titulo": "Faro Les Eclaireurs",
+        "texto": "Una de las paradas de las navegaciones que salen desde la ciudad."
+      },
+      {
+        "numero": 2,
+        "titulo": "Fauna marina",
+        "texto": "Islas con lobos marinos, cormoranes y otras aves."
+      },
+      {
+        "numero": 3,
+        "titulo": "La ciudad desde el agua",
+        "texto": "Ushuaia entre la cordillera y el canal, desde otra perspectiva."
+      },
+      {
+        "numero": 4,
+        "titulo": "Vestite en capas",
+        "texto": "El viento y los cambios bruscos de tiempo son parte del viaje."
+      }
+    ],
+    "cierre": {
+      "titulo": "Guía de Ushuaia",
+      "texto": "Excursiones, cuándo ir y cómo llegar."
+    }
   },
   {
     "id": "27-sabores-patagonia",
@@ -984,13 +1339,12 @@
   },
   {
     "id": "28-siete-lagos",
-    "tipo": "foto",
+    "tipo": "carrusel",
     "link": "/blog/alojamiento-en-san-martin-de-los-andes-guia-completa-2024.html",
     "foto": {
-      "buscar": "Ruta de los Siete Lagos"
+      "archivo": "CAMINO_DE_LOS_SIETE_LAGOS.JPG"
     },
-    "rotulo": "Camino de los Siete Lagos",
-    "texto": "🚗 El Camino de los Siete Lagos, entre San Martín de los Andes y Villa La Angostura.\n\nEs uno de los tramos de ruta más lindos de la Argentina: bosques, lagos y miradores a cada curva. Hacelo sin apuro.\n\n👉 Guía de San Martín de los Andes en todopatagonia.com (link en la bio).",
+    "texto": "🚗 El Camino de los Siete Lagos, entre San Martín de los Andes y Villa La Angostura.\n\nEs uno de los tramos de ruta más lindos de la Argentina: bosques, lagos y miradores a cada curva. Hacelo sin apuro.\n\n👉 Guía de San Martín de los Andes en todopatagonia.com (link en la bio).\n\n💾 Guardalo para tu viaje.",
     "hashtags": [
       "SieteLagos",
       "Neuquen",
@@ -999,6 +1353,37 @@
       "Patagonia",
       "RoadTrip",
       "ViajarPorArgentina"
-    ]
+    ],
+    "slides": [
+      {
+        "antetitulo": "Neuquén",
+        "titulo": "Camino de los Siete Lagos",
+        "texto": "Entre Bariloche y San Martín de los Andes."
+      },
+      {
+        "numero": 1,
+        "titulo": "Unos 200 km",
+        "texto": "Se recorren entre Bariloche y San Martín de los Andes. Hacelo sin apuro."
+      },
+      {
+        "numero": 2,
+        "titulo": "Un extremo: San Martín",
+        "texto": "A orillas del lago Lácar, puerta de entrada al Parque Nacional Lanín."
+      },
+      {
+        "numero": 3,
+        "titulo": "Reservá temprano",
+        "texto": "Enero, febrero y julio son los meses de mayor demanda. También Semana Santa y fines de semana largos."
+      },
+      {
+        "numero": 4,
+        "titulo": "Otoño y primavera",
+        "texto": "Temporadas más tranquilas, con mejores tarifas y paisajes muy lindos."
+      }
+    ],
+    "cierre": {
+      "titulo": "San Martín de los Andes",
+      "texto": "Dónde alojarse, zona por zona."
+    }
   }
 ]
