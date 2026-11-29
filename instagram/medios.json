@@ -355,5 +355,19 @@
       "ig/05-cuando-viajar/6.jpg"
     ],
     "historia": "ig/05-cuando-viajar/historia.jpg"
+  },
+  "02b-calafate-chalten-sin-auto": {
+    "titulo": "Placas propias · Calafate y Chaltén sin auto",
+    "fuente": "https://www.elchalten.com/v4/en/busses-to-el-chalten.php",
+    "credito": "Placas y mapa: TodoPatagonia",
+    "imagenes": [
+      "ig/02b-calafate-chalten-sin-auto/1.jpg",
+      "ig/02b-calafate-chalten-sin-auto/2.jpg",
+      "ig/02b-calafate-chalten-sin-auto/3.jpg",
+      "ig/02b-calafate-chalten-sin-auto/4.jpg",
+      "ig/02b-calafate-chalten-sin-auto/5.jpg",
+      "ig/02b-calafate-chalten-sin-auto/6.jpg",
+      "ig/02b-calafate-chalten-sin-auto/7.jpg"
+    ]
   }
 }
