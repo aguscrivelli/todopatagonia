@@ -239,5 +239,199 @@
       "ig/02b-calafate-chalten-sin-auto/6.jpg",
       "ig/02b-calafate-chalten-sin-auto/7.jpg"
     ]
+  },
+  "04-ballena-valdes": {
+    "titulo": "File:Tail of a whale near Valdes Peninsula.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Tail_of_a_whale_near_Valdes_Peninsula.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Tail_of_a_whale_near_Valdes_Peninsula.jpg",
+    "credito": "Edith Schreurs / Wikimedia Commons (CC BY-SA 2.0)",
+    "imagenes": [
+      "ig/04-ballena-valdes/1.jpg",
+      "ig/04-ballena-valdes/2.jpg",
+      "ig/04-ballena-valdes/3.jpg",
+      "ig/04-ballena-valdes/4.jpg",
+      "ig/04-ballena-valdes/5.jpg",
+      "ig/04-ballena-valdes/6.jpg"
+    ],
+    "historia": "ig/04-ballena-valdes/historia.jpg"
+  },
+  "06-torres-del-paine": {
+    "titulo": "File:Cuernos del Paine (Lago Pehoé) - panoramio.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Cuernos_del_Paine_%28Lago_Peho%C3%A9%29_-_panoramio.jpg/1920px-Cuernos_del_Paine_%28Lago_Peho%C3%A9%29_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Cuernos_del_Paine_(Lago_Peho%C3%A9)_-_panoramio.jpg",
+    "credito": "Elvis Boaventura / Wikimedia Commons (CC BY 3.0)",
+    "imagenes": [
+      "ig/06-torres-del-paine/1.jpg",
+      "ig/06-torres-del-paine/2.jpg",
+      "ig/06-torres-del-paine/3.jpg",
+      "ig/06-torres-del-paine/4.jpg",
+      "ig/06-torres-del-paine/5.jpg",
+      "ig/06-torres-del-paine/6.jpg"
+    ],
+    "historia": "ig/06-torres-del-paine/historia.jpg"
+  },
+  "08-bariloche-lago": {
+    "titulo": "File:NahuelHuapiyBariloche.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/NahuelHuapiyBariloche.jpg/1920px-NahuelHuapiyBariloche.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "fuente": "https://commons.wikimedia.org/wiki/File:NahuelHuapiyBariloche.jpg",
+    "credito": "Elemaki / Wikimedia Commons (CC BY 3.0)",
+    "imagenes": [
+      "ig/08-bariloche-lago/1.jpg",
+      "ig/08-bariloche-lago/2.jpg",
+      "ig/08-bariloche-lago/3.jpg",
+      "ig/08-bariloche-lago/4.jpg",
+      "ig/08-bariloche-lago/5.jpg",
+      "ig/08-bariloche-lago/6.jpg",
+      "ig/08-bariloche-lago/7.jpg"
+    ],
+    "historia": "ig/08-bariloche-lago/historia.jpg"
+  },
+  "10-flamencos-calafate": {
+    "titulo": "File:Wildlife in and around Reserva Laguna Nimez in El Calafate, Argentina - Chilaen Flamingo (Phoenicopterus chilensis) - (25068581522).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Wildlife_in_and_around_Reserva_Laguna_Nimez_in_El_Calafate%2C_Argentina_-_Chilaen_Flamingo_%28Phoenicopterus_chilensis%29_-_%2825068581522%29.jpg/1920px-Wildlife_in_and_around_Reserva_Laguna_Nimez_in_El_Calafate%2C_Argentina_-_Chilaen_Flamingo_%28Phoenicopterus_chilensis%29_-_%2825068581522%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Wildlife_in_and_around_Reserva_Laguna_Nimez_in_El_Calafate,_Argentina_-_Chilaen_Flamingo_(Phoenicopterus_chilensis)_-_(25068581522).jpg",
+    "credito": "Murray Foubister / Wikimedia Commons (CC BY-SA 2.0)",
+    "imagenes": [
+      "ig/10-flamencos-calafate/1.jpg",
+      "ig/10-flamencos-calafate/2.jpg",
+      "ig/10-flamencos-calafate/3.jpg",
+      "ig/10-flamencos-calafate/4.jpg",
+      "ig/10-flamencos-calafate/5.jpg",
+      "ig/10-flamencos-calafate/6.jpg"
+    ],
+    "historia": "ig/10-flamencos-calafate/historia.jpg"
+  },
+  "12-frente-perito-moreno": {
+    "titulo": "File:Perito Moreno Glacier Front.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Perito_Moreno_Glacier_Front.jpg/1920px-Perito_Moreno_Glacier_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Perito_Moreno_Glacier_Front.jpg",
+    "credito": "Justraveling.com / Wikimedia Commons (CC BY-SA 4.0)",
+    "imagenes": [
+      "ig/12-frente-perito-moreno/1.jpg",
+      "ig/12-frente-perito-moreno/2.jpg",
+      "ig/12-frente-perito-moreno/3.jpg",
+      "ig/12-frente-perito-moreno/4.jpg",
+      "ig/12-frente-perito-moreno/5.jpg",
+      "ig/12-frente-perito-moreno/6.jpg"
+    ],
+    "historia": "ig/12-frente-perito-moreno/historia.jpg"
+  },
+  "14-puerto-ushuaia": {
+    "titulo": "File:UshuaiaPort.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/UshuaiaPort.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "fuente": "https://commons.wikimedia.org/wiki/File:UshuaiaPort.jpg",
+    "credito": "Kkkr / Wikimedia Commons (CC BY-SA 3.0)",
+    "imagenes": [
+      "ig/14-puerto-ushuaia/1.jpg",
+      "ig/14-puerto-ushuaia/2.jpg",
+      "ig/14-puerto-ushuaia/3.jpg",
+      "ig/14-puerto-ushuaia/4.jpg",
+      "ig/14-puerto-ushuaia/5.jpg",
+      "ig/14-puerto-ushuaia/6.jpg"
+    ],
+    "historia": "ig/14-puerto-ushuaia/historia.jpg"
+  },
+  "16-cerro-torre": {
+    "titulo": "File:Cerro torre laguna torre.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Cerro_torre_laguna_torre.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Cerro_torre_laguna_torre.jpg",
+    "credito": "Stefan.straub / Wikimedia Commons (CC BY-SA 4.0)",
+    "imagenes": [
+      "ig/16-cerro-torre/1.jpg",
+      "ig/16-cerro-torre/2.jpg",
+      "ig/16-cerro-torre/3.jpg",
+      "ig/16-cerro-torre/4.jpg",
+      "ig/16-cerro-torre/5.jpg",
+      "ig/16-cerro-torre/6.jpg"
+    ],
+    "historia": "ig/16-cerro-torre/historia.jpg"
+  },
+  "18-pinguinos-martillo": {
+    "titulo": "File:Two Magellanic Penguin chicks (Spheniscus magellanicus) molting At Isla Martillo In Tierra del Fuego Argentina.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Two_Magellanic_Penguin_chicks_%28Spheniscus_magellanicus%29_molting_At_Isla_Martillo_In_Tierra_del_Fuego_Argentina.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Two_Magellanic_Penguin_chicks_(Spheniscus_magellanicus)_molting_At_Isla_Martillo_In_Tierra_del_Fuego_Argentina.jpg",
+    "credito": "MatheusR42 / Wikimedia Commons (CC BY 4.0)",
+    "imagenes": [
+      "ig/18-pinguinos-martillo/1.jpg",
+      "ig/18-pinguinos-martillo/2.jpg",
+      "ig/18-pinguinos-martillo/3.jpg",
+      "ig/18-pinguinos-martillo/4.jpg",
+      "ig/18-pinguinos-martillo/5.jpg"
+    ],
+    "historia": "ig/18-pinguinos-martillo/historia.jpg"
+  },
+  "20-guanacos-paine": {
+    "titulo": "File:Guanaco (Lama guanicoe) Leona Amarga.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Guanaco_%28Lama_guanicoe%29_Leona_Amarga.jpg/1920px-Guanaco_%28Lama_guanicoe%29_Leona_Amarga.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Guanaco_(Lama_guanicoe)_Leona_Amarga.jpg",
+    "credito": "Charles J. Sharp / Wikimedia Commons (CC BY-SA 4.0)",
+    "imagenes": [
+      "ig/20-guanacos-paine/1.jpg",
+      "ig/20-guanacos-paine/2.jpg",
+      "ig/20-guanacos-paine/3.jpg",
+      "ig/20-guanacos-paine/4.jpg",
+      "ig/20-guanacos-paine/5.jpg",
+      "ig/20-guanacos-paine/6.jpg"
+    ],
+    "historia": "ig/20-guanacos-paine/historia.jpg"
+  },
+  "22-ruta-40": {
+    "titulo": "File:Ruta Nacional 40 Santa Cruz.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Ruta_Nacional_40_Santa_Cruz.jpg/1920px-Ruta_Nacional_40_Santa_Cruz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Ruta_Nacional_40_Santa_Cruz.jpg",
+    "credito": "Oscar871217 / Wikimedia Commons (CC BY 3.0)",
+    "imagenes": [
+      "ig/22-ruta-40/1.jpg",
+      "ig/22-ruta-40/2.jpg",
+      "ig/22-ruta-40/3.jpg",
+      "ig/22-ruta-40/4.jpg",
+      "ig/22-ruta-40/5.jpg",
+      "ig/22-ruta-40/6.jpg"
+    ],
+    "historia": "ig/22-ruta-40/historia.jpg"
+  },
+  "24-campanario": {
+    "titulo": "File:Cerro Campanario Bariloche Argentina - panoramio.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Cerro_Campanario_Bariloche_Argentina_-_panoramio.jpg/1920px-Cerro_Campanario_Bariloche_Argentina_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Cerro_Campanario_Bariloche_Argentina_-_panoramio.jpg",
+    "credito": "Hiroki Ogawa / Wikimedia Commons (CC BY 3.0)",
+    "imagenes": [
+      "ig/24-campanario/1.jpg",
+      "ig/24-campanario/2.jpg",
+      "ig/24-campanario/3.jpg",
+      "ig/24-campanario/4.jpg",
+      "ig/24-campanario/5.jpg"
+    ],
+    "historia": "ig/24-campanario/historia.jpg"
+  },
+  "26-faro-eclaireurs": {
+    "titulo": "File:Les Eclaireurs Lighthouse.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Les_Eclaireurs_Lighthouse.jpg/1920px-Les_Eclaireurs_Lighthouse.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Les_Eclaireurs_Lighthouse.jpg",
+    "credito": "Ricardo Martins / Wikimedia Commons (CC BY 2.0)",
+    "imagenes": [
+      "ig/26-faro-eclaireurs/1.jpg",
+      "ig/26-faro-eclaireurs/2.jpg",
+      "ig/26-faro-eclaireurs/3.jpg",
+      "ig/26-faro-eclaireurs/4.jpg",
+      "ig/26-faro-eclaireurs/5.jpg",
+      "ig/26-faro-eclaireurs/6.jpg"
+    ],
+    "historia": "ig/26-faro-eclaireurs/historia.jpg"
+  },
+  "28-siete-lagos": {
+    "titulo": "File:CAMINO DE LOS SIETE LAGOS.JPG",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/CAMINO_DE_LOS_SIETE_LAGOS.JPG/1920px-CAMINO_DE_LOS_SIETE_LAGOS.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "fuente": "https://commons.wikimedia.org/wiki/File:CAMINO_DE_LOS_SIETE_LAGOS.JPG",
+    "credito": "No machine-readable author provided. Albasmalko assumed (based on copyright clai / Wikimedia Commons (Public domain)",
+    "imagenes": [
+      "ig/28-siete-lagos/1.jpg",
+      "ig/28-siete-lagos/2.jpg",
+      "ig/28-siete-lagos/3.jpg",
+      "ig/28-siete-lagos/4.jpg",
+      "ig/28-siete-lagos/5.jpg",
+      "ig/28-siete-lagos/6.jpg"
+    ],
+    "historia": "ig/28-siete-lagos/historia.jpg"
   }
 }
