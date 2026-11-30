@@ -1,0 +1,78 @@
+{
+  "title": "Villa La Angostura: bosques e lagos no Nahuel Huapi",
+  "meta_description": "Guia de Villa La Angostura: Bosque de Arrayanes, Cerro Bayo, o rio Correntoso, o Caminho dos Sete Lagos e como chegar.",
+  "hero_subtitle": "Uma vila de montanha entre bosques, às margens do lago Nahuel Huapi.",
+  "photo_alt": "Lago Nahuel Huapi e bosques em Villa La Angostura",
+  "why_visit": [
+    {
+      "emoji": "🌳",
+      "title": "O Bosque de Arrayanes",
+      "text": "Um parque nacional dedicado a um bosque de arrayanes de troncos cor de canela, na península Quetrihué."
+    },
+    {
+      "emoji": "🏞️",
+      "title": "Lagos e bosques",
+      "text": "A vila é cercada por bosque andino e tem orla no Nahuel Huapi e no lago Correntoso."
+    },
+    {
+      "emoji": "🛣️",
+      "title": "No Caminho dos Sete Lagos",
+      "text": "É uma das paradas da rota cênica que liga Bariloche a San Martín de los Andes."
+    }
+  ],
+  "activities": [
+    {
+      "title": "Bosque de Arrayanes",
+      "text": "Chega-se por uma trilha que percorre a península Quetrihué, a pé ou de bicicleta, ou de barco pelo lago. No final, uma passarela atravessa o bosque."
+    },
+    {
+      "title": "Cerro Bayo",
+      "text": "Estação de esqui no inverno; no verão oferece mirantes, trekking e mountain bike."
+    },
+    {
+      "title": "Rio Correntoso",
+      "text": "Um dos rios mais curtos do país: liga o lago Correntoso ao Nahuel Huapi e é um ponto clássico de pesca com mosca."
+    },
+    {
+      "title": "Mirantes e cachoeiras",
+      "text": "Trilhas curtas levam ao mirante Belvedere e à cachoeira Inayacal, boas para meio dia."
+    },
+    {
+      "title": "Praias de lago",
+      "text": "No verão, as baías do Nahuel Huapi convidam a caiaque, passeios de barco e tardes de praia na água fria dos lagos andinos."
+    },
+    {
+      "title": "Sete Lagos",
+      "text": "Da vila dá para percorrer em um dia o trecho da Ruta 40 até San Martín de los Andes, com paradas em lagos e mirantes."
+    }
+  ],
+  "how_to_get_there": "<p><strong>De avião:</strong> o aeroporto mais próximo é o de Bariloche (BRC), a cerca de uma hora e meia de estrada. Outra opção é o de Chapelco, perto de San Martín de los Andes.</p><p><strong>De ônibus:</strong> há serviços regulares desde Bariloche e desde San Martín de los Andes pelo Caminho dos Sete Lagos.</p><p><strong>Do Chile:</strong> o passo Cardenal Samoré liga a região à zona de Osorno.</p>",
+  "where_to_stay": {
+    "budget": "Hostels com quartos compartilhados e cozinha para hóspedes, além de campings na temporada. São a opção mais econômica e um bom lugar para conhecer outros viajantes.",
+    "midrange": "Pousadas, cabanas e hotéis pequenos, muitas vezes com café da manhã incluído. As cabanas com cozinha são boas para famílias e grupos.",
+    "luxury": "Hotéis e lodges de alto padrão, com vista para a paisagem, spa ou passeios incluídos. Vale reservar com bastante antecedência."
+  },
+  "practical_tips": [
+    {
+      "emoji": "📅",
+      "title": "Quando ir",
+      "text": "No verão, para lagos, trekking e o Bosque de Arrayanes; no inverno, para esquiar no Cerro Bayo. O outono traz cores intensas ao bosque."
+    },
+    {
+      "emoji": "🚲",
+      "title": "Arrayanes a pé ou de bicicleta",
+      "text": "A trilha até a ponta da península é longa. Se for a pé, saia cedo ou combine ida caminhando e volta de barco."
+    },
+    {
+      "emoji": "🚗",
+      "title": "Carro ajuda muito",
+      "text": "A vila é espalhada e muitos atrativos ficam a vários quilômetros. Com carro, aproveita-se melhor a região."
+    },
+    {
+      "emoji": "💵",
+      "title": "Preços e pagamentos",
+      "text": "Os preços mudam com frequência: consulte as tarifas atuais antes de viajar e leve algum dinheiro em espécie além do cartão."
+    }
+  ],
+  "closing": "Villa La Angostura é o lado tranquilo do Nahuel Huapi. Em dois ou três dias dá para conhecer o bosque, os lagos e parte dos Sete Lagos."
+}

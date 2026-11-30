@@ -546,7 +546,7 @@
   {
     "id": "31-arrayanes",
     "tipo": "carrusel",
-    "link": "/blog/alojamiento-en-san-martin-de-los-andes-guia-completa-2024.html",
+    "link": "/destinos/villa-la-angostura.html",
     "foto": {
       "buscar": "Bosque de Arrayanes Villa La Angostura"
     },
@@ -578,10 +578,10 @@
       }
     ],
     "cierre": {
-      "titulo": "Ruta de los Siete Lagos",
-      "texto": "Más ideas para la zona en el sitio."
+      "titulo": "La guía de Villa La Angostura",
+      "texto": "Arrayanes, lagos, Cerro Bayo y cómo llegar."
     },
-    "texto": "🌳 El Bosque de Arrayanes, en Villa La Angostura: un parque nacional dedicado a un solo árbol.\n\nSe recorre por una pasarela entre troncos color canela, y se llega a pie, en bici o en barco por el lago Nahuel Huapi.\n\n🧭 Estamos sumando guías de nuevos destinos a todopatagonia.com (link en la bio).\n\n💾 Guardalo para tu viaje.",
+    "texto": "🌳 El Bosque de Arrayanes, en Villa La Angostura: un parque nacional dedicado a un solo árbol.\n\nSe recorre por una pasarela entre troncos color canela, y se llega a pie, en bici o en barco por el lago Nahuel Huapi.\n\n👉 Guía de Villa La Angostura en todopatagonia.com (link en la bio).\n\n💾 Guardalo para tu viaje.",
     "hashtags": [
       "VillaLaAngostura",
       "BosqueDeArrayanes",
@@ -801,7 +801,7 @@
   {
     "id": "32-cueva-de-las-manos",
     "tipo": "carrusel",
-    "link": "/destinos.html",
+    "link": "/destinos/cueva-de-las-manos.html",
     "foto": {
       "buscar": "Cueva de las Manos Santa Cruz"
     },
@@ -833,10 +833,10 @@
       }
     ],
     "cierre": {
-      "titulo": "Más destinos de la Patagonia",
-      "texto": "Guías en el sitio."
+      "titulo": "La guía de la Cueva de las Manos",
+      "texto": "Cómo llegar por la Ruta 40 y dónde dormir."
     },
-    "texto": "🖐️ La Cueva de las Manos, en Santa Cruz, es uno de los sitios de arte rupestre más importantes de Sudamérica.\n\nCientos de manos pintadas hace miles de años en un cañadón del río Pinturas, hoy Patrimonio de la Humanidad.\n\n🧭 Estamos sumando guías de nuevos destinos a todopatagonia.com (link en la bio).\n\n💾 Guardalo para tu viaje.",
+    "texto": "🖐️ La Cueva de las Manos, en Santa Cruz, es uno de los sitios de arte rupestre más importantes de Sudamérica.\n\nCientos de manos pintadas hace miles de años en un cañadón del río Pinturas, hoy Patrimonio de la Humanidad.\n\n👉 Guía de la Cueva de las Manos en todopatagonia.com (link en la bio).\n\n💾 Guardalo para tu viaje.",
     "hashtags": [
       "CuevaDeLasManos",
       "SantaCruz",
@@ -1095,7 +1095,7 @@
   {
     "id": "34-el-bolson",
     "tipo": "carrusel",
-    "link": "/destinos/bariloche.html",
+    "link": "/destinos/el-bolson.html",
     "foto": {
       "buscar": "El Bolsón Piltriquitrón"
     },
@@ -1127,10 +1127,10 @@
       }
     ],
     "cierre": {
-      "titulo": "Bariloche y alrededores",
-      "texto": "La guía en el sitio."
+      "titulo": "La guía de El Bolsón",
+      "texto": "Trekkings, la feria, Lago Puelo y cómo llegar."
     },
-    "texto": "🍓 El Bolsón: feria artesanal, cerros, ríos de agua clara y cerveza de la Comarca Andina.\n\nUna escapada clásica al sur de Bariloche por la Ruta 40, que se puede combinar con Lago Puelo.\n\n👉 Guía de Bariloche y alrededores en todopatagonia.com (link en la bio).\n\n💾 Guardalo para tu viaje.",
+    "texto": "🍓 El Bolsón: feria artesanal, cerros, ríos de agua clara y cerveza de la Comarca Andina.\n\nUna escapada clásica al sur de Bariloche por la Ruta 40, que se puede combinar con Lago Puelo.\n\n👉 Guía de El Bolsón en todopatagonia.com (link en la bio).\n\n💾 Guardalo para tu viaje.",
     "hashtags": [
       "ElBolson",
       "ComarcaAndina",
@@ -1198,7 +1198,7 @@
   {
     "id": "33-puerto-natales",
     "tipo": "carrusel",
-    "link": "/destinos/torres-del-paine.html",
+    "link": "/destinos/puerto-natales.html",
     "foto": {
       "buscar": "Puerto Natales"
     },
@@ -1230,10 +1230,10 @@
       }
     ],
     "cierre": {
-      "titulo": "La guía de Torres del Paine",
-      "texto": "Circuitos, cómo llegar y dónde dormir."
+      "titulo": "La guía de Puerto Natales",
+      "texto": "Cómo llegar, qué hacer y el acceso al Paine."
     },
-    "texto": "🇨🇱 Puerto Natales es la ciudad base para recorrer Torres del Paine.\n\nDe acá salen los buses al parque, y es el lugar para alquilar equipo y preparar el trekking.\n\n👉 Guía de Torres del Paine en todopatagonia.com (link en la bio).\n\n💾 Guardalo para tu viaje.",
+    "texto": "🇨🇱 Puerto Natales es la ciudad base para recorrer Torres del Paine.\n\nDe acá salen los buses al parque, y es el lugar para alquilar equipo y preparar el trekking.\n\n👉 Guía de Puerto Natales en todopatagonia.com (link en la bio).\n\n💾 Guardalo para tu viaje.",
     "hashtags": [
       "PuertoNatales",
       "TorresDelPaine",
@@ -1296,7 +1296,7 @@
   {
     "id": "35-capillas-marmol",
     "tipo": "carrusel",
-    "link": "/destinos.html",
+    "link": "/destinos/puerto-rio-tranquilo.html",
     "foto": {
       "buscar": "Marble Caves Lake General Carrera"
     },
@@ -1328,10 +1328,10 @@
       }
     ],
     "cierre": {
-      "titulo": "Más destinos de la Patagonia",
-      "texto": "Guías en el sitio."
+      "titulo": "La guía de Río Tranquilo",
+      "texto": "Capillas de Mármol, glaciar Exploradores y cómo llegar."
     },
-    "texto": "💎 Las Capillas de Mármol, en el lago General Carrera (Chile), son de los paisajes más fotografiados de la Patagonia.\n\nSe recorren en bote o kayak desde Puerto Río Tranquilo, sobre la Carretera Austral.\n\n🧭 Estamos sumando guías de nuevos destinos a todopatagonia.com (link en la bio).\n\n💾 Guardalo para tu viaje.",
+    "texto": "💎 Las Capillas de Mármol, en el lago General Carrera (Chile), son de los paisajes más fotografiados de la Patagonia.\n\nSe recorren en bote o kayak desde Puerto Río Tranquilo, sobre la Carretera Austral.\n\n👉 Guía de Puerto Río Tranquilo y las Capillas en todopatagonia.com (link en la bio).\n\n💾 Guardalo para tu viaje.",
     "hashtags": [
       "CapillasDeMarmol",
       "CarreteraAustral",
@@ -1536,7 +1536,7 @@
   {
     "id": "36-esquel-trevelin",
     "tipo": "carrusel",
-    "link": "/destinos.html",
+    "link": "/destinos/esquel.html",
     "foto": {
       "buscar": "Parque Nacional Los Alerces lago Futalaufquen"
     },
@@ -1568,10 +1568,10 @@
       }
     ],
     "cierre": {
-      "titulo": "Más destinos de la Patagonia",
-      "texto": "Guías en el sitio."
+      "titulo": "La guía de Esquel",
+      "texto": "La Trochita, Los Alerces, Trevelin y cómo llegar."
     },
-    "texto": "🚂 Esquel y Trevelin: la Trochita, el Parque Nacional Los Alerces y las casas de té galesas, en la cordillera de Chubut.\n\nUna zona menos conocida que Bariloche, con lagos, bosques y mucha historia.\n\n🧭 Estamos sumando guías de nuevos destinos a todopatagonia.com (link en la bio).\n\n💾 Guardalo para tu viaje.",
+    "texto": "🚂 Esquel y Trevelin: la Trochita, el Parque Nacional Los Alerces y las casas de té galesas, en la cordillera de Chubut.\n\nUna zona menos conocida que Bariloche, con lagos, bosques y mucha historia.\n\n👉 Guía de Esquel y Trevelin en todopatagonia.com (link en la bio).\n\n💾 Guardalo para tu viaje.",
     "hashtags": [
       "Esquel",
       "Trevelin",

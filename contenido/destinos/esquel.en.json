@@ -1,0 +1,74 @@
+{
+  "title": "Esquel and Trevelin: La Trochita, Los Alerces and Welsh heritage",
+  "meta_description": "Esquel guide: La Trochita steam train, Los Alerces National Park, Trevelin and its Welsh tea houses, and La Hoya ski resort.",
+  "hero_subtitle": "The Chubut Andes, with steam trains, lakes and ancient forests.",
+  "photo_alt": "Lake Futalaufquen in Los Alerces National Park, near Esquel",
+  "why_visit": [
+    {
+      "emoji": "🚂",
+      "title": "La Trochita",
+      "text": "The Old Patagonian Express, a narrow-gauge steam train that runs a tourist route from Esquel."
+    },
+    {
+      "emoji": "🌲",
+      "title": "Los Alerces National Park",
+      "text": "Lakes, forests and ancient alerce trees. A UNESCO World Heritage Site since 2017."
+    },
+    {
+      "emoji": "🫖",
+      "title": "Welsh heritage",
+      "text": "In Trevelin, about 25 km away, tea houses keep alive the memory of the Welsh settlers."
+    }
+  ],
+  "activities": [
+    {
+      "title": "Ride La Trochita",
+      "text": "The tourist route leaves from Esquel station. Check departure days, which change with the season."
+    },
+    {
+      "title": "Los Alerces lakes",
+      "text": "Futalaufquen, Verde and Menéndez lakes can be explored on trails, viewpoints and boat trips."
+    },
+    {
+      "title": "Ancient alerce forest",
+      "text": "A boat trip on Lake Menéndez leads to a forest with alerces hundreds and thousands of years old."
+    },
+    {
+      "title": "Trevelin",
+      "text": "Tea houses, museums on Welsh settlement and, in spring, tulip fields in bloom."
+    },
+    {
+      "title": "La Hoya",
+      "text": "A ski resort near town with a long season; in summer, hiking and viewpoints."
+    }
+  ],
+  "how_to_get_there": "<p><strong>By plane:</strong> Esquel has an airport (EQS). Another option is flying to Bariloche and continuing by road, about four hours.</p><p><strong>By bus:</strong> services from Bariloche, El Bolsón and the Chubut coast, plus long-distance buses from Buenos Aires.</p><p><strong>Getting around:</strong> a car is very useful for Los Alerces and Trevelin; in season there is transport to the park.</p>",
+  "where_to_stay": {
+    "budget": "Hostels with dorm rooms and guest kitchens, plus campsites in season. The cheapest option and a good way to meet other travelers.",
+    "midrange": "Inns, cabins and small hotels, often with breakfast included. Cabins with a kitchen suit families and groups.",
+    "luxury": "Upscale hotels and lodges with scenic views, spa or tours included. Book them well in advance."
+  },
+  "practical_tips": [
+    {
+      "emoji": "📅",
+      "title": "When to go",
+      "text": "Summer is best for Los Alerces and the lakes; winter for skiing at La Hoya. Trevelin's tulips bloom in spring."
+    },
+    {
+      "emoji": "🎟️",
+      "title": "Book La Trochita",
+      "text": "Train seats are limited and sell out in high season. Book as soon as you have dates."
+    },
+    {
+      "emoji": "🔥",
+      "title": "In the park",
+      "text": "Respect fire bans and register before long hikes."
+    },
+    {
+      "emoji": "🌬️",
+      "title": "Changeable weather",
+      "text": "Wind and sudden weather changes are part of the trip. Dress in layers and always carry a windbreaker."
+    }
+  ],
+  "closing": "Esquel is a relaxed base for the Chubut Andes. In three days you can ride La Trochita and visit Los Alerces and Trevelin."
+}

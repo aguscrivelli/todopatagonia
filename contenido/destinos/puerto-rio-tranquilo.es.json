@@ -1,0 +1,74 @@
+{
+  "title": "Puerto Río Tranquilo y las Capillas de Mármol",
+  "meta_description": "Guía de Puerto Río Tranquilo: las Capillas de Mármol en el lago General Carrera, el glaciar Exploradores y la Carretera Austral.",
+  "hero_subtitle": "Un pueblo sobre la Carretera Austral, a orillas del lago más grande de Chile.",
+  "photo_alt": "Capillas de Mármol en el lago General Carrera",
+  "why_visit": [
+    {
+      "emoji": "💎",
+      "title": "Capillas de Mármol",
+      "text": "Cuevas y columnas de mármol talladas por el agua, de los paisajes más fotografiados de la Patagonia."
+    },
+    {
+      "emoji": "🧊",
+      "title": "Glaciar Exploradores",
+      "text": "Desde el pueblo sale un camino hacia el valle Exploradores, con caminatas guiadas sobre el glaciar."
+    },
+    {
+      "emoji": "🛣️",
+      "title": "Carretera Austral",
+      "text": "Es una de las paradas más conocidas de la ruta que recorre la Patagonia chilena."
+    }
+  ],
+  "activities": [
+    {
+      "title": "Navegación a las Capillas",
+      "text": "Las embarcaciones salen desde la costa del pueblo y entran entre las cuevas y columnas de mármol."
+    },
+    {
+      "title": "Kayak",
+      "text": "Otra forma de recorrer las Capillas, más cerca del agua y a ritmo tranquilo, siempre con guía."
+    },
+    {
+      "title": "Glaciar Exploradores",
+      "text": "Excursión de día completo con caminata sobre el hielo. Se hace con guías y equipo."
+    },
+    {
+      "title": "Lago General Carrera",
+      "text": "Del lado argentino se llama Lago Buenos Aires. Sus playas y miradores acompañan todo el camino por la costa."
+    },
+    {
+      "title": "Recorrer la Carretera Austral",
+      "text": "Río Tranquilo se combina con Coyhaique, Chile Chico y, más al sur, Caleta Tortel."
+    }
+  ],
+  "how_to_get_there": "<p><strong>En avión:</strong> el aeropuerto más cercano es el de Balmaceda (BBA), cerca de Coyhaique. Desde ahí son varias horas por la Carretera Austral.</p><p><strong>Desde Argentina:</strong> por Los Antiguos y Chile Chico, y luego bordeando el lago. Llevá el pasaporte o el documento que te pidan.</p><p><strong>Para moverte:</strong> auto de alquiler o buses que recorren la Carretera Austral, con frecuencias limitadas.</p>",
+  "where_to_stay": {
+    "budget": "Campings y hostels sencillos, varios con cocina para huéspedes. Es la opción más común entre quienes recorren la Carretera Austral.",
+    "midrange": "Hosterías y cabañas familiares, muchas con desayuno incluido. La oferta es chica, así que conviene reservar.",
+    "luxury": "Hay pocos lodges de categoría en la zona. Si buscás más comodidad, reservá con mucha anticipación."
+  },
+  "practical_tips": [
+    {
+      "emoji": "📅",
+      "title": "Cuándo ir",
+      "text": "De noviembre a marzo aproximadamente, cuando hay más servicios. Fuera de temporada, muchas salidas no funcionan."
+    },
+    {
+      "emoji": "🌬️",
+      "title": "El viento manda",
+      "text": "Con viento fuerte, las navegaciones se suspenden. Dejá un día de margen para no quedarte sin ver las Capillas."
+    },
+    {
+      "emoji": "⛽",
+      "title": "Combustible y efectivo",
+      "text": "En la Carretera Austral hay pocas estaciones de servicio y cajeros. Cargá el tanque cuando puedas y llevá efectivo."
+    },
+    {
+      "emoji": "🛃",
+      "title": "Frontera",
+      "text": "Chile controla el ingreso de frutas, verduras y productos animales. Declará lo que lleves."
+    }
+  ],
+  "closing": "Puerto Río Tranquilo es una parada obligada de la Carretera Austral. Con dos días podés ver las Capillas y el glaciar Exploradores."
+}

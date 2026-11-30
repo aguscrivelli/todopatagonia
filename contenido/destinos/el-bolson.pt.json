@@ -1,0 +1,74 @@
+{
+  "title": "El Bolsón: montanha, rios e feira na Comarca Andina",
+  "meta_description": "Guia de El Bolsón: a Feira Regional, o cerro Piltriquitrón, o Cajón del Azul, Lago Puelo e como chegar desde Bariloche.",
+  "hero_subtitle": "Um vale de montanha ao sul de Bariloche, com rios de água cristalina e cultura artesanal.",
+  "photo_alt": "Vale de El Bolsón com o cerro Piltriquitrón",
+  "why_visit": [
+    {
+      "emoji": "🛍️",
+      "title": "A Feira Regional",
+      "text": "Artesanato, doces, cerveja e produtos da região, no centro da cidade."
+    },
+    {
+      "emoji": "🥾",
+      "title": "Trekking e refúgios",
+      "text": "Uma rede de trilhas e refúgios de montanha para caminhadas de um dia ou de vários."
+    },
+    {
+      "emoji": "🍓",
+      "title": "Sabores da Comarca",
+      "text": "Lúpulo, cerveja artesanal e frutas vermelhas, como morangos e framboesas, fazem parte da identidade local."
+    }
+  ],
+  "activities": [
+    {
+      "title": "Cerro Piltriquitrón",
+      "text": "Mirantes sobre todo o vale e o Bosque Tallado, com esculturas feitas em troncos."
+    },
+    {
+      "title": "Cajón del Azul",
+      "text": "Um trekking clássico seguindo o rio Azul, com passarelas, pontes suspensas e poços de água transparente."
+    },
+    {
+      "title": "Parque Nacional Lago Puelo",
+      "text": "Bem perto, do lado de Chubut: lago, praias, trilhas e passeios de barco."
+    },
+    {
+      "title": "Mirante Cabeza del Indio",
+      "text": "Uma caminhada curta até uma formação rochosa com vista para o rio Azul e o vale."
+    },
+    {
+      "title": "Feira e cervejarias",
+      "text": "A feira funciona vários dias por semana, com mais barracas na temporada. Muitas cervejarias e chácaras recebem visitantes."
+    }
+  ],
+  "how_to_get_there": "<p><strong>De avião:</strong> o aeroporto mais próximo é o de Bariloche (BRC), a cerca de 120 km. Também é possível chegar pelo de Esquel.</p><p><strong>De ônibus:</strong> há serviços frequentes desde Bariloche, cerca de duas horas pela Ruta 40, e desde Esquel.</p><p><strong>Para se locomover:</strong> muitas trilhas saem perto da cidade; para Lago Puelo e os mirantes, vale ter carro ou usar transporte local.</p>",
+  "where_to_stay": {
+    "budget": "Hostels com quartos compartilhados e cozinha para hóspedes, além de campings na temporada. São a opção mais econômica e um bom lugar para conhecer outros viajantes.",
+    "midrange": "Pousadas, cabanas e hotéis pequenos, muitas vezes com café da manhã incluído. As cabanas com cozinha são boas para famílias e grupos.",
+    "luxury": "Hotéis e lodges de alto padrão, com vista para a paisagem, spa ou passeios incluídos. Vale reservar com bastante antecedência."
+  },
+  "practical_tips": [
+    {
+      "emoji": "📅",
+      "title": "Quando ir",
+      "text": "O verão é ideal para rios, trekking e a colheita de frutas vermelhas. No outono, as cores do vale são espetaculares."
+    },
+    {
+      "emoji": "🏕️",
+      "title": "Refúgios de montanha",
+      "text": "Antes de uma travessia de vários dias, registre-se na cidade e consulte o estado das trilhas."
+    },
+    {
+      "emoji": "🔥",
+      "title": "Cuidado com o bosque",
+      "text": "Os incêndios florestais são um risco real no verão. Respeite as proibições de fazer fogo."
+    },
+    {
+      "emoji": "💵",
+      "title": "Preços e pagamentos",
+      "text": "Os preços mudam com frequência: consulte as tarifas atuais antes de viajar e leve algum dinheiro em espécie além do cartão."
+    }
+  ],
+  "closing": "El Bolsón combina montanha, rios e vida de cidade pequena. Em três dias dá para fazer um trekking, a feira e Lago Puelo."
+}

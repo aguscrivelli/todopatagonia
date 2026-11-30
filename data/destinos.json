@@ -77,6 +77,78 @@
       "lat": -42.7692,
       "lng": -65.0385,
       "foto_buscar": "Puerto Madryn golfo Nuevo"
+    },
+    {
+      "nombre": "Villa La Angostura",
+      "slug": "villa-la-angostura",
+      "emoji": "🌳",
+      "descripcion_es": "Pueblo de montaña sobre el Nahuel Huapi, con el Bosque de Arrayanes y el Camino de los Siete Lagos.",
+      "descripcion_en": "A mountain village on Nahuel Huapi, with the Arrayanes Forest and the Seven Lakes Road.",
+      "descripcion_pt": "Vila de montanha no Nahuel Huapi, com o Bosque de Arrayanes e o Caminho dos Sete Lagos.",
+      "fecha_agregado": "2026-11-30",
+      "lat": -40.7633,
+      "lng": -71.6461,
+      "foto_buscar": "Bosque de Arrayanes Villa La Angostura Nahuel Huapi"
+    },
+    {
+      "nombre": "Puerto Natales",
+      "slug": "puerto-natales",
+      "emoji": "⛰️",
+      "descripcion_es": "Pueblo sobre el seno Última Esperanza y base para recorrer Torres del Paine.",
+      "descripcion_en": "A town on the Última Esperanza Sound and the base for exploring Torres del Paine.",
+      "descripcion_pt": "Cidade no fiorde Última Esperanza e base para conhecer Torres del Paine.",
+      "fecha_agregado": "2026-11-30",
+      "lat": -51.7236,
+      "lng": -72.5064,
+      "foto_buscar": "Puerto Natales Última Esperanza"
+    },
+    {
+      "nombre": "El Bolsón",
+      "slug": "el-bolson",
+      "emoji": "🍓",
+      "descripcion_es": "Valle de montaña en la Comarca Andina, con ríos, trekking y su famosa Feria Regional.",
+      "descripcion_en": "A mountain valley in the Comarca Andina, with rivers, hiking and its famous Regional Fair.",
+      "descripcion_pt": "Vale de montanha na Comarca Andina, com rios, trekking e sua famosa Feira Regional.",
+      "fecha_agregado": "2026-11-30",
+      "lat": -41.9645,
+      "lng": -71.535,
+      "foto_buscar": "El Bolsón Piltriquitrón valle"
+    },
+    {
+      "nombre": "Esquel",
+      "slug": "esquel",
+      "emoji": "🚂",
+      "descripcion_es": "Ciudad cordillerana de Chubut, con La Trochita, el Parque Nacional Los Alerces y Trevelin.",
+      "descripcion_en": "An Andean town in Chubut, with La Trochita, Los Alerces National Park and Trevelin.",
+      "descripcion_pt": "Cidade da cordilheira de Chubut, com La Trochita, o Parque Nacional Los Alerces e Trevelin.",
+      "fecha_agregado": "2026-11-30",
+      "lat": -42.9112,
+      "lng": -71.3195,
+      "foto_buscar": "Parque Nacional Los Alerces lago Futalaufquen"
+    },
+    {
+      "nombre": "Puerto Río Tranquilo",
+      "slug": "puerto-rio-tranquilo",
+      "emoji": "💎",
+      "descripcion_es": "Pueblo de la Carretera Austral, punto de partida a las Capillas de Mármol del lago General Carrera.",
+      "descripcion_en": "A Carretera Austral village, the starting point for the Marble Caves on Lake General Carrera.",
+      "descripcion_pt": "Vila da Carretera Austral, ponto de partida para as Capillas de Mármol do lago General Carrera.",
+      "fecha_agregado": "2026-11-30",
+      "lat": -46.6236,
+      "lng": -72.6747,
+      "foto_buscar": "Marble Caves Lake General Carrera"
+    },
+    {
+      "nombre": "Cueva de las Manos",
+      "slug": "cueva-de-las-manos",
+      "emoji": "🖐️",
+      "descripcion_es": "Arte rupestre de más de 9.000 años en el cañadón del río Pinturas, Patrimonio de la Humanidad.",
+      "descripcion_en": "Rock art over 9,000 years old in the Pinturas River canyon, a World Heritage Site.",
+      "descripcion_pt": "Arte rupestre com mais de 9.000 anos no cânion do rio Pinturas, Patrimônio da Humanidade.",
+      "fecha_agregado": "2026-11-30",
+      "lat": -47.15,
+      "lng": -70.6667,
+      "foto_buscar": "Cueva de las Manos Santa Cruz"
     }
   ],
   "pendientes": [

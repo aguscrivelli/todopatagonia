@@ -449,51 +449,6 @@
     ],
     "historia": "ig/30-madryn-costa/historia.jpg"
   },
-  "31-arrayanes": {
-    "titulo": "File:Mirador Bosque de Arrayanes, Villa La Angostura.jpg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Mirador_Bosque_de_Arrayanes%2C_Villa_La_Angostura.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "fuente": "https://commons.wikimedia.org/wiki/File:Mirador_Bosque_de_Arrayanes,_Villa_La_Angostura.jpg",
-    "credito": "Linguayscriptura / Wikimedia Commons (CC BY-SA 4.0)",
-    "imagenes": [
-      "ig/31-arrayanes/1.jpg",
-      "ig/31-arrayanes/2.jpg",
-      "ig/31-arrayanes/3.jpg",
-      "ig/31-arrayanes/4.jpg",
-      "ig/31-arrayanes/5.jpg",
-      "ig/31-arrayanes/6.jpg"
-    ],
-    "historia": "ig/31-arrayanes/historia.jpg"
-  },
-  "32-cueva-de-las-manos": {
-    "titulo": "File:SantaCruz-CuevaManos-P2210651b.jpg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/SantaCruz-CuevaManos-P2210651b.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "fuente": "https://commons.wikimedia.org/wiki/File:SantaCruz-CuevaManos-P2210651b.jpg",
-    "credito": "Mariano / Wikimedia Commons (Public domain)",
-    "imagenes": [
-      "ig/32-cueva-de-las-manos/1.jpg",
-      "ig/32-cueva-de-las-manos/2.jpg",
-      "ig/32-cueva-de-las-manos/3.jpg",
-      "ig/32-cueva-de-las-manos/4.jpg",
-      "ig/32-cueva-de-las-manos/5.jpg",
-      "ig/32-cueva-de-las-manos/6.jpg"
-    ],
-    "historia": "ig/32-cueva-de-las-manos/historia.jpg"
-  },
-  "34-el-bolson": {
-    "titulo": "File:Piltriquitron desde El Bolsón.jpg",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Piltriquitron_desde_El_Bols%C3%B3n.jpg/1920px-Piltriquitron_desde_El_Bols%C3%B3n.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "fuente": "https://commons.wikimedia.org/wiki/File:Piltriquitron_desde_El_Bols%C3%B3n.jpg",
-    "credito": "Gastón Cuello / Wikimedia Commons (CC BY-SA 3.0)",
-    "imagenes": [
-      "ig/34-el-bolson/1.jpg",
-      "ig/34-el-bolson/2.jpg",
-      "ig/34-el-bolson/3.jpg",
-      "ig/34-el-bolson/4.jpg",
-      "ig/34-el-bolson/5.jpg",
-      "ig/34-el-bolson/6.jpg"
-    ],
-    "historia": "ig/34-el-bolson/historia.jpg"
-  },
   "37-punta-tombo": {
     "titulo": "File:Punta Tombo Argentina pinguino ni.jpg",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Punta_Tombo_Argentina_pinguino_ni.jpg/1920px-Punta_Tombo_Argentina_pinguino_ni.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -508,50 +463,5 @@
       "ig/37-punta-tombo/6.jpg"
     ],
     "historia": "ig/37-punta-tombo/historia.jpg"
-  },
-  "35-capillas-marmol": {
-    "titulo": "File:Cuevas de Mármol (Marble Caves), Patagonia, Chile.jpg",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Cuevas_de_M%C3%A1rmol_%28Marble_Caves%29%2C_Patagonia%2C_Chile.jpg/1920px-Cuevas_de_M%C3%A1rmol_%28Marble_Caves%29%2C_Patagonia%2C_Chile.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "fuente": "https://commons.wikimedia.org/wiki/File:Cuevas_de_M%C3%A1rmol_(Marble_Caves),_Patagonia,_Chile.jpg",
-    "credito": "Wescottm / Wikimedia Commons (CC BY 4.0)",
-    "imagenes": [
-      "ig/35-capillas-marmol/1.jpg",
-      "ig/35-capillas-marmol/2.jpg",
-      "ig/35-capillas-marmol/3.jpg",
-      "ig/35-capillas-marmol/4.jpg",
-      "ig/35-capillas-marmol/5.jpg",
-      "ig/35-capillas-marmol/6.jpg"
-    ],
-    "historia": "ig/35-capillas-marmol/historia.jpg"
-  },
-  "36-esquel-trevelin": {
-    "titulo": "File:Lago Futalaufque Parque Nacional Los Alerces Argentina - panoramio (2).jpg",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Lago_Futalaufque_Parque_Nacional_Los_Alerces_Argentina_-_panoramio_%282%29.jpg/1920px-Lago_Futalaufque_Parque_Nacional_Los_Alerces_Argentina_-_panoramio_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "fuente": "https://commons.wikimedia.org/wiki/File:Lago_Futalaufque_Parque_Nacional_Los_Alerces_Argentina_-_panoramio_(2).jpg",
-    "credito": "Hiroki Ogawa / Wikimedia Commons (CC BY 3.0)",
-    "imagenes": [
-      "ig/36-esquel-trevelin/1.jpg",
-      "ig/36-esquel-trevelin/2.jpg",
-      "ig/36-esquel-trevelin/3.jpg",
-      "ig/36-esquel-trevelin/4.jpg",
-      "ig/36-esquel-trevelin/5.jpg",
-      "ig/36-esquel-trevelin/6.jpg"
-    ],
-    "historia": "ig/36-esquel-trevelin/historia.jpg"
-  },
-  "33-puerto-natales": {
-    "titulo": "File:Puerto Natales, Chile1.jpg",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Puerto_Natales%2C_Chile1.jpg/1920px-Puerto_Natales%2C_Chile1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "fuente": "https://commons.wikimedia.org/wiki/File:Puerto_Natales,_Chile1.jpg",
-    "credito": "Diego Delso / Wikimedia Commons (CC BY-SA 3.0)",
-    "imagenes": [
-      "ig/33-puerto-natales/1.jpg",
-      "ig/33-puerto-natales/2.jpg",
-      "ig/33-puerto-natales/3.jpg",
-      "ig/33-puerto-natales/4.jpg",
-      "ig/33-puerto-natales/5.jpg",
-      "ig/33-puerto-natales/6.jpg"
-    ],
-    "historia": "ig/33-puerto-natales/historia.jpg"
   }
 }

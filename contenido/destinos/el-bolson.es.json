@@ -1,0 +1,74 @@
+{
+  "title": "El Bolsón: montaña, ríos y feria en la Comarca Andina",
+  "meta_description": "Guía de El Bolsón: la Feria Regional, el cerro Piltriquitrón, el Cajón del Azul, Lago Puelo y cómo llegar desde Bariloche.",
+  "hero_subtitle": "Un valle de montaña al sur de Bariloche, con ríos de agua clara y cultura artesanal.",
+  "photo_alt": "Valle de El Bolsón con el cerro Piltriquitrón",
+  "why_visit": [
+    {
+      "emoji": "🛍️",
+      "title": "La Feria Regional",
+      "text": "Artesanías, dulces, cerveza y productos de la zona, en el centro del pueblo."
+    },
+    {
+      "emoji": "🥾",
+      "title": "Trekking y refugios",
+      "text": "Una red de senderos y refugios de montaña para caminatas de un día o de varios."
+    },
+    {
+      "emoji": "🍓",
+      "title": "Sabores de la Comarca",
+      "text": "Lúpulo, cerveza artesanal y fruta fina, como frutillas y frambuesas, son parte de la identidad local."
+    }
+  ],
+  "activities": [
+    {
+      "title": "Cerro Piltriquitrón",
+      "text": "Miradores sobre todo el valle y el Bosque Tallado, con esculturas hechas en troncos."
+    },
+    {
+      "title": "Cajón del Azul",
+      "text": "Un trekking clásico siguiendo el río Azul, con pasarelas, puentes colgantes y pozones de agua transparente."
+    },
+    {
+      "title": "Parque Nacional Lago Puelo",
+      "text": "Muy cerca, del lado de Chubut: lago, playas, senderos y navegaciones."
+    },
+    {
+      "title": "Mirador Cabeza del Indio",
+      "text": "Una caminata corta hasta una formación rocosa con vista al río Azul y al valle."
+    },
+    {
+      "title": "Feria y cervecerías",
+      "text": "La feria funciona varios días por semana, con más puestos en temporada. Muchas cervecerías y chacras abren al público."
+    }
+  ],
+  "how_to_get_there": "<p><strong>En avión:</strong> el aeropuerto más cercano es el de Bariloche (BRC), a unos 120 km. También se puede llegar desde el de Esquel.</p><p><strong>En bus:</strong> hay servicios frecuentes desde Bariloche, alrededor de dos horas por la Ruta 40, y desde Esquel.</p><p><strong>Para moverte:</strong> muchos senderos salen cerca del pueblo; para Lago Puelo y los miradores conviene auto o transporte local.</p>",
+  "where_to_stay": {
+    "budget": "Hostels con habitaciones compartidas y cocina para huéspedes, además de campings en temporada. Son la opción más económica y un buen lugar para conocer otros viajeros.",
+    "midrange": "Hosterías, cabañas y hoteles pequeños, muchas veces con desayuno incluido. Las cabañas con cocina convienen a familias y grupos.",
+    "luxury": "Hoteles y lodges de categoría, con vistas al paisaje, spa o excursiones incluidas. Conviene reservarlos con mucha anticipación."
+  },
+  "practical_tips": [
+    {
+      "emoji": "📅",
+      "title": "Cuándo ir",
+      "text": "El verano es ideal para ríos, trekking y la cosecha de fruta fina. En otoño, los colores del valle son espectaculares."
+    },
+    {
+      "emoji": "🏕️",
+      "title": "Refugios de montaña",
+      "text": "Antes de una travesía de varios días, registrate en el pueblo y consultá el estado de los senderos."
+    },
+    {
+      "emoji": "🔥",
+      "title": "Cuidado del bosque",
+      "text": "Los incendios forestales son un riesgo real en verano. Respetá las prohibiciones de hacer fuego."
+    },
+    {
+      "emoji": "💵",
+      "title": "Precios y pagos",
+      "text": "Los precios cambian seguido: consultá las tarifas vigentes antes de viajar y llevá algo de efectivo además de tarjeta."
+    }
+  ],
+  "closing": "El Bolsón combina montaña, ríos y vida de pueblo. Con tres días podés hacer un trekking, la feria y Lago Puelo."
+}

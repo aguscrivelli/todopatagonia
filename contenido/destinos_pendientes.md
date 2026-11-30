@@ -6,17 +6,17 @@ Formato: nombre (slug) — región.
 
 - [x] Puerto Madryn (puerto-madryn) — Costa atlántica, Chubut
 - [ ] San Martín de los Andes (san-martin-de-los-andes) — Lagos, Neuquén
-- [ ] Villa La Angostura (villa-la-angostura) — Lagos, Neuquén
-- [ ] Puerto Natales (puerto-natales) — Magallanes, Chile
-- [ ] El Bolsón (el-bolson) — Comarca Andina, Río Negro
-- [ ] Esquel (esquel) — Cordillera, Chubut
+- [x] Villa La Angostura (villa-la-angostura) — Lagos, Neuquén
+- [x] Puerto Natales (puerto-natales) — Magallanes, Chile
+- [x] El Bolsón (el-bolson) — Comarca Andina, Río Negro
+- [x] Esquel (esquel) — Cordillera, Chubut
 - [ ] Trevelin (trevelin) — Cordillera, Chubut
 - [ ] Punta Arenas (punta-arenas) — Magallanes, Chile
-- [ ] Puerto Río Tranquilo y Capillas de Mármol (puerto-rio-tranquilo) — Aysén, Chile
+- [x] Puerto Río Tranquilo y Capillas de Mármol (puerto-rio-tranquilo) — Aysén, Chile
 - [ ] Trelew y Gaiman (trelew-gaiman) — Valle del Chubut
 - [ ] Las Grutas (las-grutas) — Costa atlántica, Río Negro
 - [ ] Puerto Deseado (puerto-deseado) — Costa atlántica, Santa Cruz
-- [ ] Cueva de las Manos y Perito Moreno (cueva-de-las-manos) — Santa Cruz
+- [x] Cueva de las Manos y Perito Moreno (cueva-de-las-manos) — Santa Cruz
 - [ ] Lago Puelo (lago-puelo) — Comarca Andina, Chubut
 - [ ] Coyhaique (coyhaique) — Aysén, Chile
 - [ ] Tolhuin (tolhuin) — Tierra del Fuego
