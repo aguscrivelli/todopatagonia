@@ -88,7 +88,8 @@
       "fecha_agregado": "2026-11-30",
       "lat": -40.7633,
       "lng": -71.6461,
-      "foto_buscar": "Bosque de Arrayanes Villa La Angostura Nahuel Huapi"
+      "foto_archivo": "Mirador Bosque de Arrayanes, Villa La Angostura.jpg",
+      "foto_rehacer": true
     },
     {
       "nombre": "Puerto Natales",
@@ -100,7 +101,8 @@
       "fecha_agregado": "2026-11-30",
       "lat": -51.7236,
       "lng": -72.5064,
-      "foto_buscar": "Puerto Natales Última Esperanza"
+      "foto_archivo": "Puerto Natales, Chile1.jpg",
+      "foto_rehacer": true
     },
     {
       "nombre": "El Bolsón",
@@ -112,7 +114,8 @@
       "fecha_agregado": "2026-11-30",
       "lat": -41.9645,
       "lng": -71.535,
-      "foto_buscar": "El Bolsón Piltriquitrón valle"
+      "foto_archivo": "Piltriquitron desde El Bolsón.jpg",
+      "foto_rehacer": true
     },
     {
       "nombre": "Esquel",
