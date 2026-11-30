@@ -538,5 +538,20 @@
       "ig/36-esquel-trevelin/6.jpg"
     ],
     "historia": "ig/36-esquel-trevelin/historia.jpg"
+  },
+  "33-puerto-natales": {
+    "titulo": "File:Puerto Natales, Chile1.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Puerto_Natales%2C_Chile1.jpg/1920px-Puerto_Natales%2C_Chile1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Puerto_Natales,_Chile1.jpg",
+    "credito": "Diego Delso / Wikimedia Commons (CC BY-SA 3.0)",
+    "imagenes": [
+      "ig/33-puerto-natales/1.jpg",
+      "ig/33-puerto-natales/2.jpg",
+      "ig/33-puerto-natales/3.jpg",
+      "ig/33-puerto-natales/4.jpg",
+      "ig/33-puerto-natales/5.jpg",
+      "ig/33-puerto-natales/6.jpg"
+    ],
+    "historia": "ig/33-puerto-natales/historia.jpg"
   }
 }
