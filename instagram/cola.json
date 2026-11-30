@@ -397,6 +397,55 @@
     }
   },
   {
+    "id": "30-madryn-costa",
+    "tipo": "carrusel",
+    "link": "/destinos/puerto-madryn.html",
+    "foto": {
+      "buscar": "Puerto Madryn golfo Nuevo costa"
+    },
+    "slides": [
+      {
+        "antetitulo": "Chubut",
+        "titulo": "Puerto Madryn: 4 planes frente al golfo",
+        "texto": "Una ciudad sobre el mar, base para Península Valdés."
+      },
+      {
+        "numero": 1,
+        "titulo": "Ballenas desde la costa",
+        "texto": "En temporada, las ballenas francas se acercan tanto a algunas playas que se ven sin subir a un barco."
+      },
+      {
+        "numero": 2,
+        "titulo": "Punta Loma",
+        "texto": "Una reserva cercana con lobos marinos y miradores sobre el acantilado."
+      },
+      {
+        "numero": 3,
+        "titulo": "Buceo y snorkel",
+        "texto": "El golfo Nuevo es un destino conocido para bucear, con salidas para principiantes."
+      },
+      {
+        "numero": 4,
+        "titulo": "Costanera",
+        "texto": "Kilómetros para caminar o andar en bici frente al mar."
+      }
+    ],
+    "cierre": {
+      "titulo": "La guía de Puerto Madryn",
+      "texto": "Cómo llegar, dónde dormir y excursiones."
+    },
+    "texto": "🐋 Puerto Madryn es mucho más que la puerta de entrada a Península Valdés.\n\nCostanera, lobos marinos en Punta Loma, buceo en el golfo Nuevo y, en temporada, ballenas desde la playa.\n\n👉 Guía completa en todopatagonia.com (link en la bio).\n\n💾 Guardalo para tu viaje.",
+    "hashtags": [
+      "PuertoMadryn",
+      "Chubut",
+      "PeninsulaValdes",
+      "Ballenas",
+      "Patagonia",
+      "ViajarPorArgentina",
+      "CostaPatagonica"
+    ]
+  },
+  {
     "id": "09-como-llegar",
     "tipo": "carrusel",
     "link": "/como-llegar.html",
@@ -495,6 +544,55 @@
     }
   },
   {
+    "id": "31-arrayanes",
+    "tipo": "carrusel",
+    "link": "/blog/alojamiento-en-san-martin-de-los-andes-guia-completa-2024.html",
+    "foto": {
+      "buscar": "Bosque de Arrayanes Villa La Angostura"
+    },
+    "slides": [
+      {
+        "antetitulo": "Villa La Angostura",
+        "titulo": "El Bosque de Arrayanes",
+        "texto": "Un bosque de troncos color canela, protegido como parque nacional."
+      },
+      {
+        "numero": 1,
+        "titulo": "Está en la península Quetrihué",
+        "texto": "Entra en el lago Nahuel Huapi, frente a Villa La Angostura."
+      },
+      {
+        "numero": 2,
+        "titulo": "Se llega caminando, en bici o en barco",
+        "texto": "Un sendero recorre la península; también hay navegaciones desde el pueblo y desde Bariloche."
+      },
+      {
+        "numero": 3,
+        "titulo": "Una pasarela recorre el bosque",
+        "texto": "Permite ver los arrayanes de cerca sin pisar el suelo del bosque."
+      },
+      {
+        "numero": 4,
+        "titulo": "Sobre el Camino de los Siete Lagos",
+        "texto": "Villa La Angostura es una de las paradas de la ruta entre Bariloche y San Martín de los Andes."
+      }
+    ],
+    "cierre": {
+      "titulo": "Ruta de los Siete Lagos",
+      "texto": "Más ideas para la zona en el sitio."
+    },
+    "texto": "🌳 El Bosque de Arrayanes, en Villa La Angostura: un parque nacional dedicado a un solo árbol.\n\nSe recorre por una pasarela entre troncos color canela, y se llega a pie, en bici o en barco por el lago Nahuel Huapi.\n\n🧭 Estamos sumando guías de nuevos destinos a todopatagonia.com (link en la bio).\n\n💾 Guardalo para tu viaje.",
+    "hashtags": [
+      "VillaLaAngostura",
+      "BosqueDeArrayanes",
+      "Neuquen",
+      "SieteLagos",
+      "NahuelHuapi",
+      "Patagonia",
+      "ViajarPorArgentina"
+    ]
+  },
+  {
     "id": "11-circuito-chico",
     "tipo": "carrusel",
     "link": "/destinos/bariloche.html",
@@ -547,55 +645,6 @@
       "ViajarPorArgentina",
       "RioNegro"
     ]
-  },
-  {
-    "id": "12-frente-perito-moreno",
-    "tipo": "carrusel",
-    "link": "/destinos/el-calafate.html",
-    "foto": {
-      "archivo": "Perito_Moreno_Glacier_Front.jpg"
-    },
-    "texto": "🧊 Una pared de hielo de varias decenas de metros sobre el lago Argentino.\n\nEl Perito Moreno es uno de los glaciares más visitados del mundo y forma parte del Parque Nacional Los Glaciares, Patrimonio de la Humanidad.\n\n👉 Cómo visitarlo, en todopatagonia.com (link en la bio).\n\n💾 Guardalo para tu viaje.",
-    "hashtags": [
-      "PeritoMoreno",
-      "ElCalafate",
-      "LosGlaciares",
-      "Patagonia",
-      "Glaciar",
-      "PatagoniaArgentina",
-      "Travel"
-    ],
-    "slides": [
-      {
-        "antetitulo": "El Calafate",
-        "titulo": "Cómo visitar el Perito Moreno",
-        "texto": "Las opciones, de la más simple a la más aventurera."
-      },
-      {
-        "numero": 1,
-        "titulo": "Cómo llegar",
-        "texto": "Está a unos 80 km de El Calafate, por camino asfaltado: en excursión, bus regular o auto."
-      },
-      {
-        "numero": 2,
-        "titulo": "Las pasarelas",
-        "texto": "Varios kilómetros de recorridos frente al glaciar. Quedate en un punto para ver los desprendimientos."
-      },
-      {
-        "numero": 3,
-        "titulo": "Navegar el lago",
-        "texto": "Salidas en barco frente al glaciar y excursiones más largas al Upsala y al Spegazzini."
-      },
-      {
-        "numero": 4,
-        "titulo": "Caminar sobre el hielo",
-        "texto": "Con crampones y guías habilitados. Tiene cupos y límites de edad: se agota en temporada alta."
-      }
-    ],
-    "cierre": {
-      "titulo": "Guía de El Calafate",
-      "texto": "Reservá al menos un día completo para el glaciar."
-    }
   },
   {
     "id": "13-que-llevar",
@@ -699,6 +748,104 @@
       "titulo": "Guía de Ushuaia",
       "texto": "Cómo llegar, cuándo ir y dónde dormir."
     }
+  },
+  {
+    "id": "12-frente-perito-moreno",
+    "tipo": "carrusel",
+    "link": "/destinos/el-calafate.html",
+    "foto": {
+      "archivo": "Perito_Moreno_Glacier_Front.jpg"
+    },
+    "texto": "🧊 Una pared de hielo de varias decenas de metros sobre el lago Argentino.\n\nEl Perito Moreno es uno de los glaciares más visitados del mundo y forma parte del Parque Nacional Los Glaciares, Patrimonio de la Humanidad.\n\n👉 Cómo visitarlo, en todopatagonia.com (link en la bio).\n\n💾 Guardalo para tu viaje.",
+    "hashtags": [
+      "PeritoMoreno",
+      "ElCalafate",
+      "LosGlaciares",
+      "Patagonia",
+      "Glaciar",
+      "PatagoniaArgentina",
+      "Travel"
+    ],
+    "slides": [
+      {
+        "antetitulo": "El Calafate",
+        "titulo": "Cómo visitar el Perito Moreno",
+        "texto": "Las opciones, de la más simple a la más aventurera."
+      },
+      {
+        "numero": 1,
+        "titulo": "Cómo llegar",
+        "texto": "Está a unos 80 km de El Calafate, por camino asfaltado: en excursión, bus regular o auto."
+      },
+      {
+        "numero": 2,
+        "titulo": "Las pasarelas",
+        "texto": "Varios kilómetros de recorridos frente al glaciar. Quedate en un punto para ver los desprendimientos."
+      },
+      {
+        "numero": 3,
+        "titulo": "Navegar el lago",
+        "texto": "Salidas en barco frente al glaciar y excursiones más largas al Upsala y al Spegazzini."
+      },
+      {
+        "numero": 4,
+        "titulo": "Caminar sobre el hielo",
+        "texto": "Con crampones y guías habilitados. Tiene cupos y límites de edad: se agota en temporada alta."
+      }
+    ],
+    "cierre": {
+      "titulo": "Guía de El Calafate",
+      "texto": "Reservá al menos un día completo para el glaciar."
+    }
+  },
+  {
+    "id": "32-cueva-de-las-manos",
+    "tipo": "carrusel",
+    "link": "/destinos.html",
+    "foto": {
+      "buscar": "Cueva de las Manos Santa Cruz"
+    },
+    "slides": [
+      {
+        "antetitulo": "Santa Cruz",
+        "titulo": "Cueva de las Manos",
+        "texto": "Arte rupestre de miles de años en el cañadón del río Pinturas."
+      },
+      {
+        "numero": 1,
+        "titulo": "Patrimonio de la Humanidad",
+        "texto": "La UNESCO la declaró Patrimonio Mundial en 1999."
+      },
+      {
+        "numero": 2,
+        "titulo": "Cientos de manos pintadas",
+        "texto": "Siluetas de manos, guanacos y escenas de caza en las paredes del cañadón."
+      },
+      {
+        "numero": 3,
+        "titulo": "La visita es guiada",
+        "texto": "Se recorre con guías del sitio, por una pasarela frente a las pinturas."
+      },
+      {
+        "numero": 4,
+        "titulo": "Cerca de la Ruta 40",
+        "texto": "Se visita desde la localidad de Perito Moreno, en el noroeste de Santa Cruz."
+      }
+    ],
+    "cierre": {
+      "titulo": "Más destinos de la Patagonia",
+      "texto": "Guías en el sitio."
+    },
+    "texto": "🖐️ La Cueva de las Manos, en Santa Cruz, es uno de los sitios de arte rupestre más importantes de Sudamérica.\n\nCientos de manos pintadas hace miles de años en un cañadón del río Pinturas, hoy Patrimonio de la Humanidad.\n\n🧭 Estamos sumando guías de nuevos destinos a todopatagonia.com (link en la bio).\n\n💾 Guardalo para tu viaje.",
+    "hashtags": [
+      "CuevaDeLasManos",
+      "SantaCruz",
+      "Ruta40",
+      "Patrimonio",
+      "Patagonia",
+      "ArteRupestre",
+      "ViajarPorArgentina"
+    ]
   },
   {
     "id": "15-valdes-calendario",
@@ -946,53 +1093,53 @@
     ]
   },
   {
-    "id": "20-guanacos-paine",
+    "id": "34-el-bolson",
     "tipo": "carrusel",
-    "link": "/blog/fauna-en-torres-del-paine-guia-completa-para-avistar.html",
+    "link": "/destinos/bariloche.html",
     "foto": {
-      "archivo": "Guanaco_(Lama_guanicoe)_Leona_Amarga.jpg"
+      "buscar": "El Bolsón Piltriquitrón"
     },
-    "texto": "🦙 Los guanacos son los vecinos más fáciles de encontrar en Torres del Paine.\n\nEl parque también es hogar de pumas, cóndores y ñandúes. Verlos depende de la suerte, la hora y la paciencia.\n\n👉 Guía de fauna de Torres del Paine en todopatagonia.com (link en la bio).\n\n💾 Guardalo para tu viaje.",
-    "hashtags": [
-      "Guanaco",
-      "TorresDelPaine",
-      "FaunaPatagonica",
-      "Patagonia",
-      "PatagoniaChilena",
-      "Wildlife",
-      "Naturaleza"
-    ],
     "slides": [
       {
-        "antetitulo": "Torres del Paine",
-        "titulo": "Fauna: dónde y cuándo verla",
-        "texto": "Guanacos, pumas, cóndores y más."
+        "antetitulo": "Comarca Andina",
+        "titulo": "El Bolsón en 4 claves",
+        "texto": "Montaña, ríos y una de las ferias más conocidas de la Patagonia."
       },
       {
         "numero": 1,
-        "titulo": "Guanacos",
-        "texto": "Casi imposible no verlos. Buscalos en Laguna Amarga y cerca del lago Sarmiento."
+        "titulo": "La Feria Regional",
+        "texto": "Artesanías, dulces y productos de la zona, en la plaza del pueblo."
       },
       {
         "numero": 2,
-        "titulo": "Pumas",
-        "texto": "Se mueven al amanecer y al atardecer. Las excursiones con rastreadores suben mucho las chances."
+        "titulo": "Cerro Piltriquitrón",
+        "texto": "Miradores sobre todo el valle y el Bosque Tallado."
       },
       {
         "numero": 3,
-        "titulo": "Aves",
-        "texto": "Cóndor andino, ñandú petiso, caiquén, flamenco chileno y carpintero gigante."
+        "titulo": "Cerveza y fruta fina",
+        "texto": "Lúpulo, frutillas y frambuesas son parte de la identidad de la Comarca."
       },
       {
         "numero": 4,
-        "titulo": "Avistaje responsable",
-        "texto": "Mantené la distancia, no alimentes a ningún animal y manejá despacio."
+        "titulo": "Escapada desde Bariloche",
+        "texto": "Queda al sur, por la Ruta 40, y se combina con Lago Puelo."
       }
     ],
     "cierre": {
-      "titulo": "Fauna de Torres del Paine",
-      "texto": "La guía completa para avistar."
-    }
+      "titulo": "Bariloche y alrededores",
+      "texto": "La guía en el sitio."
+    },
+    "texto": "🍓 El Bolsón: feria artesanal, cerros, ríos de agua clara y cerveza de la Comarca Andina.\n\nUna escapada clásica al sur de Bariloche por la Ruta 40, que se puede combinar con Lago Puelo.\n\n👉 Guía de Bariloche y alrededores en todopatagonia.com (link en la bio).\n\n💾 Guardalo para tu viaje.",
+    "hashtags": [
+      "ElBolson",
+      "ComarcaAndina",
+      "RioNegro",
+      "LagoPuelo",
+      "Ruta40",
+      "Patagonia",
+      "ViajarPorArgentina"
+    ]
   },
   {
     "id": "21-errores-comunes",
@@ -1049,6 +1196,55 @@
     ]
   },
   {
+    "id": "33-puerto-natales",
+    "tipo": "carrusel",
+    "link": "/destinos/torres-del-paine.html",
+    "foto": {
+      "buscar": "Puerto Natales Última Esperanza"
+    },
+    "slides": [
+      {
+        "antetitulo": "Chile",
+        "titulo": "Puerto Natales, la base del Paine",
+        "texto": "Un pueblo sobre el seno Última Esperanza."
+      },
+      {
+        "numero": 1,
+        "titulo": "La puerta de entrada a Torres del Paine",
+        "texto": "De acá salen los buses y excursiones al parque."
+      },
+      {
+        "numero": 2,
+        "titulo": "Para preparar el trekking",
+        "texto": "Alquiler de equipo, supermercados y agencias, todo en el pueblo."
+      },
+      {
+        "numero": 3,
+        "titulo": "Cueva del Milodón",
+        "texto": "Un monumento natural a pocos kilómetros, ligado al hallazgo de restos de un perezoso gigante."
+      },
+      {
+        "numero": 4,
+        "titulo": "Se combina con El Calafate",
+        "texto": "Hay buses entre ambos lados de la frontera."
+      }
+    ],
+    "cierre": {
+      "titulo": "La guía de Torres del Paine",
+      "texto": "Circuitos, cómo llegar y dónde dormir."
+    },
+    "texto": "🇨🇱 Puerto Natales es la ciudad base para recorrer Torres del Paine.\n\nDe acá salen los buses al parque, y es el lugar para alquilar equipo y preparar el trekking.\n\n👉 Guía de Torres del Paine en todopatagonia.com (link en la bio).\n\n💾 Guardalo para tu viaje.",
+    "hashtags": [
+      "PuertoNatales",
+      "TorresDelPaine",
+      "PatagoniaChilena",
+      "Magallanes",
+      "Patagonia",
+      "Trekking",
+      "Chile"
+    ]
+  },
+  {
     "id": "22-ruta-40",
     "tipo": "carrusel",
     "link": "/como-llegar.html",
@@ -1098,47 +1294,52 @@
     }
   },
   {
-    "id": "23-dormir-paine",
+    "id": "35-capillas-marmol",
     "tipo": "carrusel",
-    "link": "/blog/alojamiento-en-torres-del-paine-guia-completa-2024.html",
+    "link": "/destinos.html",
     "foto": {
-      "buscar": "Puerto Natales"
+      "buscar": "Capillas de Mármol lago General Carrera"
     },
     "slides": [
       {
-        "antetitulo": "Torres del Paine",
-        "titulo": "¿Dónde dormir?",
-        "texto": "Tres formas de alojarse según tu presupuesto y tu plan."
+        "antetitulo": "Aysén, Chile",
+        "titulo": "Capillas de Mármol",
+        "texto": "Cuevas de mármol talladas por el agua en el lago General Carrera."
       },
       {
         "numero": 1,
-        "titulo": "Hoteles dentro del parque",
-        "texto": "Despertarte frente al macizo no tiene precio. Bueno, sí tiene: son la opción más cara."
+        "titulo": "Salen desde Puerto Río Tranquilo",
+        "texto": "Un pueblo sobre la Carretera Austral."
       },
       {
         "numero": 2,
-        "titulo": "Refugios y campings",
-        "texto": "La opción de quien hace el W o el O. Se reservan con anticipación y son obligatorios para pernoctar."
+        "titulo": "Se recorren en bote o kayak",
+        "texto": "Las embarcaciones entran entre las columnas y cuevas."
       },
       {
         "numero": 3,
-        "titulo": "Base en Puerto Natales",
-        "texto": "Más opciones y precios. Desde acá salen excursiones de día al parque."
+        "titulo": "Un lago de dos países",
+        "texto": "Del lado argentino se llama Lago Buenos Aires."
+      },
+      {
+        "numero": 4,
+        "titulo": "El clima manda",
+        "texto": "Con viento fuerte las salidas se suspenden: dejá un día de margen."
       }
     ],
     "cierre": {
-      "titulo": "Guía de alojamiento",
-      "texto": "Opciones y consejos para reservar en Torres del Paine."
+      "titulo": "Más destinos de la Patagonia",
+      "texto": "Guías en el sitio."
     },
-    "texto": "🏕️ ¿Dónde dormir para visitar Torres del Paine? Hotel, refugio, camping o base en Puerto Natales.\n\nLa clave es reservar temprano: en temporada alta los lugares dentro del parque se agotan meses antes.\n\n👉 Guía de alojamiento en todopatagonia.com (link en la bio).\n\n💾 Guardalo.",
+    "texto": "💎 Las Capillas de Mármol, en el lago General Carrera (Chile), son de los paisajes más fotografiados de la Patagonia.\n\nSe recorren en bote o kayak desde Puerto Río Tranquilo, sobre la Carretera Austral.\n\n🧭 Estamos sumando guías de nuevos destinos a todopatagonia.com (link en la bio).\n\n💾 Guardalo para tu viaje.",
     "hashtags": [
-      "TorresDelPaine",
-      "PuertoNatales",
-      "Alojamiento",
+      "CapillasDeMarmol",
+      "CarreteraAustral",
+      "Aysen",
       "PatagoniaChilena",
-      "Camping",
+      "LagoGeneralCarrera",
       "Patagonia",
-      "Trekking"
+      "Chile"
     ]
   },
   {
@@ -1235,6 +1436,55 @@
     ]
   },
   {
+    "id": "20-guanacos-paine",
+    "tipo": "carrusel",
+    "link": "/blog/fauna-en-torres-del-paine-guia-completa-para-avistar.html",
+    "foto": {
+      "archivo": "Guanaco_(Lama_guanicoe)_Leona_Amarga.jpg"
+    },
+    "texto": "🦙 Los guanacos son los vecinos más fáciles de encontrar en Torres del Paine.\n\nEl parque también es hogar de pumas, cóndores y ñandúes. Verlos depende de la suerte, la hora y la paciencia.\n\n👉 Guía de fauna de Torres del Paine en todopatagonia.com (link en la bio).\n\n💾 Guardalo para tu viaje.",
+    "hashtags": [
+      "Guanaco",
+      "TorresDelPaine",
+      "FaunaPatagonica",
+      "Patagonia",
+      "PatagoniaChilena",
+      "Wildlife",
+      "Naturaleza"
+    ],
+    "slides": [
+      {
+        "antetitulo": "Torres del Paine",
+        "titulo": "Fauna: dónde y cuándo verla",
+        "texto": "Guanacos, pumas, cóndores y más."
+      },
+      {
+        "numero": 1,
+        "titulo": "Guanacos",
+        "texto": "Casi imposible no verlos. Buscalos en Laguna Amarga y cerca del lago Sarmiento."
+      },
+      {
+        "numero": 2,
+        "titulo": "Pumas",
+        "texto": "Se mueven al amanecer y al atardecer. Las excursiones con rastreadores suben mucho las chances."
+      },
+      {
+        "numero": 3,
+        "titulo": "Aves",
+        "texto": "Cóndor andino, ñandú petiso, caiquén, flamenco chileno y carpintero gigante."
+      },
+      {
+        "numero": 4,
+        "titulo": "Avistaje responsable",
+        "texto": "Mantené la distancia, no alimentes a ningún animal y manejá despacio."
+      }
+    ],
+    "cierre": {
+      "titulo": "Fauna de Torres del Paine",
+      "texto": "La guía completa para avistar."
+    }
+  },
+  {
     "id": "26-faro-eclaireurs",
     "tipo": "carrusel",
     "link": "/destinos/ushuaia.html",
@@ -1282,6 +1532,55 @@
       "titulo": "Guía de Ushuaia",
       "texto": "Excursiones, cuándo ir y cómo llegar."
     }
+  },
+  {
+    "id": "36-esquel-trevelin",
+    "tipo": "carrusel",
+    "link": "/destinos.html",
+    "foto": {
+      "buscar": "La Trochita Esquel"
+    },
+    "slides": [
+      {
+        "antetitulo": "Chubut",
+        "titulo": "Esquel y Trevelin",
+        "texto": "Cordillera, trenes a vapor y herencia galesa."
+      },
+      {
+        "numero": 1,
+        "titulo": "La Trochita",
+        "texto": "El Viejo Expreso Patagónico, un tren a vapor de trocha angosta que sale de Esquel."
+      },
+      {
+        "numero": 2,
+        "titulo": "Parque Nacional Los Alerces",
+        "texto": "Lagos, bosques y alerces milenarios. Patrimonio de la Humanidad desde 2017."
+      },
+      {
+        "numero": 3,
+        "titulo": "Casas de té galesas",
+        "texto": "Trevelin conserva la tradición de los colonos galeses."
+      },
+      {
+        "numero": 4,
+        "titulo": "Tulipanes en primavera",
+        "texto": "Los campos de tulipanes de Trevelin florecen en primavera."
+      }
+    ],
+    "cierre": {
+      "titulo": "Más destinos de la Patagonia",
+      "texto": "Guías en el sitio."
+    },
+    "texto": "🚂 Esquel y Trevelin: la Trochita, el Parque Nacional Los Alerces y las casas de té galesas, en la cordillera de Chubut.\n\nUna zona menos conocida que Bariloche, con lagos, bosques y mucha historia.\n\n🧭 Estamos sumando guías de nuevos destinos a todopatagonia.com (link en la bio).\n\n💾 Guardalo para tu viaje.",
+    "hashtags": [
+      "Esquel",
+      "Trevelin",
+      "LaTrochita",
+      "LosAlerces",
+      "Chubut",
+      "Patagonia",
+      "ViajarPorArgentina"
+    ]
   },
   {
     "id": "27-sabores-patagonia",
@@ -1385,5 +1684,98 @@
       "titulo": "San Martín de los Andes",
       "texto": "Dónde alojarse, zona por zona."
     }
+  },
+  {
+    "id": "23-dormir-paine",
+    "tipo": "carrusel",
+    "link": "/blog/alojamiento-en-torres-del-paine-guia-completa-2024.html",
+    "foto": {
+      "buscar": "Puerto Natales"
+    },
+    "slides": [
+      {
+        "antetitulo": "Torres del Paine",
+        "titulo": "¿Dónde dormir?",
+        "texto": "Tres formas de alojarse según tu presupuesto y tu plan."
+      },
+      {
+        "numero": 1,
+        "titulo": "Hoteles dentro del parque",
+        "texto": "Despertarte frente al macizo no tiene precio. Bueno, sí tiene: son la opción más cara."
+      },
+      {
+        "numero": 2,
+        "titulo": "Refugios y campings",
+        "texto": "La opción de quien hace el W o el O. Se reservan con anticipación y son obligatorios para pernoctar."
+      },
+      {
+        "numero": 3,
+        "titulo": "Base en Puerto Natales",
+        "texto": "Más opciones y precios. Desde acá salen excursiones de día al parque."
+      }
+    ],
+    "cierre": {
+      "titulo": "Guía de alojamiento",
+      "texto": "Opciones y consejos para reservar en Torres del Paine."
+    },
+    "texto": "🏕️ ¿Dónde dormir para visitar Torres del Paine? Hotel, refugio, camping o base en Puerto Natales.\n\nLa clave es reservar temprano: en temporada alta los lugares dentro del parque se agotan meses antes.\n\n👉 Guía de alojamiento en todopatagonia.com (link en la bio).\n\n💾 Guardalo.",
+    "hashtags": [
+      "TorresDelPaine",
+      "PuertoNatales",
+      "Alojamiento",
+      "PatagoniaChilena",
+      "Camping",
+      "Patagonia",
+      "Trekking"
+    ]
+  },
+  {
+    "id": "37-punta-tombo",
+    "tipo": "carrusel",
+    "link": "/destinos/puerto-madryn.html",
+    "foto": {
+      "buscar": "Punta Tombo pingüinos"
+    },
+    "slides": [
+      {
+        "antetitulo": "Chubut",
+        "titulo": "Punta Tombo",
+        "texto": "Una de las colonias de pingüinos de Magallanes más grandes del continente."
+      },
+      {
+        "numero": 1,
+        "titulo": "Pingüinos a pocos metros",
+        "texto": "Senderos y pasarelas atraviesan la colonia."
+      },
+      {
+        "numero": 2,
+        "titulo": "Solo en temporada",
+        "texto": "Los pingüinos llegan en primavera y se van hacia el otoño. Fuera de esa época, la colonia está vacía."
+      },
+      {
+        "numero": 3,
+        "titulo": "Respetá los senderos",
+        "texto": "Los nidos están al costado del camino: no hay que salir de las sendas."
+      },
+      {
+        "numero": 4,
+        "titulo": "Excursión desde Madryn o Trelew",
+        "texto": "Se visita en el día, en excursión o con auto."
+      }
+    ],
+    "cierre": {
+      "titulo": "La guía de Puerto Madryn",
+      "texto": "Excursiones y dónde dormir."
+    },
+    "texto": "🐧 Punta Tombo, en Chubut, es una de las colonias de pingüinos de Magallanes más grandes del continente.\n\nSe recorre por senderos entre los nidos, en excursión de día desde Puerto Madryn o Trelew.\n\n👉 Guía de Puerto Madryn en todopatagonia.com (link en la bio).\n\n💾 Guardalo para tu viaje.",
+    "hashtags": [
+      "PuntaTombo",
+      "Pinguinos",
+      "Chubut",
+      "PuertoMadryn",
+      "Trelew",
+      "Patagonia",
+      "ViajarPorArgentina"
+    ]
   }
 ]
