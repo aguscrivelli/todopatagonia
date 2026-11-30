@@ -338,7 +338,7 @@ def render_destino_html(destino_info, contenido, idioma_cfg, foto):
       <div class="stay-card"><h4>⭐ {lux_label}</h4><p>{ws.get("luxury","")}</p></div>
     </div>"""
 
-    booking_dest = urllib.parse.quote(nombre)
+    booking_dest = urllib.parse.quote(destino_info.get("booking_query") or nombre)
     gyg_dest = urllib.parse.quote(destino_info["gyg_query"])
 
     return f"""<!DOCTYPE html>
