@@ -49,5 +49,50 @@
     "fuente_nombre": "Wikimedia Commons",
     "fuente_url": "https://commons.wikimedia.org/wiki/File:Costa_patag%C3%B3nica_del_Golfo_Nuevo_._-_panoramio_(1).jpg",
     "titulo": "File:Costa patagónica del Golfo Nuevo . - panoramio (1).jpg"
+  },
+  "puerto-natales": {
+    "url": "/img/destinos/puerto-natales.jpg",
+    "url_small": "/img/destinos/puerto-natales.jpg",
+    "author_name": "Gordon Leggett (CC BY-SA 4.0)",
+    "author_url": "https://commons.wikimedia.org/wiki/File:2019-03-12_01_CRUX_AUSTRALIS_-_IMO_9471161_-_Puerto_Natales,_Chile.jpg",
+    "fuente_nombre": "Wikimedia Commons",
+    "fuente_url": "https://commons.wikimedia.org/wiki/File:2019-03-12_01_CRUX_AUSTRALIS_-_IMO_9471161_-_Puerto_Natales,_Chile.jpg",
+    "titulo": "File:2019-03-12 01 CRUX AUSTRALIS - IMO 9471161 - Puerto Natales, Chile.jpg"
+  },
+  "el-bolson": {
+    "url": "/img/destinos/el-bolson.jpg",
+    "url_small": "/img/destinos/el-bolson.jpg",
+    "author_name": "Liberbaco (Public domain)",
+    "author_url": "https://commons.wikimedia.org/wiki/File:Echegaray_Paulo.JPG",
+    "fuente_nombre": "Wikimedia Commons",
+    "fuente_url": "https://commons.wikimedia.org/wiki/File:Echegaray_Paulo.JPG",
+    "titulo": "File:Echegaray Paulo.JPG"
+  },
+  "esquel": {
+    "url": "/img/destinos/esquel.jpg",
+    "url_small": "/img/destinos/esquel.jpg",
+    "author_name": "Hiroki Ogawa (CC BY 3.0)",
+    "author_url": "https://commons.wikimedia.org/wiki/File:Lago_Futalaufque_Parque_Nacional_Los_Alerces_Argentina_-_panoramio_(2).jpg",
+    "fuente_nombre": "Wikimedia Commons",
+    "fuente_url": "https://commons.wikimedia.org/wiki/File:Lago_Futalaufque_Parque_Nacional_Los_Alerces_Argentina_-_panoramio_(2).jpg",
+    "titulo": "File:Lago Futalaufque Parque Nacional Los Alerces Argentina - panoramio (2).jpg"
+  },
+  "puerto-rio-tranquilo": {
+    "url": "/img/destinos/puerto-rio-tranquilo.jpg",
+    "url_small": "/img/destinos/puerto-rio-tranquilo.jpg",
+    "author_name": "Wescottm (CC BY 4.0)",
+    "author_url": "https://commons.wikimedia.org/wiki/File:Cuevas_de_M%C3%A1rmol_(Marble_Caves),_Patagonia,_Chile.jpg",
+    "fuente_nombre": "Wikimedia Commons",
+    "fuente_url": "https://commons.wikimedia.org/wiki/File:Cuevas_de_M%C3%A1rmol_(Marble_Caves),_Patagonia,_Chile.jpg",
+    "titulo": "File:Cuevas de Mármol (Marble Caves), Patagonia, Chile.jpg"
+  },
+  "cueva-de-las-manos": {
+    "url": "/img/destinos/cueva-de-las-manos.jpg",
+    "url_small": "/img/destinos/cueva-de-las-manos.jpg",
+    "author_name": "Mariano (Public domain)",
+    "author_url": "https://commons.wikimedia.org/wiki/File:SantaCruz-CuevaManos-P2210651b.jpg",
+    "fuente_nombre": "Wikimedia Commons",
+    "fuente_url": "https://commons.wikimedia.org/wiki/File:SantaCruz-CuevaManos-P2210651b.jpg",
+    "titulo": "File:SantaCruz-CuevaManos-P2210651b.jpg"
   }
 }
