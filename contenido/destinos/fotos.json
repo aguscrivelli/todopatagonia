@@ -53,20 +53,20 @@
   "puerto-natales": {
     "url": "/img/destinos/puerto-natales.jpg",
     "url_small": "/img/destinos/puerto-natales.jpg",
-    "author_name": "Gordon Leggett (CC BY-SA 4.0)",
-    "author_url": "https://commons.wikimedia.org/wiki/File:2019-03-12_01_CRUX_AUSTRALIS_-_IMO_9471161_-_Puerto_Natales,_Chile.jpg",
+    "author_name": "Diego Delso (CC BY-SA 3.0)",
+    "author_url": "https://commons.wikimedia.org/wiki/File:Puerto_Natales,_Chile1.jpg",
     "fuente_nombre": "Wikimedia Commons",
-    "fuente_url": "https://commons.wikimedia.org/wiki/File:2019-03-12_01_CRUX_AUSTRALIS_-_IMO_9471161_-_Puerto_Natales,_Chile.jpg",
-    "titulo": "File:2019-03-12 01 CRUX AUSTRALIS - IMO 9471161 - Puerto Natales, Chile.jpg"
+    "fuente_url": "https://commons.wikimedia.org/wiki/File:Puerto_Natales,_Chile1.jpg",
+    "titulo": "File:Puerto Natales, Chile1.jpg"
   },
   "el-bolson": {
     "url": "/img/destinos/el-bolson.jpg",
     "url_small": "/img/destinos/el-bolson.jpg",
-    "author_name": "Liberbaco (Public domain)",
-    "author_url": "https://commons.wikimedia.org/wiki/File:Echegaray_Paulo.JPG",
+    "author_name": "Gastón Cuello (CC BY-SA 3.0)",
+    "author_url": "https://commons.wikimedia.org/wiki/File:Piltriquitron_desde_El_Bols%C3%B3n.jpg",
     "fuente_nombre": "Wikimedia Commons",
-    "fuente_url": "https://commons.wikimedia.org/wiki/File:Echegaray_Paulo.JPG",
-    "titulo": "File:Echegaray Paulo.JPG"
+    "fuente_url": "https://commons.wikimedia.org/wiki/File:Piltriquitron_desde_El_Bols%C3%B3n.jpg",
+    "titulo": "File:Piltriquitron desde El Bolsón.jpg"
   },
   "esquel": {
     "url": "/img/destinos/esquel.jpg",
@@ -94,5 +94,14 @@
     "fuente_nombre": "Wikimedia Commons",
     "fuente_url": "https://commons.wikimedia.org/wiki/File:SantaCruz-CuevaManos-P2210651b.jpg",
     "titulo": "File:SantaCruz-CuevaManos-P2210651b.jpg"
+  },
+  "villa-la-angostura": {
+    "url": "/img/destinos/villa-la-angostura.jpg",
+    "url_small": "/img/destinos/villa-la-angostura.jpg",
+    "author_name": "Linguayscriptura (CC BY-SA 4.0)",
+    "author_url": "https://commons.wikimedia.org/wiki/File:Mirador_Bosque_de_Arrayanes,_Villa_La_Angostura.jpg",
+    "fuente_nombre": "Wikimedia Commons",
+    "fuente_url": "https://commons.wikimedia.org/wiki/File:Mirador_Bosque_de_Arrayanes,_Villa_La_Angostura.jpg",
+    "titulo": "File:Mirador Bosque de Arrayanes, Villa La Angostura.jpg"
   }
 }
