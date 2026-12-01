@@ -1,0 +1,132 @@
+destination: Península Valdés
+emoji: 🐋
+date: 2026-11-30
+
+=== es
+title: Península Valdés: guía para ver ballenas
+meta: Cuándo ver ballenas en Península Valdés, avistaje embarcado desde Puerto Pirámides, ballenas desde la costa en El Doradillo y consejos para tu viaje.
+excerpt: Cada invierno, la ballena franca austral llega a los golfos de Península Valdés para tener a sus crías. Te contamos cuándo ir, dónde verlas y cómo organizar el avistaje.
+category: Fauna
+read_time: 5
+---
+<h2>Un encuentro que se repite cada año</h2>
+<p>Península Valdés, en la costa de Chubut, es uno de los mejores lugares del mundo para ver a la ballena franca austral. Cada año, hacia fines de mayo, estos animales llegan a las aguas tranquilas de los golfos Nuevo y San José para aparearse, parir y criar a sus ballenatos. La península está reconocida por la UNESCO como Patrimonio de la Humanidad, y en la Argentina la ballena franca austral es Monumento Natural Nacional.</p>
+<p>Es una especie que estuvo al borde de la extinción por la caza comercial y que hoy se recuperó de forma notable. Verla de cerca, con su cabeza cubierta de callosidades que son distintas en cada ejemplar, es una de esas experiencias que justifican el viaje.</p>
+
+<h2>Cuándo ir</h2>
+<p>La temporada va, aproximadamente, de junio a diciembre. Los primeros ejemplares suelen aparecer a fines de mayo y los últimos se despiden hacia mediados de diciembre. Dentro de ese período, cada etapa tiene lo suyo:</p>
+<ul>
+<li><strong>Julio y agosto:</strong> es común ver madres con sus crías muy cerca de la costa, ideal para observarlas desde tierra.</li>
+<li><strong>Septiembre y octubre:</strong> hay más actividad en superficie, con saltos, coletazos y ballenatos jugando; muchos lo consideran el mejor momento para el avistaje embarcado.</li>
+<li><strong>Noviembre y diciembre:</strong> todavía quedan ballenas, sobre todo madres con crías que se preparan para partir hacia mar abierto.</li>
+</ul>
+<p>Los ciclos de los animales cambian un poco de un año a otro, así que conviene consultar cómo viene la temporada antes de viajar.</p>
+
+<h2>Avistaje embarcado desde Puerto Pirámides</h2>
+<p>Puerto Pirámides es el único pueblo dentro de la península y el punto de partida de las salidas en barco para ver ballenas. Queda a algo más de 100 km de Puerto Madryn: se sale por la ruta provincial 1 y luego por la ruta provincial 2, que cruza el Istmo Carlos Ameghino, la angosta franja de tierra que une la península con el continente.</p>
+<p>Las salidas se hacen en semirrígidos o catamaranes y duran, en general, entre una hora y media y dos horas. Las operan prestadores habilitados que siguen protocolos de buenas prácticas para no molestar a los animales. Desde el barco es habitual ver respiraciones, colas y ballenas que asoman la cabeza con curiosidad a pocos metros de la embarcación.</p>
+<p>Las salidas dependen del estado del mar: con viento fuerte se suspenden, así que es mejor no dejar el avistaje para el último día.</p>
+
+<h2>Ballenas desde la costa: El Doradillo</h2>
+<p>A unos 15 km al norte de Puerto Madryn está El Doradillo, un área natural protegida con una costa de playas de canto rodado sobre el golfo Nuevo. En temporada, las ballenas se acercan muchísimo a la orilla: a veces nadan a pocos metros de la playa. Las hembras eligen estas aguas calmas para parir y amamantar, porque los ballenatos recién nacidos todavía no tienen la grasa suficiente para flotar con facilidad y necesitan quedarse cerca de su madre.</p>
+<p>Verlas desde la costa no requiere excursión: podés llegar en auto y quedarte el tiempo que quieras. A la mañana el mar suele estar más calmo, lo que facilita la observación. Llevá binoculares, abrigo y paciencia.</p>
+
+<h2>El Istmo Ameghino y el resto de la península</h2>
+<p>En la entrada a la península, sobre el istmo, hay un centro de interpretación con salas sobre la fauna marina y terrestre de la zona y una torre desde la que se ven los dos golfos: el Nuevo hacia el sur y el San José hacia el norte. Es una buena primera parada para entender lo que vas a ver.</p>
+<p>Si tenés un día más, podés recorrer los miradores de la costa exterior, como Punta Delgada, Caleta Valdés y Punta Norte, donde viven lobos y elefantes marinos. Los caminos internos son mayormente de ripio y las distancias son largas, así que calculá bien los tiempos.</p>
+
+<h2>Consejos prácticos</h2>
+<ul>
+<li><strong>Calculá al menos dos días:</strong> uno para el avistaje embarcado y otro para la costa o el resto de la península.</li>
+<li><strong>Reservá con tiempo:</strong> entre septiembre y noviembre la demanda es alta y los alojamientos y excursiones se llenan.</li>
+<li><strong>Consultá la tarifa vigente:</strong> el ingreso al área protegida y las salidas embarcadas tienen costo; revisá los valores actualizados antes de ir.</li>
+<li><strong>Abrigate en capas:</strong> el viento patagónico se siente, sobre todo en el barco y en la costa.</li>
+<li><strong>Manejá con cuidado:</strong> en los caminos de ripio, bajá la velocidad y estate atento a guanacos y ñandúes que cruzan.</li>
+<li><strong>Respetá a los animales:</strong> no te metas al agua para acercarte a las ballenas y mantené la distancia, también con lobos y aves en la costa.</li>
+</ul>
+
+=== en
+title: Península Valdés: a guide to whale watching
+meta: When to see whales in Península Valdés, boat trips from Puerto Pirámides, shore-based whale watching at El Doradillo and tips for your trip.
+excerpt: Every winter, southern right whales arrive in the gulfs of Península Valdés to give birth to their calves. Here's when to go, where to see them and how to plan your whale watching.
+category: Wildlife
+read_time: 5
+---
+<h2>An encounter that happens every year</h2>
+<p>Península Valdés, on the coast of Chubut, is one of the best places in the world to see the southern right whale. Every year, around late May, these animals arrive in the calm waters of Golfo Nuevo and Golfo San José to mate, give birth and raise their calves. The peninsula is a UNESCO World Heritage Site, and in Argentina the southern right whale is a National Natural Monument.</p>
+<p>The species was pushed to the brink of extinction by commercial whaling and has made a remarkable recovery. Seeing one up close, with the callosities on its head that are unique to each animal, is one of those experiences that make the trip worthwhile.</p>
+
+<h2>When to go</h2>
+<p>The season runs roughly from June to December. The first whales usually show up in late May and the last ones leave around mid-December. Within that period, each stage has its own highlights:</p>
+<ul>
+<li><strong>July and August:</strong> mothers with calves are often seen very close to the shore, ideal for watching from land.</li>
+<li><strong>September and October:</strong> there's more surface activity, with breaches, tail slaps and playful calves; many consider it the best time for boat trips.</li>
+<li><strong>November and December:</strong> some whales are still around, mostly mothers with calves getting ready to head out to the open sea.</li>
+</ul>
+<p>Animal cycles shift a little from year to year, so it's worth checking how the season is going before you travel.</p>
+
+<h2>Boat trips from Puerto Pirámides</h2>
+<p>Puerto Pirámides is the only town on the peninsula and the starting point for whale-watching boat trips. It's a little over 100 km from Puerto Madryn: you leave on provincial route 1 and then take provincial route 2, which crosses the Carlos Ameghino Isthmus, the narrow strip of land that connects the peninsula to the mainland.</p>
+<p>Trips run on rigid inflatable boats or catamarans and usually last between an hour and a half and two hours. They're run by licensed operators who follow good-practice guidelines to avoid disturbing the animals. From the boat it's common to see blows, tails and whales raising their heads out of the water with curiosity just a few meters away.</p>
+<p>Trips depend on sea conditions: they're called off in strong wind, so it's best not to leave whale watching for your last day.</p>
+
+<h2>Whales from the shore: El Doradillo</h2>
+<p>About 15 km north of Puerto Madryn lies El Doradillo, a protected natural area with pebble beaches on Golfo Nuevo. In season, whales come remarkably close to shore, sometimes swimming just a few meters from the beach. Females choose these calm waters to give birth and nurse, because newborn calves don't yet have enough blubber to float easily and need to stay close to their mothers.</p>
+<p>Watching from the shore doesn't require a tour: you can drive there and stay as long as you like. The sea is usually calmer in the morning, which makes spotting easier. Bring binoculars, warm clothes and patience.</p>
+
+<h2>The Ameghino Isthmus and the rest of the peninsula</h2>
+<p>At the entrance to the peninsula, on the isthmus, there's an interpretation center with exhibits on the area's marine and land wildlife and a tower overlooking both gulfs: Golfo Nuevo to the south and Golfo San José to the north. It's a good first stop to understand what you're about to see.</p>
+<p>If you have an extra day, you can visit the viewpoints on the outer coast, such as Punta Delgada, Caleta Valdés and Punta Norte, home to sea lions and elephant seals. The inner roads are mostly gravel and distances are long, so plan your time carefully.</p>
+
+<h2>Practical tips</h2>
+<ul>
+<li><strong>Allow at least two days:</strong> one for the boat trip and another for the shore or the rest of the peninsula.</li>
+<li><strong>Book ahead:</strong> demand is high between September and November, and accommodation and tours fill up.</li>
+<li><strong>Check current fees:</strong> entry to the protected area and boat trips have a cost; check updated rates before you go.</li>
+<li><strong>Dress in layers:</strong> the Patagonian wind is strong, especially on the boat and along the coast.</li>
+<li><strong>Drive carefully:</strong> on gravel roads, slow down and watch for guanacos and rheas crossing.</li>
+<li><strong>Respect the animals:</strong> don't go into the water to get closer to the whales, and keep your distance from sea lions and birds on the shore too.</li>
+</ul>
+
+=== pt
+title: Península Valdés: guia para ver baleias
+meta: Quando ver baleias na Península Valdés, passeios de barco saindo de Puerto Pirámides, baleias vistas da costa em El Doradillo e dicas para a viagem.
+excerpt: Todo inverno, a baleia-franca-austral chega aos golfos da Península Valdés para ter seus filhotes. Contamos quando ir, onde vê-las e como organizar o avistamento.
+category: Fauna
+read_time: 5
+---
+<h2>Um encontro que se repete todo ano</h2>
+<p>A Península Valdés, no litoral de Chubut, é um dos melhores lugares do mundo para ver a baleia-franca-austral. Todo ano, por volta do fim de maio, esses animais chegam às águas calmas dos golfos Nuevo e San José para acasalar, dar à luz e criar seus filhotes. A península é reconhecida pela UNESCO como Patrimônio da Humanidade, e na Argentina a baleia-franca-austral é Monumento Natural Nacional.</p>
+<p>A espécie esteve à beira da extinção por causa da caça comercial e hoje se recuperou de forma notável. Vê-la de perto, com a cabeça coberta de calosidades que são diferentes em cada animal, é uma daquelas experiências que valem a viagem.</p>
+
+<h2>Quando ir</h2>
+<p>A temporada vai, aproximadamente, de junho a dezembro. Os primeiros animais costumam aparecer no fim de maio e os últimos se despedem por volta de meados de dezembro. Dentro desse período, cada etapa tem seus destaques:</p>
+<ul>
+<li><strong>Julho e agosto:</strong> é comum ver mães com filhotes bem perto da costa, ideal para observar em terra.</li>
+<li><strong>Setembro e outubro:</strong> há mais atividade na superfície, com saltos, batidas de cauda e filhotes brincando; muitos consideram a melhor época para os passeios de barco.</li>
+<li><strong>Novembro e dezembro:</strong> ainda há baleias, principalmente mães com filhotes que se preparam para seguir para o mar aberto.</li>
+</ul>
+<p>Os ciclos dos animais mudam um pouco de um ano para outro, então vale consultar como está a temporada antes de viajar.</p>
+
+<h2>Passeios de barco saindo de Puerto Pirámides</h2>
+<p>Puerto Pirámides é a única vila dentro da península e o ponto de partida dos passeios de barco para ver baleias. Fica a pouco mais de 100 km de Puerto Madryn: você sai pela rodovia provincial 1 e depois segue pela rodovia provincial 2, que cruza o Istmo Carlos Ameghino, a estreita faixa de terra que liga a península ao continente.</p>
+<p>Os passeios são feitos em botes semirrígidos ou catamarãs e duram, em geral, entre uma hora e meia e duas horas. São operados por prestadores autorizados que seguem protocolos de boas práticas para não incomodar os animais. Do barco é comum ver os borrifos, as caudas e baleias que levantam a cabeça com curiosidade a poucos metros da embarcação.</p>
+<p>As saídas dependem das condições do mar: com vento forte, são suspensas, então é melhor não deixar o avistamento para o último dia.</p>
+
+<h2>Baleias vistas da costa: El Doradillo</h2>
+<p>Cerca de 15 km ao norte de Puerto Madryn fica El Doradillo, uma área natural protegida com praias de seixos no golfo Nuevo. Na temporada, as baleias chegam muito perto da margem: às vezes nadam a poucos metros da praia. As fêmeas escolhem essas águas calmas para dar à luz e amamentar, porque os filhotes recém-nascidos ainda não têm gordura suficiente para flutuar com facilidade e precisam ficar perto da mãe.</p>
+<p>Para ver da costa não é preciso contratar passeio: dá para ir de carro e ficar o tempo que quiser. De manhã o mar costuma estar mais calmo, o que facilita a observação. Leve binóculos, agasalho e paciência.</p>
+
+<h2>O Istmo Ameghino e o resto da península</h2>
+<p>Na entrada da península, sobre o istmo, há um centro de interpretação com salas sobre a fauna marinha e terrestre da região e uma torre de onde se veem os dois golfos: o Nuevo ao sul e o San José ao norte. É uma boa primeira parada para entender o que você vai ver.</p>
+<p>Se tiver um dia a mais, dá para percorrer os mirantes da costa externa, como Punta Delgada, Caleta Valdés e Punta Norte, onde vivem leões-marinhos e elefantes-marinhos. As estradas internas são em sua maioria de cascalho e as distâncias são longas, então calcule bem o tempo.</p>
+
+<h2>Dicas práticas</h2>
+<ul>
+<li><strong>Reserve pelo menos dois dias:</strong> um para o passeio de barco e outro para a costa ou o resto da península.</li>
+<li><strong>Reserve com antecedência:</strong> entre setembro e novembro a procura é alta, e hospedagens e passeios lotam.</li>
+<li><strong>Consulte a tarifa vigente:</strong> a entrada na área protegida e os passeios de barco têm custo; confira os valores atualizados antes de ir.</li>
+<li><strong>Vista-se em camadas:</strong> o vento patagônico é forte, principalmente no barco e na costa.</li>
+<li><strong>Dirija com cuidado:</strong> nas estradas de cascalho, reduza a velocidade e fique atento a guanacos e emas que atravessam.</li>
+<li><strong>Respeite os animais:</strong> não entre na água para se aproximar das baleias e mantenha distância também dos leões-marinhos e das aves na costa.</li>
+</ul>
