@@ -1,4 +1,12 @@
 """Inserta el mapa de destinos en la portada y en la página de destinos (los tres idiomas)."""
+import hashlib
+from pathlib import Path
+
+
+def _version(ruta):
+    """Huella del archivo: si cambia, el navegador baja la versión nueva en vez de usar la guardada."""
+    return hashlib.md5(Path(ruta).read_bytes()).hexdigest()[:8]
+
 
 PAGINAS = {"index.html": "es", "destinos.html": "es", "en/index.html": "en", "en/destinos.html": "en",
            "pt/index.html": "pt", "pt/destinos.html": "pt"}
@@ -26,7 +34,7 @@ def agregar_mapa(path, html):
     if ancla not in html:
         return html
     html = html.replace(ancla, seccion + ancla, 1)
-    html = html.replace("</head>", '<link rel="stylesheet" href="/js/vendor/leaflet/leaflet.css">\n'
-                        '<link rel="stylesheet" href="/css/mapa.css">\n</head>', 1)
+    html = html.replace("</head>", f'<link rel="stylesheet" href="/js/vendor/leaflet/leaflet.css">\n'
+                        f'<link rel="stylesheet" href="/css/mapa.css?v={_version("css/mapa.css")}">\n</head>', 1)
     return html.replace("</body>", '<script src="/js/vendor/leaflet/leaflet.js"></script>\n'
-                        '<script src="/js/mapa-destinos.js" defer></script>\n</body>', 1)
+                        f'<script src="/js/mapa-destinos.js?v={_version("js/mapa-destinos.js")}" defer></script>\n</body>', 1)
