@@ -8,6 +8,15 @@ from traslados import agregar_traslados
 from verificar_idiomas import revisar as revisar_idiomas
 from visuales_editoriales import aplicar_visuales
 
+# Favicon: se agrega a todas las páginas al publicar, así las que generan los scripts también lo tienen.
+FAVICON = (
+    '<link rel="icon" href="/favicon.ico" sizes="48x48">\n'
+    '  <link rel="icon" href="/favicon.svg" type="image/svg+xml">\n'
+    '  <link rel="apple-touch-icon" href="/apple-touch-icon.png">\n'
+    '  <link rel="manifest" href="/site.webmanifest">\n'
+    '  <meta name="theme-color" content="#1a3a5c">\n'
+)
+
 
 def main():
     output = Path("_public")
@@ -23,7 +32,10 @@ def main():
             raise ValueError(f"Falta el cierre de body en {page}")
         path = page.relative_to(output).as_posix()
         html = aplicar_visuales(path, html.decode())
-        html = agregar_mapa(path, agregar_traslados(path, html)).encode()
+        html = agregar_mapa(path, agregar_traslados(path, html))
+        if 'rel="icon"' not in html and "</head>" in html:
+            html = html.replace("</head>", "  " + FAVICON + "</head>", 1)
+        html = html.encode()
         script = b'<script src="/js/affiliate-clicks.js?v=2" defer></script>'
         page.write_bytes(html.replace(b"</body>", script + b"\n</body>", 1))
     aplicar_seo(output)
