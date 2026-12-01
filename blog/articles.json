@@ -115,5 +115,18 @@
     "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/UshuaiaPort.jpg/1280px-UshuaiaPort.jpg",
     "image_author": "Wikimedia Commons (CC BY-SA)",
     "image_source": "https://commons.wikimedia.org/wiki/File:UshuaiaPort.jpg"
+  },
+  {
+    "slug": "peninsula-valdes-guia-para-ver-ballenas",
+    "title": "Península Valdés: guía para ver ballenas",
+    "excerpt": "Cada invierno, la ballena franca austral llega a los golfos de Península Valdés para tener a sus crías. Te contamos cuándo ir, dónde verlas y cómo organizar el avistaje.",
+    "category": "Fauna",
+    "emoji": "🐋",
+    "date": "2026-11-30",
+    "destination": "Península Valdés",
+    "lang": "es",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Peninsula_Vald%C3%A9s_STS-68.jpg/1280px-Peninsula_Vald%C3%A9s_STS-68.jpg",
+    "image_author": "NASA (dominio público)",
+    "image_source": "https://commons.wikimedia.org/wiki/File:Peninsula_Vald%C3%A9s_STS-68.jpg"
   }
 ]
