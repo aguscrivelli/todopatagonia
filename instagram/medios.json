@@ -647,5 +647,22 @@
       "ig/f08-pinguinos-rey/1.jpg"
     ],
     "historia": "ig/f08-pinguinos-rey/historia.jpg"
+  },
+  "g02-calafate-hielo-lago-estepa": {
+    "titulo": "File:Glaciar Perito Moreno14 - Argentina.JPG",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Glaciar_Perito_Moreno14_-_Argentina.JPG/1920px-Glaciar_Perito_Moreno14_-_Argentina.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Glaciar_Perito_Moreno14_-_Argentina.JPG",
+    "credito": "Diego Delso / Wikimedia Commons (CC BY-SA 3.0) · Pavel Špindler / Wikimedia Commons (CC BY 3.0) · David / Wikimedia Commons (CC BY 2.0)",
+    "titulos": [
+      "File:Glaciar Perito Moreno14 - Argentina.JPG",
+      "File:Lago Argentino - El Calafate - Patagonie - panoramio.jpg",
+      "File:Calafate Sunset.jpg"
+    ],
+    "imagenes": [
+      "ig/g02-calafate-hielo-lago-estepa/1.jpg",
+      "ig/g02-calafate-hielo-lago-estepa/2.jpg",
+      "ig/g02-calafate-hielo-lago-estepa/3.jpg"
+    ],
+    "historia": "ig/g02-calafate-hielo-lago-estepa/historia.jpg"
   }
 }
