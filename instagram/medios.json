@@ -564,23 +564,6 @@
     ],
     "historia": "ig/f01-laguna-de-los-tres/historia.jpg"
   },
-  "g01-ushuaia-postales": {
-    "titulo": "File:Ushuaia - Costa del Canal de Beagle 2.JPG",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Ushuaia_-_Costa_del_Canal_de_Beagle_2.JPG/1920px-Ushuaia_-_Costa_del_Canal_de_Beagle_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "fuente": "https://commons.wikimedia.org/wiki/File:Ushuaia_-_Costa_del_Canal_de_Beagle_2.JPG",
-    "credito": "Ayi.funes / Wikimedia Commons (CC BY-SA 4.0) · Liam Quinn from Canada / Wikimedia Commons (CC BY-SA 2.0) · Alfio Baldovin / Wikimedia Commons (CC BY-SA 4.0)",
-    "titulos": [
-      "File:Ushuaia - Costa del Canal de Beagle 2.JPG",
-      "File:Lapataia Bay, Tierra del Fuego National Park (5536617808).jpg",
-      "File:Y estás aquí, frente a mi, Olivia (Bis) - (M.F.A.N.B).jpg"
-    ],
-    "imagenes": [
-      "ig/g01-ushuaia-postales/1.jpg",
-      "ig/g01-ushuaia-postales/2.jpg",
-      "ig/g01-ushuaia-postales/3.jpg"
-    ],
-    "historia": "ig/g01-ushuaia-postales/historia.jpg"
-  },
   "f02-nahuel-huapi-atardecer": {
     "titulo": "File:Atardecer sobre el Nahuel Huapi (25105053239).jpg",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Atardecer_sobre_el_Nahuel_Huapi_%2825105053239%29.jpg/1920px-Atardecer_sobre_el_Nahuel_Huapi_%2825105053239%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -600,23 +583,6 @@
       "ig/f03-cuernos-del-paine/1.jpg"
     ],
     "historia": "ig/f03-cuernos-del-paine/historia.jpg"
-  },
-  "g02-calafate-hielo-lago-estepa": {
-    "titulo": "File:Glaciar Perito Moreno14 - Argentina.JPG",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Glaciar_Perito_Moreno14_-_Argentina.JPG/1920px-Glaciar_Perito_Moreno14_-_Argentina.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "fuente": "https://commons.wikimedia.org/wiki/File:Glaciar_Perito_Moreno14_-_Argentina.JPG",
-    "credito": "Diego Delso / Wikimedia Commons (CC BY-SA 3.0) · Pavel Špindler / Wikimedia Commons (CC BY 3.0) · MachaChiana / Wikimedia Commons (CC BY-SA 4.0)",
-    "titulos": [
-      "File:Glaciar Perito Moreno14 - Argentina.JPG",
-      "File:Lago Argentino - El Calafate - Patagonie - panoramio.jpg",
-      "File:P1040299 Uña de gato Chuquiraga aurea.jpg"
-    ],
-    "imagenes": [
-      "ig/g02-calafate-hielo-lago-estepa/1.jpg",
-      "ig/g02-calafate-hielo-lago-estepa/2.jpg",
-      "ig/g02-calafate-hielo-lago-estepa/3.jpg"
-    ],
-    "historia": "ig/g02-calafate-hielo-lago-estepa/historia.jpg"
   },
   "f04-lobos-marinos": {
     "titulo": "File:Lobos marinos en Punta Norte por D2000.jpg",
@@ -671,16 +637,6 @@
       "ig/g04-un-dia-en-el-chalten/3.jpg"
     ],
     "historia": "ig/g04-un-dia-en-el-chalten/historia.jpg"
-  },
-  "f07-lago-lacar": {
-    "titulo": "File:J28 080 San Martín de los Andes, Lago Lácar.jpg",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/J28_080_San_Mart%C3%ADn_de_los_Andes%2C_Lago_L%C3%A1car.jpg/1920px-J28_080_San_Mart%C3%ADn_de_los_Andes%2C_Lago_L%C3%A1car.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "fuente": "https://commons.wikimedia.org/wiki/File:J28_080_San_Mart%C3%ADn_de_los_Andes,_Lago_L%C3%A1car.jpg",
-    "credito": "Falk2 / Wikimedia Commons (CC BY-SA 4.0)",
-    "imagenes": [
-      "ig/f07-lago-lacar/1.jpg"
-    ],
-    "historia": "ig/f07-lago-lacar/historia.jpg"
   },
   "f08-pinguinos-rey": {
     "titulo": "File:Pinguinos Rey, Parque del mismo nombre, bahia inutil ,Tierra del Fuego - panoramio.jpg",
