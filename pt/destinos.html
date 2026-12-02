@@ -100,7 +100,7 @@
         const activos = data.activos || [];
         if (!activos.length) { grid.innerHTML = '<p class="loading-msg">Nenhum destino disponível ainda.</p>'; return; }
         let fotos = {};
-        try { const fResp = await fetch('/contenido/destinos/fotos.json', { cache: 'no-cache' }); if (fResp.ok) fotos = await fResp.json(); } catch(e) {}
+        try { const fResp = await fetch('/data/destinos-fotos.json', { cache: 'no-cache' }); if (fResp.ok) fotos = await fResp.json(); } catch(e) {}
         grid.innerHTML = activos.map(d => {
           // Misma foto que la portada de la guía de cada destino
           const foto = fotos[d.slug] ? Object.assign(fotos[d.slug], { alt: d.nombre }) : null;

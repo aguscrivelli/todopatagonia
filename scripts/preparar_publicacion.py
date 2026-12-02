@@ -25,6 +25,8 @@ def main():
         ".", output, dirs_exist_ok=True,
         ignore=shutil.ignore_patterns(".git", ".github", "_public", "scripts", "instagram", "README.md"),
     )
+    # Fotos de las guías para el listado de destinos, en /data/ (carpeta pública ya probada)
+    shutil.copyfile("contenido/destinos/fotos.json", output / "data" / "destinos-fotos.json")
     for page in output.rglob("*.html"):
         if page.name.startswith("google") and page.parent == output:
             continue  # archivo de verificación de Search Console: va tal cual

@@ -174,7 +174,7 @@
         // Intentar cargar fotos de destination-photos.json
         let fotos = {};
         try {
-          const fResp = await fetch('/contenido/destinos/fotos.json', { cache: 'no-cache' });
+          const fResp = await fetch('/data/destinos-fotos.json', { cache: 'no-cache' });
           if (fResp.ok) fotos = await fResp.json();
         } catch(e) {}
 
