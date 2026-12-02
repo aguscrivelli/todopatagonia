@@ -59,3 +59,18 @@ Al subirlo, el workflow "Destinos · construir páginas" baja la foto, arma las 
 "destinos cercanos" de todos y publica. El mapa, la página de destinos y el sitemap se actualizan solos.
 Revisar la foto descargada (img/destinos/<slug>.jpg): si tiene personas en primer plano o no muestra el
 lugar, cambiar `foto_buscar`/`foto_archivo`, poner `"foto_rehacer": true` y volver a subir.
+
+## Posts de Instagram
+La cola está en `instagram/cola.json`. Para que el feed no se vea armado en serie, se mezclan formatos:
+- **Regla de la mezcla:** cada dos carruseles va un post liviano (`foto` o `galeria`). Al agregar posts nuevos,
+  intercalarlos respetando ese ritmo; nunca más de dos carruseles seguidos.
+- `carrusel`: guía con portada, slides numeradas y cierre con texto encima.
+- `foto`: una foto linda, sin texto encima (solo la firma chica). Campos: `foto` (`buscar` o `archivo`) y
+  `lugar` (título para la historia). `rotulo` es opcional y agrega un título sobre la foto.
+- `galeria`: 3 fotos limpias del mismo lugar. Campos: `fotos` (lista de `buscar`/`archivo`) y `lugar`.
+- Los textos de fotos y galerías son cortos (una o dos oraciones), naturales, sin la fórmula de siempre:
+  no todos llevan "link en la bio"; alternar con una pregunta o nada.
+- En Wikimedia Commons, las búsquedas cortas funcionan mejor ("Lago Lácar" mejor que "Lácar lake Neuquén view").
+- Revisar las imágenes generadas en `ig/<id>/`. Si una no muestra el lugar (estatuas, carteles, ilustraciones),
+  cambiar la búsqueda, borrar `ig/<id>/` y la entrada de `instagram/medios.json`, y volver a subir. Si la foto
+  elegida es de otro lugar del que dice el texto, ajustar el texto.
