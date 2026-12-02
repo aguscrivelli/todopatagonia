@@ -3,6 +3,7 @@ import shutil
 from pathlib import Path
 
 from mapa import agregar_mapa
+from pie_destinos import pie_destinos
 from seo import procesar as aplicar_seo
 from traslados import agregar_traslados
 from verificar_idiomas import revisar as revisar_idiomas
@@ -33,6 +34,7 @@ def main():
         path = page.relative_to(output).as_posix()
         html = aplicar_visuales(path, html.decode())
         html = agregar_mapa(path, agregar_traslados(path, html))
+        html = pie_destinos(path, html)
         if 'rel="icon"' not in html and "</head>" in html:
             html = html.replace("</head>", "  " + FAVICON + "</head>", 1)
         html = html.encode()

@@ -535,3 +535,4 @@ img { max-width: 100%; display: block; }
 .blog-card-credit a:focus-visible {
   text-decoration: underline;
 }
+.footer-links a.footer-ver-todos { color: #fff; font-weight: 600; margin-top: 4px; }

@@ -174,16 +174,16 @@
         // Intentar cargar fotos de destination-photos.json
         let fotos = {};
         try {
-          const fResp = await fetch('/data/destination-photos.json?v=20261125');
+          const fResp = await fetch('/contenido/destinos/fotos.json', { cache: 'no-cache' });
           if (fResp.ok) fotos = await fResp.json();
         } catch(e) {}
 
         grid.innerHTML = activos.map(d => {
           // Buscar foto por nombre del destino
-          const fotoKey = Object.keys(fotos).find(k => k === d.nombre || k.startsWith(d.nombre + ' '));
-          const foto = fotoKey ? fotos[fotoKey] : null;
+          // Misma foto que la portada de la guía de cada destino
+          const foto = fotos[d.slug] ? Object.assign(fotos[d.slug], { alt: d.nombre }) : null;
           const imgHtml = foto
-            ? `<img src="${foto.url_small}" alt="${foto.alt || d.nombre}" loading="lazy"><span class="emoji-fallback" style="opacity:0">${d.emoji}</span>`
+            ? `<img src="${foto.url}" alt="${d.nombre}" loading="lazy" decoding="async"><span class="emoji-fallback" style="opacity:0">${d.emoji}</span>`
             : `<span class="emoji-fallback">${d.emoji}</span>`;
 
           return `<a href="/destinos/${d.slug}.html" class="destino-card">
@@ -196,7 +196,7 @@
           </a>`;
         }).join('');
         if (typeof mostrarCreditosFotos === "function") {
-          mostrarCreditosFotos(grid, Object.values(fotos));
+          mostrarCreditosFotos(grid, activos.map(d => fotos[d.slug]).filter(Boolean));
         }
       } catch(e) {
         grid.innerHTML = '<p class="loading-msg">Error cargando destinos. Intentá de nuevo.</p>';
