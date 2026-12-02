@@ -664,5 +664,42 @@
       "ig/g02-calafate-hielo-lago-estepa/3.jpg"
     ],
     "historia": "ig/g02-calafate-hielo-lago-estepa/historia.jpg"
+  },
+  "g01-ushuaia-postales": {
+    "titulo": "File:Ushuaia - Costa del Canal de Beagle 2.JPG",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Ushuaia_-_Costa_del_Canal_de_Beagle_2.JPG/1920px-Ushuaia_-_Costa_del_Canal_de_Beagle_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Ushuaia_-_Costa_del_Canal_de_Beagle_2.JPG",
+    "credito": "Ayi.funes / Wikimedia Commons (CC BY-SA 4.0) · Liam Quinn from Canada / Wikimedia Commons (CC BY-SA 2.0) · W. Bulach / Wikimedia Commons (CC BY-SA 4.0)",
+    "titulos": [
+      "File:Ushuaia - Costa del Canal de Beagle 2.JPG",
+      "File:Lapataia Bay, Tierra del Fuego National Park (5536617808).jpg",
+      "File:00 1907 Ushuaia - Argentinien.jpg"
+    ],
+    "imagenes": [
+      "ig/g01-ushuaia-postales/1.jpg",
+      "ig/g01-ushuaia-postales/2.jpg",
+      "ig/g01-ushuaia-postales/3.jpg"
+    ],
+    "historia": "ig/g01-ushuaia-postales/historia.jpg"
+  },
+  "f05-lengas-otono": {
+    "titulo": "File:Cerro Piltriquitron en otoño.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Cerro_Piltriquitron_en_oto%C3%B1o.jpg/1920px-Cerro_Piltriquitron_en_oto%C3%B1o.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Cerro_Piltriquitron_en_oto%C3%B1o.jpg",
+    "credito": "Lunadeabril27 / Wikimedia Commons (CC BY-SA 4.0)",
+    "imagenes": [
+      "ig/f05-lengas-otono/1.jpg"
+    ],
+    "historia": "ig/f05-lengas-otono/historia.jpg"
+  },
+  "f07-lago-lacar": {
+    "titulo": "File:J28 079 Lago Lácar.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/J28_079_Lago_L%C3%A1car.jpg/1920px-J28_079_Lago_L%C3%A1car.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "fuente": "https://commons.wikimedia.org/wiki/File:J28_079_Lago_L%C3%A1car.jpg",
+    "credito": "Falk2 / Wikimedia Commons (CC BY-SA 4.0)",
+    "imagenes": [
+      "ig/f07-lago-lacar/1.jpg"
+    ],
+    "historia": "ig/f07-lago-lacar/historia.jpg"
   }
 }
