@@ -619,7 +619,7 @@
         "buscar": "Bahía Lapataia Tierra del Fuego"
       },
       {
-        "buscar": "Ushuaia harbour city view"
+        "buscar": "Ushuaia"
       }
     ],
     "lugar": "Ushuaia",
@@ -1203,7 +1203,7 @@
     "tipo": "foto",
     "link": "/blog/",
     "foto": {
-      "buscar": "Nothofagus pumilio autumn"
+      "buscar": "lengas otoño"
     },
     "lugar": "Otoño en la Patagonia",
     "texto": "Las lengas cuando llega el otoño 🍂 Entre marzo y abril los bosques del sur se pintan de rojo y amarillo.",
@@ -1671,7 +1671,7 @@
     "tipo": "foto",
     "link": "/destinos.html",
     "foto": {
-      "buscar": "Lácar lake Neuquén view"
+      "buscar": "Lago Lácar"
     },
     "lugar": "Lago Lácar",
     "texto": "El lago Lácar, en San Martín de los Andes. Buen lugar para no hacer nada un rato.",
