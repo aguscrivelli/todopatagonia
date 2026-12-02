@@ -495,6 +495,21 @@
     ]
   },
   {
+    "id": "f01-laguna-de-los-tres",
+    "tipo": "foto",
+    "link": "/destinos/el-chalten.html",
+    "foto": {
+      "buscar": "Laguna de los Tres Fitz Roy"
+    },
+    "lugar": "Laguna de los Tres",
+    "texto": "Laguna de los Tres. El último tramo de subida es empinado y se siente en las piernas. Después llegás y te olvidás de todo 🏔️",
+    "hashtags": [
+      "ElChalten",
+      "FitzRoy",
+      "Patagonia"
+    ]
+  },
+  {
     "id": "10-flamencos-calafate",
     "tipo": "carrusel",
     "link": "/blog/fauna-de-el-calafate-guia-completa-de-animales.html",
@@ -590,6 +605,29 @@
       "NahuelHuapi",
       "Patagonia",
       "ViajarPorArgentina"
+    ]
+  },
+  {
+    "id": "g01-ushuaia-postales",
+    "tipo": "galeria",
+    "link": "/destinos/ushuaia.html",
+    "fotos": [
+      {
+        "buscar": "Canal Beagle Ushuaia"
+      },
+      {
+        "buscar": "Bahía Lapataia Tierra del Fuego"
+      },
+      {
+        "buscar": "Ushuaia ciudad montañas"
+      }
+    ],
+    "lugar": "Ushuaia",
+    "texto": "Tres postales del fin del mundo 🌊\n\n¿Con cuál te quedás: 1, 2 o 3?",
+    "hashtags": [
+      "Ushuaia",
+      "TierraDelFuego",
+      "FinDelMundo"
     ]
   },
   {
@@ -701,6 +739,21 @@
     ]
   },
   {
+    "id": "f02-nahuel-huapi-atardecer",
+    "tipo": "foto",
+    "link": "/destinos/bariloche.html",
+    "foto": {
+      "buscar": "Nahuel Huapi atardecer"
+    },
+    "lugar": "Lago Nahuel Huapi",
+    "texto": "Atardecer sobre el Nahuel Huapi. No hace falta agregar mucho más.",
+    "hashtags": [
+      "Bariloche",
+      "NahuelHuapi",
+      "Patagonia"
+    ]
+  },
+  {
     "id": "14-puerto-ushuaia",
     "tipo": "carrusel",
     "link": "/destinos/ushuaia.html",
@@ -799,6 +852,21 @@
     }
   },
   {
+    "id": "f03-cuernos-del-paine",
+    "tipo": "foto",
+    "link": "/destinos/torres-del-paine.html",
+    "foto": {
+      "buscar": "Cuernos del Paine lago Pehoé"
+    },
+    "lugar": "Cuernos del Paine",
+    "texto": "Los Cuernos del Paine, una de esas vistas que en una foto no terminan de entrar.\n\n¿Torres del Paine está en tu lista?",
+    "hashtags": [
+      "TorresDelPaine",
+      "PatagoniaChilena",
+      "Patagonia"
+    ]
+  },
+  {
     "id": "32-cueva-de-las-manos",
     "tipo": "carrusel",
     "link": "/destinos/cueva-de-las-manos.html",
@@ -894,6 +962,29 @@
       "Pinguinos",
       "Patagonia",
       "Wildlife"
+    ]
+  },
+  {
+    "id": "g02-calafate-hielo-lago-estepa",
+    "tipo": "galeria",
+    "link": "/destinos/el-calafate.html",
+    "fotos": [
+      {
+        "buscar": "Perito Moreno glacier ice"
+      },
+      {
+        "buscar": "Lago Argentino El Calafate"
+      },
+      {
+        "buscar": "Patagonian steppe Santa Cruz"
+      }
+    ],
+    "lugar": "El Calafate",
+    "texto": "Hielo, lago y estepa. El Calafate en tres fotos 🧊",
+    "hashtags": [
+      "ElCalafate",
+      "PeritoMoreno",
+      "Patagonia"
     ]
   },
   {
@@ -995,6 +1086,21 @@
     ]
   },
   {
+    "id": "f04-lobos-marinos",
+    "tipo": "foto",
+    "link": "/destinos/peninsula-valdes.html",
+    "foto": {
+      "buscar": "lobos marinos Península Valdés"
+    },
+    "lugar": "Península Valdés",
+    "texto": "Lobos marinos tomando sol en la costa de Chubut 🦭 Ellos sí que entienden las vacaciones.",
+    "hashtags": [
+      "PeninsulaValdes",
+      "Chubut",
+      "FaunaPatagonica"
+    ]
+  },
+  {
     "id": "18-pinguinos-martillo",
     "tipo": "carrusel",
     "link": "/destinos/ushuaia.html",
@@ -1090,6 +1196,21 @@
       "ViajarPorArgentina",
       "PeritoMoreno",
       "FitzRoy"
+    ]
+  },
+  {
+    "id": "f05-lengas-otono",
+    "tipo": "foto",
+    "link": "/blog/",
+    "foto": {
+      "buscar": "lenga otoño Patagonia bosque"
+    },
+    "lugar": "Otoño en la Patagonia",
+    "texto": "Las lengas cuando llega el otoño 🍂 Entre marzo y abril los bosques del sur se pintan de rojo y amarillo.",
+    "hashtags": [
+      "OtoñoEnPatagonia",
+      "Patagonia",
+      "Bosque"
     ]
   },
   {
@@ -1196,6 +1317,29 @@
     ]
   },
   {
+    "id": "g03-ruta-y-estepa",
+    "tipo": "galeria",
+    "link": "/destinos.html",
+    "fotos": [
+      {
+        "buscar": "Ruta 40 Patagonia"
+      },
+      {
+        "buscar": "guanaco estepa Patagonia"
+      },
+      {
+        "buscar": "Patagonia road clouds"
+      }
+    ],
+    "lugar": "Ruta 40",
+    "texto": "Ruta larga, cielo enorme y algún guanaco que se cruza 🛣️\n\n¿Te animás a manejar la Patagonia?",
+    "hashtags": [
+      "Ruta40",
+      "RoadTrip",
+      "Patagonia"
+    ]
+  },
+  {
     "id": "33-puerto-natales",
     "tipo": "carrusel",
     "link": "/destinos/puerto-natales.html",
@@ -1294,6 +1438,21 @@
     }
   },
   {
+    "id": "f06-glaciar-grey",
+    "tipo": "foto",
+    "link": "/destinos/torres-del-paine.html",
+    "foto": {
+      "buscar": "Glaciar Grey témpanos"
+    },
+    "lugar": "Glaciar Grey",
+    "texto": "Témpanos del glaciar Grey, en Torres del Paine. Ese celeste no tiene filtro.",
+    "hashtags": [
+      "TorresDelPaine",
+      "GlaciarGrey",
+      "Patagonia"
+    ]
+  },
+  {
     "id": "35-capillas-marmol",
     "tipo": "carrusel",
     "link": "/destinos/puerto-rio-tranquilo.html",
@@ -1385,6 +1544,29 @@
       "titulo": "Guía de Bariloche",
       "texto": "Qué hacer, cuándo ir y dónde dormir."
     }
+  },
+  {
+    "id": "g04-un-dia-en-el-chalten",
+    "tipo": "galeria",
+    "link": "/destinos/el-chalten.html",
+    "fotos": [
+      {
+        "buscar": "El Chaltén pueblo"
+      },
+      {
+        "buscar": "Río de las Vueltas"
+      },
+      {
+        "buscar": "Laguna Capri Fitz Roy"
+      }
+    ],
+    "lugar": "El Chaltén",
+    "texto": "Un día cualquiera en El Chaltén: pueblo chico, río y montaña.\n\n¿Ya lo conocés?",
+    "hashtags": [
+      "ElChalten",
+      "Trekking",
+      "Patagonia"
+    ]
   },
   {
     "id": "25-san-martin-andes",
@@ -1485,6 +1667,21 @@
     }
   },
   {
+    "id": "f07-lago-lacar",
+    "tipo": "foto",
+    "link": "/destinos.html",
+    "foto": {
+      "buscar": "Lago Lácar San Martín de los Andes"
+    },
+    "lugar": "Lago Lácar",
+    "texto": "El lago Lácar, en San Martín de los Andes. Buen lugar para no hacer nada un rato.",
+    "hashtags": [
+      "SanMartinDeLosAndes",
+      "Neuquen",
+      "Patagonia"
+    ]
+  },
+  {
     "id": "26-faro-eclaireurs",
     "tipo": "carrusel",
     "link": "/destinos/ushuaia.html",
@@ -1580,6 +1777,21 @@
       "Chubut",
       "Patagonia",
       "ViajarPorArgentina"
+    ]
+  },
+  {
+    "id": "f08-pinguinos-rey",
+    "tipo": "foto",
+    "link": "/blog/",
+    "foto": {
+      "buscar": "pingüino rey Bahía Inútil"
+    },
+    "lugar": "Pingüinos rey",
+    "texto": "Pingüinos rey en Bahía Inútil, en la Tierra del Fuego chilena 🐧 Es una de las pocas colonias de esta especie en Sudamérica.",
+    "hashtags": [
+      "PinguinoRey",
+      "TierraDelFuego",
+      "FaunaPatagonica"
     ]
   },
   {

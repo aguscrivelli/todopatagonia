@@ -65,7 +65,7 @@ def flecha_arriba(d, cx, y, color=BLANCO):
 def historia_post(post, foto):
     img = oscurecer_abajo(ImageOps.fit(foto, (AN, AL), Image.LANCZOS))
     d = ImageDraw.Draw(img)
-    titulo = post["slides"][0]["titulo"] if post["tipo"] == "carrusel" else post.get("rotulo", "")
+    titulo = post["slides"][0]["titulo"] if post["tipo"] == "carrusel" else (post.get("rotulo") or post.get("lugar", ""))
     y = AL - 330 - alto_texto(titulo, 84, 19, 1.12)
     d.text((80, y - 80), "NUEVO POST", font=fuente(38, True), fill=CELESTE)
     y = escribir(d, titulo, 80, y, 84, True, 19, interlineado=1.12)

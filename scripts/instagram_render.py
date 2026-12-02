@@ -184,11 +184,28 @@ def foto_suelta(foto, post):
     d = ImageDraw.Draw(img)
     if post.get("rotulo"):
         d.text((70, ALTO - 170), post["rotulo"].upper(), font=fuente(40, True), fill=BLANCO)
-    d.text((70, ALTO - 95), "TODOPATAGONIA.COM", font=fuente(28, True), fill=BLANCO)
+        d.text((70, ALTO - 95), "TODOPATAGONIA.COM", font=fuente(28, True), fill=BLANCO)
+    else:
+        marca(img)
+    return img
+
+
+def marca(img):
+    """Firma chica y discreta para fotos limpias (sin texto encima)."""
+    d = ImageDraw.Draw(img)
+    f = fuente(22, True)
+    txt = "todopatagonia.com"
+    w = d.textlength(txt, font=f)
+    x, y = ANCHO - 50 - w, ALTO - 62
+    d.text((x + 2, y + 2), txt, font=f, fill=(0, 0, 0))
+    d.text((x, y), txt, font=f, fill=BLANCO)
     return img
 
 
 def renderizar(post, foto):
+    if post["tipo"] == "galeria":
+        # foto es una lista: fotos limpias, la firma va solo en la primera.
+        return [marca(recorte(f)) if i == 0 else recorte(f) for i, f in enumerate(foto)]
     if post["tipo"] == "foto":
         return [foto_suelta(foto, post)]
     slides = post["slides"]
@@ -254,8 +271,20 @@ def main():
         if hecho and pid != forzar:
             continue
         try:
-            elegida = elegir_foto(post["foto"], usadas - ({medios[pid]["titulo"]} if pid in medios else set()))
-            imgs = renderizar(post, bajar(elegida["url"]))
+            previas = set(medios[pid].get("titulos", [medios[pid]["titulo"]])) if pid in medios else set()
+            if post["tipo"] == "galeria":
+                elegidas, libres = [], usadas - previas
+                for spec in post["fotos"]:
+                    e = elegir_foto(spec, libres)
+                    libres.add(e["titulo"])
+                    elegidas.append(e)
+                creditos = list(dict.fromkeys(e["credito"] for e in elegidas))
+                elegida = {**elegidas[0], "credito": " · ".join(creditos),
+                           "titulos": [e["titulo"] for e in elegidas]}
+                imgs = renderizar(post, [bajar(e["url"]) for e in elegidas])
+            else:
+                elegida = elegir_foto(post["foto"], usadas - previas)
+                imgs = renderizar(post, bajar(elegida["url"]))
         except Exception as e:  # sigue con los demás posts
             print(f"⚠️  {pid}: {e}")
             errores += 1
@@ -268,7 +297,7 @@ def main():
             img.save(ruta, "JPEG", quality=86, optimize=True, progressive=True)
             rutas.append(ruta.relative_to(RAIZ).as_posix())
         medios[pid] = {**elegida, "imagenes": rutas}
-        usadas.add(elegida["titulo"])
+        usadas.update(elegida.get("titulos", [elegida["titulo"]]))
         print(f"✅ {pid}: {len(rutas)} imagen(es) · {elegida['titulo']}")
     MEDIOS.write_text(json.dumps(medios, ensure_ascii=False, indent=2) + "\n")
     pagina_bio()
