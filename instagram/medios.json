@@ -553,5 +553,143 @@
       "ig/36-esquel-trevelin/6.jpg"
     ],
     "historia": "ig/36-esquel-trevelin/historia.jpg"
+  },
+  "f01-laguna-de-los-tres": {
+    "titulo": "File:Fitz Roy 1.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Fitz_Roy_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Fitz_Roy_1.jpg",
+    "credito": "Prissantenbär / Wikimedia Commons (Public domain)",
+    "imagenes": [
+      "ig/f01-laguna-de-los-tres/1.jpg"
+    ],
+    "historia": "ig/f01-laguna-de-los-tres/historia.jpg"
+  },
+  "g01-ushuaia-postales": {
+    "titulo": "File:Ushuaia - Costa del Canal de Beagle 2.JPG",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Ushuaia_-_Costa_del_Canal_de_Beagle_2.JPG/1920px-Ushuaia_-_Costa_del_Canal_de_Beagle_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Ushuaia_-_Costa_del_Canal_de_Beagle_2.JPG",
+    "credito": "Ayi.funes / Wikimedia Commons (CC BY-SA 4.0) · Liam Quinn from Canada / Wikimedia Commons (CC BY-SA 2.0) · Alfio Baldovin / Wikimedia Commons (CC BY-SA 4.0)",
+    "titulos": [
+      "File:Ushuaia - Costa del Canal de Beagle 2.JPG",
+      "File:Lapataia Bay, Tierra del Fuego National Park (5536617808).jpg",
+      "File:Y estás aquí, frente a mi, Olivia (Bis) - (M.F.A.N.B).jpg"
+    ],
+    "imagenes": [
+      "ig/g01-ushuaia-postales/1.jpg",
+      "ig/g01-ushuaia-postales/2.jpg",
+      "ig/g01-ushuaia-postales/3.jpg"
+    ],
+    "historia": "ig/g01-ushuaia-postales/historia.jpg"
+  },
+  "f02-nahuel-huapi-atardecer": {
+    "titulo": "File:Atardecer sobre el Nahuel Huapi (25105053239).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Atardecer_sobre_el_Nahuel_Huapi_%2825105053239%29.jpg/1920px-Atardecer_sobre_el_Nahuel_Huapi_%2825105053239%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Atardecer_sobre_el_Nahuel_Huapi_(25105053239).jpg",
+    "credito": "Emilio Küffer from Ciudad Autónoma de Buenos Aires, Argentina / Wikimedia Commons (CC BY-SA 2.0)",
+    "imagenes": [
+      "ig/f02-nahuel-huapi-atardecer/1.jpg"
+    ],
+    "historia": "ig/f02-nahuel-huapi-atardecer/historia.jpg"
+  },
+  "f03-cuernos-del-paine": {
+    "titulo": "File:Cuernos del Paine Lago PEHOE - panoramio.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Cuernos_del_Paine_Lago_PEHOE_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Cuernos_del_Paine_Lago_PEHOE_-_panoramio.jpg",
+    "credito": "CARLOS SALGADO MELLA / Wikimedia Commons (CC BY-SA 3.0)",
+    "imagenes": [
+      "ig/f03-cuernos-del-paine/1.jpg"
+    ],
+    "historia": "ig/f03-cuernos-del-paine/historia.jpg"
+  },
+  "g02-calafate-hielo-lago-estepa": {
+    "titulo": "File:Glaciar Perito Moreno14 - Argentina.JPG",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Glaciar_Perito_Moreno14_-_Argentina.JPG/1920px-Glaciar_Perito_Moreno14_-_Argentina.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Glaciar_Perito_Moreno14_-_Argentina.JPG",
+    "credito": "Diego Delso / Wikimedia Commons (CC BY-SA 3.0) · Pavel Špindler / Wikimedia Commons (CC BY 3.0) · MachaChiana / Wikimedia Commons (CC BY-SA 4.0)",
+    "titulos": [
+      "File:Glaciar Perito Moreno14 - Argentina.JPG",
+      "File:Lago Argentino - El Calafate - Patagonie - panoramio.jpg",
+      "File:P1040299 Uña de gato Chuquiraga aurea.jpg"
+    ],
+    "imagenes": [
+      "ig/g02-calafate-hielo-lago-estepa/1.jpg",
+      "ig/g02-calafate-hielo-lago-estepa/2.jpg",
+      "ig/g02-calafate-hielo-lago-estepa/3.jpg"
+    ],
+    "historia": "ig/g02-calafate-hielo-lago-estepa/historia.jpg"
+  },
+  "f04-lobos-marinos": {
+    "titulo": "File:Lobos marinos en Punta Norte por D2000.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Lobos_marinos_en_Punta_Norte_por_D2000.jpg/1920px-Lobos_marinos_en_Punta_Norte_por_D2000.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Lobos_marinos_en_Punta_Norte_por_D2000.jpg",
+    "credito": "Diegazo2000 / Wikimedia Commons (CC BY-SA 4.0)",
+    "imagenes": [
+      "ig/f04-lobos-marinos/1.jpg"
+    ],
+    "historia": "ig/f04-lobos-marinos/historia.jpg"
+  },
+  "g03-ruta-y-estepa": {
+    "titulo": "File:Ruta Nacional 40 km 1930.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Ruta_Nacional_40_km_1930.jpg/1920px-Ruta_Nacional_40_km_1930.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Ruta_Nacional_40_km_1930.jpg",
+    "credito": "Dario Alpern / Wikimedia Commons (CC BY-SA 4.0) · Javiercamposg7 / Wikimedia Commons (CC BY-SA 4.0) · Douglas Scortegagna from Flores da Cunha, Brasil / Wikimedia Commons (CC BY 2.0)",
+    "titulos": [
+      "File:Ruta Nacional 40 km 1930.jpg",
+      "File:Guanacos en la estepa nevada de Torres del Paine en invierno.jpg",
+      "File:A road - In Explore 03-03-2015 - Flickr - Doug Scortegagna.jpg"
+    ],
+    "imagenes": [
+      "ig/g03-ruta-y-estepa/1.jpg",
+      "ig/g03-ruta-y-estepa/2.jpg",
+      "ig/g03-ruta-y-estepa/3.jpg"
+    ],
+    "historia": "ig/g03-ruta-y-estepa/historia.jpg"
+  },
+  "f06-glaciar-grey": {
+    "titulo": "File:Torres del Paine, Grey 04.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Torres_del_Paine%2C_Grey_04.jpg/1920px-Torres_del_Paine%2C_Grey_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Torres_del_Paine,_Grey_04.jpg",
+    "credito": "LBM1948 / Wikimedia Commons (CC BY-SA 4.0)",
+    "imagenes": [
+      "ig/f06-glaciar-grey/1.jpg"
+    ],
+    "historia": "ig/f06-glaciar-grey/historia.jpg"
+  },
+  "g04-un-dia-en-el-chalten": {
+    "titulo": "File:El Chaltén, panoramic view.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/El_Chalt%C3%A9n%2C_panoramic_view.jpg/1920px-El_Chalt%C3%A9n%2C_panoramic_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "fuente": "https://commons.wikimedia.org/wiki/File:El_Chalt%C3%A9n,_panoramic_view.jpg",
+    "credito": "Pablo Vazquez / Wikimedia Commons (CC BY 3.0) · Ccarosio / Wikimedia Commons (CC BY-SA 4.0) · Hiroki Ogawa / Wikimedia Commons (CC BY 3.0)",
+    "titulos": [
+      "File:El Chaltén, panoramic view.jpg",
+      "File:Río de las Vueltas hacia la base del Fitz Roy.jpg",
+      "File:Cerro Fitz Roy 3,375m Laguna Capri Sendero al Fitz Roy Chalten Argentina - panoramio.jpg"
+    ],
+    "imagenes": [
+      "ig/g04-un-dia-en-el-chalten/1.jpg",
+      "ig/g04-un-dia-en-el-chalten/2.jpg",
+      "ig/g04-un-dia-en-el-chalten/3.jpg"
+    ],
+    "historia": "ig/g04-un-dia-en-el-chalten/historia.jpg"
+  },
+  "f07-lago-lacar": {
+    "titulo": "File:J28 080 San Martín de los Andes, Lago Lácar.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/J28_080_San_Mart%C3%ADn_de_los_Andes%2C_Lago_L%C3%A1car.jpg/1920px-J28_080_San_Mart%C3%ADn_de_los_Andes%2C_Lago_L%C3%A1car.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "fuente": "https://commons.wikimedia.org/wiki/File:J28_080_San_Mart%C3%ADn_de_los_Andes,_Lago_L%C3%A1car.jpg",
+    "credito": "Falk2 / Wikimedia Commons (CC BY-SA 4.0)",
+    "imagenes": [
+      "ig/f07-lago-lacar/1.jpg"
+    ],
+    "historia": "ig/f07-lago-lacar/historia.jpg"
+  },
+  "f08-pinguinos-rey": {
+    "titulo": "File:Pinguinos Rey, Parque del mismo nombre, bahia inutil ,Tierra del Fuego - panoramio.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Pinguinos_Rey%2C_Parque_del_mismo_nombre%2C_bahia_inutil_%2CTierra_del_Fuego_-_panoramio.jpg/1920px-Pinguinos_Rey%2C_Parque_del_mismo_nombre%2C_bahia_inutil_%2CTierra_del_Fuego_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Pinguinos_Rey,_Parque_del_mismo_nombre,_bahia_inutil_,Tierra_del_Fuego_-_panoramio.jpg",
+    "credito": "Gillermo Adolfo / Wikimedia Commons (CC BY 3.0)",
+    "imagenes": [
+      "ig/f08-pinguinos-rey/1.jpg"
+    ],
+    "historia": "ig/f08-pinguinos-rey/historia.jpg"
   }
 }
