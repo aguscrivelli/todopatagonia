@@ -48,8 +48,8 @@ jobs:
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
         run: |
-          # La historia diaria sale solo con el post de la tarde (turnos después de las 20 UTC).
-          if [ "$(date -u +%H)" -ge 20 ]; then export HISTORIA=true; fi
+          # El script decide el turno (mañana/tarde, hora de Buenos Aires) y publica
+          # la historia con el post de la tarde.
           if [ "${{ github.event.inputs.prueba }}" = "true" ]; then
             python scripts/instagram_publicar.py --prueba
           elif [ "${{ github.event.inputs.forzar }}" = "true" ]; then

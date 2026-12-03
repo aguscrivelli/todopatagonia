@@ -11,7 +11,7 @@ import json
 import os
 import sys
 import time
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 import requests
@@ -23,6 +23,16 @@ ESTADO = RAIZ / "instagram" / "publicados.json"
 SITIO = "https://todopatagonia.com"
 GRAPH = "https://graph.facebook.com/v23.0"
 MAX_INTENTOS = 3
+BA = timezone(timedelta(hours=-3))
+
+
+def turno(momento):
+    """Turno de publicación según la hora de Buenos Aires: mañana (8 a 17) o tarde (17 a 24).
+    Entre las 0 y las 8 no hay turno: así una ejecución demorada de GitHub no publica de madrugada."""
+    local = momento.astimezone(BA)
+    if local.hour < 8:
+        return None
+    return (local.date(), "mañana" if local.hour < 17 else "tarde")
 
 
 def cargar(ruta, defecto):
@@ -107,12 +117,27 @@ def main():
         and estado.get(p["id"], {}).get("intentos", 0) < MAX_INTENTOS
         and p["id"] in medios
     ]
-    # Turnos de respaldo: si en las últimas 5 horas ya salió un post, este turno no publica.
-    if not prueba and "--forzar" not in sys.argv:
-        fechas = [datetime.fromisoformat(r["fecha"]) for r in estado.values() if r.get("fecha")]
-        if fechas and (datetime.now(timezone.utc) - max(fechas)).total_seconds() < 5 * 3600:
-            print("Ya se publicó un post en este turno. Nada que hacer.")
+    # Un post por turno (mañana y tarde, hora de Buenos Aires). Los turnos de respaldo
+    # no publican si ya salió el post de ese turno. La historia va con el post de la tarde.
+    ahora = turno(datetime.now(timezone.utc))
+    forzar = "--forzar" in sys.argv
+    if not prueba and not forzar:
+        if ahora is None:
+            print("Fuera de horario (0 a 8 de Buenos Aires). Nada que hacer.")
             return
+        for pid, r in estado.items():
+            if r.get("fecha") and turno(datetime.fromisoformat(r["fecha"])) == ahora:
+                medio = medios.get(pid, {})
+                if ahora[1] == "tarde" and not r.get("historia_id") and medio.get("historia"):
+                    token, ig_id = os.environ.get("IG_ACCESS_TOKEN"), os.environ.get("IG_USER_ID")
+                    try:
+                        r["historia_id"] = publicar_historia(medio, token, ig_id)
+                        print(f"✅ Historia publicada (post {pid}, que había salido sin historia)")
+                        ESTADO.write_text(json.dumps(estado, ensure_ascii=False, indent=2) + "\n")
+                    except Exception as e:
+                        print(f"⚠️  No se pudo publicar la historia: {e}")
+                print("Ya se publicó un post en este turno. Nada que hacer.")
+                return
     if not pendientes:
         print("No hay posts pendientes con imágenes listas. Hay que cargar más en la cola.")
         return
@@ -142,7 +167,8 @@ def main():
         registro["media_id"] = publicar(post, medio, token, ig_id)
         registro["fecha"] = datetime.now(timezone.utc).isoformat(timespec="seconds")
         print(f"✅ Publicado {post['id']} (media {registro['media_id']})")
-        if os.environ.get("HISTORIA") == "true" and medio.get("historia"):
+        tarde = ahora is not None and ahora[1] == "tarde"
+        if (tarde or os.environ.get("HISTORIA") == "true") and medio.get("historia"):
             try:
                 registro["historia_id"] = publicar_historia(medio, token, ig_id)
                 print("✅ Historia publicada")
