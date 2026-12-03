@@ -1,0 +1,35 @@
+name: Actividades · fotos
+
+on:
+  workflow_dispatch:
+    inputs:
+      modo:
+        description: "buscar (candidatas) o descargar (elegidas)"
+        default: descargar
+
+jobs:
+  fotos:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install requests pillow
+      - run: python scripts/actividades_fotos.py ${{ inputs.modo }}
+      - if: inputs.modo == 'buscar'
+        uses: actions/upload-artifact@v4
+        with:
+          name: candidatas
+          path: _candidatas/
+      - if: inputs.modo == 'descargar'
+        name: Guardar fotos
+        run: |
+          git config --global user.name "TodoPatagonia Bot"
+          git config --global user.email "bot@todopatagonia.com"
+          git add img/actividades data/actividades-fotos.json
+          git diff --staged --quiet || git commit -m "🖼️ Fotos de actividades descargadas"
+          git pull --rebase origin main
+          git push
