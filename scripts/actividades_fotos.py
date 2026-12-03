@@ -44,7 +44,29 @@ BUSQUEDAS = {
 }
 
 # Elegidas tras revisar las candidatas: clave -> (archivo en Commons, epígrafe es, en, pt)
-ELEGIDAS = {}
+ELEGIDAS = {
+    "Patagonia hiking": ("Trekking in Chaltén - Argentina.jpg",
+                         "Trekking en El Chaltén", "Trekking in El Chaltén", "Trekking em El Chaltén"),
+    "Perito Moreno glacier": ("Perito Moreno Glacier (5470396234).jpg",
+                              "Pasarelas del glaciar Perito Moreno", "Perito Moreno Glacier walkways",
+                              "Passarelas do glaciar Perito Moreno"),
+    "Peninsula Valdes": ("Southern Right Whale - Golfo Nuevo.jpg",
+                         "Ballena franca austral en el golfo Nuevo", "Southern right whale in Golfo Nuevo",
+                         "Baleia-franca-austral no golfo Nuevo"),
+    "Beagle Channel": ("Man kayaking on a lake (50950891107).jpg",
+                       "Kayak en un lago de montaña", "Kayaking on a mountain lake", "Caiaque em um lago de montanha"),
+    "Bariloche ski": ("Cerro Catedral1.jpg",
+                      "Pistas del Cerro Catedral, Bariloche", "Cerro Catedral slopes, Bariloche",
+                      "Pistas do Cerro Catedral, Bariloche"),
+    "Seven Lakes Road": ("Rumbo a El Chaltén.jpg",
+                         "Ruta hacia El Chaltén y el Fitz Roy", "Road to El Chaltén and Mount Fitz Roy",
+                         "Estrada para El Chaltén e o Fitz Roy"),
+    "banner-tours": ("Upsala Glacier 2.jpg",
+                     "Navegación frente al glaciar", "Boat trip by the glacier", "Navegação diante do glaciar"),
+    "banner-alojamiento": ("Hotel Llao Llao, Bariloche.jpg",
+                           "Hotel Llao Llao y cerro López, Bariloche", "Llao Llao Hotel and Cerro López, Bariloche",
+                           "Hotel Llao Llao e cerro López, Bariloche"),
+}
 
 LICENCIAS_OK = ("cc by", "cc-by", "cc0", "public domain", "dominio público", "pd")
 
@@ -125,7 +147,7 @@ def descargar():
         paginas = info_archivos(titles="File:" + archivo)
         d = datos_foto(paginas[0])
         foto = bajar(d["thumb"])
-        foto.thumbnail((1200, 1200))
+        foto.thumbnail((1920, 1920) if clave.startswith("banner") else (1000, 1000))
         ruta = CARPETA / f"{slug(clave)}.jpg"
         foto.save(ruta, quality=82, optimize=True, progressive=True)
         datos[clave] = {
