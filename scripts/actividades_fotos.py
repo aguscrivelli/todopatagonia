@@ -36,6 +36,11 @@ BUSQUEDAS = {
     "Bariloche ski": ["Cerro Catedral ski", "Cerro Catedral esqui", "Cerro Chapelco ski", "Cerro Castor ski"],
     "Seven Lakes Road": ["Ruta 40 Patagonia road", "Camino de los Siete Lagos", "Ruta 40 Santa Cruz Fitz Roy",
                          "Ruta Nacional 40 Patagonia"],
+    # Fondos de los banners de reserva (no son actividades)
+    "banner-tours": ["catamaran Lago Argentino glacier", "boat Perito Moreno glacier tourists",
+                     "Beagle Channel tour boat", "Upsala glacier boat"],
+    "banner-alojamiento": ["Llao Llao hotel", "Hotel Llao Llao Bariloche", "lodge Patagonia lake",
+                           "cabañas Villa La Angostura", "El Chalten village Fitz Roy"],
 }
 
 # Elegidas tras revisar las candidatas: clave -> (archivo en Commons, epígrafe es, en, pt)

@@ -20,10 +20,15 @@ jobs:
       - run: pip install requests pillow
       - run: python scripts/actividades_fotos.py ${{ inputs.modo }}
       - if: inputs.modo == 'buscar'
-        uses: actions/upload-artifact@v4
-        with:
-          name: candidatas
-          path: _candidatas/
+        name: Subir candidatas a la rama "candidatas" (no se publica)
+        run: |
+          git config --global user.name "TodoPatagonia Bot"
+          git config --global user.email "bot@todopatagonia.com"
+          git checkout --orphan candidatas
+          git rm -rq --cached .
+          git add -f _candidatas
+          git commit -qm "Candidatas de fotos"
+          git push -f origin candidatas
       - if: inputs.modo == 'descargar'
         name: Guardar fotos
         run: |
