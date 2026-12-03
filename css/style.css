@@ -617,3 +617,21 @@ img { max-width: 100%; display: block; }
   .banner-foto h2, .banner-foto p { margin-left: auto; margin-right: auto; }
   .banner-foto-btn { padding: 14px 22px; font-size: 0.95rem; }
 }
+
+/* ============ HOME: ACTIVIDADES Y TOURS CON FOTO ============ */
+.activity-item, .tour-card { padding: 0 !important; overflow: hidden; display: flex; flex-direction: column; }
+.activity-item > h3, .activity-item > p, .tour-card > h3, .tour-card > p, .tour-card > .tour-cta { padding-left: 22px; padding-right: 22px; }
+.activity-item > p, .tour-card > .tour-cta { padding-bottom: 22px; }
+.activity-foto, .tour-foto { position: relative; aspect-ratio: 16 / 10; background: #dfe6ec; margin-bottom: 30px; flex: 0 0 auto; }
+.activity-foto img, .tour-foto img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+.activity-foto .activity-icon, .tour-foto .tour-icon {
+  position: absolute; left: 16px; bottom: -22px; margin: 0;
+  width: 48px; height: 48px; border-radius: 50%;
+  background: #fff; box-shadow: 0 3px 10px rgba(0,0,0,0.18);
+  display: flex; align-items: center; justify-content: center; font-size: 1.5rem;
+}
+.tour-card > .tour-cta { margin-top: auto; }
+.banner-foto .disclaimer { font-size: 0.75rem; opacity: 0.7; margin: 18px 0 0; }
+.tour-foto .tour-icon { left: 50%; transform: translateX(-50%); }
+.activity-foto .activity-icon { left: 50%; transform: translateX(-50%); }
+.activities-grid { grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }

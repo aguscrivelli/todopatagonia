@@ -554,7 +554,7 @@ def render_actividades_html(contenido, cfg):
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="{contenido['meta_description']}">
   <title>{contenido['page_title']} | TodoPatagonia.com</title>
-  <link rel="stylesheet" href="{cfg['css_prefix']}style.css?v=20261203">
+  <link rel="stylesheet" href="{cfg['css_prefix']}style.css?v=20261203b">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="{cfg['font']}" rel="stylesheet">
@@ -684,7 +684,7 @@ def render_como_llegar_html(contenido, cfg):
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="{contenido['meta_description']}">
   <title>{contenido['page_title']} | TodoPatagonia.com</title>
-  <link rel="stylesheet" href="{cfg['css_prefix']}style.css?v=20261203">
+  <link rel="stylesheet" href="{cfg['css_prefix']}style.css?v=20261203b">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="{cfg['font']}" rel="stylesheet">
