@@ -435,6 +435,48 @@ def render_tip(tip):
     return escape(title or description)
 
 
+# --- Fotos de actividades y banners (ver scripts/actividades_fotos.py) ---
+_FOTOS_ACT = None
+
+
+def foto_actividad(clave):
+    global _FOTOS_ACT
+    if _FOTOS_ACT is None:
+        ruta = Path("data/actividades-fotos.json")
+        _FOTOS_ACT = json.loads(ruta.read_text(encoding="utf-8")) if ruta.exists() else {}
+    return _FOTOS_ACT.get(clave)
+
+
+CREDITOS_TXT = {"es": "Créditos de fotos", "en": "Photo credits", "pt": "Créditos das fotos"}
+
+
+def render_creditos(claves, lang):
+    items = ""
+    for c in claves:
+        f = foto_actividad(c)
+        if f:
+            items += f'<li><a href="{f["fuente"]}" target="_blank" rel="noopener">{escape(f[lang])} — {escape(f["credito"])}</a></li>'
+    if not items:
+        return ""
+    return f'<details class="creditos-fotos"><summary>{CREDITOS_TXT[lang]}</summary><ul>{items}</ul></details>'
+
+
+def render_banner_foto(clave, lang, titulo, sub, href, boton, clase_boton=""):
+    """Banner de reserva a todo el ancho con foto de fondo."""
+    f = foto_actividad(clave)
+    fondo = f' style="background-image:url(\'{f["imagen"]}\')"' if f else ""
+    sub_html = f"<p>{sub}</p>" if sub else ""
+    return f"""  <section class="banner-foto"{fondo}>
+    <div class="banner-foto-velo"></div>
+    <div class="container banner-foto-contenido">
+      <h2>{titulo}</h2>
+      {sub_html}
+      <a href="{href}" target="_blank" rel="noopener sponsored" class="banner-foto-btn {clase_boton}">{boton} →</a>
+    </div>
+    {f'<span class="banner-foto-credito">{escape(f[lang])} · {escape(f["credito"])}</span>' if f else ""}
+  </section>"""
+
+
 def render_actividades_html(contenido, cfg):
     """Renderiza la página de actividades completa."""
     lang = cfg["lang"]
@@ -455,9 +497,18 @@ def render_actividades_html(contenido, cfg):
     for cat in contenido.get("categories", []):
         spots = "".join(f"<li>{s}</li>" for s in cat.get("top_spots", []))
         gyg_url = f"https://www.getyourguide.com/patagonia-l97178/?q={cat['gyg_query'].replace(' ', '+')}&partner_id={GYG_AFFILIATE}"
+        foto = foto_actividad(cat.get("gyg_query", ""))
+        if foto:
+            cabecera = f"""<a href="{gyg_url}" target="_blank" rel="noopener sponsored" class="act-card-foto">
+          <img src="{foto['imagen']}" alt="{escape(foto[lang])}" loading="lazy" decoding="async">
+          <span class="act-card-emoji">{cat['emoji']}</span>
+        </a>"""
+        else:
+            cabecera = f'<div style="font-size:2.5rem;padding:28px 28px 0">{cat["emoji"]}</div>'
         cats_html += f"""
-      <div style="background:#fff;border-radius:10px;box-shadow:0 4px 20px rgba(0,0,0,0.08);padding:28px;display:flex;flex-direction:column;gap:12px">
-        <div style="font-size:2.5rem">{cat['emoji']}</div>
+      <div class="act-card">
+        {cabecera}
+        <div class="act-card-cuerpo">
         <h3 style="font-family:'Playfair Display',serif;color:#1a3a5c;font-size:1.3rem;margin:0">{cat['name']}</h3>
         <p style="color:#6c757d;font-size:0.95rem;margin:0">{cat['description']}</p>
         <ul style="color:#2d6a9f;font-size:0.9rem;padding-left:18px;margin:0">{spots}</ul>
@@ -469,6 +520,7 @@ def render_actividades_html(contenido, cfg):
            style="display:inline-block;background:#d4650a;color:#fff;padding:10px 18px;border-radius:8px;text-decoration:none;font-weight:600;font-size:0.9rem;text-align:center;margin-top:auto">
           {tx['ver_tours']}
         </a>
+        </div>
       </div>"""
 
     # Guía estacional
@@ -502,7 +554,7 @@ def render_actividades_html(contenido, cfg):
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="{contenido['meta_description']}">
   <title>{contenido['page_title']} | TodoPatagonia.com</title>
-  <link rel="stylesheet" href="{cfg['css_prefix']}style.css">
+  <link rel="stylesheet" href="{cfg['css_prefix']}style.css?v=20261203">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="{cfg['font']}" rel="stylesheet">
@@ -520,6 +572,7 @@ def render_actividades_html(contenido, cfg):
       <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:24px;margin-top:40px">
 {cats_html}
       </div>
+      {render_creditos([c.get("gyg_query", "") for c in contenido.get("categories", [])] + ["banner-tours", "banner-alojamiento"], lang)}
     </div>
   </section>
 
@@ -534,17 +587,7 @@ def render_actividades_html(contenido, cfg):
   </section>
 
   <!-- CTA GETYOURGUIDE -->
-  <section class="section booking-cta">
-    <div class="container">
-      <div class="booking-box" style="background:linear-gradient(135deg,#2d5a3d,#4a8c5c)">
-        <h2>{cfg['gyg_cta']}</h2>
-        <p>{tx['gyg_sub']}</p>
-        <a href="{gyg_main}" target="_blank" rel="noopener sponsored" class="btn-booking" style="background:#d4650a">
-          {cfg['gyg_btn']}
-        </a>
-      </div>
-    </div>
-  </section>
+{render_banner_foto("banner-tours", lang, cfg['gyg_cta'], tx['gyg_sub'], gyg_main, cfg['gyg_btn'], "gyg")}
 
   <!-- TIPS PRÁCTICOS -->
   <section class="section">
@@ -558,16 +601,7 @@ def render_actividades_html(contenido, cfg):
   </section>
 
   <!-- CTA BOOKING -->
-  <section class="section booking-cta" style="padding:40px 0">
-    <div class="container">
-      <div class="booking-box">
-        <h2>{cfg['booking_cta']}</h2>
-        <a href="{booking_main}" target="_blank" rel="noopener sponsored" class="btn-booking">
-          {cfg['booking_btn']}
-        </a>
-      </div>
-    </div>
-  </section>
+{render_banner_foto("banner-alojamiento", lang, cfg['booking_cta'], tx['booking_sub'], booking_main, cfg['booking_btn'], "booking")}
 
 {render_footer(cfg)}
 
@@ -650,7 +684,7 @@ def render_como_llegar_html(contenido, cfg):
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="{contenido['meta_description']}">
   <title>{contenido['page_title']} | TodoPatagonia.com</title>
-  <link rel="stylesheet" href="{cfg['css_prefix']}style.css">
+  <link rel="stylesheet" href="{cfg['css_prefix']}style.css?v=20261203">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="{cfg['font']}" rel="stylesheet">
@@ -684,17 +718,7 @@ def render_como_llegar_html(contenido, cfg):
   </section>
 
   <!-- CTA BOOKING -->
-  <section class="section booking-cta" style="padding:48px 0">
-    <div class="container">
-      <div class="booking-box">
-        <h2>{cfg['booking_cta']}</h2>
-        <p>{tx['booking_sub']}</p>
-        <a href="{booking_main}" target="_blank" rel="noopener sponsored" class="btn-booking">
-          {cfg['booking_btn']}
-        </a>
-      </div>
-    </div>
-  </section>
+{render_banner_foto("banner-alojamiento", cfg['lang'], cfg['booking_cta'], tx['booking_sub'], booking_main, cfg['booking_btn'], "booking")}
 
   <!-- PASOS FRONTERIZOS + TIPS -->
   <section class="section" style="background:#f8f9fa">

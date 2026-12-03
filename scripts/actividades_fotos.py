@@ -147,9 +147,9 @@ def descargar():
         paginas = info_archivos(titles="File:" + archivo)
         d = datos_foto(paginas[0])
         foto = bajar(d["thumb"])
-        foto.thumbnail((1920, 1920) if clave.startswith("banner") else (1000, 1000))
+        foto.thumbnail((1600, 1600) if clave.startswith("banner") else (1000, 1000))
         ruta = CARPETA / f"{slug(clave)}.jpg"
-        foto.save(ruta, quality=82, optimize=True, progressive=True)
+        foto.save(ruta, quality=72 if clave.startswith("banner") else 82, optimize=True, progressive=True)
         datos[clave] = {
             "imagen": "/" + ruta.as_posix(),
             "credito": f"{d['autor']} · {d['licencia']}",
