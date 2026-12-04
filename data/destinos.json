@@ -150,19 +150,21 @@
       "lng": -70.6667,
       "foto_buscar": "Cueva de las Manos Santa Cruz",
       "booking_query": "Perito Moreno, Santa Cruz, Argentina"
-    }
-  ],
-  "pendientes": [
+    },
     {
       "nombre": "San Martín de los Andes",
       "slug": "san-martin-de-los-andes",
       "emoji": "🌲",
-      "descripcion_es": "Pueblo alpino con lagos, bosques y el Parque Nacional Lanín. La joya del norte neuquino.",
-      "descripcion_en": "Alpine village with lakes, forests and Lanín National Park. The jewel of northern Neuquén.",
-      "descripcion_pt": "Vila alpina com lagos, florestas e o Parque Nacional Lanín. A joia do norte neuquino.",
-      "unsplash_query": "San Martin de los Andes lake Argentina Lanin",
-      "gyg_query": "San Martin de los Andes"
-    },
+      "descripcion_es": "Pueblo de montaña a orillas del lago Lácar y puerta de entrada al Parque Nacional Lanín.",
+      "descripcion_en": "A mountain town on the shore of Lake Lácar and the gateway to Lanín National Park.",
+      "descripcion_pt": "Cidade de montanha às margens do lago Lácar e porta de entrada do Parque Nacional Lanín.",
+      "fecha_agregado": "2026-12-03",
+      "lat": -40.1572,
+      "lng": -71.3533,
+      "foto_buscar": "Lago Lácar San Martín de los Andes"
+    }
+  ],
+  "pendientes": [
     {
       "nombre": "Neuquén",
       "slug": "neuquen",

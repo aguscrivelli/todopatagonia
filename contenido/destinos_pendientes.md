@@ -5,7 +5,7 @@ Orden: demanda de viajeros y potencial de alojamiento/excursiones. Se pueden agr
 Formato: nombre (slug) — región.
 
 - [x] Puerto Madryn (puerto-madryn) — Costa atlántica, Chubut
-- [ ] San Martín de los Andes (san-martin-de-los-andes) — Lagos, Neuquén
+- [x] San Martín de los Andes (san-martin-de-los-andes) — Lagos, Neuquén
 - [x] Villa La Angostura (villa-la-angostura) — Lagos, Neuquén
 - [x] Puerto Natales (puerto-natales) — Magallanes, Chile
 - [x] El Bolsón (el-bolson) — Comarca Andina, Río Negro

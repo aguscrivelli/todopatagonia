@@ -1,0 +1,78 @@
+{
+  "title": "San Martín de los Andes: lagos, bosques y el Lanín",
+  "meta_description": "Guía de San Martín de los Andes: el lago Lácar, Quila Quina, miradores, el cerro Chapelco, el Parque Nacional Lanín y el Camino de los Siete Lagos.",
+  "hero_subtitle": "Un pueblo de montaña a orillas del lago Lácar, dentro del paisaje del Parque Nacional Lanín.",
+  "photo_alt": "El lago Lácar y San Martín de los Andes rodeados de montañas",
+  "why_visit": [
+    {
+      "emoji": "🏞️",
+      "title": "Frente al lago Lácar",
+      "text": "El pueblo termina en la playa del lago, con montañas y bosques alrededor y el centro a pocas cuadras del agua."
+    },
+    {
+      "emoji": "🌋",
+      "title": "Puerta al Parque Nacional Lanín",
+      "text": "Lagos, bosques y el volcán Lanín quedan a distancia de excursión de día."
+    },
+    {
+      "emoji": "⛷️",
+      "title": "Destino de todo el año",
+      "text": "En invierno, el cerro Chapelco atrae a esquiadores; en verano, el lago y los senderos son los protagonistas."
+    }
+  ],
+  "activities": [
+    {
+      "title": "Mirador Bandurrias",
+      "text": "Una caminata en subida por el bosque hasta un mirador con vista al pueblo y al lago. Está en tierras de una comunidad mapuche, que cobra el acceso."
+    },
+    {
+      "title": "Playa de Quila Quina",
+      "text": "Una playa sobre el Lácar, a unos 18 km. Se llega por camino o en una navegación corta desde el muelle del pueblo."
+    },
+    {
+      "title": "Cerro Chapelco",
+      "text": "Centro de esquí en invierno. Cuando se va la nieve, hay caminatas entre lengas con vista al lago y al volcán Lanín."
+    },
+    {
+      "title": "Kayak y buceo en el lago",
+      "text": "El Lácar se recorre en kayak desde varias playas y también tiene salidas de buceo y snorkel con guía."
+    },
+    {
+      "title": "Mirador Arrayán",
+      "text": "Un mirador cercano al pueblo, ideal para ver el atardecer sobre el lago."
+    },
+    {
+      "title": "Camino de los Siete Lagos",
+      "text": "La ruta escénica que une San Martín de los Andes con Villa La Angostura, entre lagos, bosques y montañas."
+    }
+  ],
+  "how_to_get_there": "<p><strong>En avión:</strong> el aeropuerto de Chapelco (CPC) está a unos 22 km del pueblo, entre San Martín y Junín de los Andes. Otra opción es volar a Bariloche (BRC) y seguir por ruta.</p><p><strong>En bus:</strong> hay servicios de larga distancia desde Buenos Aires, Neuquén y Bariloche.</p><p><strong>Desde Bariloche:</strong> unos 200 km por el Camino de los Siete Lagos, un recorrido escénico de alrededor de cuatro horas.</p><p><strong>Para moverte:</strong> un auto de alquiler da libertad para llegar a lagos y miradores; también hay excursiones con traslado.</p>",
+  "where_to_stay": {
+    "budget": "Hostels con habitaciones compartidas y cocina para huéspedes, además de campings en temporada. Son la opción más económica y un buen lugar para conocer otros viajeros.",
+    "midrange": "Hosterías, cabañas y hoteles pequeños, muchas veces con desayuno incluido. Las cabañas con cocina convienen a familias y grupos.",
+    "luxury": "Hoteles y lodges de categoría, con vistas al lago o a la montaña, spa o excursiones incluidas. Conviene reservarlos con mucha anticipación."
+  },
+  "practical_tips": [
+    {
+      "emoji": "📅",
+      "title": "Cuándo ir",
+      "text": "En verano, para el lago y los senderos; en invierno, para la nieve en Chapelco. Otoño y primavera son más tranquilos."
+    },
+    {
+      "emoji": "🌲",
+      "title": "Normas del parque",
+      "text": "Gran parte del entorno está dentro del Parque Nacional Lanín: no hagas fuego fuera de los lugares habilitados y llevate tu basura."
+    },
+    {
+      "emoji": "🛣️",
+      "title": "Rutas en invierno",
+      "text": "Con nieve, algunos caminos de montaña pueden cortarse. Consultá el estado de las rutas antes de salir."
+    },
+    {
+      "emoji": "💵",
+      "title": "Precios y pagos",
+      "text": "Los precios cambian seguido: consultá las tarifas vigentes antes de viajar y llevá algo de efectivo además de tarjeta."
+    }
+  ],
+  "closing": "San Martín de los Andes combina pueblo, lago y montaña. Con tres o cuatro días podés recorrer sus miradores, sus playas y parte del Lanín."
+}

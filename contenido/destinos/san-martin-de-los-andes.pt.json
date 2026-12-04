@@ -1,0 +1,78 @@
+{
+  "title": "San Martín de los Andes: lagos, florestas e o Lanín",
+  "meta_description": "Guia de San Martín de los Andes: o lago Lácar, Quila Quina, mirantes, o cerro Chapelco, o Parque Nacional Lanín e o Caminho dos Sete Lagos.",
+  "hero_subtitle": "Uma cidade de montanha às margens do lago Lácar, na paisagem do Parque Nacional Lanín.",
+  "photo_alt": "O lago Lácar e San Martín de los Andes cercados de montanhas",
+  "why_visit": [
+    {
+      "emoji": "🏞️",
+      "title": "Diante do lago Lácar",
+      "text": "A cidade termina na praia do lago, com montanhas e florestas ao redor e o centro a poucas quadras da água."
+    },
+    {
+      "emoji": "🌋",
+      "title": "Porta do Parque Nacional Lanín",
+      "text": "Lagos, florestas e o vulcão Lanín ficam a uma distância de passeio de um dia."
+    },
+    {
+      "emoji": "⛷️",
+      "title": "Destino para o ano todo",
+      "text": "No inverno, o cerro Chapelco atrai esquiadores; no verão, o lago e as trilhas são os protagonistas."
+    }
+  ],
+  "activities": [
+    {
+      "title": "Mirante Bandurrias",
+      "text": "Uma caminhada em subida pela floresta até um mirante com vista para a cidade e o lago. Fica em terras de uma comunidade mapuche, que cobra o acesso."
+    },
+    {
+      "title": "Praia de Quila Quina",
+      "text": "Uma praia no Lácar, a cerca de 18 km. Dá para chegar pela estrada ou em uma navegação curta saindo do píer da cidade."
+    },
+    {
+      "title": "Cerro Chapelco",
+      "text": "Estação de esqui no inverno. Quando a neve vai embora, há caminhadas entre bosques de lenga com vista para o lago e o vulcão Lanín."
+    },
+    {
+      "title": "Caiaque e mergulho no lago",
+      "text": "O Lácar pode ser percorrido de caiaque a partir de várias praias e também tem saídas de mergulho e snorkel com guia."
+    },
+    {
+      "title": "Mirante Arrayán",
+      "text": "Um mirante perto da cidade, ideal para ver o pôr do sol sobre o lago."
+    },
+    {
+      "title": "Caminho dos Sete Lagos",
+      "text": "A estrada cênica que liga San Martín de los Andes a Villa La Angostura, entre lagos, florestas e montanhas."
+    }
+  ],
+  "how_to_get_there": "<p><strong>De avião:</strong> o aeroporto de Chapelco (CPC) fica a cerca de 22 km da cidade, entre San Martín e Junín de los Andes. Outra opção é voar até Bariloche (BRC) e seguir de carro ou ônibus.</p><p><strong>De ônibus:</strong> há linhas de longa distância de Buenos Aires, Neuquén e Bariloche.</p><p><strong>Saindo de Bariloche:</strong> cerca de 200 km pelo Caminho dos Sete Lagos, um percurso cênico de umas quatro horas.</p><p><strong>Para se locomover:</strong> um carro alugado dá liberdade para chegar a lagos e mirantes; também há passeios com traslado.</p>",
+  "where_to_stay": {
+    "budget": "Hostels com quartos compartilhados e cozinha para hóspedes, além de campings na temporada. São a opção mais econômica e um bom lugar para conhecer outros viajantes.",
+    "midrange": "Pousadas, cabanas e hotéis pequenos, muitas vezes com café da manhã incluído. As cabanas com cozinha são boas para famílias e grupos.",
+    "luxury": "Hotéis e lodges de alto padrão, com vista para o lago ou a montanha, spa ou passeios incluídos. Vale reservar com bastante antecedência."
+  },
+  "practical_tips": [
+    {
+      "emoji": "📅",
+      "title": "Quando ir",
+      "text": "No verão, para o lago e as trilhas; no inverno, para a neve em Chapelco. Outono e primavera são mais tranquilos."
+    },
+    {
+      "emoji": "🌲",
+      "title": "Regras do parque",
+      "text": "Boa parte da região fica dentro do Parque Nacional Lanín: não acenda fogo fora dos locais permitidos e leve seu lixo de volta."
+    },
+    {
+      "emoji": "🛣️",
+      "title": "Estradas no inverno",
+      "text": "Com neve, algumas estradas de montanha podem ser fechadas. Consulte as condições antes de sair."
+    },
+    {
+      "emoji": "💵",
+      "title": "Preços e pagamentos",
+      "text": "Os preços mudam com frequência: confira as tarifas atuais antes de viajar e leve algum dinheiro em espécie além do cartão."
+    }
+  ],
+  "closing": "San Martín de los Andes reúne cidade, lago e montanha. Com três ou quatro dias dá para conhecer seus mirantes, suas praias e parte do Lanín."
+}
