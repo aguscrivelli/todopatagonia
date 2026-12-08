@@ -154,5 +154,18 @@
     "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Mirador_Base_de_Las_Torres.jpg/1280px-Mirador_Base_de_Las_Torres.jpg",
     "image_author": "Wikimedia Commons (CC BY-SA)",
     "image_source": "https://commons.wikimedia.org/wiki/File:Mirador_Base_de_Las_Torres.jpg"
+  },
+  {
+    "slug": "canal-beagle-navegaciones-y-que-se-ve",
+    "title": "Canal Beagle: passeios de barco e o que se vê",
+    "excerpt": "Navegar pelo Canal Beagle é a melhor forma de conhecer Ushuaia a partir da água. Contamos quais roteiros existem, que animais você vai ver e como escolher o passeio ideal.",
+    "category": "Destinos",
+    "emoji": "⛵",
+    "date": "2026-12-07",
+    "destination": "Ushuaia",
+    "lang": "pt",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/UshuaiaPort.jpg/1280px-UshuaiaPort.jpg",
+    "image_author": "Wikimedia Commons (CC BY-SA)",
+    "image_source": "https://commons.wikimedia.org/wiki/File:UshuaiaPort.jpg"
   }
 ]
