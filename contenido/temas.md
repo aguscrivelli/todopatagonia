@@ -7,7 +7,7 @@ Se pueden agregar temas al final. Prioridad: destinos con guía en el sitio y b�
 - [x] Península Valdés: guía para ver ballenas (Península Valdés)
 - [x] Cómo ir de El Calafate a El Chaltén (El Chaltén)
 - [x] Cómo cruzar de El Calafate a Torres del Paine (Torres del Paine)
-- [ ] Canal Beagle: navegaciones y qué se ve (Ushuaia)
+- [x] Canal Beagle: navegaciones y qué se ve (Ushuaia)
 - [ ] Parque Nacional Tierra del Fuego: senderos y cómo visitarlo (Ushuaia)
 - [ ] Puerto Madryn: base para Península Valdés (Península Valdés)
 - [ ] Pingüinos en la Patagonia: dónde y cuándo verlos (Península Valdés)
