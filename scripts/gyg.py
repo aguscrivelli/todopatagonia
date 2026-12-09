@@ -19,6 +19,10 @@ from html import unescape
 from urllib.parse import parse_qs, unquote_plus, urlsplit
 
 PARTNER_ID = "FCJ97KZ"
+# Versión de GetYourGuide según el idioma de la página (inglés: la principal, en dólares).
+# Para español se usa es-es (precios en euros): es-mx muestra pesos mexicanos, que se
+# confunden con los argentinos. El visitante puede cambiar la moneda en GetYourGuide.
+PREFIJO_IDIOMA = {"es": "/es-es", "en": "", "pt": "/pt-br"}
 GENERAL = "patagonia-argentina-l1983"
 
 UBICACIONES = {
@@ -74,31 +78,37 @@ def ubicacion(destino_o_tema):
     return GENERAL
 
 
-def url(destino_o_tema=None):
+def _armar(lugar, idioma="en", campania=""):
+    cmp = f"&cmp={campania}" if campania else ""
+    return f"https://www.getyourguide.com{PREFIJO_IDIOMA.get(idioma, '')}/{lugar}/?partner_id={PARTNER_ID}{cmp}"
+
+
+def url(destino_o_tema=None, idioma="en", campania=""):
     lugar = ubicacion(destino_o_tema) if destino_o_tema else GENERAL
-    return f"https://www.getyourguide.com/{lugar}/?partner_id={PARTNER_ID}"
+    return _armar(lugar, idioma, campania)
 
 
 ENLACE = re.compile(r"https?://(?:www\.)?getyourguide\.[a-z.]+/[^\"'\s<>]*")
 
 
-def _arreglar(m):
-    viejo = unescape(m.group(0))
-    partes = urlsplit(viejo)
+def _arreglar(viejo, idioma, campania):
+    partes = urlsplit(unescape(viejo))
     q = parse_qs(partes.query).get("q", [""])[0]
-    ruta = partes.path.strip("/").split("/")[0] if partes.path.strip("/") else ""
+    segmentos = [x for x in partes.path.split("/") if x]
+    if segmentos and re.fullmatch(r"[a-z]{2}-[a-z]{2}", segmentos[0]):
+        segmentos = segmentos[1:]  # se saca el idioma que tuviera: se pone el de la página
+    ruta = segmentos[0] if segmentos else ""
     if ruta in ("", "s") or REEMPLAZOS.get(ruta, ruta) is None:
-        return url(q or None)
-    if ruta in REEMPLAZOS:
-        ruta = REEMPLAZOS[ruta]
-    # Ubicación válida: se respeta, solo se asegura el partner_id y se quita la búsqueda.
+        return url(q or None, idioma, campania)
+    ruta = REEMPLAZOS.get(ruta, ruta)
+    # Ubicación válida: se respeta; se asegura el partner_id, el idioma y la campaña.
     if not re.search(r"-l\d+$", ruta):
-        return url(q or None)
-    return f"https://www.getyourguide.com/{ruta}/?partner_id={PARTNER_ID}"
+        return url(q or None, idioma, campania)
+    return _armar(ruta, idioma, campania)
 
 
-def corregir(html):
-    return ENLACE.sub(_arreglar, html)
+def corregir(html, idioma="en", campania=""):
+    return ENLACE.sub(lambda m: _arreglar(m.group(0), idioma, campania), html)
 
 
 if __name__ == "__main__":
@@ -108,7 +118,7 @@ if __name__ == "__main__":
     for ruta in sys.argv[1:]:
         p = Path(ruta)
         viejo = p.read_text(encoding="utf-8")
-        nuevo = corregir(viejo)
+        nuevo = corregir(viejo)  # en los archivos fuente: versión sin idioma; el idioma se pone al publicar
         if nuevo != viejo:
             p.write_text(nuevo, encoding="utf-8")
             print(f"✅ {ruta}")

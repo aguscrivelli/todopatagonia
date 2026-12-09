@@ -2,6 +2,7 @@
 import shutil
 from pathlib import Path
 
+from booking import corregir as corregir_booking
 from gyg import corregir as corregir_gyg
 from enlazado import _datos as datos_enlaces, aplicar_enlaces
 from estaticos import _datos as datos_estaticos, aplicar_estaticos
@@ -42,6 +43,13 @@ def redirecciones(output):
             f'<title>TodoPatagonia</title></head>\n<body><p><a href="{nueva}">→</a></p>\n'
             f'<script>location.replace("{nueva}")</script>\n</body></html>\n', encoding="utf-8")
 
+# Analytics de GetYourGuide (integration analyzer del panel de socios): va en el <head> de cada página.
+GYG_ANALYTICS = (
+    '<!-- GetYourGuide Analytics -->\n'
+    '  <script async defer src="https://widget.getyourguide.com/dist/pa.umd.production.min.js" '
+    'data-gyg-partner-id="FCJ97KZ"></script>\n'
+)
+
 
 def main():
     output = Path("_public")
@@ -64,7 +72,12 @@ def main():
         html = pie_destinos(path, html)
         html = aplicar_estaticos(path, html, d_estaticos)
         html = aplicar_enlaces(path, html, d_enlaces)
-        html = corregir_gyg(html)
+        idioma = path.split("/")[0] if path.split("/")[0] in ("en", "pt") else "es"
+        etiqueta = "tp-" + path.removesuffix(".html").replace("/", "-").replace("index", "inicio")
+        html = corregir_gyg(html, idioma, etiqueta)
+        html = corregir_booking(html, idioma, etiqueta)
+        if "data-gyg-partner-id" not in html and "</head>" in html:
+            html = html.replace("</head>", "  " + GYG_ANALYTICS + "</head>", 1)
         if 'rel="icon"' not in html and "</head>" in html:
             html = html.replace("</head>", "  " + FAVICON + "</head>", 1)
         html = html.encode()
