@@ -42,10 +42,12 @@ BLANCO = (255, 255, 255)
 OSCURO = (8, 18, 28)
 # Versión del diseño de los carruseles. Si cambia, los carruseles que todavía
 # no se publicaron se vuelven a generar con el diseño nuevo.
-ESTILO_CARRUSEL = 3
+ESTILO_CARRUSEL = 4
 # Fotos que no sirven de fondo (mapas, satelitales, logos, etc.).
 DESCARTAR = re.compile(r"satellite|satelital|seen by|terra|landsat|sentinel|\bmap\b|mapa|karte|"
-                       r"logo|diagram|plano|escudo|flag|bandera|svg", re.I)
+                       r"logo|diagram|plano|escudo|flag|bandera|svg|banner|drawing|dibujo|"
+                       r"incendio|wildfire|marcha|protest|museo|museum|vitrina|r[eé]plica|"
+                       r"esqueleto|skeleton|cartel|\biss\d|edificio|building", re.I)
 VACIAS = {"with", "from", "near", "para", "desde", "chicks", "panoramio", "argentina", "chile",
           "argentinien", "patagonia", "janvier", "photo", "view", "vista", "entre"}
 
@@ -147,6 +149,11 @@ def busquedas_extra(post):
     return list(dict.fromkeys(q.strip() for q in [*extra, *base] if q and q.strip()))
 
 
+def serie(titulo):
+    """Raíz del título, para no llenar un carrusel con fotos casi iguales."""
+    return re.sub(r"[^a-z]", "", normalizar(titulo))[:22]
+
+
 def fotos_carrusel(post, libres):
     """Una foto por filmina: portada, interiores y cierre.
 
@@ -164,11 +171,18 @@ def fotos_carrusel(post, libres):
                 if i == 0:
                     raise
     faltan = [i for i, e in enumerate(elegidas) if e is None]
+    series = {}
+    for e in elegidas:
+        if e:
+            series[serie(e["titulo"])] = series.get(serie(e["titulo"]), 0) + 1
     for q in busquedas_extra(post):
         if not faltan:
             break
         try:
             for c in candidatos({"buscar": q}, libres, palabras(q)):
+                if series.get(serie(c["titulo"]), 0) >= 2:
+                    continue
+                series[serie(c["titulo"])] = series.get(serie(c["titulo"]), 0) + 1
                 elegidas[faltan.pop(0)] = c
                 libres.add(c["titulo"])
                 if not faltan:
