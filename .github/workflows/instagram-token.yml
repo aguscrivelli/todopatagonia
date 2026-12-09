@@ -1,0 +1,23 @@
+name: Instagram · revisar token
+
+on:
+  schedule:
+    # Lunes 10:37 (Buenos Aires). Si el token vence en menos de 14 días, el paso falla
+    # y GitHub avisa por correo.
+    - cron: '37 13 * * 1'
+  workflow_dispatch:
+
+jobs:
+  revisar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install requests
+      - name: Revisar vencimiento del token
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+        run: python scripts/instagram_token.py

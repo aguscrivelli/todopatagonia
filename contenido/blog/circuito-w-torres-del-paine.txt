@@ -1,0 +1,213 @@
+destination: Torres del Paine
+image: https://todopatagonia.com/img/portadas/cuernos-del-paine.jpg
+image_author: Elvis Boaventura (CC BY 3.0)
+image_source: https://commons.wikimedia.org/wiki/File:Cuernos_del_Paine_(Lago_Peho%C3%A9)_-_panoramio.jpg
+emoji: 🥾
+date: 2026-12-09
+
+=== es
+title: Circuito W en Torres del Paine: guía para planificarlo
+meta: Cómo planificar el Circuito W en Torres del Paine: tramos, cuántos días lleva, en qué sentido hacerlo, reservas de refugios y campings, y qué llevar.
+excerpt: El Circuito W es el trekking más famoso de la Patagonia chilena: cuatro o cinco días entre las Torres, el valle del Francés y el glaciar Grey. Te contamos cómo organizarlo paso a paso.
+category: Consejos prácticos
+read_time: 9
+---
+<h2>Qué es el Circuito W</h2>
+<p>El Circuito W es la travesía de varios días más conocida del Parque Nacional Torres del Paine, en el sur de Chile. Su nombre viene de la forma del recorrido: tres valles que se internan en el macizo del Paine, unidos por un sendero que bordea los lagos al pie de las montañas. En total suma alrededor de 70 a 80 kilómetros, según desde dónde empieces y qué desvíos hagas.</p>
+<p>Los tres "brazos" de la W son los grandes momentos del trekking: la base de las Torres, el valle del Francés y el glaciar Grey. Entre uno y otro, el sendero recorre la costa del lago Nordenskjöld y pasa frente a los Cuernos del Paine, con vistas que cambian a cada rato.</p>
+
+<h2>Cuántos días lleva</h2>
+<p>La mayoría de los viajeros lo hace en cuatro o cinco días, durmiendo en refugios o campings del circuito. Con buen estado físico se puede hacer en cuatro; cinco días permiten caminar con menos apuro y tener un margen por si el clima obliga a esperar. Hay quienes eligen hacer solo uno o dos de los brazos en excursiones de día, con base en Puerto Natales.</p>
+<p>Si buscás algo más largo, existe el Circuito O (o Macizo Paine), que rodea todo el macizo e incluye la W. Lleva bastantes días más y tiene tramos más exigentes y aislados.</p>
+
+<h2>Los tramos de la W</h2>
+<h3>Base de las Torres</h3>
+<p>Es la imagen más famosa del parque: las tres torres de granito sobre una laguna glaciar. Se sube por el valle del río Ascencio, y la última hora es una trepada empinada por una morena de piedras sueltas. Es el día más exigente para muchos, pero también el más recordado. Si las nubes tapan las torres, a veces vale la pena esperar un rato: el cielo cambia rápido.</p>
+<h3>Valle del Francés</h3>
+<p>Es el brazo central de la W y, para muchos, el más espectacular. El sendero sube entre el glaciar Francés, que se escucha crujir desde lejos, y paredes de roca que forman un anfiteatro natural. Según el tiempo y las condiciones, se puede llegar a distintos miradores dentro del valle.</p>
+<h3>Glaciar Grey</h3>
+<p>El brazo oeste lleva hasta el lago Grey, con témpanos flotando y el frente del glaciar al fondo. El camino tiene miradores sobre el lago y, más adelante, puentes colgantes. Desde la zona del lago Pehoé se cruza en catamarán hacia o desde el sector de Pudeto, que conecta con los buses.</p>
+
+<h2>¿De este a oeste o de oeste a este?</h2>
+<p>Las dos opciones son válidas y dependen sobre todo de la disponibilidad de refugios y campings.</p>
+<ul>
+<li><strong>De este a oeste:</strong> empezás por la base de las Torres, con las piernas frescas, y terminás en el glaciar Grey o el lago Pehoé, desde donde sale el catamarán.</li>
+<li><strong>De oeste a este:</strong> arrancás cruzando en catamarán y dejás las Torres para el final. Tiene la ventaja de terminar con el gran clásico, aunque llegás a la subida más dura con varios días de caminata encima.</li>
+</ul>
+
+<h2>Reservas: lo más importante</h2>
+<p>Para pasar la noche dentro del parque hay que tener reservados el refugio o el camping de cada noche antes de llegar. Los alojamientos del circuito los administran distintas concesiones y el sistema de parques nacionales de Chile, y en temporada alta los lugares se agotan con meses de anticipación. Sin reserva no se permite pernoctar en el circuito.</p>
+<p>Conviene armar primero el itinerario según los lugares disponibles y recién después confirmar vuelos y traslados. La entrada al parque también se gestiona de antemano: revisá en la web oficial de parques nacionales de Chile la tarifa vigente y cómo comprarla.</p>
+
+<h2>Cómo llegar</h2>
+<p>La base para el Circuito W es Puerto Natales. Desde ahí salen buses diarios hacia el parque en temporada; el trayecto hasta la portería lleva alrededor de dos horas. Si venís desde Argentina, muchos viajeros cruzan desde El Calafate a Puerto Natales: el paso fronterizo se hace por tierra y requiere los trámites de migración y aduana de ambos países.</p>
+
+<h2>Cuándo hacerlo</h2>
+<p>La temporada fuerte va de octubre a abril, con los refugios abiertos y transporte regular. Diciembre a febrero tiene los días más largos y también la mayor cantidad de gente. Noviembre, marzo y abril suelen ser más tranquilos. En temporada baja, algunos sectores solo se pueden recorrer acompañado por guías autorizados y muchos servicios cierran: consultá las reglas vigentes antes de planificar.</p>
+
+<h2>El clima, el gran protagonista</h2>
+<p>En Torres del Paine el viento puede ser muy fuerte, sobre todo en primavera y verano, y en un mismo día podés tener sol, lluvia y aguanieve. Los guardaparques pueden cerrar temporalmente algún sendero si las condiciones lo exigen. Planificá con margen y respetá siempre las indicaciones del parque.</p>
+
+<h2>Qué llevar</h2>
+<ul>
+<li>Botas de trekking ya usadas y medias de repuesto.</li>
+<li>Campera impermeable y rompevientos, abrigo intermedio y capa térmica.</li>
+<li>Mochila con funda para lluvia: el viento y el agua no perdonan.</li>
+<li>Bastones de trekking, muy útiles en las bajadas.</li>
+<li>Protector solar, anteojos de sol y gorro.</li>
+<li>Comida según el régimen que elijas: algunos refugios ofrecen comidas, en los campings tenés que llevar todo.</li>
+<li>Bolsa para traer tu basura de vuelta.</li>
+</ul>
+
+<h2>Reglas del parque</h2>
+<ul>
+<li><strong>Fuego, prohibido:</strong> el parque sufrió incendios graves. Solo se puede cocinar en las zonas habilitadas de los campings.</li>
+<li><strong>Quedate en el sendero:</strong> los atajos erosionan el suelo y dañan la vegetación.</li>
+<li><strong>No alimentes a los animales:</strong> vas a ver guanacos, zorros y aves; observalos a distancia.</li>
+</ul>
+
+<h2>Consejos prácticos</h2>
+<ul>
+<li><strong>Reservá primero el alojamiento del circuito:</strong> es lo que se agota antes.</li>
+<li><strong>Arrancá temprano los días largos:</strong> sobre todo el de la base de las Torres.</li>
+<li><strong>Dejá un día de margen</strong> en Puerto Natales por si el clima te obliga a cambiar planes.</li>
+<li><strong>Llevá efectivo y tarjeta:</strong> dentro del parque los servicios son limitados.</li>
+</ul>
+
+=== en
+title: The W Trek in Torres del Paine: a planning guide
+meta: How to plan the W Trek in Torres del Paine: the sections, how many days it takes, which direction to walk, booking refuges and campsites, and what to pack.
+excerpt: The W Trek is the most famous hike in Chilean Patagonia: four or five days between the Towers, the French Valley and Grey Glacier. Here's how to organise it step by step.
+category: Practical tips
+read_time: 9
+---
+<h2>What the W Trek is</h2>
+<p>The W Trek is the best-known multi-day hike in Torres del Paine National Park, in southern Chile. Its name comes from the shape of the route: three valleys that cut into the Paine massif, joined by a trail that follows the lakes at the foot of the mountains. In total it covers around 70 to 80 kilometres, depending on where you start and which side trips you take.</p>
+<p>The three "arms" of the W are the highlights: the base of the Towers, the French Valley and Grey Glacier. In between, the trail runs along the shore of Lake Nordenskjöld and passes in front of the Cuernos del Paine, with views that change at every turn.</p>
+
+<h2>How many days it takes</h2>
+<p>Most hikers do it in four or five days, staying in refuges or campsites along the route. Fit walkers can manage four; five days let you go at an easier pace and leave room if the weather forces you to wait. Some people choose to do just one or two of the arms as day trips from Puerto Natales.</p>
+<p>If you want something longer, there's the O Circuit (or Paine Massif circuit), which loops around the whole massif and includes the W. It takes considerably more days and has tougher, more remote sections.</p>
+
+<h2>The sections of the W</h2>
+<h3>Base of the Towers</h3>
+<p>This is the park's most famous view: three granite towers above a glacial lake. You climb up the Ascencio River valley, and the last hour is a steep scramble over a moraine of loose rock. For many it's the hardest day, but also the most memorable. If clouds hide the towers, it's sometimes worth waiting a while: the sky changes quickly.</p>
+<h3>French Valley</h3>
+<p>The central arm of the W, and for many the most spectacular. The trail climbs between the French Glacier, which you can hear cracking from afar, and rock walls that form a natural amphitheatre. Depending on the weather and conditions, you can reach different viewpoints within the valley.</p>
+<h3>Grey Glacier</h3>
+<p>The western arm leads to Lake Grey, with icebergs floating on the water and the glacier front in the distance. The trail has viewpoints over the lake and, further on, suspension bridges. From the Lake Pehoé area, a catamaran crosses to or from the Pudeto sector, which connects with the buses.</p>
+
+<h2>East to west or west to east?</h2>
+<p>Both work, and the choice mostly depends on refuge and campsite availability.</p>
+<ul>
+<li><strong>East to west:</strong> you start with the base of the Towers while your legs are fresh, and finish at Grey Glacier or Lake Pehoé, where the catamaran leaves.</li>
+<li><strong>West to east:</strong> you start by crossing on the catamaran and save the Towers for last. You finish with the big classic, although you reach the hardest climb with several days of walking behind you.</li>
+</ul>
+
+<h2>Bookings: the most important part</h2>
+<p>To spend the night inside the park you must have each night's refuge or campsite booked before you arrive. Accommodation on the trek is run by different concessions and by Chile's national park system, and in high season places sell out months in advance. You can't stay overnight on the trail without a booking.</p>
+<p>It's best to build your itinerary around the places available first, and only then confirm flights and transfers. Park entry is also arranged in advance: check the current fee and how to buy it on the official website of Chile's national parks.</p>
+
+<h2>Getting there</h2>
+<p>The base for the W Trek is Puerto Natales. In season, buses leave daily for the park; the ride to the park entrance takes around two hours. If you're coming from Argentina, many travellers cross from El Calafate to Puerto Natales: the border crossing is by land and requires immigration and customs formalities in both countries.</p>
+
+<h2>When to go</h2>
+<p>The main season runs from October to April, with refuges open and regular transport. December to February has the longest days and also the most people. November, March and April tend to be quieter. In the low season, some sections can only be walked with authorised guides and many services close: check the current rules before planning.</p>
+
+<h2>The weather is the star</h2>
+<p>In Torres del Paine the wind can be very strong, especially in spring and summer, and in a single day you can get sun, rain and sleet. Rangers may temporarily close a trail if conditions require it. Plan with some slack and always follow the park's instructions.</p>
+
+<h2>What to pack</h2>
+<ul>
+<li>Broken-in hiking boots and spare socks.</li>
+<li>A waterproof, windproof jacket, a mid layer and a base layer.</li>
+<li>A backpack with a rain cover: wind and water are relentless.</li>
+<li>Trekking poles, very helpful on the descents.</li>
+<li>Sunscreen, sunglasses and a hat.</li>
+<li>Food to match your plan: some refuges serve meals, at campsites you need to carry everything.</li>
+<li>A bag to carry your rubbish out.</li>
+</ul>
+
+<h2>Park rules</h2>
+<ul>
+<li><strong>No fires:</strong> the park has suffered serious wildfires. You can only cook in the designated areas of the campsites.</li>
+<li><strong>Stay on the trail:</strong> shortcuts erode the soil and damage the vegetation.</li>
+<li><strong>Don't feed the animals:</strong> you'll see guanacos, foxes and birds; watch them from a distance.</li>
+</ul>
+
+<h2>Practical tips</h2>
+<ul>
+<li><strong>Book the trek accommodation first:</strong> it's what sells out earliest.</li>
+<li><strong>Start early on the long days:</strong> especially the one to the base of the Towers.</li>
+<li><strong>Leave a spare day</strong> in Puerto Natales in case the weather forces a change of plans.</li>
+<li><strong>Bring cash and a card:</strong> services inside the park are limited.</li>
+</ul>
+
+=== pt
+title: Circuito W em Torres del Paine: guia para planejar
+meta: Como planejar o Circuito W em Torres del Paine: trechos, quantos dias leva, em que sentido fazer, reservas de refúgios e campings e o que levar.
+excerpt: O Circuito W é o trekking mais famoso da Patagônia chilena: quatro ou cinco dias entre as Torres, o vale do Francês e a geleira Grey. Contamos como organizá-lo passo a passo.
+category: Dicas práticas
+read_time: 9
+---
+<h2>O que é o Circuito W</h2>
+<p>O Circuito W é a travessia de vários dias mais conhecida do Parque Nacional Torres del Paine, no sul do Chile. O nome vem do formato do percurso: três vales que entram no maciço do Paine, ligados por uma trilha que margeia os lagos ao pé das montanhas. No total soma entre 70 e 80 quilômetros, aproximadamente, conforme o ponto de partida e os desvios que você fizer.</p>
+<p>Os três "braços" do W são os grandes momentos do trekking: a base das Torres, o vale do Francês e a geleira Grey. Entre um e outro, a trilha percorre a margem do lago Nordenskjöld e passa diante dos Cuernos del Paine, com vistas que mudam o tempo todo.</p>
+
+<h2>Quantos dias leva</h2>
+<p>A maioria dos viajantes faz em quatro ou cinco dias, dormindo em refúgios ou campings do circuito. Com bom preparo físico dá para fazer em quatro; cinco dias permitem caminhar sem pressa e ter uma margem caso o clima obrigue a esperar. Há quem prefira fazer só um ou dois braços em passeios de um dia, com base em Puerto Natales.</p>
+<p>Se você busca algo mais longo, existe o Circuito O (ou Maciço Paine), que contorna todo o maciço e inclui o W. Leva bem mais dias e tem trechos mais exigentes e isolados.</p>
+
+<h2>Os trechos do W</h2>
+<h3>Base das Torres</h3>
+<p>É a imagem mais famosa do parque: as três torres de granito sobre uma lagoa glacial. A subida é pelo vale do rio Ascencio, e a última hora é uma escalada íngreme por uma morena de pedras soltas. Para muitos é o dia mais puxado, mas também o mais marcante. Se as nuvens cobrirem as torres, às vezes vale esperar um pouco: o céu muda rápido.</p>
+<h3>Vale do Francês</h3>
+<p>É o braço central do W e, para muitos, o mais espetacular. A trilha sobe entre a geleira Francês, que se ouve estalar de longe, e paredões de rocha que formam um anfiteatro natural. Conforme o tempo e as condições, dá para chegar a diferentes mirantes dentro do vale.</p>
+<h3>Geleira Grey</h3>
+<p>O braço oeste leva até o lago Grey, com icebergs flutuando e a frente da geleira ao fundo. O caminho tem mirantes sobre o lago e, mais adiante, pontes suspensas. Da região do lago Pehoé se atravessa de catamarã para ou desde o setor de Pudeto, que se conecta com os ônibus.</p>
+
+<h2>De leste para oeste ou de oeste para leste?</h2>
+<p>As duas opções funcionam e dependem principalmente da disponibilidade de refúgios e campings.</p>
+<ul>
+<li><strong>De leste para oeste:</strong> você começa pela base das Torres, com as pernas descansadas, e termina na geleira Grey ou no lago Pehoé, de onde sai o catamarã.</li>
+<li><strong>De oeste para leste:</strong> você começa atravessando de catamarã e deixa as Torres para o final. Termina com o grande clássico, mas chega à subida mais dura com vários dias de caminhada nas costas.</li>
+</ul>
+
+<h2>Reservas: o mais importante</h2>
+<p>Para passar a noite dentro do parque é preciso ter reservado o refúgio ou o camping de cada noite antes de chegar. As hospedagens do circuito são administradas por diferentes concessões e pelo sistema de parques nacionais do Chile, e na alta temporada as vagas esgotam com meses de antecedência. Sem reserva não é permitido pernoitar no circuito.</p>
+<p>O ideal é montar primeiro o roteiro conforme as vagas disponíveis e só depois confirmar voos e traslados. A entrada no parque também se compra com antecedência: confira no site oficial dos parques nacionais do Chile a tarifa vigente e como comprá-la.</p>
+
+<h2>Como chegar</h2>
+<p>A base para o Circuito W é Puerto Natales. Na temporada, saem ônibus diários para o parque; o trajeto até a portaria leva cerca de duas horas. Se você vem da Argentina, muitos viajantes atravessam de El Calafate para Puerto Natales: a passagem de fronteira é por terra e exige os trâmites de migração e alfândega dos dois países.</p>
+
+<h2>Quando fazer</h2>
+<p>A temporada forte vai de outubro a abril, com refúgios abertos e transporte regular. De dezembro a fevereiro os dias são mais longos e também há mais gente. Novembro, março e abril costumam ser mais tranquilos. Na baixa temporada, alguns setores só podem ser percorridos com guias autorizados e muitos serviços fecham: confira as regras vigentes antes de planejar.</p>
+
+<h2>O clima é o protagonista</h2>
+<p>Em Torres del Paine o vento pode ser muito forte, principalmente na primavera e no verão, e num mesmo dia você pode ter sol, chuva e neve molhada. Os guarda-parques podem fechar temporariamente alguma trilha se as condições exigirem. Planeje com margem e respeite sempre as indicações do parque.</p>
+
+<h2>O que levar</h2>
+<ul>
+<li>Botas de trekking já amaciadas e meias de reserva.</li>
+<li>Jaqueta impermeável e corta-vento, agasalho intermediário e camada térmica.</li>
+<li>Mochila com capa de chuva: o vento e a água não perdoam.</li>
+<li>Bastões de caminhada, muito úteis nas descidas.</li>
+<li>Protetor solar, óculos de sol e gorro.</li>
+<li>Comida conforme o esquema que você escolher: alguns refúgios servem refeições; nos campings é preciso levar tudo.</li>
+<li>Um saco para trazer seu lixo de volta.</li>
+</ul>
+
+<h2>Regras do parque</h2>
+<ul>
+<li><strong>Fogo proibido:</strong> o parque já sofreu incêndios graves. Só é permitido cozinhar nas áreas autorizadas dos campings.</li>
+<li><strong>Fique na trilha:</strong> os atalhos causam erosão e danificam a vegetação.</li>
+<li><strong>Não alimente os animais:</strong> você vai ver guanacos, raposas e aves; observe-os à distância.</li>
+</ul>
+
+<h2>Dicas práticas</h2>
+<ul>
+<li><strong>Reserve primeiro a hospedagem do circuito:</strong> é o que esgota antes.</li>
+<li><strong>Comece cedo nos dias longos:</strong> principalmente no da base das Torres.</li>
+<li><strong>Deixe um dia de folga</strong> em Puerto Natales caso o clima obrigue a mudar os planos.</li>
+<li><strong>Leve dinheiro e cartão:</strong> dentro do parque os serviços são limitados.</li>
+</ul>
