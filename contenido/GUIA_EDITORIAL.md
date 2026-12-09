@@ -74,3 +74,14 @@ La cola está en `instagram/cola.json`. Para que el feed no se vea armado en ser
 - Revisar las imágenes generadas en `ig/<id>/`. Si una no muestra el lugar (estatuas, carteles, ilustraciones),
   cambiar la búsqueda, borrar `ig/<id>/` y la entrada de `instagram/medios.json`, y volver a subir. Si la foto
   elegida es de otro lugar del que dice el texto, ajustar el texto.
+
+## Lo que se arma solo al publicar
+- **Enlaces internos** (`scripts/enlazado.py`): la primera mención de un destino con guía se enlaza, y cada artículo
+  suma "Seguí planificando". No hace falta poner esos enlaces a mano.
+- **Afiliados** (`scripts/gyg.py`, `scripts/booking.py`): todos los enlaces de GetYourGuide y Booking se corrigen al
+  idioma de la página, con el ID de socio y una etiqueta de la página de origen. Para un destino nuevo en GetYourGuide,
+  agregá su ubicación en `UBICACIONES` de `gyg.py`.
+- **Portada "Planificá tu viaje"**: la lista `ESENCIALES` de `scripts/estaticos.py`.
+- **Preguntas frecuentes de destinos**: `contenido/destinos/faq.json` (por slug y por idioma).
+- **Artículo actualizado**: si se revisa un artículo viejo, agregar `updated: AAAA-MM-DD` en la cabecera; se usa en el
+  sitemap y en los datos estructurados.
