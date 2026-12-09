@@ -1,0 +1,192 @@
+destination: El Calafate
+image: https://todopatagonia.com/img/portadas/fitz-roy.jpg
+image_author: Todor Bozhinov (CC BY-SA 4.0)
+image_source: https://commons.wikimedia.org/wiki/File:Fitz_Roy_Chalten_Argentina_Todor_Bozhinov_2013.jpg
+emoji: 🗺️
+date: 2026-12-09
+
+=== es
+title: Patagonia en 10 días: itinerario por el sur, día por día
+meta: Itinerario de 10 días por la Patagonia: Perito Moreno, trekking en El Chaltén, Torres del Paine y Ushuaia. Día por día, con alternativas y consejos.
+excerpt: Diez días alcanzan para conocer lo esencial del sur de la Patagonia: glaciares, montañas y el fin del mundo. Te proponemos un itinerario día por día, con alternativas según tu ritmo.
+category: Consejos prácticos
+read_time: 9
+---
+<h2>Antes de empezar: cómo pensar el viaje</h2>
+<p>La Patagonia es enorme y las distancias engañan en el mapa. Con diez días, lo más razonable es elegir una región y recorrerla bien, en vez de intentar verlo todo. Este itinerario se concentra en el sur: El Calafate, El Chaltén, Torres del Paine y Ushuaia, que reúnen los paisajes más famosos de la región.</p>
+<p>La lógica es simple: llegar en avión a El Calafate, moverse por tierra entre El Calafate, El Chaltén y Puerto Natales, y volar a Ushuaia para el cierre. Al final te dejamos alternativas si preferís otro ritmo o la región de los lagos.</p>
+
+<h2>Día 1: llegada a El Calafate</h2>
+<p>El Calafate tiene aeropuerto con vuelos desde Buenos Aires y otras ciudades. El primer día conviene tomarlo con calma: instalarte, recorrer la avenida principal y caminar hasta la costa del lago Argentino. Si te quedan energías, la Reserva Laguna Nimez, a pocas cuadras del centro, es un buen paseo para ver aves.</p>
+
+<h2>Día 2: Glaciar Perito Moreno</h2>
+<p>El gran clásico. El glaciar queda a unos 80 kilómetros de El Calafate y se visita en el día, en excursión, bus regular o auto. Dedicale varias horas a las pasarelas: los desprendimientos de hielo no tienen horario y la paciencia tiene premio. Si podés, sumá una navegación frente a la pared de hielo o una caminata con crampones, que conviene reservar con anticipación.</p>
+
+<h2>Día 3: de El Calafate a El Chaltén</h2>
+<p>El Chaltén está a unos 215 kilómetros y se llega en alrededor de tres horas por un camino asfaltado, con el Fitz Roy apareciendo en el horizonte. Si salís temprano, por la tarde podés hacer una caminata corta, como el mirador de los Cóndores o el de las Águilas, para tener una primera vista del pueblo y las montañas.</p>
+
+<h2>Días 4 y 5: trekking en El Chaltén</h2>
+<p>La Capital Nacional del Trekking tiene senderos para todos los niveles, y casi todos salen caminando desde el pueblo. Los dos grandes clásicos son:</p>
+<ul>
+<li><strong>Laguna de los Tres:</strong> la caminata más famosa, hasta los pies del Fitz Roy. Es un día largo y la última hora es una subida exigente.</li>
+<li><strong>Laguna Torre:</strong> un recorrido más llano hasta una laguna con témpanos y el Cerro Torre de fondo, si las nubes lo permiten.</li>
+</ul>
+<p>Tener dos días te da margen: el clima en El Chaltén cambia rápido y las montañas a veces se esconden. Si un día amanece nublado, cambiá el orden y dejá la Laguna de los Tres para cuando esté despejado.</p>
+
+<h2>Día 6: de vuelta a El Calafate y cruce a Puerto Natales</h2>
+<p>Volvés a El Calafate y seguís hacia Puerto Natales, en Chile, la base para visitar Torres del Paine. El cruce es por tierra y tiene trámites de migración y aduana en los dos países, así que es un día de traslado. Otra opción es volver de El Chaltén a El Calafate el día 5 por la tarde y cruzar a Chile temprano el día 6, para llegar con tiempo a Puerto Natales.</p>
+
+<h2>Día 7: Torres del Paine</h2>
+<p>Con un solo día, lo más práctico es una excursión de día completo que recorre los miradores principales del parque: el lago Pehoé, los Cuernos del Paine, el Salto Grande y vistas a las Torres. Si te gusta caminar, otra opción es la caminata hasta la base de las Torres, larga y exigente, saliendo muy temprano. Para el Circuito W completo necesitás cuatro o cinco días.</p>
+
+<h2>Día 8: regreso a El Calafate y vuelo a Ushuaia</h2>
+<p>Volvés por tierra a El Calafate y tomás un vuelo a Ushuaia. Ojo con los horarios: los vuelos entre las dos ciudades no son diarios en todas las épocas, así que conviene definir este tramo antes de armar el resto. Si no hay vuelo conveniente, podés volar a Ushuaia el día 9 y acortar ahí.</p>
+
+<h2>Día 9: navegación por el canal Beagle</h2>
+<p>La navegación por el canal Beagle es la salida más clásica de Ushuaia: islas con lobos marinos y aves, el faro Les Eclaireurs y, según la excursión y la temporada, la pingüinera de isla Martillo. Por la tarde, recorré la costanera y el centro.</p>
+
+<h2>Día 10: Parque Nacional Tierra del Fuego y regreso</h2>
+<p>El parque queda a pocos kilómetros de Ushuaia y se puede recorrer en medio día: la bahía Lapataia, donde termina la Ruta Nacional 3, el lago Roca y la Senda Costera. Si tu vuelo de regreso es por la tarde, alcanza para una visita sin apuro.</p>
+
+<h2>Alternativas según tu ritmo</h2>
+<h3>Si querés menos traslados</h3>
+<p>Sacá Torres del Paine y sumá un día más en El Chaltén y otro en El Calafate, con una navegación a los glaciares Upsala y Spegazzini o una visita a una estancia.</p>
+<h3>Si te gusta el trekking</h3>
+<p>Cambiá Ushuaia por el Circuito W completo en Torres del Paine. Con diez días te alcanza para El Calafate, El Chaltén y la W.</p>
+<h3>Si preferís la región de los lagos</h3>
+<p>Otra forma de usar diez días es en el norte de la Patagonia: Bariloche, Villa La Angostura, el Camino de los Siete Lagos, San Martín de los Andes y El Bolsón, con menos vuelos y más ruta.</p>
+
+<h2>Cuándo hacer este itinerario</h2>
+<p>Funciona mejor entre octubre y abril, con los días largos y todos los servicios abiertos. En invierno, El Chaltén y Torres del Paine tienen muchos servicios cerrados y senderos limitados, así que convendría otro recorrido.</p>
+
+<h2>Consejos prácticos</h2>
+<ul>
+<li><strong>Reservá primero lo que se agota:</strong> los vuelos internos, el alojamiento en El Chaltén y las caminatas sobre el glaciar.</li>
+<li><strong>Revisá la documentación para Chile</strong> según tu nacionalidad antes de viajar.</li>
+<li><strong>Dejá margen para el clima:</strong> no pongas el día más importante justo antes de un vuelo.</li>
+<li><strong>Vestite en capas:</strong> en un mismo día vas a tener sol, viento y frío.</li>
+</ul>
+
+=== en
+title: Patagonia in 10 days: a day-by-day itinerary of the south
+meta: A 10-day Patagonia itinerary: Perito Moreno, hiking in El Chaltén, Torres del Paine and Ushuaia. Day by day, with alternatives and tips.
+excerpt: Ten days is enough to see the essentials of southern Patagonia: glaciers, mountains and the end of the world. Here's a day-by-day itinerary, with alternatives to suit your pace.
+category: Practical tips
+read_time: 9
+---
+<h2>Before you start: how to think about the trip</h2>
+<p>Patagonia is huge and distances are deceptive on the map. With ten days, the sensible approach is to pick one region and see it properly, rather than trying to cover everything. This itinerary focuses on the south: El Calafate, El Chaltén, Torres del Paine and Ushuaia, which bring together the region's most famous landscapes.</p>
+<p>The logic is simple: fly into El Calafate, travel overland between El Calafate, El Chaltén and Puerto Natales, and fly to Ushuaia to finish. At the end you'll find alternatives if you prefer a different pace or the Lake District.</p>
+
+<h2>Day 1: arrive in El Calafate</h2>
+<p>El Calafate has an airport with flights from Buenos Aires and other cities. Take the first day easy: settle in, stroll the main avenue and walk down to the shore of Lake Argentino. If you have energy left, the Laguna Nimez reserve, a few blocks from the centre, is a nice walk for birdwatching.</p>
+
+<h2>Day 2: Perito Moreno Glacier</h2>
+<p>The great classic. The glacier is about 80 kilometres from El Calafate and is visited as a day trip, by tour, regular bus or car. Spend several hours on the walkways: ice falls keep no schedule and patience pays off. If you can, add a boat trip in front of the ice wall or a crampon walk, which is best booked ahead.</p>
+
+<h2>Day 3: El Calafate to El Chaltén</h2>
+<p>El Chaltén is about 215 kilometres away, around three hours on a paved road, with Mount Fitz Roy appearing on the horizon. If you leave early, you can do a short hike in the afternoon, such as the Cóndores or Águilas viewpoints, for a first look at the town and the mountains.</p>
+
+<h2>Days 4 and 5: hiking in El Chaltén</h2>
+<p>Argentina's National Trekking Capital has trails for every level, and almost all of them start on foot from town. The two big classics are:</p>
+<ul>
+<li><strong>Laguna de los Tres:</strong> the most famous hike, to the foot of Fitz Roy. It's a long day and the last hour is a demanding climb.</li>
+<li><strong>Laguna Torre:</strong> a flatter route to a lake with icebergs and Cerro Torre behind it, if the clouds allow.</li>
+</ul>
+<p>Two days give you some slack: the weather in El Chaltén changes fast and the mountains sometimes hide. If one day dawns cloudy, swap the order and save Laguna de los Tres for a clear day.</p>
+
+<h2>Day 6: back to El Calafate and on to Puerto Natales</h2>
+<p>Head back to El Calafate and continue to Puerto Natales, in Chile, the base for visiting Torres del Paine. The crossing is overland, with immigration and customs formalities in both countries, so it's a travel day. Another option is to return from El Chaltén to El Calafate on the afternoon of day 5 and cross into Chile early on day 6, to reach Puerto Natales with time to spare.</p>
+
+<h2>Day 7: Torres del Paine</h2>
+<p>With just one day, the most practical option is a full-day tour of the park's main viewpoints: Lake Pehoé, the Cuernos del Paine, Salto Grande and views of the Towers. If you like hiking, another option is the long, demanding walk to the base of the Towers, setting off very early. The full W Trek takes four or five days.</p>
+
+<h2>Day 8: back to El Calafate and fly to Ushuaia</h2>
+<p>Return overland to El Calafate and catch a flight to Ushuaia. Watch the schedules: flights between the two cities don't run daily at all times of year, so it's worth fixing this leg before planning the rest. If there's no convenient flight, you can fly to Ushuaia on day 9 and shorten your stay there.</p>
+
+<h2>Day 9: Beagle Channel boat trip</h2>
+<p>A Beagle Channel boat trip is Ushuaia's classic outing: islands with sea lions and seabirds, the Les Eclaireurs lighthouse and, depending on the tour and the season, the penguin colony on Martillo Island. In the afternoon, explore the waterfront and the town centre.</p>
+
+<h2>Day 10: Tierra del Fuego National Park and home</h2>
+<p>The park is a few kilometres from Ushuaia and can be explored in half a day: Lapataia Bay, where National Route 3 ends, Lake Roca and the Coastal Trail. If your flight home is in the afternoon, there's enough time for an unhurried visit.</p>
+
+<h2>Alternatives to suit your pace</h2>
+<h3>If you want fewer transfers</h3>
+<p>Drop Torres del Paine and add an extra day in El Chaltén and another in El Calafate, with a boat trip to the Upsala and Spegazzini glaciers or a visit to an estancia.</p>
+<h3>If you love hiking</h3>
+<p>Swap Ushuaia for the full W Trek in Torres del Paine. Ten days are enough for El Calafate, El Chaltén and the W.</p>
+<h3>If you prefer the Lake District</h3>
+<p>Another way to spend ten days is in northern Patagonia: Bariloche, Villa La Angostura, the Seven Lakes Road, San Martín de los Andes and El Bolsón, with fewer flights and more road.</p>
+
+<h2>When to do this itinerary</h2>
+<p>It works best between October and April, with long days and all services open. In winter, El Chaltén and Torres del Paine have many services closed and limited trails, so a different route would make more sense.</p>
+
+<h2>Practical tips</h2>
+<ul>
+<li><strong>Book what sells out first:</strong> domestic flights, accommodation in El Chaltén and glacier walks.</li>
+<li><strong>Check the entry requirements for Chile</strong> for your nationality before you travel.</li>
+<li><strong>Leave room for the weather:</strong> don't put your most important day right before a flight.</li>
+<li><strong>Dress in layers:</strong> in a single day you'll get sun, wind and cold.</li>
+</ul>
+
+=== pt
+title: Patagônia em 10 dias: roteiro pelo sul, dia a dia
+meta: Roteiro de 10 dias pela Patagônia: Perito Moreno, trekking em El Chaltén, Torres del Paine e Ushuaia. Dia a dia, com alternativas e dicas.
+excerpt: Dez dias bastam para conhecer o essencial do sul da Patagônia: geleiras, montanhas e o fim do mundo. Propomos um roteiro dia a dia, com alternativas conforme o seu ritmo.
+category: Dicas práticas
+read_time: 9
+---
+<h2>Antes de começar: como pensar a viagem</h2>
+<p>A Patagônia é enorme e as distâncias enganam no mapa. Com dez dias, o mais sensato é escolher uma região e conhecê-la bem, em vez de tentar ver tudo. Este roteiro se concentra no sul: El Calafate, El Chaltén, Torres del Paine e Ushuaia, que reúnem as paisagens mais famosas da região.</p>
+<p>A lógica é simples: chegar de avião a El Calafate, circular por terra entre El Calafate, El Chaltén e Puerto Natales e voar para Ushuaia no final. No fim, deixamos alternativas se você preferir outro ritmo ou a região dos lagos.</p>
+
+<h2>Dia 1: chegada a El Calafate</h2>
+<p>El Calafate tem aeroporto com voos de Buenos Aires e de outras cidades. O primeiro dia é para ir com calma: se instalar, percorrer a avenida principal e caminhar até a margem do lago Argentino. Se sobrar energia, a Reserva Laguna Nimez, a poucas quadras do centro, é um bom passeio para observar aves.</p>
+
+<h2>Dia 2: Geleira Perito Moreno</h2>
+<p>O grande clássico. A geleira fica a cerca de 80 quilômetros de El Calafate e se visita em um dia, em passeio, ônibus regular ou carro. Dedique várias horas às passarelas: os desprendimentos de gelo não têm horário e a paciência é recompensada. Se puder, inclua uma navegação diante da parede de gelo ou uma caminhada com crampons, que vale reservar com antecedência.</p>
+
+<h2>Dia 3: de El Calafate a El Chaltén</h2>
+<p>El Chaltén fica a cerca de 215 quilômetros, umas três horas por estrada asfaltada, com o Fitz Roy aparecendo no horizonte. Se sair cedo, à tarde dá para fazer uma caminhada curta, como o mirante dos Cóndores ou o das Águilas, para ter uma primeira vista da cidade e das montanhas.</p>
+
+<h2>Dias 4 e 5: trekking em El Chaltén</h2>
+<p>A Capital Nacional do Trekking tem trilhas para todos os níveis, e quase todas saem a pé da cidade. Os dois grandes clássicos são:</p>
+<ul>
+<li><strong>Laguna de los Tres:</strong> a caminhada mais famosa, até o pé do Fitz Roy. É um dia longo e a última hora é uma subida puxada.</li>
+<li><strong>Laguna Torre:</strong> um percurso mais plano até uma lagoa com icebergs e o Cerro Torre ao fundo, se as nuvens deixarem.</li>
+</ul>
+<p>Ter dois dias dá margem: o clima em El Chaltén muda rápido e as montanhas às vezes se escondem. Se um dia amanhecer nublado, troque a ordem e deixe a Laguna de los Tres para quando estiver limpo.</p>
+
+<h2>Dia 6: volta a El Calafate e travessia para Puerto Natales</h2>
+<p>Você volta a El Calafate e segue para Puerto Natales, no Chile, a base para visitar Torres del Paine. A travessia é por terra e tem trâmites de migração e alfândega nos dois países, então é um dia de deslocamento. Outra opção é voltar de El Chaltén a El Calafate na tarde do dia 5 e cruzar para o Chile cedo no dia 6, para chegar com tempo a Puerto Natales.</p>
+
+<h2>Dia 7: Torres del Paine</h2>
+<p>Com um só dia, o mais prático é um passeio de dia inteiro pelos principais mirantes do parque: o lago Pehoé, os Cuernos del Paine, o Salto Grande e vistas das Torres. Se você gosta de caminhar, outra opção é a trilha até a base das Torres, longa e exigente, saindo bem cedo. Para o Circuito W completo são necessários quatro ou cinco dias.</p>
+
+<h2>Dia 8: volta a El Calafate e voo para Ushuaia</h2>
+<p>Você volta por terra a El Calafate e pega um voo para Ushuaia. Atenção aos horários: os voos entre as duas cidades não são diários em todas as épocas, então vale definir esse trecho antes de montar o resto. Se não houver voo conveniente, dá para voar para Ushuaia no dia 9 e encurtar lá.</p>
+
+<h2>Dia 9: navegação pelo canal Beagle</h2>
+<p>A navegação pelo canal Beagle é o passeio mais clássico de Ushuaia: ilhas com lobos-marinhos e aves, o farol Les Eclaireurs e, conforme o passeio e a temporada, a pinguineira da ilha Martillo. À tarde, percorra a orla e o centro.</p>
+
+<h2>Dia 10: Parque Nacional Terra do Fogo e volta</h2>
+<p>O parque fica a poucos quilômetros de Ushuaia e pode ser percorrido em meio dia: a baía Lapataia, onde termina a Rota Nacional 3, o lago Roca e a Senda Costera. Se o seu voo de volta for à tarde, dá para uma visita sem pressa.</p>
+
+<h2>Alternativas conforme o seu ritmo</h2>
+<h3>Se você quer menos deslocamentos</h3>
+<p>Tire Torres del Paine e inclua mais um dia em El Chaltén e outro em El Calafate, com uma navegação às geleiras Upsala e Spegazzini ou a visita a uma estância.</p>
+<h3>Se você gosta de trekking</h3>
+<p>Troque Ushuaia pelo Circuito W completo em Torres del Paine. Com dez dias dá para El Calafate, El Chaltén e o W.</p>
+<h3>Se prefere a região dos lagos</h3>
+<p>Outra forma de usar dez dias é no norte da Patagônia: Bariloche, Villa La Angostura, o Caminho dos Sete Lagos, San Martín de los Andes e El Bolsón, com menos voos e mais estrada.</p>
+
+<h2>Quando fazer este roteiro</h2>
+<p>Funciona melhor entre outubro e abril, com dias longos e todos os serviços abertos. No inverno, El Chaltén e Torres del Paine têm muitos serviços fechados e trilhas limitadas, então seria melhor outro percurso.</p>
+
+<h2>Dicas práticas</h2>
+<ul>
+<li><strong>Reserve primeiro o que esgota:</strong> os voos internos, a hospedagem em El Chaltén e as caminhadas na geleira.</li>
+<li><strong>Confira a documentação para o Chile</strong> conforme a sua nacionalidade antes de viajar.</li>
+<li><strong>Deixe margem para o clima:</strong> não coloque o dia mais importante logo antes de um voo.</li>
+<li><strong>Vista-se em camadas:</strong> no mesmo dia você vai ter sol, vento e frio.</li>
+</ul>

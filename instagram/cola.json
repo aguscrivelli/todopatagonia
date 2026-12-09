@@ -2200,5 +2200,118 @@
       "NahuelHuapi",
       "Patagonia"
     ]
+  },
+  {
+    "id": "41-patagonia-10-dias",
+    "tipo": "carrusel",
+    "link": "/blog/patagonia-en-10-dias.html",
+    "foto": {
+      "buscar": "Fitz Roy"
+    },
+    "slides": [
+      {
+        "antetitulo": "Itinerario",
+        "titulo": "Patagonia en 10 días",
+        "texto": "Glaciares, montañas y el fin del mundo, día por día."
+      },
+      {
+        "numero": 1,
+        "titulo": "Días 1 y 2: El Calafate",
+        "texto": "Llegada y un día entero para el Perito Moreno."
+      },
+      {
+        "numero": 2,
+        "titulo": "Días 3 a 5: El Chaltén",
+        "texto": "Laguna de los Tres y Laguna Torre, con un día de margen por el clima."
+      },
+      {
+        "numero": 3,
+        "titulo": "Días 6 y 7: Torres del Paine",
+        "texto": "Cruce a Puerto Natales y un día completo en el parque."
+      },
+      {
+        "numero": 4,
+        "titulo": "Días 8 a 10: Ushuaia",
+        "texto": "Canal Beagle y Parque Nacional Tierra del Fuego."
+      }
+    ],
+    "cierre": {
+      "titulo": "El itinerario completo",
+      "texto": "Con alternativas si preferís menos traslados o más trekking."
+    },
+    "texto": "🗺️ ¿Diez días para la Patagonia? Así los usaríamos para ver lo esencial del sur: El Calafate, El Chaltén, Torres del Paine y Ushuaia.\n\nTambién te dejamos alternativas si querés menos traslados o más trekking.\n\n👉 El itinerario completo en todopatagonia.com (link en la bio).\n\n💾 Guardalo para planificar tu viaje.",
+    "hashtags": [
+      "Patagonia",
+      "Itinerario",
+      "ElCalafate",
+      "ElChalten",
+      "TorresDelPaine",
+      "Ushuaia",
+      "ViajarPorArgentina"
+    ]
+  },
+  {
+    "id": "42-pinguinos-donde-cuando",
+    "tipo": "carrusel",
+    "link": "/blog/pinguinos-en-la-patagonia.html",
+    "foto": {
+      "buscar": "Spheniscus magellanicus Punta Tombo"
+    },
+    "slides": [
+      {
+        "antetitulo": "Fauna",
+        "titulo": "Pingüinos: dónde y cuándo verlos",
+        "texto": "La temporada va, aproximadamente, de septiembre a marzo o abril."
+      },
+      {
+        "numero": 1,
+        "titulo": "Punta Tombo",
+        "texto": "La gran colonia de pingüinos de Magallanes, al sur de Trelew. Se camina entre los nidos."
+      },
+      {
+        "numero": 2,
+        "titulo": "Isla Martillo",
+        "texto": "Desde Ushuaia, por el canal Beagle: pingüinos de Magallanes y papúa."
+      },
+      {
+        "numero": 3,
+        "titulo": "Puerto Deseado",
+        "texto": "El lugar para ver el pingüino de penacho amarillo."
+      },
+      {
+        "numero": 4,
+        "titulo": "Siempre a distancia",
+        "texto": "Quedate en los senderos y dejales el paso libre."
+      }
+    ],
+    "cierre": {
+      "titulo": "La guía completa",
+      "texto": "Colonias, especies y el calendario aproximado."
+    },
+    "texto": "🐧 De la costa de Chubut al canal Beagle, la Patagonia tiene algunas de las colonias de pingüinos más accesibles del mundo.\n\nTe contamos dónde verlos y en qué época ir.\n\n👉 La guía completa en todopatagonia.com (link en la bio).\n\n¿Ya viste pingüinos en la Patagonia? 👇",
+    "hashtags": [
+      "Pinguinos",
+      "PuntaTombo",
+      "Ushuaia",
+      "Patagonia",
+      "Fauna",
+      "PatagoniaArgentina"
+    ]
+  },
+  {
+    "id": "f11-bahia-lapataia",
+    "tipo": "foto",
+    "link": "/blog/parque-nacional-tierra-del-fuego.html",
+    "foto": {
+      "buscar": "Bahía Lapataia"
+    },
+    "lugar": "Bahía Lapataia",
+    "texto": "Bahía Lapataia, en el Parque Nacional Tierra del Fuego: acá termina la Ruta 3 🌊",
+    "hashtags": [
+      "Ushuaia",
+      "TierraDelFuego",
+      "Lapataia",
+      "FinDelMundo"
+    ]
   }
 ]

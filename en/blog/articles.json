@@ -71,6 +71,7 @@
     "category": "Destinations",
     "emoji": "🧊",
     "date": "2024-11-01",
+    "updated": "2026-12-09",
     "destination": "El Calafate",
     "lang": "en",
     "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/153_-_Glacier_Perito_Moreno_-_Grotte_glaciaire_-_Janvier_2010.jpg/1280px-153_-_Glacier_Perito_Moreno_-_Grotte_glaciaire_-_Janvier_2010.jpg",
@@ -219,5 +220,44 @@
     "image_url": "https://todopatagonia.com/img/portadas/cuernos-del-paine.jpg",
     "image_author": "Elvis Boaventura (CC BY 3.0)",
     "image_source": "https://commons.wikimedia.org/wiki/File:Cuernos_del_Paine_(Lago_Peho%C3%A9)_-_panoramio.jpg"
+  },
+  {
+    "slug": "parque-nacional-tierra-del-fuego",
+    "title": "Tierra del Fuego National Park: trails and how to visit",
+    "excerpt": "Just a few kilometres from Ushuaia, Tierra del Fuego National Park brings together forest, lakes, mountains and sea. Here's how to get there, which trails to walk and how to make the most of your visit.",
+    "category": "Destinations",
+    "emoji": "🌲",
+    "date": "2026-12-09",
+    "destination": "Ushuaia",
+    "lang": "en",
+    "image_url": "https://todopatagonia.com/img/portadas/ushuaia.jpg",
+    "image_author": "Liam Quinn (CC BY-SA 2.0)",
+    "image_source": "https://commons.wikimedia.org/wiki/File:Ushuaia_and_the_Beagle_Channel_(5525434752).jpg"
+  },
+  {
+    "slug": "patagonia-en-10-dias",
+    "title": "Patagonia in 10 days: a day-by-day itinerary of the south",
+    "excerpt": "Ten days is enough to see the essentials of southern Patagonia: glaciers, mountains and the end of the world. Here's a day-by-day itinerary, with alternatives to suit your pace.",
+    "category": "Practical tips",
+    "emoji": "🗺️",
+    "date": "2026-12-09",
+    "destination": "El Calafate",
+    "lang": "en",
+    "image_url": "https://todopatagonia.com/img/portadas/fitz-roy.jpg",
+    "image_author": "Todor Bozhinov (CC BY-SA 4.0)",
+    "image_source": "https://commons.wikimedia.org/wiki/File:Fitz_Roy_Chalten_Argentina_Todor_Bozhinov_2013.jpg"
+  },
+  {
+    "slug": "pinguinos-en-la-patagonia",
+    "title": "Penguins in Patagonia: where and when to see them",
+    "excerpt": "From the coast of Chubut to the Beagle Channel, Patagonia has some of the most accessible penguin colonies in the world. Here's where to see them, which species you'll find and when to go.",
+    "category": "Wildlife",
+    "emoji": "🐧",
+    "date": "2026-12-09",
+    "destination": "Península Valdés",
+    "lang": "en",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Punta_Tombo_Argentina_pinguino_ni.jpg/1920px-Punta_Tombo_Argentina_pinguino_ni.jpg",
+    "image_author": "Nicolás Pérez (CC BY-SA 3.0)",
+    "image_source": "https://commons.wikimedia.org/wiki/File:Punta_Tombo_Argentina_pinguino_ni.jpg"
   }
 ]

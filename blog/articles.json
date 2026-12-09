@@ -71,6 +71,7 @@
     "category": "Destinos",
     "emoji": "🧊",
     "date": "2024-11-01",
+    "updated": "2026-12-09",
     "destination": "El Calafate",
     "lang": "es",
     "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/153_-_Glacier_Perito_Moreno_-_Grotte_glaciaire_-_Janvier_2010.jpg/1280px-153_-_Glacier_Perito_Moreno_-_Grotte_glaciaire_-_Janvier_2010.jpg",
@@ -219,5 +220,44 @@
     "image_url": "https://todopatagonia.com/img/portadas/cuernos-del-paine.jpg",
     "image_author": "Elvis Boaventura (CC BY 3.0)",
     "image_source": "https://commons.wikimedia.org/wiki/File:Cuernos_del_Paine_(Lago_Peho%C3%A9)_-_panoramio.jpg"
+  },
+  {
+    "slug": "parque-nacional-tierra-del-fuego",
+    "title": "Parque Nacional Tierra del Fuego: senderos y cómo visitarlo",
+    "excerpt": "A pocos kilómetros de Ushuaia, el Parque Nacional Tierra del Fuego combina bosque, lagos, montañas y mar. Te contamos cómo llegar, qué senderos hacer y cómo aprovechar la visita.",
+    "category": "Destinos",
+    "emoji": "🌲",
+    "date": "2026-12-09",
+    "destination": "Ushuaia",
+    "lang": "es",
+    "image_url": "https://todopatagonia.com/img/portadas/ushuaia.jpg",
+    "image_author": "Liam Quinn (CC BY-SA 2.0)",
+    "image_source": "https://commons.wikimedia.org/wiki/File:Ushuaia_and_the_Beagle_Channel_(5525434752).jpg"
+  },
+  {
+    "slug": "patagonia-en-10-dias",
+    "title": "Patagonia en 10 días: itinerario por el sur, día por día",
+    "excerpt": "Diez días alcanzan para conocer lo esencial del sur de la Patagonia: glaciares, montañas y el fin del mundo. Te proponemos un itinerario día por día, con alternativas según tu ritmo.",
+    "category": "Consejos prácticos",
+    "emoji": "🗺️",
+    "date": "2026-12-09",
+    "destination": "El Calafate",
+    "lang": "es",
+    "image_url": "https://todopatagonia.com/img/portadas/fitz-roy.jpg",
+    "image_author": "Todor Bozhinov (CC BY-SA 4.0)",
+    "image_source": "https://commons.wikimedia.org/wiki/File:Fitz_Roy_Chalten_Argentina_Todor_Bozhinov_2013.jpg"
+  },
+  {
+    "slug": "pinguinos-en-la-patagonia",
+    "title": "Pingüinos en la Patagonia: dónde y cuándo verlos",
+    "excerpt": "De la costa de Chubut al canal Beagle, la Patagonia tiene algunas de las colonias de pingüinos más accesibles del mundo. Te contamos dónde verlos, qué especies hay y en qué época ir.",
+    "category": "Fauna",
+    "emoji": "🐧",
+    "date": "2026-12-09",
+    "destination": "Península Valdés",
+    "lang": "es",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Punta_Tombo_Argentina_pinguino_ni.jpg/1920px-Punta_Tombo_Argentina_pinguino_ni.jpg",
+    "image_author": "Nicolás Pérez (CC BY-SA 3.0)",
+    "image_source": "https://commons.wikimedia.org/wiki/File:Punta_Tombo_Argentina_pinguino_ni.jpg"
   }
 ]
