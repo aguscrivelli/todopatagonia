@@ -785,5 +785,45 @@
       "ig/f10-lago-nahuel-huapi/1.jpg"
     ],
     "historia": "ig/f10-lago-nahuel-huapi/historia.jpg"
+  },
+  "41-patagonia-10-dias": {
+    "titulo": "File:Fitz Roy framed trees (colour balans).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Fitz_Roy_framed_trees_%28colour_balans%29.jpg/1920px-Fitz_Roy_framed_trees_%28colour_balans%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Fitz_Roy_framed_trees_(colour_balans).jpg",
+    "credito": "Jenny Mealing (colour balans adjusted by Lycaon) / Wikimedia Commons (CC BY 2.0)",
+    "imagenes": [
+      "ig/41-patagonia-10-dias/1.jpg",
+      "ig/41-patagonia-10-dias/2.jpg",
+      "ig/41-patagonia-10-dias/3.jpg",
+      "ig/41-patagonia-10-dias/4.jpg",
+      "ig/41-patagonia-10-dias/5.jpg",
+      "ig/41-patagonia-10-dias/6.jpg"
+    ],
+    "historia": "ig/41-patagonia-10-dias/historia.jpg"
+  },
+  "42-pinguinos-donde-cuando": {
+    "titulo": "File:4 Spheniscus magellanicus.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/4_Spheniscus_magellanicus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "fuente": "https://commons.wikimedia.org/wiki/File:4_Spheniscus_magellanicus.jpg",
+    "credito": "Dsp82 / Wikimedia Commons (CC BY-SA 4.0)",
+    "imagenes": [
+      "ig/42-pinguinos-donde-cuando/1.jpg",
+      "ig/42-pinguinos-donde-cuando/2.jpg",
+      "ig/42-pinguinos-donde-cuando/3.jpg",
+      "ig/42-pinguinos-donde-cuando/4.jpg",
+      "ig/42-pinguinos-donde-cuando/5.jpg",
+      "ig/42-pinguinos-donde-cuando/6.jpg"
+    ],
+    "historia": "ig/42-pinguinos-donde-cuando/historia.jpg"
+  },
+  "f11-bahia-lapataia": {
+    "titulo": "File:BaieLapataia.JPG",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/BaieLapataia.JPG/1920px-BaieLapataia.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "fuente": "https://commons.wikimedia.org/wiki/File:BaieLapataia.JPG",
+    "credito": "Butterfly voyages / Wikimedia Commons (CC BY-SA 3.0)",
+    "imagenes": [
+      "ig/f11-bahia-lapataia/1.jpg"
+    ],
+    "historia": "ig/f11-bahia-lapataia/historia.jpg"
   }
 }
