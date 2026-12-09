@@ -42,7 +42,23 @@ BLANCO = (255, 255, 255)
 OSCURO = (8, 18, 28)
 # Versión del diseño de los carruseles. Si cambia, los carruseles que todavía
 # no se publicaron se vuelven a generar con el diseño nuevo.
-ESTILO_CARRUSEL = 2
+ESTILO_CARRUSEL = 3
+# Fotos que no sirven de fondo (mapas, satelitales, logos, etc.).
+DESCARTAR = re.compile(r"satellite|satelital|seen by|terra|landsat|sentinel|\bmap\b|mapa|karte|"
+                       r"logo|diagram|plano|escudo|flag|bandera|svg", re.I)
+VACIAS = {"with", "from", "near", "para", "desde", "chicks", "panoramio", "argentina", "chile",
+          "argentinien", "patagonia", "janvier", "photo", "view", "vista", "entre"}
+
+
+def normalizar(texto):
+    import unicodedata
+    t = unicodedata.normalize("NFKD", texto.lower())
+    return "".join(c for c in t if not unicodedata.combining(c))
+
+
+def palabras(q):
+    """Palabras significativas de una búsqueda (para exigir que estén en el título)."""
+    return {w for w in re.findall(r"[a-z]+", normalizar(q)) if len(w) >= 4 and w not in VACIAS}
 
 
 def fuente(tamano, negrita=False):
@@ -67,8 +83,10 @@ def info_commons(params):
     return sorted(paginas.values(), key=lambda p: p.get("index", 0))
 
 
-def candidatos(foto, usadas):
-    """Fotos de Commons aptas para la spec (archivo o búsqueda), sin las ya usadas."""
+def candidatos(foto, usadas, exige=None):
+    """Fotos de Commons aptas para la spec (archivo o búsqueda), sin las ya usadas.
+
+    Con `exige`, el título de la foto tiene que contener alguna de esas palabras."""
     if foto.get("archivo"):
         paginas = info_commons({"titles": "File:" + foto["archivo"]})
     else:
@@ -80,6 +98,11 @@ def candidatos(foto, usadas):
         ii = (p.get("imageinfo") or [{}])[0]
         if not ii or p["title"] in usadas:
             continue
+        if not foto.get("archivo"):
+            if DESCARTAR.search(p["title"]):
+                continue
+            if exige and not exige & set(re.findall(r"[a-z]+", normalizar(p["title"]))):
+                continue
         minimo = 900 if foto.get("archivo") else 1200
         if ii.get("mime") != "image/jpeg" or ii.get("width", 0) < minimo:
             continue
@@ -111,11 +134,16 @@ def busquedas_extra(post):
     extra = post.get("buscar_extra") or []
     if isinstance(extra, str):
         extra = [extra]
-    base = [post["foto"].get("buscar"), post["slides"][0].get("antetitulo")]
+    base = [post["foto"].get("buscar")]
     if post["foto"].get("archivo"):
         nombre = re.sub(r"\.[a-z]+$", "", post["foto"]["archivo"], flags=re.I)
         nombre = re.sub(r"[_\-()]+|\d+", " ", nombre)
-        base.append(" ".join(nombre.split()[:5]))
+        utiles = [w for w in nombre.split() if len(w) >= 4 and normalizar(w) not in VACIAS]
+        base.append(" ".join(utiles[:4]))
+    # El antetítulo (el destino) va último: es lo más genérico.
+    ante = post["slides"][0].get("antetitulo")
+    if ante:
+        base.append(ante if "patagonia" in normalizar(ante) else f"{ante} Patagonia")
     return list(dict.fromkeys(q.strip() for q in [*extra, *base] if q and q.strip()))
 
 
@@ -140,7 +168,7 @@ def fotos_carrusel(post, libres):
         if not faltan:
             break
         try:
-            for c in candidatos({"buscar": q}, libres):
+            for c in candidatos({"buscar": q}, libres, palabras(q)):
                 elegidas[faltan.pop(0)] = c
                 libres.add(c["titulo"])
                 if not faltan:
