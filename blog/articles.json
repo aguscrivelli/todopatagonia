@@ -193,5 +193,31 @@
     "image_url": "https://todopatagonia.com/img/portadas/cerro-torre.jpg",
     "image_author": "Stefan.straub (CC BY-SA 4.0)",
     "image_source": "https://commons.wikimedia.org/wiki/File:Cerro_torre_laguna_torre.jpg"
+  },
+  {
+    "slug": "camino-de-los-siete-lagos",
+    "title": "Camino de los Siete Lagos: guía de ruta para recorrerlo",
+    "excerpt": "El Camino de los Siete Lagos une San Martín de los Andes con Villa La Angostura entre bosques, lagos y montañas. Te contamos cómo recorrerlo, dónde parar y qué tener en cuenta.",
+    "category": "Consejos prácticos",
+    "emoji": "🚗",
+    "date": "2026-12-09",
+    "destination": "San Martín de los Andes",
+    "lang": "es",
+    "image_url": "https://todopatagonia.com/img/portadas/lacar.jpg",
+    "image_author": "Marco Antonio Correa Flores (CC BY-SA 4.0)",
+    "image_source": "https://commons.wikimedia.org/wiki/File:Lago_L%C3%A1car_en_San_Martin_de_los_Andes_Argentina.JPG"
+  },
+  {
+    "slug": "circuito-w-torres-del-paine",
+    "title": "Circuito W en Torres del Paine: guía para planificarlo",
+    "excerpt": "El Circuito W es el trekking más famoso de la Patagonia chilena: cuatro o cinco días entre las Torres, el valle del Francés y el glaciar Grey. Te contamos cómo organizarlo paso a paso.",
+    "category": "Consejos prácticos",
+    "emoji": "🥾",
+    "date": "2026-12-09",
+    "destination": "Torres del Paine",
+    "lang": "es",
+    "image_url": "https://todopatagonia.com/img/portadas/cuernos-del-paine.jpg",
+    "image_author": "Elvis Boaventura (CC BY 3.0)",
+    "image_source": "https://commons.wikimedia.org/wiki/File:Cuernos_del_Paine_(Lago_Peho%C3%A9)_-_panoramio.jpg"
   }
 ]
