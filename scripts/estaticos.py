@@ -32,7 +32,9 @@ def _datos():
     articulos = {}
     for lang, carpeta in (("es", "blog"), ("en", "en/blog"), ("pt", "pt/blog")):
         ruta = Path(carpeta) / "articles.json"
-        articulos[lang] = json.loads(ruta.read_text(encoding="utf-8")) if ruta.exists() else []
+        lista = json.loads(ruta.read_text(encoding="utf-8")) if ruta.exists() else []
+        # Más nuevos primero (el índice guarda el orden de carga, no el de publicación).
+        articulos[lang] = sorted(lista, key=lambda a: a.get("date", ""), reverse=True)
     return activos, fotos, articulos
 
 

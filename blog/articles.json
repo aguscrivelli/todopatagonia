@@ -167,5 +167,31 @@
     "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/UshuaiaPort.jpg/1280px-UshuaiaPort.jpg",
     "image_author": "Wikimedia Commons (CC BY-SA)",
     "image_source": "https://commons.wikimedia.org/wiki/File:UshuaiaPort.jpg"
+  },
+  {
+    "slug": "cuando-viajar-a-la-patagonia",
+    "title": "Cuándo viajar a la Patagonia: guía por estación y por región",
+    "excerpt": "No hay una sola mejor época para la Patagonia: depende de qué querés ver y hacia qué zona vas. Te explicamos cómo es cada estación en el sur, en los lagos y en la costa atlántica.",
+    "category": "Consejos prácticos",
+    "emoji": "🗓️",
+    "date": "2026-12-08",
+    "destination": "El Calafate",
+    "lang": "es",
+    "image_url": "https://todopatagonia.com/img/portadas/laguna-de-los-tres.jpg",
+    "image_author": "Almonroth (CC BY-SA 3.0)",
+    "image_source": "https://commons.wikimedia.org/wiki/File:Laguna_de_los_Tres_color.jpg"
+  },
+  {
+    "slug": "que-llevar-a-la-patagonia",
+    "title": "Qué llevar a la Patagonia: lista completa para tu valija",
+    "excerpt": "En la Patagonia podés tener sol, viento, lluvia y frío en un mismo día. Te dejamos una lista práctica para armar la valija sin llevar de más ni quedarte corto.",
+    "category": "Consejos prácticos",
+    "emoji": "🎒",
+    "date": "2026-12-08",
+    "destination": "El Calafate",
+    "lang": "es",
+    "image_url": "https://todopatagonia.com/img/portadas/cerro-torre.jpg",
+    "image_author": "Stefan.straub (CC BY-SA 4.0)",
+    "image_source": "https://commons.wikimedia.org/wiki/File:Cerro_torre_laguna_torre.jpg"
   }
 ]

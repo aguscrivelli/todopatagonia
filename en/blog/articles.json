@@ -167,5 +167,31 @@
     "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/UshuaiaPort.jpg/1280px-UshuaiaPort.jpg",
     "image_author": "Wikimedia Commons (CC BY-SA)",
     "image_source": "https://commons.wikimedia.org/wiki/File:UshuaiaPort.jpg"
+  },
+  {
+    "slug": "cuando-viajar-a-la-patagonia",
+    "title": "When to visit Patagonia: a guide by season and region",
+    "excerpt": "There is no single best time to visit Patagonia: it depends on what you want to see and which area you're heading to. Here's what each season is like in the far south, the Lake District and the Atlantic coast.",
+    "category": "Practical tips",
+    "emoji": "🗓️",
+    "date": "2026-12-08",
+    "destination": "El Calafate",
+    "lang": "en",
+    "image_url": "https://todopatagonia.com/img/portadas/laguna-de-los-tres.jpg",
+    "image_author": "Almonroth (CC BY-SA 3.0)",
+    "image_source": "https://commons.wikimedia.org/wiki/File:Laguna_de_los_Tres_color.jpg"
+  },
+  {
+    "slug": "que-llevar-a-la-patagonia",
+    "title": "What to pack for Patagonia: a complete packing list",
+    "excerpt": "In Patagonia you can get sun, wind, rain and cold all in the same day. Here's a practical packing list so you don't bring too much or end up short.",
+    "category": "Practical tips",
+    "emoji": "🎒",
+    "date": "2026-12-08",
+    "destination": "El Calafate",
+    "lang": "en",
+    "image_url": "https://todopatagonia.com/img/portadas/cerro-torre.jpg",
+    "image_author": "Stefan.straub (CC BY-SA 4.0)",
+    "image_source": "https://commons.wikimedia.org/wiki/File:Cerro_torre_laguna_torre.jpg"
   }
 ]
