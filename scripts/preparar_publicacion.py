@@ -2,6 +2,7 @@
 import shutil
 from pathlib import Path
 
+from booking import corregir as corregir_booking
 from gyg import corregir as corregir_gyg
 from enlazado import _datos as datos_enlaces, aplicar_enlaces
 from estaticos import _datos as datos_estaticos, aplicar_estaticos
@@ -71,7 +72,10 @@ def main():
         html = pie_destinos(path, html)
         html = aplicar_estaticos(path, html, d_estaticos)
         html = aplicar_enlaces(path, html, d_enlaces)
-        html = corregir_gyg(html)
+        idioma = path.split("/")[0] if path.split("/")[0] in ("en", "pt") else "es"
+        etiqueta = "tp-" + path.removesuffix(".html").replace("/", "-").replace("index", "inicio")
+        html = corregir_gyg(html, idioma, etiqueta)
+        html = corregir_booking(html, idioma, etiqueta)
         if "data-gyg-partner-id" not in html and "</head>" in html:
             html = html.replace("</head>", "  " + GYG_ANALYTICS + "</head>", 1)
         if 'rel="icon"' not in html and "</head>" in html:
