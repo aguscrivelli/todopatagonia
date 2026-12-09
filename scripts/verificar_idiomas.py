@@ -29,7 +29,7 @@ PALABRAS = {
         passeios cancelamento maioria planejar ler nosso nossa guia""".split()),
 }
 # Palabras que existen en dos idiomas y confunden: se ignoran.
-for ambigua in ("a", "de", "que", "para", "por", "se", "como", "entre", "sobre", "cada", "está", "ver", "mais"):
+for ambigua in ("a", "de", "que", "para", "por", "se", "como", "entre", "sobre", "cada", "está", "ver", "mais", "cerca"):
     for v in PALABRAS.values():
         v.discard(ambigua)
 
@@ -77,7 +77,9 @@ def idioma_pagina(ruta):
 def puntajes(texto):
     palabras = re.findall(r"[A-Za-zÁÉÍÓÚÑÃÕÇÂÊÔÀáéíóúñãõçâêôàü]+", texto)
     # Fuera los nombres propios: palabras con mayúscula que no abren la frase.
-    comunes = [p.lower() for i, p in enumerate(palabras) if i == 0 or not p[0].isupper()]
+    # La primera también queda fuera si arranca un nombre ("El Chaltén fica...").
+    comunes = [p.lower() for i, p in enumerate(palabras)
+               if not p[0].isupper() or (i == 0 and not (len(palabras) > 1 and palabras[1][0].isupper()))]
     return {l: sum(p in v for p in comunes) for l, v in PALABRAS.items()}, len(comunes)
 
 

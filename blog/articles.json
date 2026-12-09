@@ -1,6 +1,6 @@
 [
   {
-    "slug": "alojamiento-en-torres-del-paine-guia-completa-2024",
+    "slug": "alojamiento-en-torres-del-paine-guia-completa",
     "title": "Alojamiento en Torres del Paine: guía completa",
     "excerpt": "Para visitar Torres del Paine podés dormir dentro del parque, en refugios y campings del circuito, o hacer base en Puerto Natales. Te explicamos cada opción y cómo reservar.",
     "category": "Alojamiento",
@@ -26,7 +26,7 @@
     "image_source": "https://commons.wikimedia.org/wiki/File:Vista_de_Comodoro_Rivadavia_%282010_07%29_-_panoramio.jpg"
   },
   {
-    "slug": "alojamiento-en-san-martin-de-los-andes-guia-completa-2024",
+    "slug": "alojamiento-en-san-martin-de-los-andes-guia-completa",
     "title": "Alojamiento en San Martín de los Andes: guía completa",
     "excerpt": "San Martín de los Andes tiene opciones para todos los presupuestos, de hosterías y cabañas a hostels y campings. Te ayudamos a elegir la zona y el tipo de alojamiento según tu viaje.",
     "category": "Alojamiento",
@@ -167,5 +167,31 @@
     "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/UshuaiaPort.jpg/1280px-UshuaiaPort.jpg",
     "image_author": "Wikimedia Commons (CC BY-SA)",
     "image_source": "https://commons.wikimedia.org/wiki/File:UshuaiaPort.jpg"
+  },
+  {
+    "slug": "cuando-viajar-a-la-patagonia",
+    "title": "Cuándo viajar a la Patagonia: guía por estación y por región",
+    "excerpt": "No hay una sola mejor época para la Patagonia: depende de qué querés ver y hacia qué zona vas. Te explicamos cómo es cada estación en el sur, en los lagos y en la costa atlántica.",
+    "category": "Consejos prácticos",
+    "emoji": "🗓️",
+    "date": "2026-12-08",
+    "destination": "El Calafate",
+    "lang": "es",
+    "image_url": "https://todopatagonia.com/img/portadas/laguna-de-los-tres.jpg",
+    "image_author": "Almonroth (CC BY-SA 3.0)",
+    "image_source": "https://commons.wikimedia.org/wiki/File:Laguna_de_los_Tres_color.jpg"
+  },
+  {
+    "slug": "que-llevar-a-la-patagonia",
+    "title": "Qué llevar a la Patagonia: lista completa para tu valija",
+    "excerpt": "En la Patagonia podés tener sol, viento, lluvia y frío en un mismo día. Te dejamos una lista práctica para armar la valija sin llevar de más ni quedarte corto.",
+    "category": "Consejos prácticos",
+    "emoji": "🎒",
+    "date": "2026-12-08",
+    "destination": "El Calafate",
+    "lang": "es",
+    "image_url": "https://todopatagonia.com/img/portadas/cerro-torre.jpg",
+    "image_author": "Stefan.straub (CC BY-SA 4.0)",
+    "image_source": "https://commons.wikimedia.org/wiki/File:Cerro_torre_laguna_torre.jpg"
   }
 ]

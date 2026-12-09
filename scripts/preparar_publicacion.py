@@ -2,6 +2,8 @@
 import shutil
 from pathlib import Path
 
+from enlazado import _datos as datos_enlaces, aplicar_enlaces
+from estaticos import _datos as datos_estaticos, aplicar_estaticos
 from mapa import agregar_mapa
 from pie_destinos import pie_destinos
 from seo import procesar as aplicar_seo
@@ -19,6 +21,27 @@ FAVICON = (
 )
 
 
+# Páginas que cambiaron de dirección: en la vieja queda una página mínima que lleva a la nueva
+# (redirección inmediata + canonical), para no perder visitas ni enlaces.
+REDIRECCIONES = {
+    f"{carpeta}alojamiento-en-{destino}-guia-completa-2024.html": f"/{carpeta}alojamiento-en-{destino}-guia-completa.html"
+    for carpeta in ("blog/", "en/blog/", "pt/blog/")
+    for destino in ("san-martin-de-los-andes", "torres-del-paine")
+}
+
+
+def redirecciones(output):
+    for vieja, nueva in REDIRECCIONES.items():
+        destino = f"https://todopatagonia.com{nueva}"
+        (output / vieja).write_text(
+            '<!DOCTYPE html>\n<html><head><meta charset="UTF-8">\n'
+            f'<meta http-equiv="refresh" content="0; url={nueva}">\n'
+            f'<link rel="canonical" href="{destino}">\n'
+            '<meta name="robots" content="noindex, follow">\n'
+            f'<title>TodoPatagonia</title></head>\n<body><p><a href="{nueva}">→</a></p>\n'
+            f'<script>location.replace("{nueva}")</script>\n</body></html>\n', encoding="utf-8")
+
+
 def main():
     output = Path("_public")
     shutil.copytree(
@@ -27,6 +50,7 @@ def main():
     )
     # Fotos de las guías para el listado de destinos, en /data/ (carpeta pública ya probada)
     shutil.copyfile("contenido/destinos/fotos.json", output / "data" / "destinos-fotos.json")
+    d_enlaces, d_estaticos = datos_enlaces(), datos_estaticos()
     for page in output.rglob("*.html"):
         if page.name.startswith("google") and page.parent == output:
             continue  # archivo de verificación de Search Console: va tal cual
@@ -37,12 +61,15 @@ def main():
         html = aplicar_visuales(path, html.decode())
         html = agregar_mapa(path, agregar_traslados(path, html))
         html = pie_destinos(path, html)
+        html = aplicar_estaticos(path, html, d_estaticos)
+        html = aplicar_enlaces(path, html, d_enlaces)
         if 'rel="icon"' not in html and "</head>" in html:
             html = html.replace("</head>", "  " + FAVICON + "</head>", 1)
         html = html.encode()
         script = b'<script src="/js/affiliate-clicks.js?v=2" defer></script>'
         page.write_bytes(html.replace(b"</body>", script + b"\n</body>", 1))
     aplicar_seo(output)
+    redirecciones(output)
 
     # Regla de idiomas: si alguna página mezcla idiomas, no se publica.
     problemas = revisar_idiomas(output)
