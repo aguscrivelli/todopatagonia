@@ -1,0 +1,162 @@
+destination: Ushuaia
+image: https://todopatagonia.com/img/portadas/ushuaia.jpg
+image_author: Liam Quinn (CC BY-SA 2.0)
+image_source: https://commons.wikimedia.org/wiki/File:Ushuaia_and_the_Beagle_Channel_(5525434752).jpg
+emoji: 🌲
+date: 2026-12-09
+
+=== es
+title: Parque Nacional Tierra del Fuego: senderos y cómo visitarlo
+meta: Guía del Parque Nacional Tierra del Fuego, cerca de Ushuaia: cómo llegar, bahía Lapataia, Senda Costera, lago Roca, cerro Guanaco y consejos.
+excerpt: A pocos kilómetros de Ushuaia, el Parque Nacional Tierra del Fuego combina bosque, lagos, montañas y mar. Te contamos cómo llegar, qué senderos hacer y cómo aprovechar la visita.
+category: Destinos
+read_time: 7
+---
+<h2>Bosque, montaña y mar en el fin del mundo</h2>
+<p>El Parque Nacional Tierra del Fuego está a unos 11 kilómetros al oeste de Ushuaia, sobre el límite con Chile. Protege un paisaje que no se ve en otros parques del país: bosques de lenga y ñire que llegan hasta la costa del canal Beagle, lagos, turberas y montañas nevadas. Es la salida más fácil desde Ushuaia para estar en plena naturaleza, y se puede visitar en medio día o en un día completo.</p>
+
+<h2>Cómo llegar</h2>
+<ul>
+<li><strong>Excursión:</strong> la opción más cómoda. Recorre los puntos principales con guía y suele combinarse con el Tren del Fin del Mundo.</li>
+<li><strong>Traslado o bus:</strong> en temporada hay servicios que salen desde Ushuaia hacia distintos puntos del parque, con horarios de ida y vuelta. Te dejan hacer los senderos a tu ritmo.</li>
+<li><strong>Auto:</strong> te da libertad total. El camino dentro del parque es de ripio.</li>
+<li><strong>Tren del Fin del Mundo:</strong> llega hasta una estación dentro del parque. Es más un paseo en sí mismo que un medio de transporte.</li>
+</ul>
+<p>Al ingresar se paga una entrada al parque nacional. Consultá la tarifa vigente antes de ir.</p>
+
+<h2>Qué ver</h2>
+<h3>Bahía Lapataia</h3>
+<p>Es el punto más fotografiado del parque: el lugar donde termina la Ruta Nacional 3, la ruta que recorre la Argentina de norte a sur. Hay un cartel que marca el final del camino y pasarelas cortas con vistas a la bahía y las islas.</p>
+<h3>Lago Roca</h3>
+<p>Un lago grande rodeado de montañas, que cruza la frontera con Chile. En su orilla hay un área de servicios y nace un sendero que bordea la costa.</p>
+<h3>Bahía Ensenada</h3>
+<p>Sobre el canal Beagle, con un pequeño muelle desde donde salen algunas navegaciones. Es el punto de partida de la Senda Costera.</p>
+<h3>Laguna Negra y la castorera</h3>
+<p>Dos senderos cortos y fáciles. La laguna Negra es una turbera de aguas oscuras rodeada de bosque. En la castorera se ven los diques que construyen los castores, una especie introducida que transformó el paisaje de la isla.</p>
+
+<h2>Senderos</h2>
+<ul>
+<li><strong>Senda Costera:</strong> el sendero más recomendado. Une la bahía Ensenada con la zona del lago Roca bordeando la costa del canal, entre bosque y pequeñas playas. Son unos 8 kilómetros, de dificultad moderada, y lleva unas tres o cuatro horas.</li>
+<li><strong>Cerro Guanaco:</strong> la caminata más exigente. Sube por el bosque y una turbera hasta una cumbre con vistas amplias del canal Beagle, el lago Roca y las montañas. Es una subida larga y empinada, para personas con experiencia y buen estado físico.</li>
+<li><strong>Senderos cortos:</strong> laguna Negra, castorera, mirador de Lapataia y otros recorridos de pocos minutos, ideales para ir con chicos o si tenés poco tiempo.</li>
+</ul>
+<p>Antes de salir, consultá en el parque el estado de los senderos: algunos pueden cerrarse por clima o por mantenimiento.</p>
+
+<h2>Fauna</h2>
+<p>Con paciencia podés ver cauquenes, que suelen andar en parejas, el carpintero gigante en el bosque, cóndores en las alturas, zorros colorados y, en la costa, aves marinas. Recordá observar siempre a distancia y no dar de comer a los animales.</p>
+
+<h2>Cuándo ir</h2>
+<p>El parque abre todo el año. En verano los días son muy largos y es la mejor época para los senderos. En otoño los bosques se tiñen de rojo y amarillo. En invierno el paisaje nevado es hermoso, pero los días son cortos y algunos senderos pueden quedar cerrados o necesitar equipo adecuado.</p>
+
+<h2>Consejos prácticos</h2>
+<ul>
+<li><strong>Vestite en capas e impermeable:</strong> el clima fueguino cambia en minutos.</li>
+<li><strong>Llevá comida y agua:</strong> los servicios dentro del parque son pocos.</li>
+<li><strong>No hagas fuego</strong> fuera de los lugares habilitados.</li>
+<li><strong>Combiná con el canal Beagle:</strong> el parque por la mañana y una navegación por la tarde es un gran día en Ushuaia.</li>
+<li><strong>Llevá tu basura de vuelta:</strong> el parque es un área protegida.</li>
+</ul>
+
+=== en
+title: Tierra del Fuego National Park: trails and how to visit
+meta: A guide to Tierra del Fuego National Park near Ushuaia: getting there, Lapataia Bay, the Coastal Trail, Lake Roca, Cerro Guanaco and tips for your visit.
+excerpt: Just a few kilometres from Ushuaia, Tierra del Fuego National Park brings together forest, lakes, mountains and sea. Here's how to get there, which trails to walk and how to make the most of your visit.
+category: Destinations
+read_time: 7
+---
+<h2>Forest, mountains and sea at the end of the world</h2>
+<p>Tierra del Fuego National Park lies about 11 kilometres west of Ushuaia, on the border with Chile. It protects a landscape you won't find in other parks in the country: lenga and ñire forests that reach down to the shore of the Beagle Channel, lakes, peat bogs and snowy mountains. It's the easiest escape from Ushuaia into nature, and you can visit it in half a day or a full day.</p>
+
+<h2>Getting there</h2>
+<ul>
+<li><strong>Tour:</strong> the most comfortable option. It covers the main spots with a guide and is often combined with the End of the World Train.</li>
+<li><strong>Shuttle or bus:</strong> in season, services run from Ushuaia to different points in the park, with outbound and return times. They let you walk the trails at your own pace.</li>
+<li><strong>Car:</strong> total freedom. The road inside the park is gravel.</li>
+<li><strong>End of the World Train:</strong> it reaches a station inside the park. It's more of an outing in itself than a way to get around.</li>
+</ul>
+<p>There's an entry fee for the national park. Check the current price before you go.</p>
+
+<h2>What to see</h2>
+<h3>Lapataia Bay</h3>
+<p>The park's most photographed spot: the place where National Route 3, the road that runs the length of Argentina, comes to an end. A sign marks the end of the road, and short boardwalks offer views of the bay and its islands.</p>
+<h3>Lake Roca</h3>
+<p>A large lake surrounded by mountains that crosses the border into Chile. On its shore there's a services area and the start of a trail along the water.</p>
+<h3>Ensenada Bay</h3>
+<p>On the Beagle Channel, with a small pier where some boat trips depart. It's the starting point of the Coastal Trail.</p>
+<h3>Laguna Negra and the beaver dams</h3>
+<p>Two short, easy trails. Laguna Negra is a dark-water peat bog surrounded by forest. At the beaver dams you can see the structures built by beavers, an introduced species that has transformed the island's landscape.</p>
+
+<h2>Trails</h2>
+<ul>
+<li><strong>Coastal Trail (Senda Costera):</strong> the most recommended walk. It links Ensenada Bay with the Lake Roca area along the channel shore, through forest and past small beaches. It's about 8 kilometres, moderate, and takes around three to four hours.</li>
+<li><strong>Cerro Guanaco:</strong> the toughest hike. It climbs through forest and a peat bog to a summit with sweeping views of the Beagle Channel, Lake Roca and the mountains. It's a long, steep ascent for experienced, fit walkers.</li>
+<li><strong>Short trails:</strong> Laguna Negra, the beaver dams, the Lapataia viewpoint and other walks of a few minutes, ideal with children or if you're short on time.</li>
+</ul>
+<p>Before setting off, check trail conditions at the park: some may close because of weather or maintenance.</p>
+
+<h2>Wildlife</h2>
+<p>With patience you may see upland geese, usually in pairs, Magellanic woodpeckers in the forest, condors overhead, red foxes and, along the coast, seabirds. Always watch from a distance and don't feed the animals.</p>
+
+<h2>When to go</h2>
+<p>The park is open all year. In summer the days are very long and it's the best time for hiking. In autumn the forests turn red and yellow. In winter the snowy scenery is beautiful, but days are short and some trails may be closed or require proper gear.</p>
+
+<h2>Practical tips</h2>
+<ul>
+<li><strong>Dress in layers and bring waterproofs:</strong> the weather in Tierra del Fuego changes in minutes.</li>
+<li><strong>Bring food and water:</strong> there are few services inside the park.</li>
+<li><strong>Don't light fires</strong> outside designated areas.</li>
+<li><strong>Pair it with the Beagle Channel:</strong> the park in the morning and a boat trip in the afternoon makes a great day in Ushuaia.</li>
+<li><strong>Take your rubbish with you:</strong> the park is a protected area.</li>
+</ul>
+
+=== pt
+title: Parque Nacional Terra do Fogo: trilhas e como visitar
+meta: Guia do Parque Nacional Terra do Fogo, perto de Ushuaia: como chegar, baía Lapataia, Senda Costera, lago Roca, cerro Guanaco e dicas para a visita.
+excerpt: A poucos quilômetros de Ushuaia, o Parque Nacional Terra do Fogo combina bosque, lagos, montanhas e mar. Contamos como chegar, que trilhas fazer e como aproveitar a visita.
+category: Destinos
+read_time: 7
+---
+<h2>Bosque, montanha e mar no fim do mundo</h2>
+<p>O Parque Nacional Terra do Fogo fica a cerca de 11 quilômetros a oeste de Ushuaia, na fronteira com o Chile. Protege uma paisagem que não se vê em outros parques do país: bosques de lenga e ñire que chegam até a margem do canal Beagle, lagos, turfeiras e montanhas nevadas. É a saída mais fácil de Ushuaia para estar em plena natureza, e dá para visitar em meio dia ou em um dia inteiro.</p>
+
+<h2>Como chegar</h2>
+<ul>
+<li><strong>Passeio:</strong> a opção mais confortável. Percorre os pontos principais com guia e costuma ser combinado com o Trem do Fim do Mundo.</li>
+<li><strong>Traslado ou ônibus:</strong> na temporada há serviços que saem de Ushuaia para diferentes pontos do parque, com horários de ida e volta. Permitem fazer as trilhas no seu ritmo.</li>
+<li><strong>Carro:</strong> dá liberdade total. A estrada dentro do parque é de cascalho.</li>
+<li><strong>Trem do Fim do Mundo:</strong> chega até uma estação dentro do parque. É mais um passeio em si do que um meio de transporte.</li>
+</ul>
+<p>Na entrada se paga uma taxa do parque nacional. Confira a tarifa vigente antes de ir.</p>
+
+<h2>O que ver</h2>
+<h3>Baía Lapataia</h3>
+<p>É o ponto mais fotografado do parque: o lugar onde termina a Rota Nacional 3, a estrada que percorre a Argentina de norte a sul. Há uma placa que marca o fim do caminho e passarelas curtas com vista para a baía e as ilhas.</p>
+<h3>Lago Roca</h3>
+<p>Um lago grande cercado de montanhas, que atravessa a fronteira com o Chile. Na margem há uma área de serviços e começa uma trilha que acompanha a costa.</p>
+<h3>Baía Ensenada</h3>
+<p>Sobre o canal Beagle, com um pequeno cais de onde saem algumas navegações. É o ponto de partida da Senda Costera.</p>
+<h3>Laguna Negra e a castoreira</h3>
+<p>Duas trilhas curtas e fáceis. A Laguna Negra é uma turfeira de águas escuras cercada de bosque. Na castoreira se veem as represas construídas pelos castores, uma espécie introduzida que transformou a paisagem da ilha.</p>
+
+<h2>Trilhas</h2>
+<ul>
+<li><strong>Senda Costera:</strong> a trilha mais recomendada. Liga a baía Ensenada à região do lago Roca pela margem do canal, entre bosque e pequenas praias. São cerca de 8 quilômetros, de dificuldade moderada, e leva umas três ou quatro horas.</li>
+<li><strong>Cerro Guanaco:</strong> a caminhada mais exigente. Sobe pelo bosque e por uma turfeira até um cume com vistas amplas do canal Beagle, do lago Roca e das montanhas. É uma subida longa e íngreme, para pessoas com experiência e bom preparo físico.</li>
+<li><strong>Trilhas curtas:</strong> Laguna Negra, castoreira, mirante de Lapataia e outros percursos de poucos minutos, ideais com crianças ou se você tem pouco tempo.</li>
+</ul>
+<p>Antes de sair, confira no parque as condições das trilhas: algumas podem fechar por causa do clima ou de manutenção.</p>
+
+<h2>Fauna</h2>
+<p>Com paciência você pode ver gansos-de-magalhães (os cauquenes), que costumam andar em casais, o pica-pau-de-magalhães no bosque, condores nas alturas, raposas-vermelhas e, no litoral, aves marinhas. Lembre-se de observar sempre à distância e não alimentar os animais.</p>
+
+<h2>Quando ir</h2>
+<p>O parque abre o ano todo. No verão os dias são muito longos e é a melhor época para as trilhas. No outono os bosques ficam vermelhos e amarelos. No inverno a paisagem com neve é linda, mas os dias são curtos e algumas trilhas podem ficar fechadas ou exigir equipamento adequado.</p>
+
+<h2>Dicas práticas</h2>
+<ul>
+<li><strong>Vista-se em camadas e leve roupa impermeável:</strong> o clima fueguino muda em minutos.</li>
+<li><strong>Leve comida e água:</strong> os serviços dentro do parque são poucos.</li>
+<li><strong>Não faça fogo</strong> fora dos lugares permitidos.</li>
+<li><strong>Combine com o canal Beagle:</strong> o parque de manhã e uma navegação à tarde rendem um ótimo dia em Ushuaia.</li>
+<li><strong>Leve seu lixo de volta:</strong> o parque é uma área protegida.</li>
+</ul>

@@ -1,11 +1,12 @@
 destination: El Calafate
+updated: 2026-12-09
 
 === es
 title: Glaciar Perito Moreno: guía completa para tu visita
 meta: Cómo llegar al Perito Moreno desde El Calafate, qué ver en las pasarelas, navegaciones, caminatas sobre el hielo y consejos para planificar tu día.
 excerpt: El Perito Moreno es uno de los glaciares más impresionantes y accesibles del mundo. En esta guía te contamos cómo llegar, qué actividades hacer y cómo aprovechar el día.
 category: Destinos
-read_time: 6
+read_time: 8
 ---
 <h2>Un glaciar que se puede ver de frente</h2>
 <p>El Glaciar Perito Moreno está dentro del Parque Nacional Los Glaciares, en la provincia de Santa Cruz, declarado Patrimonio de la Humanidad por la UNESCO. Lo que lo hace único es la cercanía: desde las pasarelas lo tenés a pocos cientos de metros, con un frente de hielo de unos cinco kilómetros de ancho que se eleva varias decenas de metros sobre el lago Argentino.</p>
@@ -37,6 +38,16 @@ read_time: 6
 <h2>El fenómeno de la ruptura</h2>
 <p>Cada cierto tiempo, el avance del glaciar cierra el paso del agua entre el brazo Rico y el resto del lago. El agua acumulada presiona contra el hielo hasta que abre un túnel y el puente termina por derrumbarse. No tiene una fecha fija y puede pasar varios años sin ocurrir, pero cuando sucede atrae visitantes de todo el mundo.</p>
 
+<h2>Preguntas frecuentes</h2>
+<h3>¿Cuánto tiempo hace falta en el glaciar?</h3>
+<p>Para recorrer las pasarelas sin apuro, calculá al menos tres o cuatro horas en el lugar. Si sumás una navegación o una caminata sobre el hielo, es un día completo contando el viaje desde El Calafate.</p>
+<h3>¿Se puede ir sin excursión?</h3>
+<p>Sí. Hay buses regulares desde la terminal de El Calafate y también se puede ir en auto. La excursión suma comodidad y guía, pero no es obligatoria para visitar las pasarelas.</p>
+<h3>¿Es apto para chicos y personas mayores?</h3>
+<p>Las pasarelas sí: hay circuitos cortos y sectores accesibles, aunque algunos tramos tienen escaleras. Las caminatas sobre el hielo tienen límites de edad y requisitos de estado físico.</p>
+<h3>¿Navegación o caminata sobre el hielo?</h3>
+<p>La navegación es corta, apta para casi todos y te muestra la altura real del frente. La caminata con crampones es una experiencia única, pero más cara, con cupos limitados y requisitos. Si tenés que elegir una sola actividad extra y no te interesa caminar en el hielo, la navegación es la opción más simple.</p>
+
 <h2>Consejos prácticos</h2>
 <ul>
 <li><strong>Vestite en capas:</strong> rompeviento, abrigo y gorro, aunque sea verano.</li>
@@ -51,7 +62,7 @@ title: Perito Moreno Glacier: the complete visitor's guide
 meta: How to reach Perito Moreno from El Calafate, what to see from the walkways, boat trips, glacier hikes and tips to plan your day.
 excerpt: Perito Moreno is one of the most impressive and accessible glaciers in the world. This guide covers how to get there, what to do and how to make the most of your day.
 category: Destinations
-read_time: 6
+read_time: 8
 ---
 <h2>A glacier you can see face to face</h2>
 <p>Perito Moreno Glacier lies within Los Glaciares National Park, in Santa Cruz province, a UNESCO World Heritage Site. What makes it unique is how close you can get: from the walkways it is just a few hundred meters away, with an ice front about five kilometers wide rising several dozen meters above Lake Argentino.</p>
@@ -83,6 +94,16 @@ read_time: 6
 <h2>The ice bridge rupture</h2>
 <p>Every so often, the glacier's advance blocks the flow of water between Brazo Rico and the rest of the lake. The trapped water pushes against the ice until it carves a tunnel and the bridge eventually collapses. There is no fixed date and years can go by without it happening, but when it does, it draws visitors from all over the world.</p>
 
+<h2>Frequently asked questions</h2>
+<h3>How much time do you need at the glacier?</h3>
+<p>To walk the boardwalks without rushing, allow at least three or four hours on site. If you add a boat trip or an ice walk, it's a full day including the journey from El Calafate.</p>
+<h3>Can you go without a tour?</h3>
+<p>Yes. Regular buses leave from the El Calafate bus terminal, and you can also drive. A tour adds comfort and a guide, but it isn't required to visit the boardwalks.</p>
+<h3>Is it suitable for children and older travellers?</h3>
+<p>The boardwalks are: there are short circuits and accessible sections, although some stretches have stairs. Ice walks have age limits and fitness requirements.</p>
+<h3>Boat trip or ice walk?</h3>
+<p>The boat trip is short, suits almost everyone and shows you the true height of the ice front. The crampon walk is a unique experience, but it costs more, has limited places and requirements. If you can only pick one extra activity and walking on ice doesn't appeal, the boat trip is the simplest choice.</p>
+
 <h2>Practical tips</h2>
 <ul>
 <li><strong>Dress in layers:</strong> windbreaker, warm layer and a hat, even in summer.</li>
@@ -97,7 +118,7 @@ title: Glaciar Perito Moreno: guia completo para a sua visita
 meta: Como chegar ao Perito Moreno saindo de El Calafate, o que ver nas passarelas, navegações, caminhadas no gelo e dicas para planejar o dia.
 excerpt: O Perito Moreno é um dos glaciares mais impressionantes e acessíveis do mundo. Neste guia, contamos como chegar, quais atividades fazer e como aproveitar o dia.
 category: Destinos
-read_time: 6
+read_time: 8
 ---
 <h2>Um glaciar para ver de frente</h2>
 <p>O Glaciar Perito Moreno fica dentro do Parque Nacional Los Glaciares, na província de Santa Cruz, declarado Patrimônio da Humanidade pela UNESCO. O que o torna único é a proximidade: das passarelas, ele está a poucas centenas de metros, com uma frente de gelo de cerca de cinco quilômetros de largura que se eleva várias dezenas de metros acima do lago Argentino.</p>
@@ -128,6 +149,16 @@ read_time: 6
 
 <h2>O fenômeno da ruptura</h2>
 <p>De tempos em tempos, o avanço do glaciar bloqueia a passagem da água entre o Brazo Rico e o resto do lago. A água acumulada pressiona o gelo até abrir um túnel, e a ponte acaba desabando. Não há data fixa e podem passar vários anos sem que aconteça, mas quando acontece atrai visitantes do mundo inteiro.</p>
+
+<h2>Perguntas frequentes</h2>
+<h3>Quanto tempo é preciso na geleira?</h3>
+<p>Para percorrer as passarelas sem pressa, calcule pelo menos três ou quatro horas no local. Se incluir uma navegação ou uma caminhada no gelo, é um dia inteiro contando a viagem desde El Calafate.</p>
+<h3>Dá para ir sem passeio?</h3>
+<p>Sim. Há ônibus regulares saindo do terminal de El Calafate, e também é possível ir de carro. O passeio dá conforto e guia, mas não é obrigatório para visitar as passarelas.</p>
+<h3>É indicado para crianças e idosos?</h3>
+<p>As passarelas sim: há circuitos curtos e setores acessíveis, embora alguns trechos tenham escadas. As caminhadas no gelo têm limites de idade e exigências de preparo físico.</p>
+<h3>Navegação ou caminhada no gelo?</h3>
+<p>A navegação é curta, serve para quase todos e mostra a altura real da frente de gelo. A caminhada com crampons é uma experiência única, mas é mais cara, tem vagas limitadas e exigências. Se você só pode escolher uma atividade extra e não tem interesse em caminhar no gelo, a navegação é a opção mais simples.</p>
 
 <h2>Dicas práticas</h2>
 <ul>
