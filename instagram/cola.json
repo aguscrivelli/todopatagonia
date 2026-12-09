@@ -1039,7 +1039,7 @@
   {
     "id": "17-paine-w-vs-o",
     "tipo": "carrusel",
-    "link": "/destinos/torres-del-paine.html",
+    "link": "/blog/circuito-w-torres-del-paine.html",
     "foto": {
       "buscar": "Torres del Paine Base Las Torres"
     },
@@ -1086,21 +1086,6 @@
     ]
   },
   {
-    "id": "f04-lobos-marinos",
-    "tipo": "foto",
-    "link": "/destinos/peninsula-valdes.html",
-    "foto": {
-      "buscar": "lobos marinos Península Valdés"
-    },
-    "lugar": "Península Valdés",
-    "texto": "Lobos marinos tomando sol en la costa de Chubut 🦭 Ellos sí que entienden las vacaciones.",
-    "hashtags": [
-      "PeninsulaValdes",
-      "Chubut",
-      "FaunaPatagonica"
-    ]
-  },
-  {
     "id": "18-pinguinos-martillo",
     "tipo": "carrusel",
     "link": "/destinos/ushuaia.html",
@@ -1143,6 +1128,21 @@
       "titulo": "Guía de Ushuaia",
       "texto": "Todas las excursiones del fin del mundo."
     }
+  },
+  {
+    "id": "f04-lobos-marinos",
+    "tipo": "foto",
+    "link": "/destinos/peninsula-valdes.html",
+    "foto": {
+      "buscar": "lobos marinos Península Valdés"
+    },
+    "lugar": "Península Valdés",
+    "texto": "Lobos marinos tomando sol en la costa de Chubut 🦭 Ellos sí que entienden las vacaciones.",
+    "hashtags": [
+      "PeninsulaValdes",
+      "Chubut",
+      "FaunaPatagonica"
+    ]
   },
   {
     "id": "19-ruta-7-dias",
@@ -1199,21 +1199,6 @@
     ]
   },
   {
-    "id": "f05-lengas-otono",
-    "tipo": "foto",
-    "link": "/destinos/el-bolson.html",
-    "foto": {
-      "buscar": "lengas otoño"
-    },
-    "lugar": "Otoño en la Patagonia",
-    "texto": "Otoño al pie del cerro Piltriquitrón, en El Bolsón 🍂 Entre marzo y abril el sur se pinta de rojo y amarillo.",
-    "hashtags": [
-      "ElBolson",
-      "OtoñoEnPatagonia",
-      "Patagonia"
-    ]
-  },
-  {
     "id": "34-el-bolson",
     "tipo": "carrusel",
     "link": "/destinos/el-bolson.html",
@@ -1260,6 +1245,29 @@
       "Ruta40",
       "Patagonia",
       "ViajarPorArgentina"
+    ]
+  },
+  {
+    "id": "g03-ruta-y-estepa",
+    "tipo": "galeria",
+    "link": "/destinos.html",
+    "fotos": [
+      {
+        "buscar": "Ruta 40 Patagonia"
+      },
+      {
+        "buscar": "guanaco estepa Patagonia"
+      },
+      {
+        "buscar": "Patagonia road clouds"
+      }
+    ],
+    "lugar": "Ruta 40",
+    "texto": "Ruta larga, cielo enorme y algún guanaco que se cruza 🛣️\n\n¿Te animás a manejar la Patagonia?",
+    "hashtags": [
+      "Ruta40",
+      "RoadTrip",
+      "Patagonia"
     ]
   },
   {
@@ -1317,29 +1325,6 @@
     ]
   },
   {
-    "id": "g03-ruta-y-estepa",
-    "tipo": "galeria",
-    "link": "/destinos.html",
-    "fotos": [
-      {
-        "buscar": "Ruta 40 Patagonia"
-      },
-      {
-        "buscar": "guanaco estepa Patagonia"
-      },
-      {
-        "buscar": "Patagonia road clouds"
-      }
-    ],
-    "lugar": "Ruta 40",
-    "texto": "Ruta larga, cielo enorme y algún guanaco que se cruza 🛣️\n\n¿Te animás a manejar la Patagonia?",
-    "hashtags": [
-      "Ruta40",
-      "RoadTrip",
-      "Patagonia"
-    ]
-  },
-  {
     "id": "33-puerto-natales",
     "tipo": "carrusel",
     "link": "/destinos/puerto-natales.html",
@@ -1386,6 +1371,21 @@
       "Patagonia",
       "Trekking",
       "Chile"
+    ]
+  },
+  {
+    "id": "f05-lengas-otono",
+    "tipo": "foto",
+    "link": "/destinos/el-bolson.html",
+    "foto": {
+      "buscar": "lengas otoño"
+    },
+    "lugar": "Otoño en la Patagonia",
+    "texto": "Otoño al pie del cerro Piltriquitrón, en El Bolsón 🍂 Entre marzo y abril el sur se pinta de rojo y amarillo.",
+    "hashtags": [
+      "ElBolson",
+      "OtoñoEnPatagonia",
+      "Patagonia"
     ]
   },
   {
@@ -1438,21 +1438,6 @@
     }
   },
   {
-    "id": "f06-glaciar-grey",
-    "tipo": "foto",
-    "link": "/destinos/torres-del-paine.html",
-    "foto": {
-      "buscar": "Glaciar Grey témpanos"
-    },
-    "lugar": "Glaciar Grey",
-    "texto": "Témpanos del glaciar Grey, en Torres del Paine. Ese celeste no tiene filtro.",
-    "hashtags": [
-      "TorresDelPaine",
-      "GlaciarGrey",
-      "Patagonia"
-    ]
-  },
-  {
     "id": "35-capillas-marmol",
     "tipo": "carrusel",
     "link": "/destinos/puerto-rio-tranquilo.html",
@@ -1502,6 +1487,21 @@
     ]
   },
   {
+    "id": "f06-glaciar-grey",
+    "tipo": "foto",
+    "link": "/destinos/torres-del-paine.html",
+    "foto": {
+      "buscar": "Glaciar Grey témpanos"
+    },
+    "lugar": "Glaciar Grey",
+    "texto": "Témpanos del glaciar Grey, en Torres del Paine. Ese celeste no tiene filtro.",
+    "hashtags": [
+      "TorresDelPaine",
+      "GlaciarGrey",
+      "Patagonia"
+    ]
+  },
+  {
     "id": "24-campanario",
     "tipo": "carrusel",
     "link": "/destinos/bariloche.html",
@@ -1544,29 +1544,6 @@
       "titulo": "Guía de Bariloche",
       "texto": "Qué hacer, cuándo ir y dónde dormir."
     }
-  },
-  {
-    "id": "g04-un-dia-en-el-chalten",
-    "tipo": "galeria",
-    "link": "/destinos/el-chalten.html",
-    "fotos": [
-      {
-        "buscar": "El Chaltén pueblo"
-      },
-      {
-        "buscar": "Río de las Vueltas"
-      },
-      {
-        "buscar": "Laguna Capri Fitz Roy"
-      }
-    ],
-    "lugar": "El Chaltén",
-    "texto": "Un día cualquiera en El Chaltén: pueblo chico, río y montaña.\n\n¿Ya lo conocés?",
-    "hashtags": [
-      "ElChalten",
-      "Trekking",
-      "Patagonia"
-    ]
   },
   {
     "id": "25-san-martin-andes",
@@ -1615,6 +1592,29 @@
       "Patagonia",
       "ViajarPorArgentina",
       "Chapelco"
+    ]
+  },
+  {
+    "id": "g04-un-dia-en-el-chalten",
+    "tipo": "galeria",
+    "link": "/destinos/el-chalten.html",
+    "fotos": [
+      {
+        "buscar": "El Chaltén pueblo"
+      },
+      {
+        "buscar": "Río de las Vueltas"
+      },
+      {
+        "buscar": "Laguna Capri Fitz Roy"
+      }
+    ],
+    "lugar": "El Chaltén",
+    "texto": "Un día cualquiera en El Chaltén: pueblo chico, río y montaña.\n\n¿Ya lo conocés?",
+    "hashtags": [
+      "ElChalten",
+      "Trekking",
+      "Patagonia"
     ]
   },
   {
@@ -1667,21 +1667,6 @@
     }
   },
   {
-    "id": "f07-lago-lacar",
-    "tipo": "foto",
-    "link": "/destinos.html",
-    "foto": {
-      "buscar": "Lago Lácar"
-    },
-    "lugar": "Lago Lácar",
-    "texto": "El lago Lácar, en San Martín de los Andes. Buen lugar para no hacer nada un rato.",
-    "hashtags": [
-      "SanMartinDeLosAndes",
-      "Neuquen",
-      "Patagonia"
-    ]
-  },
-  {
     "id": "26-faro-eclaireurs",
     "tipo": "carrusel",
     "link": "/destinos/ushuaia.html",
@@ -1731,6 +1716,21 @@
     }
   },
   {
+    "id": "f07-lago-lacar",
+    "tipo": "foto",
+    "link": "/destinos.html",
+    "foto": {
+      "buscar": "Lago Lácar"
+    },
+    "lugar": "Lago Lácar",
+    "texto": "El lago Lácar, en San Martín de los Andes. Buen lugar para no hacer nada un rato.",
+    "hashtags": [
+      "SanMartinDeLosAndes",
+      "Neuquen",
+      "Patagonia"
+    ]
+  },
+  {
     "id": "36-esquel-trevelin",
     "tipo": "carrusel",
     "link": "/destinos/esquel.html",
@@ -1777,21 +1777,6 @@
       "Chubut",
       "Patagonia",
       "ViajarPorArgentina"
-    ]
-  },
-  {
-    "id": "f08-pinguinos-rey",
-    "tipo": "foto",
-    "link": "/blog/",
-    "foto": {
-      "buscar": "pingüino rey Bahía Inútil"
-    },
-    "lugar": "Pingüinos rey",
-    "texto": "Pingüinos rey en Bahía Inútil, en la Tierra del Fuego chilena 🐧 Es una de las pocas colonias de esta especie en Sudamérica.",
-    "hashtags": [
-      "PinguinoRey",
-      "TierraDelFuego",
-      "FaunaPatagonica"
     ]
   },
   {
@@ -1849,9 +1834,24 @@
     ]
   },
   {
+    "id": "f08-pinguinos-rey",
+    "tipo": "foto",
+    "link": "/blog/",
+    "foto": {
+      "buscar": "pingüino rey Bahía Inútil"
+    },
+    "lugar": "Pingüinos rey",
+    "texto": "Pingüinos rey en Bahía Inútil, en la Tierra del Fuego chilena 🐧 Es una de las pocas colonias de esta especie en Sudamérica.",
+    "hashtags": [
+      "PinguinoRey",
+      "TierraDelFuego",
+      "FaunaPatagonica"
+    ]
+  },
+  {
     "id": "28-siete-lagos",
     "tipo": "carrusel",
-    "link": "/blog/alojamiento-en-san-martin-de-los-andes-guia-completa.html",
+    "link": "/blog/camino-de-los-siete-lagos.html",
     "foto": {
       "archivo": "CAMINO_DE_LOS_SIETE_LAGOS.JPG"
     },
@@ -1942,6 +1942,22 @@
     ]
   },
   {
+    "id": "f09-cuernos-del-paine",
+    "tipo": "foto",
+    "link": "/blog/circuito-w-torres-del-paine.html",
+    "foto": {
+      "buscar": "Cuernos del Paine"
+    },
+    "lugar": "Cuernos del Paine",
+    "texto": "Los Cuernos del Paine, una de las vistas que acompañan buena parte del Circuito W 🏔️",
+    "hashtags": [
+      "TorresDelPaine",
+      "CuernosDelPaine",
+      "Patagonia",
+      "Chile"
+    ]
+  },
+  {
     "id": "37-punta-tombo",
     "tipo": "carrusel",
     "link": "/destinos/puerto-madryn.html",
@@ -1988,6 +2004,201 @@
       "Trelew",
       "Patagonia",
       "ViajarPorArgentina"
+    ]
+  },
+  {
+    "id": "38-cuando-viajar",
+    "tipo": "carrusel",
+    "link": "/blog/cuando-viajar-a-la-patagonia.html",
+    "foto": {
+      "buscar": "Laguna de los Tres"
+    },
+    "slides": [
+      {
+        "antetitulo": "Patagonia",
+        "titulo": "¿Cuándo conviene viajar?",
+        "texto": "Depende de qué querés ver. Así es cada estación en el sur."
+      },
+      {
+        "numero": 1,
+        "titulo": "Verano: días larguísimos",
+        "texto": "De diciembre a febrero todo funciona y hay luz hasta tarde. También es lo más concurrido."
+      },
+      {
+        "numero": 2,
+        "titulo": "Otoño: bosques de colores",
+        "texto": "En abril las lengas se ponen rojas y hay mucha menos gente."
+      },
+      {
+        "numero": 3,
+        "titulo": "Invierno: nieve y ballenas",
+        "texto": "Esquí en la cordillera y, desde junio aproximadamente, ballenas en Península Valdés."
+      },
+      {
+        "numero": 4,
+        "titulo": "Primavera: el despertar",
+        "texto": "Ballenas, pingüinos que llegan a sus colonias y senderos que se van abriendo."
+      }
+    ],
+    "cierre": {
+      "titulo": "La guía completa por estación",
+      "texto": "Qué época conviene en el sur, en los lagos y en la costa."
+    },
+    "texto": "🗓️ ¿Cuál es la mejor época para la Patagonia? La respuesta corta: depende de qué quieras ver.\n\nGlaciares y trekking, ballenas, nieve o colores de otoño: cada estación tiene lo suyo, y no es igual en el sur que en los lagos o en la costa.\n\n👉 La guía completa en todopatagonia.com (link en la bio).\n\n¿Vos en qué época fuiste o pensás ir? 👇",
+    "hashtags": [
+      "Patagonia",
+      "PatagoniaArgentina",
+      "ViajarPorArgentina",
+      "CuandoViajar",
+      "Otoño",
+      "Trekking",
+      "Travel"
+    ]
+  },
+  {
+    "id": "g05-siete-lagos",
+    "tipo": "galeria",
+    "link": "/blog/camino-de-los-siete-lagos.html",
+    "fotos": [
+      {
+        "buscar": "Lago Correntoso"
+      },
+      {
+        "buscar": "Lago Villarino"
+      },
+      {
+        "buscar": "Lago Espejo Neuquén"
+      }
+    ],
+    "lugar": "Camino de los Siete Lagos",
+    "texto": "Tres paradas del Camino de los Siete Lagos 🚗\n\n¿Cuál te gusta más?",
+    "hashtags": [
+      "SieteLagos",
+      "Neuquen",
+      "VillaLaAngostura",
+      "SanMartinDeLosAndes"
+    ]
+  },
+  {
+    "id": "39-que-llevar",
+    "tipo": "carrusel",
+    "link": "/blog/que-llevar-a-la-patagonia.html",
+    "foto": {
+      "buscar": "Cerro Torre"
+    },
+    "slides": [
+      {
+        "antetitulo": "Antes de viajar",
+        "titulo": "Qué llevar a la Patagonia",
+        "texto": "La regla de oro: vestirse en capas."
+      },
+      {
+        "numero": 1,
+        "titulo": "Primera capa térmica",
+        "texto": "Que saque la humedad del cuerpo. El algodón tarda en secarse y da frío."
+      },
+      {
+        "numero": 2,
+        "titulo": "Abrigo intermedio",
+        "texto": "Un polar o una campera liviana: es la capa que retiene el calor."
+      },
+      {
+        "numero": 3,
+        "titulo": "Rompevientos impermeable",
+        "texto": "Indispensable incluso en verano. El viento pesa tanto como la lluvia."
+      },
+      {
+        "numero": 4,
+        "titulo": "Calzado ya usado",
+        "texto": "Zapatillas o botas de trekking con buena suela. Nunca las estrenes en el viaje."
+      },
+      {
+        "numero": 5,
+        "titulo": "Sol, aunque haga frío",
+        "texto": "Anteojos, protector solar y protector labial. El reflejo en el hielo es intenso."
+      }
+    ],
+    "cierre": {
+      "titulo": "La lista completa",
+      "texto": "Ropa, equipo, botiquín y documentos, estación por estación."
+    },
+    "texto": "🎒 En la Patagonia podés tener sol, viento, lluvia y frío en un mismo día. Por eso la clave no es llevar mucha ropa, sino la correcta.\n\nTe dejamos lo básico para armar la valija sin llevar de más ni quedarte corto.\n\n👉 La lista completa en todopatagonia.com (link en la bio).\n\n💾 Guardalo para cuando armes la valija.",
+    "hashtags": [
+      "Patagonia",
+      "QueLlevar",
+      "Trekking",
+      "ViajarPorArgentina",
+      "PatagoniaArgentina",
+      "TipsDeViaje"
+    ]
+  },
+  {
+    "id": "40-circuito-w-pasos",
+    "tipo": "carrusel",
+    "link": "/blog/circuito-w-torres-del-paine.html",
+    "foto": {
+      "buscar": "Torres del Paine"
+    },
+    "slides": [
+      {
+        "antetitulo": "Torres del Paine",
+        "titulo": "Circuito W: cómo planificarlo",
+        "texto": "Cuatro o cinco días entre las Torres, el valle del Francés y el glaciar Grey."
+      },
+      {
+        "numero": 1,
+        "titulo": "Primero, el alojamiento",
+        "texto": "Para dormir en el circuito hay que reservar cada noche antes. En temporada alta se agota con meses."
+      },
+      {
+        "numero": 2,
+        "titulo": "Elegí el sentido",
+        "texto": "De este a oeste empezás por las Torres; de oeste a este las dejás para el final."
+      },
+      {
+        "numero": 3,
+        "titulo": "La base es Puerto Natales",
+        "texto": "Desde ahí salen los buses al parque, a unas dos horas."
+      },
+      {
+        "numero": 4,
+        "titulo": "Dejá un día de margen",
+        "texto": "El viento y la lluvia pueden obligarte a cambiar planes."
+      },
+      {
+        "numero": 5,
+        "titulo": "Fuego, prohibido",
+        "texto": "Solo se cocina en las zonas habilitadas de los campings."
+      }
+    ],
+    "cierre": {
+      "titulo": "La guía completa del Circuito W",
+      "texto": "Tramos, temporada, reservas y qué llevar."
+    },
+    "texto": "🥾 El Circuito W es el trekking más famoso de la Patagonia chilena. Y como casi todo en Torres del Paine, se organiza con tiempo.\n\nTe contamos los pasos clave para planificarlo sin sorpresas.\n\n👉 La guía completa en todopatagonia.com (link en la bio).\n\n¿Lo hiciste o lo tenés pendiente? 👇",
+    "hashtags": [
+      "CircuitoW",
+      "TorresDelPaine",
+      "Trekking",
+      "Patagonia",
+      "Chile",
+      "Hiking",
+      "PuertoNatales"
+    ]
+  },
+  {
+    "id": "f10-lago-nahuel-huapi",
+    "tipo": "foto",
+    "link": "/destinos/bariloche.html",
+    "foto": {
+      "buscar": "Lago Nahuel Huapi"
+    },
+    "lugar": "Lago Nahuel Huapi",
+    "texto": "Atardecer sobre el Nahuel Huapi. Pocas cosas tan de Bariloche 🌅",
+    "hashtags": [
+      "Bariloche",
+      "NahuelHuapi",
+      "Patagonia"
     ]
   }
 ]
