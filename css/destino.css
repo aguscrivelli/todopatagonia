@@ -287,3 +287,7 @@
     grid-template-columns: 1fr;
   }
 }
+
+/* Preguntas frecuentes en las guías de destino */
+.dest-faq h3 { font-size: 1.05rem; margin: 20px 0 6px; color: #1a3a5c; }
+.dest-faq p { margin: 0; line-height: 1.6; }

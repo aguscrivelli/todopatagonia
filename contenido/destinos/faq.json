@@ -1,0 +1,102 @@
+{
+  "el-calafate": {
+    "es": [
+      ["¿Cuántos días conviene quedarse en El Calafate?", "Con dos o tres días alcanzás para el Perito Moreno y una navegación por el lago Argentino. Si además querés ir a El Chaltén, sumá al menos dos o tres días más allá."],
+      ["¿Se puede visitar el Perito Moreno sin excursión?", "Sí. Hay buses regulares desde la terminal de El Calafate y también se puede ir en auto, a unos 80 kilómetros por camino asfaltado."],
+      ["¿Cuál es la mejor época para ir?", "De octubre a abril funcionan todas las excursiones y los días son largos. En invierno hay menos gente y el glaciar se visita igual, aunque algunas actividades no operan."],
+      ["¿Cómo sigo viaje desde El Calafate?", "Por tierra a El Chaltén, en unas tres horas, o a Puerto Natales, en Chile, para Torres del Paine. En avión, hay conexiones con Ushuaia y otras ciudades según la temporada."]
+    ],
+    "en": [
+      ["How many days should I spend in El Calafate?", "Two or three days are enough for Perito Moreno and a boat trip on Lake Argentino. If you also want to visit El Chaltén, add at least two or three more days there."],
+      ["Can I visit Perito Moreno without a tour?", "Yes. Regular buses leave from the El Calafate bus terminal, and you can also drive the roughly 80 kilometres on a paved road."],
+      ["When is the best time to go?", "From October to April all excursions run and the days are long. In winter there are fewer people and the glacier can still be visited, although some activities don't operate."],
+      ["Where can I go next from El Calafate?", "Overland to El Chaltén, about three hours away, or to Puerto Natales in Chile for Torres del Paine. By air, there are connections to Ushuaia and other cities depending on the season."]
+    ],
+    "pt": [
+      ["Quantos dias ficar em El Calafate?", "Com dois ou três dias dá para o Perito Moreno e uma navegação pelo lago Argentino. Se também quiser ir a El Chaltén, acrescente pelo menos mais dois ou três dias lá."],
+      ["Dá para visitar o Perito Moreno sem passeio?", "Sim. Há ônibus regulares saindo do terminal de El Calafate, e também é possível ir de carro, cerca de 80 quilômetros por estrada asfaltada."],
+      ["Qual é a melhor época para ir?", "De outubro a abril todos os passeios funcionam e os dias são longos. No inverno há menos gente e a geleira continua aberta, embora algumas atividades não operem."],
+      ["Para onde seguir viagem desde El Calafate?", "Por terra para El Chaltén, em cerca de três horas, ou para Puerto Natales, no Chile, para Torres del Paine. De avião, há conexões com Ushuaia e outras cidades conforme a temporada."]
+    ]
+  },
+  "el-chalten": {
+    "es": [
+      ["¿Cuántos días conviene quedarse en El Chaltén?", "Al menos dos días completos para hacer los dos grandes senderos, Laguna de los Tres y Laguna Torre. Un tercer día te da margen por si el clima tapa las montañas."],
+      ["¿Se necesita guía para los senderos?", "No para los senderos principales, que están señalizados y salen desde el pueblo. Sí conviene ir con guía para actividades sobre glaciares o recorridos fuera de los caminos marcados."],
+      ["¿Hay que pagar entrada para hacer los senderos?", "Los senderos están dentro del Parque Nacional Los Glaciares. Consultá en el centro de visitantes las condiciones de acceso y la tarifa vigente."],
+      ["¿Se puede ir a El Chaltén en invierno?", "Sí, pero muchos alojamientos y servicios cierran y algunos senderos pueden tener nieve o hielo. La temporada fuerte va de octubre a abril."]
+    ],
+    "en": [
+      ["How many days should I spend in El Chaltén?", "At least two full days to do the two big trails, Laguna de los Tres and Laguna Torre. A third day gives you slack in case clouds hide the mountains."],
+      ["Do I need a guide for the trails?", "Not for the main trails, which are signposted and start in town. A guide is advisable for glacier activities or routes off the marked paths."],
+      ["Is there a fee to hike the trails?", "The trails are inside Los Glaciares National Park. Check access conditions and the current fee at the visitor centre."],
+      ["Can I visit El Chaltén in winter?", "Yes, but many lodgings and services close and some trails may have snow or ice. The main season runs from October to April."]
+    ],
+    "pt": [
+      ["Quantos dias ficar em El Chaltén?", "Pelo menos dois dias inteiros para fazer as duas grandes trilhas, Laguna de los Tres e Laguna Torre. Um terceiro dia dá margem caso as nuvens escondam as montanhas."],
+      ["É preciso guia para as trilhas?", "Não para as trilhas principais, que são sinalizadas e saem da cidade. Vale ir com guia em atividades sobre geleiras ou percursos fora das trilhas marcadas."],
+      ["É preciso pagar entrada para fazer as trilhas?", "As trilhas ficam dentro do Parque Nacional Los Glaciares. Confira no centro de visitantes as condições de acesso e a tarifa vigente."],
+      ["Dá para ir a El Chaltén no inverno?", "Sim, mas muitas hospedagens e serviços fecham e algumas trilhas podem ter neve ou gelo. A temporada forte vai de outubro a abril."]
+    ]
+  },
+  "bariloche": {
+    "es": [
+      ["¿Cuántos días conviene quedarse en Bariloche?", "Con cuatro o cinco días podés hacer el Circuito Chico, subir a algún cerro, navegar el Nahuel Huapi y hacer una excursión larga, como el Camino de los Siete Lagos."],
+      ["¿Cuándo es mejor ir, en verano o en invierno?", "Depende de lo que busques: el verano es ideal para lagos, playas y trekking; el invierno, para la nieve y el esquí en el cerro Catedral. El otoño suma colores y menos gente."],
+      ["¿Hace falta auto en Bariloche?", "No es imprescindible: hay colectivos urbanos y muchas excursiones. Pero el auto da libertad para el Circuito Chico, los miradores y los pueblos cercanos."],
+      ["¿Qué excursiones no hay que perderse?", "El Circuito Chico con el cerro Campanario, la navegación a isla Victoria y el bosque de arrayanes, el cerro Tronador y el Camino de los Siete Lagos."]
+    ],
+    "en": [
+      ["How many days should I spend in Bariloche?", "Four or five days let you do the Circuito Chico, go up a mountain, take a boat on Nahuel Huapi and do a longer trip such as the Seven Lakes Road."],
+      ["Is it better to go in summer or winter?", "It depends on what you want: summer is ideal for lakes, beaches and hiking; winter for snow and skiing on Cerro Catedral. Autumn adds colours and fewer people."],
+      ["Do I need a car in Bariloche?", "It isn't essential: there are city buses and plenty of tours. But a car gives you freedom for the Circuito Chico, the viewpoints and nearby towns."],
+      ["Which trips shouldn't I miss?", "The Circuito Chico with Cerro Campanario, the boat trip to Victoria Island and the myrtle forest, Mount Tronador and the Seven Lakes Road."]
+    ],
+    "pt": [
+      ["Quantos dias ficar em Bariloche?", "Com quatro ou cinco dias dá para fazer o Circuito Chico, subir algum cerro, navegar no Nahuel Huapi e fazer um passeio longo, como o Caminho dos Sete Lagos."],
+      ["É melhor ir no verão ou no inverno?", "Depende do que você busca: o verão é ideal para lagos, praias e trekking; o inverno, para a neve e o esqui no cerro Catedral. O outono traz cores e menos gente."],
+      ["É preciso carro em Bariloche?", "Não é indispensável: há ônibus urbanos e muitos passeios. Mas o carro dá liberdade para o Circuito Chico, os mirantes e as cidades próximas."],
+      ["Quais passeios não dá para perder?", "O Circuito Chico com o cerro Campanario, a navegação à ilha Victoria e ao bosque de arrayanes, o cerro Tronador e o Caminho dos Sete Lagos."]
+    ]
+  },
+  "ushuaia": {
+    "es": [
+      ["¿Cuántos días conviene quedarse en Ushuaia?", "Tres días alcanzan para navegar el canal Beagle, recorrer el Parque Nacional Tierra del Fuego y hacer una caminata, como la de la laguna Esmeralda."],
+      ["¿Cuándo se ven pingüinos?", "En la isla Martillo, sobre el canal Beagle, la temporada va aproximadamente de octubre a marzo. Las salidas que permiten caminar por la isla tienen cupos muy limitados."],
+      ["¿Hace frío en Ushuaia en verano?", "Sí, más de lo que muchos esperan: los días son frescos, el clima cambia rápido y puede llover o nevar incluso en verano. Llevá abrigo y ropa impermeable."],
+      ["¿Qué se puede hacer en invierno?", "Es temporada de nieve: esquí, caminatas con raquetas, trineos y paisajes nevados. Los días son cortos y algunas excursiones cambian o no operan."]
+    ],
+    "en": [
+      ["How many days should I spend in Ushuaia?", "Three days are enough to sail the Beagle Channel, explore Tierra del Fuego National Park and do a hike, such as the one to Laguna Esmeralda."],
+      ["When can I see penguins?", "On Martillo Island, on the Beagle Channel, the season runs roughly from October to March. Trips that let you walk on the island have very limited places."],
+      ["Is Ushuaia cold in summer?", "Yes, more than many people expect: days are cool, the weather changes quickly and it can rain or even snow in summer. Bring warm and waterproof clothing."],
+      ["What can I do in winter?", "It's snow season: skiing, snowshoeing, sled rides and snowy landscapes. Days are short and some excursions change or don't run."]
+    ],
+    "pt": [
+      ["Quantos dias ficar em Ushuaia?", "Três dias bastam para navegar pelo canal Beagle, conhecer o Parque Nacional Terra do Fogo e fazer uma caminhada, como a da Laguna Esmeralda."],
+      ["Quando dá para ver pinguins?", "Na ilha Martillo, no canal Beagle, a temporada vai aproximadamente de outubro a março. As saídas que permitem caminhar pela ilha têm vagas muito limitadas."],
+      ["Faz frio em Ushuaia no verão?", "Sim, mais do que muitos imaginam: os dias são frescos, o clima muda rápido e pode chover ou nevar mesmo no verão. Leve agasalho e roupa impermeável."],
+      ["O que fazer no inverno?", "É temporada de neve: esqui, caminhadas com raquetes, passeios de trenó e paisagens nevadas. Os dias são curtos e alguns passeios mudam ou não operam."]
+    ]
+  },
+  "torres-del-paine": {
+    "es": [
+      ["¿Se puede visitar Torres del Paine en un día?", "Sí, con una excursión de día completo desde Puerto Natales que recorre los miradores principales, o caminando hasta la base de las Torres. Para el Circuito W hacen falta cuatro o cinco días."],
+      ["¿Hay que reservar para dormir en el parque?", "Sí. Para pasar la noche en refugios o campings del circuito hay que tener la reserva antes de llegar, y en temporada alta se agotan con meses de anticipación."],
+      ["¿Cómo se llega desde Argentina?", "Lo más común es cruzar desde El Calafate a Puerto Natales por tierra, con trámites de migración y aduana en ambos países, y desde ahí ir al parque."],
+      ["¿Cuál es la mejor época?", "De octubre a abril, con los refugios abiertos y transporte regular. En temporada baja, algunos sectores solo se recorren con guías autorizados."]
+    ],
+    "en": [
+      ["Can I visit Torres del Paine in one day?", "Yes, on a full-day tour from Puerto Natales covering the main viewpoints, or by hiking to the base of the Towers. The W Trek takes four or five days."],
+      ["Do I need to book to sleep in the park?", "Yes. To stay overnight in refuges or campsites on the trek you need a booking before you arrive, and in high season they sell out months ahead."],
+      ["How do I get there from Argentina?", "The usual route is overland from El Calafate to Puerto Natales, with immigration and customs formalities in both countries, and from there to the park."],
+      ["When is the best time to go?", "From October to April, with refuges open and regular transport. In the low season, some sections can only be walked with authorised guides."]
+    ],
+    "pt": [
+      ["Dá para visitar Torres del Paine em um dia?", "Sim, com um passeio de dia inteiro saindo de Puerto Natales pelos principais mirantes, ou caminhando até a base das Torres. Para o Circuito W são necessários quatro ou cinco dias."],
+      ["É preciso reservar para dormir no parque?", "Sim. Para passar a noite em refúgios ou campings do circuito é preciso ter a reserva antes de chegar, e na alta temporada as vagas esgotam com meses de antecedência."],
+      ["Como chegar desde a Argentina?", "O mais comum é atravessar de El Calafate a Puerto Natales por terra, com trâmites de migração e alfândega nos dois países, e de lá ir ao parque."],
+      ["Qual é a melhor época?", "De outubro a abril, com refúgios abertos e transporte regular. Na baixa temporada, alguns setores só podem ser percorridos com guias autorizados."]
+    ]
+  }
+}
