@@ -115,6 +115,24 @@ def esenciales(articulos, lang):
             f'      <ul class="enlaces-relacionados">{items}</ul>\n    </div>\n  </section>\n\n  ')
 
 
+TITULO_FAQ = {"es": "Preguntas frecuentes", "en": "Frequently asked questions", "pt": "Perguntas frequentes"}
+_FAQ = None
+
+
+def faq_destino(slug, lang):
+    """Sección de preguntas frecuentes de una guía de destino (contenido/destinos/faq.json)."""
+    global _FAQ
+    if _FAQ is None:
+        ruta = Path("contenido/destinos/faq.json")
+        _FAQ = json.loads(ruta.read_text(encoding="utf-8")) if ruta.exists() else {}
+    preguntas = _FAQ.get(slug, {}).get(lang)
+    if not preguntas:
+        return ""
+    cuerpo = "".join(f"\n        <h3>{escape(q)}</h3>\n        <p>{escape(a)}</p>" for q, a in preguntas)
+    return (f'<section class="dest-section dest-faq">\n        <h2>{TITULO_FAQ[lang]}</h2>{cuerpo}\n'
+            f'      </section>\n\n      ')
+
+
 def aplicar_estaticos(path, html, datos=None):
     activos, fotos, articulos = datos or _datos()
     lang = idioma(path)
@@ -123,6 +141,11 @@ def aplicar_estaticos(path, html, datos=None):
         tarjetas, creditos = tarjetas_destinos(activos, fotos, lang)
         html = _llenar(html, "destinos-grid", tarjetas, creditos)
         html = html.replace("cargarDestinos();\n", "if (!document.getElementById('destinos-grid').dataset.estatico) cargarDestinos();\n", 1)
+    elif resto.startswith("destinos/") and "dest-faq" not in html:
+        seccion = faq_destino(resto[len("destinos/"):-len(".html")], lang)
+        marca = '<section class="dest-section dest-cercanos">'
+        if seccion and marca in html:
+            html = html.replace(marca, seccion + marca, 1)
     elif resto == "blog/index.html":
         lista = "".join(tarjeta_articulo(a, lang, "h2") for a in articulos[lang])
         for grid in ("all-articles", "blog-grid"):
