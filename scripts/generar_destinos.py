@@ -11,6 +11,8 @@ import urllib.request
 import urllib.parse
 import random
 from pathlib import Path
+
+from gyg import url as gyg_url
 from datetime import datetime
 
 try:
@@ -422,7 +424,7 @@ def render_destino_html(destino_info, contenido, idioma_cfg, foto):
 
       <div class="dest-tours-cta">
         <h3>{cfg['cta_tours'].replace('{dest}', nombre)}</h3>
-        <a href="https://www.getyourguide.com/s/?q={gyg_dest}&partner_id={GYG_AFFILIATE}"
+        <a href="{gyg_url(nombre)}"
            target="_blank" rel="noopener sponsored" class="btn-primary">
           {cfg['cta_tours_btn']}
         </a>

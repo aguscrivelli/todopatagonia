@@ -12,6 +12,8 @@ import urllib.parse
 from datetime import datetime
 from pathlib import Path
 
+from gyg import url as gyg_url
+
 import anthropic
 from slugify import slugify
 
@@ -199,7 +201,7 @@ def get_template_articulo(idioma_cfg, slug, css_prefix="../"):
 
         <div class="article-tours-cta">
           <h3>{idioma_cfg['cta_tours'].replace('{dest}', '{destination}')}</h3>
-          <a href="https://www.getyourguide.com/s/?q={{destination_encoded}}&partner_id={{gyg_affiliate}}"
+          <a href="{{gyg_url}}"
              target="_blank" rel="noopener sponsored" class="btn-primary">
             {idioma_cfg['cta_tours_btn']}
           </a>
@@ -396,6 +398,7 @@ def guardar_articulo(destino, articulo_data, idioma="es", foto=None, slug=None):
         body_html=articulo_data["body_html"],
         booking_affiliate=BOOKING_AFFILIATE,
         gyg_affiliate=GYG_AFFILIATE,
+        gyg_url=gyg_url(destino["nombre"]),
         hero_image_html=hero_image_html,
         og_image_tag=og_image_tag,
     )

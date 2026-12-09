@@ -12,6 +12,8 @@ import os
 import json
 from pathlib import Path
 from html import escape
+
+from gyg import url as url_gyg
 from datetime import datetime
 
 try:
@@ -496,7 +498,7 @@ def render_actividades_html(contenido, cfg):
     cats_html = ""
     for cat in contenido.get("categories", []):
         spots = "".join(f"<li>{s}</li>" for s in cat.get("top_spots", []))
-        gyg_url = f"https://www.getyourguide.com/patagonia-l97178/?q={cat['gyg_query'].replace(' ', '+')}&partner_id={GYG_AFFILIATE}"
+        gyg_url = url_gyg(cat.get('gyg_query'))
         foto = foto_actividad(cat.get("gyg_query", ""))
         if foto:
             cabecera = f"""<a href="{gyg_url}" target="_blank" rel="noopener sponsored" class="act-card-foto">
@@ -544,7 +546,7 @@ def render_actividades_html(contenido, cfg):
         for t in contenido.get("practical_tips", [])
     )
 
-    gyg_main = f"https://www.getyourguide.com/patagonia-l97178/?partner_id={GYG_AFFILIATE}"
+    gyg_main = url_gyg()
     booking_main = f"https://www.booking.com/region/ar/patagonia.html?aid={BOOKING_AFFILIATE}"
 
     page = f"""<!DOCTYPE html>
