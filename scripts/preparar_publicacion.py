@@ -2,6 +2,7 @@
 import shutil
 from pathlib import Path
 
+from gyg import corregir as corregir_gyg
 from enlazado import _datos as datos_enlaces, aplicar_enlaces
 from estaticos import _datos as datos_estaticos, aplicar_estaticos
 from mapa import agregar_mapa
@@ -63,6 +64,7 @@ def main():
         html = pie_destinos(path, html)
         html = aplicar_estaticos(path, html, d_estaticos)
         html = aplicar_enlaces(path, html, d_enlaces)
+        html = corregir_gyg(html)
         if 'rel="icon"' not in html and "</head>" in html:
             html = html.replace("</head>", "  " + FAVICON + "</head>", 1)
         html = html.encode()

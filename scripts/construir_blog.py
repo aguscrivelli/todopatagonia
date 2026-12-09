@@ -18,6 +18,7 @@ _slug = types.ModuleType("slugify")
 _slug.slugify = lambda *a, **k: ""
 sys.modules.setdefault("slugify", _slug)
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+from gyg import url as gyg_url  # noqa: E402
 from generar_articulo import BOOKING_AFFILIATE, GYG_AFFILIATE, IDIOMAS, get_template_articulo  # noqa: E402
 
 RAIZ = Path(__file__).resolve().parent.parent
@@ -93,6 +94,7 @@ def main():
                 destination_encoded=meta["destination"].replace(" ", "+"),
                 read_time=d.get("read_time", 5), body_html=d["body"],
                 booking_affiliate=BOOKING_AFFILIATE, gyg_affiliate=GYG_AFFILIATE,
+                gyg_url=gyg_url(meta["destination"]),
                 hero_image_html=hero(meta, lang, d["title"]),
                 og_image_tag=f'<meta property="og:image" content="{meta["image"]}">' if meta.get("image") else "",
             )
