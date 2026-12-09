@@ -92,6 +92,29 @@ def _llenar(html, grid_id, contenido, despues=""):
     return html[:m.start()] + f'{m.group(1)} data-estatico="1">{contenido}\n      </div>{despues}' + html[m.end():]
 
 
+# Guías para planificar destacadas en la portada (en este orden). Sirven de puerta de
+# entrada a las búsquedas más amplias y les pasan enlaces desde la página principal.
+ESENCIALES = [
+    "cuando-viajar-a-la-patagonia", "patagonia-en-10-dias", "que-llevar-a-la-patagonia",
+    "circuito-w-torres-del-paine", "camino-de-los-siete-lagos", "pinguinos-en-la-patagonia",
+]
+TITULO_ESENCIALES = {"es": "Planificá tu viaje", "en": "Plan your trip", "pt": "Planeje sua viagem"}
+
+
+def esenciales(articulos, lang):
+    por_slug = {a["slug"]: a for a in articulos[lang]}
+    pref = TEXTOS[lang]["pref"]
+    items = "".join(
+        f'<li><a href="{pref}/blog/{s}.html">{escape(por_slug[s]["title"])}</a>'
+        f'<span>{escape(por_slug[s].get("excerpt", ""))}</span></li>'
+        for s in ESENCIALES if s in por_slug)
+    if not items:
+        return ""
+    return (f'<section class="section guias-esenciales">\n    <div class="container">\n'
+            f'      <h2 class="section-title">{TITULO_ESENCIALES[lang]}</h2>\n'
+            f'      <ul class="enlaces-relacionados">{items}</ul>\n    </div>\n  </section>\n\n  ')
+
+
 def aplicar_estaticos(path, html, datos=None):
     activos, fotos, articulos = datos or _datos()
     lang = idioma(path)
@@ -108,4 +131,6 @@ def aplicar_estaticos(path, html, datos=None):
         html = html.replace("loadAll();\n", "if (!document.getElementById('all-articles').dataset.estatico) loadAll();\n", 1)
     elif resto == "index.html" and 'id="blog-grid"' in html:
         html = _llenar(html, "blog-grid", "".join(tarjeta_articulo(a, lang) for a in articulos[lang][:3]))
+        if "guias-esenciales" not in html and "<!-- BLOG RECIENTE -->" in html:
+            html = html.replace("<!-- BLOG RECIENTE -->", esenciales(articulos, lang) + "<!-- BLOG RECIENTE -->", 1)
     return html
