@@ -42,6 +42,13 @@ def redirecciones(output):
             f'<title>TodoPatagonia</title></head>\n<body><p><a href="{nueva}">→</a></p>\n'
             f'<script>location.replace("{nueva}")</script>\n</body></html>\n', encoding="utf-8")
 
+# Analytics de GetYourGuide (integration analyzer del panel de socios): va en el <head> de cada página.
+GYG_ANALYTICS = (
+    '<!-- GetYourGuide Analytics -->\n'
+    '  <script async defer src="https://widget.getyourguide.com/dist/pa.umd.production.min.js" '
+    'data-gyg-partner-id="FCJ97KZ"></script>\n'
+)
+
 
 def main():
     output = Path("_public")
@@ -65,6 +72,8 @@ def main():
         html = aplicar_estaticos(path, html, d_estaticos)
         html = aplicar_enlaces(path, html, d_enlaces)
         html = corregir_gyg(html)
+        if "data-gyg-partner-id" not in html and "</head>" in html:
+            html = html.replace("</head>", "  " + GYG_ANALYTICS + "</head>", 1)
         if 'rel="icon"' not in html and "</head>" in html:
             html = html.replace("</head>", "  " + FAVICON + "</head>", 1)
         html = html.encode()
