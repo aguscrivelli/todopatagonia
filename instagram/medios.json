@@ -701,5 +701,89 @@
       "ig/f07-lago-lacar/1.jpg"
     ],
     "historia": "ig/f07-lago-lacar/historia.jpg"
+  },
+  "f09-cuernos-del-paine": {
+    "titulo": "File:Cuernos del Paine in Torres del Paine National Park.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Cuernos_del_Paine_in_Torres_del_Paine_National_Park.jpg/1920px-Cuernos_del_Paine_in_Torres_del_Paine_National_Park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Cuernos_del_Paine_in_Torres_del_Paine_National_Park.jpg",
+    "credito": "Pedro Szekely from Los Angeles, USA / Wikimedia Commons (CC BY-SA 2.0)",
+    "imagenes": [
+      "ig/f09-cuernos-del-paine/1.jpg"
+    ],
+    "historia": "ig/f09-cuernos-del-paine/historia.jpg"
+  },
+  "38-cuando-viajar": {
+    "titulo": "File:Laguna de Los Tres Panorama.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Laguna_de_Los_Tres_Panorama.jpg/1920px-Laguna_de_Los_Tres_Panorama.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Laguna_de_Los_Tres_Panorama.jpg",
+    "credito": "Rodrigo Menezes (Ironman br) / Wikimedia Commons (CC BY-SA 4.0)",
+    "imagenes": [
+      "ig/38-cuando-viajar/1.jpg",
+      "ig/38-cuando-viajar/2.jpg",
+      "ig/38-cuando-viajar/3.jpg",
+      "ig/38-cuando-viajar/4.jpg",
+      "ig/38-cuando-viajar/5.jpg",
+      "ig/38-cuando-viajar/6.jpg"
+    ],
+    "historia": "ig/38-cuando-viajar/historia.jpg"
+  },
+  "g05-siete-lagos": {
+    "titulo": "File:Lago Correntoso Playa.JPG",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Lago_Correntoso_Playa.JPG/1920px-Lago_Correntoso_Playa.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Lago_Correntoso_Playa.JPG",
+    "credito": "Azahel / Wikimedia Commons (CC BY-SA 3.0) · Claudio Elias / Wikimedia Commons (CC BY-SA 4.0) · Melani Leis / Wikimedia Commons (CC BY-SA 4.0)",
+    "titulos": [
+      "File:Lago Correntoso Playa.JPG",
+      "File:Lago Villarino.jpg",
+      "File:Lago Espejo Chico, Neuquen, Argentina.jpg"
+    ],
+    "imagenes": [
+      "ig/g05-siete-lagos/1.jpg",
+      "ig/g05-siete-lagos/2.jpg",
+      "ig/g05-siete-lagos/3.jpg"
+    ],
+    "historia": "ig/g05-siete-lagos/historia.jpg"
+  },
+  "39-que-llevar": {
+    "titulo": "File:Cerro Torre Sunset.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Cerro_Torre_Sunset.jpg/1920px-Cerro_Torre_Sunset.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Cerro_Torre_Sunset.jpg",
+    "credito": "Masa Sakano / Wikimedia Commons (CC BY-SA 2.0)",
+    "imagenes": [
+      "ig/39-que-llevar/1.jpg",
+      "ig/39-que-llevar/2.jpg",
+      "ig/39-que-llevar/3.jpg",
+      "ig/39-que-llevar/4.jpg",
+      "ig/39-que-llevar/5.jpg",
+      "ig/39-que-llevar/6.jpg",
+      "ig/39-que-llevar/7.jpg"
+    ],
+    "historia": "ig/39-que-llevar/historia.jpg"
+  },
+  "40-circuito-w-pasos": {
+    "titulo": "File:Torres del Paine - Janvier 2010.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Torres_del_Paine_-_Janvier_2010.jpg/1920px-Torres_del_Paine_-_Janvier_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Torres_del_Paine_-_Janvier_2010.jpg",
+    "credito": "Martin St-Amant (S23678) / Wikimedia Commons (CC BY-SA 3.0)",
+    "imagenes": [
+      "ig/40-circuito-w-pasos/1.jpg",
+      "ig/40-circuito-w-pasos/2.jpg",
+      "ig/40-circuito-w-pasos/3.jpg",
+      "ig/40-circuito-w-pasos/4.jpg",
+      "ig/40-circuito-w-pasos/5.jpg",
+      "ig/40-circuito-w-pasos/6.jpg",
+      "ig/40-circuito-w-pasos/7.jpg"
+    ],
+    "historia": "ig/40-circuito-w-pasos/historia.jpg"
+  },
+  "f10-lago-nahuel-huapi": {
+    "titulo": "File:VistadelLagoNahuelHuapi.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/VistadelLagoNahuelHuapi.jpg/1920px-VistadelLagoNahuelHuapi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "fuente": "https://commons.wikimedia.org/wiki/File:VistadelLagoNahuelHuapi.jpg",
+    "credito": "Ezarate / Wikimedia Commons (CC BY-SA 3.0)",
+    "imagenes": [
+      "ig/f10-lago-nahuel-huapi/1.jpg"
+    ],
+    "historia": "ig/f10-lago-nahuel-huapi/historia.jpg"
   }
 }
