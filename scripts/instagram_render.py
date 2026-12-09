@@ -1,7 +1,8 @@
 """Genera las imágenes de Instagram a partir de instagram/cola.json.
 
 - Busca fotos libres en Wikimedia Commons (por nombre de archivo o por búsqueda).
-- Arma carruseles de 1080x1350 con texto encima, o fotos sueltas con marca.
+- Arma carruseles de 1080x1350 con una foto distinta y visible en cada filmina
+  (texto sobre un degradado oscuro), o fotos sueltas con marca.
 - Guarda las imágenes en ig/<id>/N.jpg (se publican en el sitio con el deploy).
 - Registra créditos y rutas en instagram/medios.json.
 - Regenera ig.html, la página del link de la bio.
@@ -17,11 +18,12 @@ from html import escape, unescape
 from pathlib import Path
 
 import requests
-from PIL import Image, ImageDraw, ImageFilter, ImageFont, ImageOps
+from PIL import Image, ImageDraw, ImageFont, ImageOps
 
 RAIZ = Path(__file__).resolve().parent.parent
 COLA = RAIZ / "instagram" / "cola.json"
 MEDIOS = RAIZ / "instagram" / "medios.json"
+ESTADO = RAIZ / "instagram" / "publicados.json"
 SALIDA = RAIZ / "ig"
 ANCHO, ALTO = 1080, 1350
 API = "https://commons.wikimedia.org/w/api.php"
@@ -37,6 +39,10 @@ FUENTES_REG = [
 ]
 CELESTE = (125, 196, 230)
 BLANCO = (255, 255, 255)
+OSCURO = (8, 18, 28)
+# Versión del diseño de los carruseles. Si cambia, los carruseles que todavía
+# no se publicaron se vuelven a generar con el diseño nuevo.
+ESTILO_CARRUSEL = 2
 
 
 def fuente(tamano, negrita=False):
@@ -61,8 +67,8 @@ def info_commons(params):
     return sorted(paginas.values(), key=lambda p: p.get("index", 0))
 
 
-def elegir_foto(foto, usadas):
-    """Devuelve dict con url, credito, fuente y titulo de una foto de Commons."""
+def candidatos(foto, usadas):
+    """Fotos de Commons aptas para la spec (archivo o búsqueda), sin las ya usadas."""
     if foto.get("archivo"):
         paginas = info_commons({"titles": "File:" + foto["archivo"]})
     else:
@@ -82,13 +88,72 @@ def elegir_foto(foto, usadas):
         meta = ii.get("extmetadata", {})
         autor = limpiar_html(meta.get("Artist", {}).get("value")) or "Autor desconocido"
         licencia = limpiar_html(meta.get("LicenseShortName", {}).get("value")) or "licencia libre"
-        return {
+        yield {
             "titulo": p["title"],
             "url": ii.get("thumburl") or ii["url"],
             "fuente": ii.get("descriptionurl", ""),
             "credito": f"{autor[:80]} / Wikimedia Commons ({licencia})",
         }
+
+
+def elegir_foto(foto, usadas):
+    """Devuelve dict con url, credito, fuente y titulo de una foto de Commons."""
+    for c in candidatos(foto, usadas):
+        return c
     raise RuntimeError(f"No encontré foto apta para {foto}")
+
+
+def busquedas_extra(post):
+    """Búsquedas para las fotos de las filminas interiores de un carrusel.
+
+    Se puede fijar en la cola con "buscar_extra" (texto o lista). Si no, se usa
+    la búsqueda de la portada y el antetítulo (el destino)."""
+    extra = post.get("buscar_extra") or []
+    if isinstance(extra, str):
+        extra = [extra]
+    base = [post["foto"].get("buscar"), post["slides"][0].get("antetitulo")]
+    if post["foto"].get("archivo"):
+        nombre = re.sub(r"\.[a-z]+$", "", post["foto"]["archivo"], flags=re.I)
+        nombre = re.sub(r"[_\-()]+|\d+", " ", nombre)
+        base.append(" ".join(nombre.split()[:5]))
+    return list(dict.fromkeys(q.strip() for q in [*extra, *base] if q and q.strip()))
+
+
+def fotos_carrusel(post, libres):
+    """Una foto por filmina: portada, interiores y cierre.
+
+    Cada filmina puede traer su propia "foto" (spec) en la cola; "cierre" también.
+    Las demás salen de busquedas_extra(). Si no alcanzan, se repiten las que haya."""
+    specs = [post["foto"]] + [s.get("foto") for s in post["slides"][1:]]
+    specs.append(post.get("cierre", {}).get("foto"))
+    elegidas = [None] * len(specs)
+    for i, spec in enumerate(specs):
+        if spec:
+            try:
+                elegidas[i] = elegir_foto(spec, libres)
+                libres.add(elegidas[i]["titulo"])
+            except RuntimeError:
+                if i == 0:
+                    raise
+    faltan = [i for i, e in enumerate(elegidas) if e is None]
+    for q in busquedas_extra(post):
+        if not faltan:
+            break
+        try:
+            for c in candidatos({"buscar": q}, libres):
+                elegidas[faltan.pop(0)] = c
+                libres.add(c["titulo"])
+                if not faltan:
+                    break
+        except requests.RequestException as e:
+            print(f"   (búsqueda '{q}' falló: {e})")
+    # Sin fotos suficientes: se reciclan las encontradas, empezando por la segunda
+    # para que la filmina 2 no repita la portada.
+    propias = [e for e in elegidas if e]
+    orden = propias[1:] + propias[:1]
+    for n, i in enumerate(faltan):
+        elegidas[i] = orden[n % len(orden)]
+    return elegidas
 
 
 def bajar(url):
@@ -101,19 +166,26 @@ def recorte(img):
     return ImageOps.fit(img, (ANCHO, ALTO), Image.LANCZOS, centering=(0.5, 0.45))
 
 
-def degradado(img, desde=0.35, opacidad=235):
+def degradado(img, desde=0.35, opacidad=235, arriba=0):
+    """Oscurece la parte de abajo desde `desde` (fracción del alto). Con `arriba`
+    agrega una franja suave arriba para que se lean los textos chicos."""
     capa = Image.new("L", (1, ALTO))
     for y in range(ALTO):
         t = max(0.0, (y / ALTO - desde) / (1 - desde))
-        capa.putpixel((0, y), int(opacidad * min(1.0, t * 1.3)))
+        v = opacidad * min(1.0, t * 1.3)
+        if arriba:
+            v = max(v, arriba * max(0.0, 1 - y / (ALTO * 0.16)))
+        capa.putpixel((0, y), int(v))
     capa = capa.resize((ANCHO, ALTO))
-    negro = Image.new("RGB", (ANCHO, ALTO), (8, 18, 28))
+    negro = Image.new("RGB", (ANCHO, ALTO), OSCURO)
     return Image.composite(negro, img, capa)
 
 
-def escribir(d, texto, x, y, tam, negrita, ancho_chars, color=BLANCO, interlineado=1.25):
+def escribir(d, texto, x, y, tam, negrita, ancho_chars, color=BLANCO, interlineado=1.25, sombra=False):
     f = fuente(tam, negrita)
     for linea in textwrap.wrap(texto, ancho_chars):
+        if sombra:  # para que se lea sobre fotos claras (nieve, cielo)
+            d.text((x + 2, y + 3), linea, font=f, fill=OSCURO)
         d.text((x, y), linea, font=f, fill=color)
         y += int(tam * interlineado)
     return y
@@ -151,28 +223,40 @@ def portada(foto, slide, total):
 
 
 def interior(foto, slide, n, total):
-    fondo = recorte(foto).filter(ImageFilter.GaussianBlur(18))
-    fondo = Image.blend(fondo, Image.new("RGB", (ANCHO, ALTO), (8, 18, 28)), 0.72)
-    d = ImageDraw.Draw(fondo)
-    y = 190
+    """Foto nítida arriba; número, título y texto abajo, sobre un degradado."""
+    alto = alto_texto(slide["titulo"], 64, 25, 1.15) + 70
+    alto += alto_texto(slide.get("texto", ""), 42, 40, 1.35)
     if slide.get("numero"):
-        d.text((70, y), str(slide["numero"]), font=fuente(150, True), fill=CELESTE)
-        y += 200
-    y = escribir(d, slide["titulo"], 70, y, 66, True, 24, interlineado=1.15)
-    d.rectangle((70, y + 25, 190, y + 33), fill=CELESTE)
-    escribir(d, slide.get("texto", ""), 70, y + 70, 44, False, 38, interlineado=1.35)
+        alto += 150
+    y = ALTO - 160 - alto
+    desde = max(0.12, (y - 260) / ALTO)
+    img = degradado(recorte(foto), desde, 245, arriba=90)
+    d = ImageDraw.Draw(img)
+    if slide.get("numero"):
+        d.text((72, y - 17), str(slide["numero"]), font=fuente(120, True), fill=OSCURO)
+        d.text((70, y - 20), str(slide["numero"]), font=fuente(120, True), fill=CELESTE)
+        y += 150
+    y = escribir(d, slide["titulo"], 70, y, 64, True, 25, interlineado=1.15, sombra=True)
+    d.rectangle((70, y + 22, 190, y + 30), fill=CELESTE)
+    escribir(d, slide.get("texto", ""), 70, y + 60, 42, False, 40, interlineado=1.35)
     pie(d, n, total)
-    return fondo
+    return img
 
 
 def cierre(foto, slide, n, total):
-    img = recorte(foto).filter(ImageFilter.GaussianBlur(6))
-    img = Image.blend(img, Image.new("RGB", (ANCHO, ALTO), (8, 18, 28)), 0.62)
+    """Foto visible, levemente oscurecida, con el llamado al sitio abajo."""
+    titulo = slide.get("titulo", "La guía completa está en el sitio")
+    texto = slide.get("texto", "todopatagonia.com")
+    pie_txt = "Link en la bio · Guardá este post para tu viaje"
+    alto = alto_texto(titulo, 72, 22, 1.15) + 40 + alto_texto(texto, 46, 36) + 60
+    alto += alto_texto(pie_txt, 38, 40)
+    y = ALTO - 170 - alto
+    img = Image.blend(recorte(foto), Image.new("RGB", (ANCHO, ALTO), OSCURO), 0.2)
+    img = degradado(img, max(0.1, (y - 300) / ALTO), 240)
     d = ImageDraw.Draw(img)
-    y = 380
-    y = escribir(d, slide.get("titulo", "La guía completa está en el sitio"), 70, y, 72, True, 22, interlineado=1.15)
-    y = escribir(d, slide.get("texto", "todopatagonia.com"), 70, y + 40, 46, False, 36, color=CELESTE)
-    escribir(d, "Link en la bio · Guardá este post para tu viaje", 70, y + 60, 38, False, 40)
+    y = escribir(d, titulo, 70, y, 72, True, 22, interlineado=1.15, sombra=True)
+    y = escribir(d, texto, 70, y + 40, 46, False, 36, color=CELESTE)
+    escribir(d, pie_txt, 70, y + 60, 38, False, 40)
     pie(d, n, total)
     return img
 
@@ -208,12 +292,14 @@ def renderizar(post, foto):
         return [marca(recorte(f)) if i == 0 else recorte(f) for i, f in enumerate(foto)]
     if post["tipo"] == "foto":
         return [foto_suelta(foto, post)]
+    # Carrusel: foto es una lista con una foto por filmina (portada, interiores, cierre).
+    fotos = foto if isinstance(foto, list) else [foto] * (len(post["slides"]) + 1)
     slides = post["slides"]
     total = len(slides) + 1
-    imgs = [portada(foto, slides[0], total)]
+    imgs = [portada(fotos[0], slides[0], total)]
     for i, s in enumerate(slides[1:], start=2):
-        imgs.append(interior(foto, s, i, total))
-    imgs.append(cierre(foto, post.get("cierre", {}), total, total))
+        imgs.append(interior(fotos[i - 1], s, i, total))
+    imgs.append(cierre(fotos[-1], post.get("cierre", {}), total, total))
     return imgs
 
 
@@ -263,11 +349,17 @@ def main():
     forzar = sys.argv[2] if len(sys.argv) > 2 and sys.argv[1] == "--forzar" else None
     cola = json.loads(COLA.read_text())
     medios = json.loads(MEDIOS.read_text()) if MEDIOS.exists() else {}
-    usadas = {m["titulo"] for m in medios.values()}
+    estado = json.loads(ESTADO.read_text()) if ESTADO.exists() else {}
+    usadas = {t for m in medios.values() for t in m.get("titulos", [m["titulo"]])}
     errores = 0
     for post in cola:
         pid = post["id"]
         hecho = pid in medios and all((RAIZ / r).exists() for r in medios[pid]["imagenes"])
+        # Carruseles todavía sin publicar con un diseño viejo: se regeneran.
+        if (hecho and post["tipo"] == "carrusel"
+                and medios[pid].get("estilo", 1) < ESTILO_CARRUSEL
+                and not estado.get(pid, {}).get("media_id")):
+            hecho = False
         if hecho and pid != forzar:
             continue
         try:
@@ -282,6 +374,17 @@ def main():
                 elegida = {**elegidas[0], "credito": " · ".join(creditos),
                            "titulos": [e["titulo"] for e in elegidas]}
                 imgs = renderizar(post, [bajar(e["url"]) for e in elegidas])
+            elif post["tipo"] == "carrusel":
+                elegidas = fotos_carrusel(post, usadas - previas)
+                cache = {}
+                for e in elegidas:
+                    if e["url"] not in cache:
+                        cache[e["url"]] = bajar(e["url"])
+                creditos = list(dict.fromkeys(e["credito"] for e in elegidas))
+                titulos = list(dict.fromkeys(e["titulo"] for e in elegidas))
+                elegida = {**elegidas[0], "credito": " · ".join(creditos), "titulos": titulos,
+                           "estilo": ESTILO_CARRUSEL}
+                imgs = renderizar(post, [cache[e["url"]] for e in elegidas])
             else:
                 elegida = elegir_foto(post["foto"], usadas - previas)
                 imgs = renderizar(post, bajar(elegida["url"]))
@@ -298,7 +401,8 @@ def main():
             rutas.append(ruta.relative_to(RAIZ).as_posix())
         medios[pid] = {**elegida, "imagenes": rutas}
         usadas.update(elegida.get("titulos", [elegida["titulo"]]))
-        print(f"✅ {pid}: {len(rutas)} imagen(es) · {elegida['titulo']}")
+        n_fotos = len(elegida.get("titulos", [1]))
+        print(f"✅ {pid}: {len(rutas)} imagen(es), {n_fotos} foto(s) · {elegida['titulo']}")
     MEDIOS.write_text(json.dumps(medios, ensure_ascii=False, indent=2) + "\n")
     pagina_bio()
     print(f"Listo. {len(medios)} posts con imágenes, {errores} con problemas.")
