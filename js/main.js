@@ -58,7 +58,7 @@ async function loadDestinationPhotos() {
 // Soporta múltiples idiomas: las páginas EN/PT definen BLOG_JSON y BLOG_BASE
 async function loadBlogPosts() {
   const grid = document.getElementById('blog-grid');
-  if (!grid) return;
+  if (!grid || grid.dataset.estatico) return; // ya viene armado en el HTML
 
   // Si la página define BLOG_JSON (en/ o pt/), usarlo; si no, español por defecto
   const jsonUrl = (typeof BLOG_JSON !== 'undefined') ? BLOG_JSON : '/blog/articles.json';

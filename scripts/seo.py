@@ -81,12 +81,67 @@ def meta(html, nombre, atributo="name"):
     return unescape(m.group(1)) if m else ""
 
 
+MESES = {m: i + 1 for i, m in enumerate(
+    "enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre".split())}
+MESES.update({m: i + 1 for i, m in enumerate(
+    "janeiro fevereiro março abril maio junho julho agosto setembro outubro novembro dezembro".split())})
+MESES.update({m.lower(): i + 1 for i, m in enumerate(
+    "January February March April May June July August September October November December".split())})
+ARTICULO = re.compile(r"^(?:(en|pt)/)?blog/([^/]+)\.html$")
+DESTINO = re.compile(r"^(?:(en|pt)/)?destinos/([^/]+)\.html$")
+NOMBRE_INICIO = {"es": "Inicio", "en": "Home", "pt": "Início"}
+NOMBRE_BLOG = {"es": "Guías", "en": "Guides", "pt": "Guias"}
+NOMBRE_DESTINOS = {"es": "Destinos", "en": "Destinations", "pt": "Destinos"}
+EDITOR = {"@type": "Organization", "name": "TodoPatagonia", "url": SITIO,
+          "logo": f"{SITIO}/apple-touch-icon.png"}
+
+
+def fecha_actualizada(html):
+    """Fecha de 'Última actualización: 4 de diciembre de 2026' (ES/PT) o 'December 04, 2026' (EN)."""
+    m = re.search(r'class="dest-updated"><small>[^:<]*:\s*([^<]+)</small>', html)
+    if not m:
+        return None
+    t = m.group(1).strip().lower()
+    a = re.match(r"(\d{1,2}) de (\w+) de (\d{4})", t) or None
+    b = re.match(r"(\w+) (\d{1,2}), (\d{4})", t)
+    try:
+        if a:
+            return date(int(a.group(3)), MESES[a.group(2)], int(a.group(1))).isoformat()
+        if b:
+            return date(int(b.group(3)), MESES[b.group(1)], int(b.group(2))).isoformat()
+    except (KeyError, ValueError):
+        return None
+    return None
+
+
+def migas(lang, pasos):
+    """BreadcrumbList: pasos = [(nombre, url), ...]."""
+    return {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": i + 1, "name": n, "item": u} for i, (n, u) in enumerate(pasos)]}
+
+
+def _articulos():
+    salida = {}
+    for lang, carpeta in (("es", "blog"), ("en", "en/blog"), ("pt", "pt/blog")):
+        ruta = Path(carpeta) / "articles.json"
+        if ruta.exists():
+            for a in json.loads(ruta.read_text(encoding="utf-8")):
+                salida[(lang, a["slug"])] = a
+    return salida
+
+
+def _destinos():
+    ruta = Path("data/destinos.json")
+    return {d["slug"]: d for d in json.loads(ruta.read_text(encoding="utf-8"))["activos"]} if ruta.exists() else {}
+
+
 def procesar(salida):
     paginas = sorted(
         p.relative_to(salida).as_posix() for p in salida.rglob("*.html")
         if not p.relative_to(salida).as_posix().startswith(EXCLUIR)
     )
     existentes = set(paginas)
+    articulos, destinos = _articulos(), _destinos()
     grupos = {}
     for ruta in paginas:
         lang, clave = idioma_y_clave(ruta)
@@ -118,17 +173,43 @@ def procesar(salida):
             titulo = unescape(re.search(r"<title>(.*?)</title>", html, re.S).group(1).split(" | ")[0].strip()) \
                 if "<title>" in html else "TodoPatagonia"
             es_articulo = re.match(r"(en/|pt/)?blog/[^/]+\.html$", ruta) and not ruta.endswith("index.html")
+            pref = "" if lang == "es" else f"/{lang}"
             if es_articulo:
+                info = articulos.get((lang, ARTICULO.match(ruta).group(2)), {})
                 datos = {
                     "@context": "https://schema.org", "@type": "Article", "headline": titulo,
                     "description": meta(html, "description"), "inLanguage": lang,
-                    "mainEntityOfPage": url(ruta),
-                    "publisher": {"@type": "Organization", "name": "TodoPatagonia", "url": SITIO},
+                    "mainEntityOfPage": url(ruta), "author": EDITOR, "publisher": EDITOR,
                 }
+                if info.get("date"):
+                    datos["datePublished"] = info["date"]
+                    datos["dateModified"] = info.get("updated", info["date"])
+                imagen = meta(html, "og:image", "property")
+                if imagen:
+                    datos["image"] = imagen
+                if info.get("destination"):
+                    datos["about"] = {"@type": "Place", "name": info["destination"]}
+                extra.append(json_ld(datos))
+                extra.append(json_ld(migas(lang, [
+                    (NOMBRE_INICIO[lang], f"{SITIO}{pref}/"), (NOMBRE_BLOG[lang], f"{SITIO}{pref}/blog/"),
+                    (titulo, url(ruta))])))
+            elif DESTINO.match(ruta):
+                d = destinos.get(DESTINO.match(ruta).group(2), {})
+                datos = {
+                    "@context": "https://schema.org", "@type": "TouristDestination", "name": d.get("nombre", titulo),
+                    "description": meta(html, "description"), "url": url(ruta), "inLanguage": lang,
+                    "publisher": EDITOR,
+                }
+                if d.get("lat") is not None:
+                    datos["geo"] = {"@type": "GeoCoordinates", "latitude": d["lat"], "longitude": d["lng"]}
                 imagen = meta(html, "og:image", "property")
                 if imagen:
                     datos["image"] = imagen
                 extra.append(json_ld(datos))
+                extra.append(json_ld(migas(lang, [
+                    (NOMBRE_INICIO[lang], f"{SITIO}{pref}/"),
+                    (NOMBRE_DESTINOS[lang], f"{SITIO}{pref}/destinos.html"),
+                    (d.get("nombre", titulo), url(ruta))])))
             elif clave == "index.html":
                 extra.append(json_ld({
                     "@context": "https://schema.org", "@type": "WebSite", "name": "TodoPatagonia",
@@ -139,7 +220,8 @@ def procesar(salida):
             archivo.write_text(html, encoding="utf-8")
 
     # sitemap.xml con alternativas por idioma
-    hoy = date.today().isoformat()
+    # lastmod: solo cuando se conoce la fecha real de la última modificación del contenido.
+    # Una fecha que cambia en cada publicación hace que Google deje de tenerla en cuenta.
     entradas = []
     for ruta in paginas:
         html = (salida / ruta).read_text(encoding="utf-8")
@@ -150,7 +232,15 @@ def procesar(salida):
             f'\n    <xhtml:link rel="alternate" hreflang="{l}" href="{url(r)}"/>'
             for l, r in sorted(grupos[clave].items())
         ) if len(grupos[clave]) > 1 else ""
-        entradas.append(f"  <url>\n    <loc>{url(ruta)}</loc>\n    <lastmod>{hoy}</lastmod>{alternas}\n  </url>")
+        fecha = None
+        m = ARTICULO.match(ruta)
+        if m and m.group(2) != "index":
+            info = articulos.get((lang, m.group(2)), {})
+            fecha = info.get("updated", info.get("date"))
+        elif DESTINO.match(ruta):
+            fecha = fecha_actualizada(html)
+        ultima = f"\n    <lastmod>{fecha}</lastmod>" if fecha else ""
+        entradas.append(f"  <url>\n    <loc>{url(ruta)}</loc>{ultima}{alternas}\n  </url>")
     (salida / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n'
         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
