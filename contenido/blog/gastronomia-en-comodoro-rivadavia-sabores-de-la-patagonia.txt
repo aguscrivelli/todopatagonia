@@ -1,124 +1,215 @@
 destination: Comodoro Rivadavia
+updated: 2026-12-10
 
 === es
-title: Gastronomía en Comodoro Rivadavia: sabores de la Patagonia
-meta: Qué comer en Comodoro Rivadavia: langostinos del golfo San Jorge, pescados, cordero patagónico y la herencia de sus inmigrantes. Una guía de sabores de la costa patagónica.
-excerpt: Comodoro Rivadavia combina la cocina del mar con la tradición del cordero patagónico y la herencia de sus inmigrantes. Te contamos qué probar en esta ciudad de la costa de Chubut.
+title: Qué comer en Comodoro Rivadavia: mariscos de Caleta Córdova, langostino y cordero (precios 2026)
+meta: Gastronomía de Comodoro Rivadavia: langostino del golfo San Jorge, mariscos en Caleta Córdova con precios 2026, cordero patagónico, cocina de colectividades y el Festín de Sabores.
+excerpt: Qué comer en Comodoro Rivadavia, cuánto cuesta una picada de mariscos en Caleta Córdova, qué productos de la región probar y cuándo es el Festín de Sabores.
 category: Gastronomía
-read_time: 5
+read_time: 8
 ---
-<h2>Una ciudad entre el mar y la estepa</h2>
-<p>Comodoro Rivadavia, en el sur de Chubut, sobre el golfo San Jorge, es la ciudad más grande de la Patagonia central. Nació y creció de la mano del petróleo, descubierto en la zona a principios del siglo XX, y recibió trabajadores de muchos orígenes. Esa mezcla, junto con el mar y la estepa, define su cocina.</p>
+<p class="article-updated"><strong>Datos actualizados en diciembre de 2026.</strong> Los precios de Caleta Córdova son los relevados en octubre de 2026 y cambian seguido: tomalos como referencia. Las fuentes están al final.</p>
 
-<h2>Langostinos del golfo San Jorge</h2>
-<p>El golfo San Jorge es una de las principales zonas de pesca de langostino de la Argentina. En Comodoro se lo consume fresco y de muchas formas: a la plancha, al ajillo, en cazuelas, en rabas o como protagonista de pastas y arroces. Si hay un plato que tenés que probar en la ciudad, es este.</p>
+<h2>Una cocina entre la meseta y el mar</h2>
+<p>Comodoro Rivadavia, en el centro del golfo San Jorge, en Chubut, creció alrededor del petróleo y durante décadas no apareció en los mapas gastronómicos. Eso cambió: hoy la ciudad arma su identidad culinaria con el langostino fresco que entra por el puerto, el cordero de la meseta, el pejerrey de los lagos, el aceite de olivos centenarios de la zona de Sarmiento y hasta whisky patagónico. A eso se suma la herencia de las colectividades que llegaron con el petróleo: Comodoro es la Capital Nacional de las Comunidades Extranjeras, con italianos, españoles, portugueses, búlgaros y muchos más.</p>
 
-<h2>Pescados y mariscos</h2>
-<p>La merluza y otros pescados del Atlántico sur aparecen en casi todas las cartas, fritos, al horno o en guisos. También se consiguen mejillones, calamares y, según la temporada, otros mariscos de la costa patagónica. Las cazuelas de mariscos son una buena opción para los días frescos y ventosos, que en Comodoro abundan.</p>
+<h2>Qué probar</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Producto o plato</th><th>Qué es</th><th>Dónde</th></tr></thead>
+<tbody>
+<tr><td>Langostino del golfo San Jorge</td><td>La estrella local: a la plancha, al ajillo, al roquefort o en paella</td><td>Restaurantes del centro y la costanera; Caleta Córdova</td></tr>
+<tr><td>Empanadas de centolla y de mariscos</td><td>Las más pedidas en los puestos del muelle</td><td>Caleta Córdova</td></tr>
+<tr><td>Picada de mariscos</td><td>Rabas, mejillones, cholgas, langostinos y más, para compartir</td><td>Caleta Córdova</td></tr>
+<tr><td>Cordero patagónico</td><td>Al asador o en platos de autor</td><td>Parrillas y restaurantes</td></tr>
+<tr><td>Escabeche de pulpo</td><td>Clásico de los puestos de mar</td><td>Caleta Córdova</td></tr>
+<tr><td>Cocina de colectividades</td><td>Platos de las comunidades que formaron la ciudad</td><td>Fiestas y restaurantes de colectividades</td></tr>
+</tbody>
+</table></div>
 
-<h2>Cordero patagónico</h2>
-<p>La cocina de la meseta también está presente. El cordero patagónico, criado en la estepa, se cocina lentamente al asador o a la parrilla y es el gran clásico de las reuniones y los fines de semana. Se acompaña con ensaladas, papas y, en muchos casos, chimichurri.</p>
+<h2>Caleta Córdova: mariscos frente al muelle</h2>
+<p>Caleta Córdova es el barrio pesquero del norte de la ciudad, donde los puestos junto al muelle se convirtieron en la salida obligada para comer mariscos frescos. Funciona todo el año, con más gente en verano y los fines de semana. En octubre de 2026 estos eran los precios de referencia:</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Opción</th><th>Precio aproximado (octubre 2026)</th></tr></thead>
+<tbody>
+<tr><td>Picada de mariscos para 2 personas</td><td>$60.000</td></tr>
+<tr><td>Picada para 3 personas</td><td>$70.000</td></tr>
+<tr><td>Picada para 4 o 5 personas</td><td>$85.000</td></tr>
+<tr><td>Cono de rabas</td><td>$18.000</td></tr>
+<tr><td>Empanada</td><td>$3.000 cada una</td></tr>
+<tr><td>Gaseosa</td><td>$4.000</td></tr>
+</tbody>
+</table></div>
+<p>Un menú económico para dos (un cono de rabas, tres empanadas y una gaseosa) sale unos $31.000. También hay paellas completas con langostinos, rabas, mejillones, cholgas y centolla, langostinos al roquefort con papas fritas, escabeche de pulpo, sushi y opciones sin mariscos para quien no come pescado.</p>
+<p><strong>Consejo:</strong> andá con hambre y compartí: las picadas para tres o más personas son las que mejor rinden por persona.</p>
 
-<h2>La huella de los inmigrantes</h2>
-<p>La historia petrolera trajo a la ciudad familias de distintas partes de Europa y de otras provincias argentinas. Esa diversidad se nota en panaderías, pastas caseras, embutidos y recetas familiares. En Chubut, además, es fuerte la tradición galesa: el té con tortas galesas es típico de la zona del valle inferior del río Chubut, al norte de la provincia, y aparece en algunas casas de té de la región.</p>
+<h2>El Festín de Sabores</h2>
+<p>Es la gran fiesta gastronómica de Comodoro, organizada por Comodoro Turismo: dos jornadas de cocina en vivo, productores regionales, puestos de comida y música. La edición 2026, la quinta, se hizo el 9 y 10 de mayo y reunió a miles de personas. Si te interesa la cocina regional, es el mejor momento para ir; consultá la fecha de 2027 en la agenda municipal.</p>
 
-<h2>Dulces y sabores regionales</h2>
-<p>Los frutos de la Patagonia, como el calafate, la rosa mosqueta y las frutas finas, se transforman en dulces, licores y helados. Son un buen recuerdo para llevar de regreso.</p>
-
-<h2>Paseos para combinar con la comida</h2>
+<h2>Más allá de la mesa</h2>
 <ul>
-<li><strong>Rada Tilly:</strong> una localidad balnearia vecina, con una playa amplia y paseo costero.</li>
+<li><strong>Museo Nacional del Petróleo:</strong> para entender por qué Comodoro es la cuna del petróleo argentino.</li>
+<li><strong>Rada Tilly:</strong> la villa balnearia vecina, con una playa extensa, ideal para caminar al atardecer después de comer.</li>
 <li><strong>Cerro Chenque:</strong> el cerro que domina la ciudad, con vistas al golfo.</li>
-<li><strong>Museo Nacional del Petróleo:</strong> para entender la historia que dio forma a la ciudad.</li>
-<li><strong>Costanera:</strong> ideal para caminar y ver el mar antes o después de comer.</li>
 </ul>
 
-<h2>Consejos prácticos</h2>
+<h2>Cómo llegar</h2>
+<p>Comodoro está sobre la Ruta Nacional 3 y tiene el Aeropuerto Internacional General Enrique Mosconi, lo que la convierte en un buen punto de paso entre Puerto Madryn y el sur de Santa Cruz. Para dormir, mirá el <a href="https://www.booking.com/searchresults.html?ss=Comodoro%20Rivadavia">alojamiento en Comodoro Rivadavia en Booking</a>. Si seguís viaje hacia el norte, te puede interesar la <a href="/blog/puerto-madryn-base-para-peninsula-valdes.html">guía de Puerto Madryn</a>.</p>
+
+<h2>Ejemplo de presupuesto para una comida de mar</h2>
 <ul>
-<li><strong>Preguntá por la pesca del día:</strong> los productos frescos cambian según la temporada.</li>
-<li><strong>Respetá los horarios locales:</strong> como en gran parte de la Argentina, se cena tarde.</li>
-<li><strong>Reservá los fines de semana:</strong> los restaurantes más conocidos se llenan.</li>
-<li><strong>Llevá abrigo:</strong> el viento de la costa patagónica es fuerte durante gran parte del año.</li>
+<li><strong>Pareja, salida económica:</strong> unos $31.000 en Caleta Córdova (rabas, empanadas y bebida).</li>
+<li><strong>Grupo de cuatro:</strong> picada para 4 o 5 a unos $85.000, más bebidas.</li>
 </ul>
+
+<h2>Preguntas frecuentes</h2>
+<h3>¿Dónde comer mariscos en Comodoro Rivadavia?</h3>
+<p>En los puestos de Caleta Córdova, junto al muelle, y en restaurantes del centro y la costanera.</p>
+<h3>¿Cuánto cuesta una picada de mariscos?</h3>
+<p>En octubre de 2026, unos $60.000 para dos personas y unos $85.000 para cuatro o cinco en Caleta Córdova.</p>
+<h3>¿Qué es lo típico de Comodoro?</h3>
+<p>El langostino del golfo San Jorge, las empanadas de centolla y el cordero patagónico, más la cocina de las colectividades.</p>
+
+<h3>Fuentes</h3>
+<p class="article-sources">Precios de Caleta Córdova: relevamiento publicado por Cholila Online (17 de octubre de 2026). Identidad gastronómica y productos regionales: Forbes Argentina, con información de Comodoro Turismo. Festín de Sabores 2026: Comodoro Turismo, según medios regionales (mayo de 2026). Comunidades extranjeras, Museo del Petróleo y accesos: información turística de Comodoro Rivadavia publicada por MDZ.</p>
 
 === en
-title: Food in Comodoro Rivadavia: flavors of Patagonia
-meta: What to eat in Comodoro Rivadavia: San Jorge Gulf shrimp, fish, Patagonian lamb and the legacy of its immigrants. A guide to the flavors of the Patagonian coast.
-excerpt: Comodoro Rivadavia blends seafood with the tradition of Patagonian lamb and the heritage of its immigrants. Here's what to try in this city on the coast of Chubut.
+title: What to eat in Comodoro Rivadavia: Caleta Córdova seafood, prawns and lamb (2026 prices)
+meta: Comodoro Rivadavia food: San Jorge Gulf prawns, Caleta Córdova seafood with 2026 prices, Patagonian lamb, immigrant community cooking and the Festín de Sabores.
+excerpt: What to eat in Comodoro Rivadavia, what a seafood platter costs at Caleta Córdova, which regional products to try and when the Festín de Sabores food festival takes place.
 category: Food
-read_time: 5
+read_time: 8
 ---
-<h2>A city between the sea and the steppe</h2>
-<p>Comodoro Rivadavia, in southern Chubut on the San Jorge Gulf, is the largest city in central Patagonia. It was born and grew with oil, discovered in the area in the early 20th century, and welcomed workers from many backgrounds. That mix, together with the sea and the steppe, defines its cuisine.</p>
+<p class="article-updated"><strong>Information updated in December 2026.</strong> Caleta Córdova prices were recorded in October 2026 and change often: use them as a guide. Sources are listed at the end.</p>
 
-<h2>San Jorge Gulf shrimp</h2>
-<p>The San Jorge Gulf is one of Argentina's main shrimp fishing grounds. In Comodoro it's eaten fresh and in many ways: grilled, in garlic, in casseroles, battered or as the star of pasta and rice dishes. If there's one dish to try in the city, this is it.</p>
+<h2>Cooking between the plateau and the sea</h2>
+<p>Comodoro Rivadavia, at the center of the San Jorge Gulf in Chubut, grew around oil and for decades did not feature on the country's food map. That has changed: today the city builds its culinary identity on fresh prawns landed at the port, plateau lamb, lake silverside, oil from century-old olive trees around Sarmiento and even Patagonian whisky. Add the heritage of the communities that came with the oil boom: Comodoro is Argentina's National Capital of Foreign Communities, with Italians, Spaniards, Portuguese, Bulgarians and many more.</p>
 
-<h2>Fish and seafood</h2>
-<p>Hake and other South Atlantic fish appear on almost every menu, fried, baked or in stews. You can also find mussels, squid and, depending on the season, other shellfish from the Patagonian coast. Seafood casseroles are a good choice on cool, windy days, which are plentiful in Comodoro.</p>
+<h2>What to try</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Product or dish</th><th>What it is</th><th>Where</th></tr></thead>
+<tbody>
+<tr><td>San Jorge Gulf prawns</td><td>The local star: grilled, in garlic, with Roquefort or in paella</td><td>Downtown and waterfront restaurants; Caleta Córdova</td></tr>
+<tr><td>King crab and seafood empanadas</td><td>The best sellers at the pier stalls</td><td>Caleta Córdova</td></tr>
+<tr><td>Seafood platter</td><td>Fried squid, mussels, prawns and more, for sharing</td><td>Caleta Córdova</td></tr>
+<tr><td>Patagonian lamb</td><td>Spit-roasted or in chef's dishes</td><td>Grills and restaurants</td></tr>
+<tr><td>Pickled octopus</td><td>A seafood-stall classic</td><td>Caleta Córdova</td></tr>
+<tr><td>Immigrant community cooking</td><td>Dishes from the communities that built the city</td><td>Festivals and community restaurants</td></tr>
+</tbody>
+</table></div>
 
-<h2>Patagonian lamb</h2>
-<p>The cooking of the plateau is here too. Patagonian lamb, raised on the steppe, is slow-roasted on a cross-shaped spit or grilled, and is the great classic of gatherings and weekends. It's served with salads, potatoes and often chimichurri.</p>
+<h2>Caleta Córdova: seafood by the pier</h2>
+<p>Caleta Córdova is the fishing district in the north of the city, where stalls by the pier have become the place to eat fresh seafood. It is open all year, busiest in summer and at weekends. In October 2026 these were the reference prices:</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Option</th><th>Approximate price (October 2026)</th></tr></thead>
+<tbody>
+<tr><td>Seafood platter for 2</td><td>ARS 60,000</td></tr>
+<tr><td>Platter for 3</td><td>ARS 70,000</td></tr>
+<tr><td>Platter for 4 or 5</td><td>ARS 85,000</td></tr>
+<tr><td>Cone of fried squid</td><td>ARS 18,000</td></tr>
+<tr><td>Empanada</td><td>ARS 3,000 each</td></tr>
+<tr><td>Soft drink</td><td>ARS 4,000</td></tr>
+</tbody>
+</table></div>
+<p>A budget meal for two (a cone of fried squid, three empanadas and a soft drink) comes to about ARS 31,000. There are also full paellas with prawns, squid, mussels and king crab, prawns with Roquefort and fries, pickled octopus, sushi and non-seafood options.</p>
+<p><strong>Tip:</strong> go hungry and share: platters for three or more are the best value per person.</p>
 
-<h2>The immigrant legacy</h2>
-<p>The oil industry brought families from different parts of Europe and from other Argentine provinces. That diversity shows in bakeries, homemade pasta, cured meats and family recipes. Chubut also has a strong Welsh tradition: tea with Welsh cakes is typical of the lower Chubut River valley, in the north of the province, and shows up in some tea houses in the region.</p>
+<h2>The Festín de Sabores</h2>
+<p>Comodoro's big food festival, run by Comodoro Turismo: two days of live cooking, regional producers, food stalls and music. The 2026 edition, the fifth, took place on May 9 and 10 and drew thousands of people. If you are into regional food, it is the best time to visit; check the 2027 date in the city's events calendar.</p>
 
-<h2>Sweets and regional flavors</h2>
-<p>Patagonian fruits such as calafate berries, rose hips and berries are turned into jams, liqueurs and ice cream. They make great souvenirs to take home.</p>
-
-<h2>Outings to pair with your meals</h2>
+<h2>Beyond the table</h2>
 <ul>
-<li><strong>Rada Tilly:</strong> a neighboring beach town with a wide beach and a seaside promenade.</li>
-<li><strong>Cerro Chenque:</strong> the hill overlooking the city, with views of the gulf.</li>
-<li><strong>National Petroleum Museum:</strong> to understand the history that shaped the city.</li>
-<li><strong>Waterfront:</strong> great for a walk by the sea before or after eating.</li>
+<li><strong>National Oil Museum:</strong> to understand why Comodoro is the birthplace of Argentine oil.</li>
+<li><strong>Rada Tilly:</strong> the neighboring beach town, with a long beach ideal for a sunset walk after lunch.</li>
+<li><strong>Cerro Chenque:</strong> the hill that overlooks the city, with views over the gulf.</li>
 </ul>
 
-<h2>Practical tips</h2>
+<h2>Getting there</h2>
+<p>Comodoro sits on National Route 3 and has General Enrique Mosconi International Airport, making it a good stopover between Puerto Madryn and southern Santa Cruz. For lodging, see <a href="https://www.booking.com/searchresults.html?ss=Comodoro%20Rivadavia">accommodation in Comodoro Rivadavia on Booking</a>. If you are heading north, see our <a href="/en/blog/puerto-madryn-base-para-peninsula-valdes.html">Puerto Madryn guide</a>.</p>
+
+<h2>Sample budget for a seafood meal</h2>
 <ul>
-<li><strong>Ask for the catch of the day:</strong> fresh products change with the season.</li>
-<li><strong>Adapt to local hours:</strong> as in most of Argentina, dinner is late.</li>
-<li><strong>Book on weekends:</strong> the best-known restaurants fill up.</li>
-<li><strong>Bring a jacket:</strong> the wind on the Patagonian coast is strong much of the year.</li>
+<li><strong>Couple, budget outing:</strong> about ARS 31,000 at Caleta Córdova (squid, empanadas and a drink).</li>
+<li><strong>Group of four:</strong> platter for 4 or 5 at about ARS 85,000, plus drinks.</li>
 </ul>
+
+<h2>Frequently asked questions</h2>
+<h3>Where to eat seafood in Comodoro Rivadavia?</h3>
+<p>At the Caleta Córdova stalls by the pier, and in restaurants downtown and on the waterfront.</p>
+<h3>How much is a seafood platter?</h3>
+<p>In October 2026, about ARS 60,000 for two and ARS 85,000 for four or five at Caleta Córdova.</p>
+<h3>What is typical of Comodoro?</h3>
+<p>San Jorge Gulf prawns, king crab empanadas and Patagonian lamb, plus immigrant community cooking.</p>
+
+<h3>Sources</h3>
+<p class="article-sources">Caleta Córdova prices: survey published by Cholila Online (October 17, 2026). Food identity and regional products: Forbes Argentina, with information from Comodoro Turismo. Festín de Sabores 2026: Comodoro Turismo, as reported by regional media (May 2026). Foreign communities, Oil Museum and access: Comodoro Rivadavia tourism information published by MDZ.</p>
 
 === pt
-title: Gastronomia em Comodoro Rivadavia: sabores da Patagônia
-meta: O que comer em Comodoro Rivadavia: camarões do golfo San Jorge, peixes, cordeiro patagônico e a herança dos imigrantes. Um guia de sabores do litoral patagônico.
-excerpt: Comodoro Rivadavia combina a cozinha do mar com a tradição do cordeiro patagônico e a herança dos seus imigrantes. Contamos o que provar nesta cidade do litoral de Chubut.
+title: O que comer em Comodoro Rivadavia: frutos do mar de Caleta Córdova, camarão e cordeiro (preços 2026)
+meta: Gastronomia de Comodoro Rivadavia: camarão do golfo San Jorge, frutos do mar em Caleta Córdova com preços 2026, cordeiro patagônico, cozinha das colônias e o Festín de Sabores.
+excerpt: O que comer em Comodoro Rivadavia, quanto custa uma porção de frutos do mar em Caleta Córdova, que produtos regionais provar e quando acontece o Festín de Sabores.
 category: Gastronomia
-read_time: 5
+read_time: 8
 ---
-<h2>Uma cidade entre o mar e a estepe</h2>
-<p>Comodoro Rivadavia, no sul de Chubut, às margens do golfo San Jorge, é a maior cidade da Patagônia central. Nasceu e cresceu com o petróleo, descoberto na região no início do século XX, e recebeu trabalhadores de muitas origens. Essa mistura, junto com o mar e a estepe, define a sua cozinha.</p>
+<p class="article-updated"><strong>Informações atualizadas em dezembro de 2026.</strong> Os preços de Caleta Córdova foram levantados em outubro de 2026 e mudam com frequência: use como referência. As fontes estão no final.</p>
 
-<h2>Camarões do golfo San Jorge</h2>
-<p>O golfo San Jorge é uma das principais áreas de pesca de camarão da Argentina. Em Comodoro ele é consumido fresco e de muitas formas: na chapa, ao alho, em caçarolas, empanado ou como protagonista de massas e arrozes. Se há um prato que você precisa provar na cidade, é este.</p>
+<h2>Uma cozinha entre o planalto e o mar</h2>
+<p>Comodoro Rivadavia, no centro do golfo San Jorge, em Chubut, cresceu em torno do petróleo e durante décadas não apareceu nos mapas gastronômicos do país. Isso mudou: hoje a cidade constrói sua identidade culinária com o camarão fresco que chega ao porto, o cordeiro do planalto, o peixe-rei dos lagos, o azeite de oliveiras centenárias da região de Sarmiento e até uísque patagônico. Some-se a herança das colônias que chegaram com o petróleo: Comodoro é a Capital Nacional das Comunidades Estrangeiras, com italianos, espanhóis, portugueses, búlgaros e muitos outros.</p>
 
-<h2>Peixes e frutos do mar</h2>
-<p>A merluza e outros peixes do Atlântico Sul aparecem em quase todos os cardápios, fritos, assados ou em ensopados. Também há mexilhões, lulas e, conforme a temporada, outros frutos do mar do litoral patagônico. As caçarolas de frutos do mar são uma boa pedida nos dias frescos e de vento, que em Comodoro não faltam.</p>
+<h2>O que provar</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Produto ou prato</th><th>O que é</th><th>Onde</th></tr></thead>
+<tbody>
+<tr><td>Camarão do golfo San Jorge</td><td>A estrela local: na chapa, ao alho, ao roquefort ou na paella</td><td>Restaurantes do centro e da orla; Caleta Córdova</td></tr>
+<tr><td>Empanadas de centolla e de frutos do mar</td><td>As mais pedidas nas barracas do píer</td><td>Caleta Córdova</td></tr>
+<tr><td>Porção de frutos do mar</td><td>Lula, mexilhões, camarões e mais, para dividir</td><td>Caleta Córdova</td></tr>
+<tr><td>Cordeiro patagônico</td><td>No espeto ou em pratos autorais</td><td>Churrascarias e restaurantes</td></tr>
+<tr><td>Polvo em escabeche</td><td>Clássico das barracas de mar</td><td>Caleta Córdova</td></tr>
+<tr><td>Cozinha das colônias</td><td>Pratos das comunidades que formaram a cidade</td><td>Festas e restaurantes das colônias</td></tr>
+</tbody>
+</table></div>
 
-<h2>Cordeiro patagônico</h2>
-<p>A cozinha do planalto também está presente. O cordeiro patagônico, criado na estepe, é assado lentamente na cruz ou na grelha e é o grande clássico das reuniões e dos fins de semana. Vem acompanhado de saladas, batatas e, muitas vezes, chimichurri.</p>
+<h2>Caleta Córdova: frutos do mar em frente ao píer</h2>
+<p>Caleta Córdova é o bairro pesqueiro do norte da cidade, onde as barracas junto ao píer viraram o programa obrigatório para comer frutos do mar frescos. Funciona o ano todo, com mais movimento no verão e nos fins de semana. Em outubro de 2026 estes eram os preços de referência:</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Opção</th><th>Preço aproximado (outubro de 2026)</th></tr></thead>
+<tbody>
+<tr><td>Porção de frutos do mar para 2 pessoas</td><td>ARS 60.000</td></tr>
+<tr><td>Porção para 3 pessoas</td><td>ARS 70.000</td></tr>
+<tr><td>Porção para 4 ou 5 pessoas</td><td>ARS 85.000</td></tr>
+<tr><td>Cone de lula frita</td><td>ARS 18.000</td></tr>
+<tr><td>Empanada</td><td>ARS 3.000 cada</td></tr>
+<tr><td>Refrigerante</td><td>ARS 4.000</td></tr>
+</tbody>
+</table></div>
+<p>Um menu econômico para dois (um cone de lula, três empanadas e um refrigerante) sai por cerca de ARS 31.000. Também há paellas completas com camarão, lula, mexilhões e centolla, camarão ao roquefort com batata frita, polvo em escabeche, sushi e opções sem frutos do mar.</p>
+<p><strong>Dica:</strong> vá com fome e divida: as porções para três ou mais pessoas são as que mais rendem por pessoa.</p>
 
-<h2>A marca dos imigrantes</h2>
-<p>A história do petróleo trouxe famílias de várias partes da Europa e de outras províncias argentinas. Essa diversidade aparece nas padarias, nas massas caseiras, nos embutidos e nas receitas de família. Em Chubut, além disso, a tradição galesa é forte: o chá com tortas galesas é típico do vale inferior do rio Chubut, no norte da província, e aparece em algumas casas de chá da região.</p>
+<h2>O Festín de Sabores</h2>
+<p>É a grande festa gastronômica de Comodoro, organizada pela Comodoro Turismo: dois dias de cozinha ao vivo, produtores regionais, barracas de comida e música. A edição de 2026, a quinta, aconteceu em 9 e 10 de maio e reuniu milhares de pessoas. Se você gosta de cozinha regional, é o melhor momento para ir; confira a data de 2027 na agenda municipal.</p>
 
-<h2>Doces e sabores regionais</h2>
-<p>As frutas da Patagônia, como o calafate, a rosa mosqueta e as frutas vermelhas, viram doces, licores e sorvetes. São uma ótima lembrança para levar para casa.</p>
-
-<h2>Passeios para combinar com a comida</h2>
+<h2>Além da mesa</h2>
 <ul>
-<li><strong>Rada Tilly:</strong> uma cidade praiana vizinha, com praia ampla e calçadão.</li>
+<li><strong>Museu Nacional do Petróleo:</strong> para entender por que Comodoro é o berço do petróleo argentino.</li>
+<li><strong>Rada Tilly:</strong> a cidade de praia vizinha, com uma praia extensa, ideal para caminhar ao entardecer depois do almoço.</li>
 <li><strong>Cerro Chenque:</strong> o morro que domina a cidade, com vista para o golfo.</li>
-<li><strong>Museu Nacional do Petróleo:</strong> para entender a história que moldou a cidade.</li>
-<li><strong>Orla:</strong> ideal para caminhar e ver o mar antes ou depois de comer.</li>
 </ul>
 
-<h2>Dicas práticas</h2>
+<h2>Como chegar</h2>
+<p>Comodoro fica na Rota Nacional 3 e tem o Aeroporto Internacional General Enrique Mosconi, o que a torna um bom ponto de parada entre Puerto Madryn e o sul de Santa Cruz. Para dormir, veja as <a href="https://www.booking.com/searchresults.html?ss=Comodoro%20Rivadavia">hospedagens em Comodoro Rivadavia no Booking</a>. Se seguir viagem para o norte, veja o <a href="/pt/blog/puerto-madryn-base-para-peninsula-valdes.html">guia de Puerto Madryn</a>.</p>
+
+<h2>Exemplo de orçamento para uma refeição de frutos do mar</h2>
 <ul>
-<li><strong>Pergunte pela pesca do dia:</strong> os produtos frescos mudam conforme a temporada.</li>
-<li><strong>Adapte-se aos horários locais:</strong> como em boa parte da Argentina, o jantar é tarde.</li>
-<li><strong>Reserve nos fins de semana:</strong> os restaurantes mais conhecidos lotam.</li>
-<li><strong>Leve agasalho:</strong> o vento do litoral patagônico é forte durante boa parte do ano.</li>
+<li><strong>Casal, programa econômico:</strong> cerca de ARS 31.000 em Caleta Córdova (lula, empanadas e bebida).</li>
+<li><strong>Grupo de quatro:</strong> porção para 4 ou 5 por cerca de ARS 85.000, mais bebidas.</li>
 </ul>
+
+<h2>Perguntas frequentes</h2>
+<h3>Onde comer frutos do mar em Comodoro Rivadavia?</h3>
+<p>Nas barracas de Caleta Córdova, junto ao píer, e em restaurantes do centro e da orla.</p>
+<h3>Quanto custa uma porção de frutos do mar?</h3>
+<p>Em outubro de 2026, cerca de ARS 60.000 para duas pessoas e ARS 85.000 para quatro ou cinco em Caleta Córdova.</p>
+<h3>O que é típico de Comodoro?</h3>
+<p>O camarão do golfo San Jorge, as empanadas de centolla e o cordeiro patagônico, além da cozinha das colônias.</p>
+
+<h3>Fontes</h3>
+<p class="article-sources">Preços de Caleta Córdova: levantamento publicado pelo Cholila Online (17 de outubro de 2026). Identidade gastronômica e produtos regionais: Forbes Argentina, com informações da Comodoro Turismo. Festín de Sabores 2026: Comodoro Turismo, segundo a imprensa regional (maio de 2026). Comunidades estrangeiras, Museu do Petróleo e acessos: informações turísticas de Comodoro Rivadavia publicadas pelo MDZ.</p>
