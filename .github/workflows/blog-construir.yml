@@ -28,6 +28,9 @@ jobs:
       - name: Armar artículos en ES, EN y PT
         run: python scripts/construir_blog.py
 
+      - name: Vigencia de precios (revisión cada 4 meses)
+        run: python scripts/verificar_vigencia.py
+
       - name: Guardar páginas en el repo
         run: |
           git config --global user.name "TodoPatagonia Bot"

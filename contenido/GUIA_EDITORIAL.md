@@ -2,14 +2,34 @@
 
 Reglas para escribir artículos del blog y posts de Instagram.
 
+## Estándar obligatorio de todas las notas (viejas y nuevas)
+Toda nota, nueva o reescrita, cumple con esto. No se publica una nota que no lo cumpla.
+- **Datos concretos y verificados:** precios, tarifas, horarios, empresas de transporte, duración de excursiones,
+  edades permitidas. Cada dato sale de una fuente oficial (Parques Nacionales, organismos de turismo, CONAF) o del
+  operador, o de un medio que cite al operador, y se consulta en el momento de escribir. Si no hay fuente, el dato no
+  va (se dice "consultá la tarifa vigente").
+- **Recuadro de fecha al principio:** `<p class="article-updated"><strong>Datos actualizados en [mes de año].</strong> …</p>`.
+- **Sección "Fuentes" al final** (`<h3>Fuentes</h3><p class="article-sources">…</p>`), con enlaces a las fuentes oficiales.
+- **`updated: AAAA-MM-DD` en la cabecera**, con la fecha de la última verificación.
+- **Búsqueda objetivo:** el título y los subtítulos responden una búsqueda concreta ("cuánto cuesta…", "cómo ir de X a
+  Y en colectivo", "X en 3 días", "qué llevar a…"), no un tema genérico.
+- **Profundidad:** 1.500 palabras o más en castellano, con tablas cuando ordenan mejor (precios, horarios, circuitos):
+  `<div class="table-wrap"><table>…</table></div>`.
+- **Utilidad para reservar:** ejemplos de presupuesto, cómo armar el día o el itinerario y, donde encaje, un enlace
+  contextual a GetYourGuide o Booking (se etiquetan solos al publicar).
+- **Tres idiomas con el mismo nivel de detalle:** el inglés y el portugués no son resúmenes.
+
+## Vigencia: revisión cada 4 meses
+- Los precios, tarifas y horarios de cada nota se vuelven a verificar **cada 4 meses (120 días)** contra sus fuentes.
+  Al revisarlos se actualizan los valores, el mes del recuadro, las fuentes y `updated:`.
+- `python scripts/verificar_vigencia.py` lista las notas vencidas, sin fecha o sin fuentes. Corre en cada publicación
+  del blog y avisa en el registro del workflow.
+- Hay una tarea programada de Claude que hace la revisión el 1 de abril, agosto y diciembre de cada año.
+- Si un dato ya no se puede verificar, se saca de la nota en vez de dejarlo viejo.
+
 ## Sin datos inventados
 - No nombrar hoteles, restaurantes, agencias ni operadores salvo que estén verificados.
-- Precios, tarifas y horarios exactos, solo si están verificados en una fuente oficial o del operador, y con fecha:
-  la nota abre con un recuadro `<p class="article-updated">Datos actualizados en [mes de año]...</p>`, cierra con
-  una sección "Fuentes" (`<p class="article-sources">`) y lleva `updated:` en la cabecera. Es lo que trae tráfico
-  ("cuánto cuesta…", "horarios…"), pero obliga a revisarlos cada temporada. Sin fuente verificable, decir
-  "consultá la tarifa vigente". Los artículos generados automáticamente siguen sin llevar precios.
-- Tablas de precios o circuitos: `<div class="table-wrap"><table>…</table></div>`.
+- La generación automática con la API está pausada: no puede verificar datos, así que no cumple el estándar.
 - Distancias y tiempos, solo aproximados y conocidos ("unos 80 km", "alrededor de tres horas").
 - Temporadas de fauna, siempre como períodos aproximados.
 - Ante la duda, generalizar o sacar el dato.
