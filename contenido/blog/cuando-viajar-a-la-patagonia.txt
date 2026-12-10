@@ -4,159 +4,271 @@ image_author: Almonroth (CC BY-SA 3.0)
 image_source: https://commons.wikimedia.org/wiki/File:Laguna_de_los_Tres_color.jpg
 emoji: 🗓️
 date: 2026-12-08
+updated: 2026-12-10
 
 === es
-title: Cuándo viajar a la Patagonia: guía por estación y por región
-meta: La mejor época para viajar a la Patagonia según lo que quieras hacer: trekking, glaciares, ballenas, esquí o colores de otoño, estación por estación.
-excerpt: No hay una sola mejor época para la Patagonia: depende de qué querés ver y hacia qué zona vas. Te explicamos cómo es cada estación en el sur, en los lagos y en la costa atlántica.
+title: Cuándo viajar a la Patagonia: mes por mes, temporadas de fauna y calendario 2026-2027
+meta: Cuándo viajar a la Patagonia: calendario mes por mes con temporadas de ballenas, pingüinos y orcas, trekking, nieve, horarios de parques y fechas 2026-2027.
+excerpt: Qué se puede hacer en cada mes en la Patagonia, con las fechas oficiales de la temporada 2026-2027 para ballenas, pingüinos, Big Ice, senderos y nieve.
 category: Consejos prácticos
-read_time: 8
+read_time: 11
 ---
+<p class="article-updated"><strong>Datos actualizados en diciembre de 2026.</strong> Las fechas de temporada y horarios son los publicados para 2026-2027 por Parques Nacionales, CONAF, las reservas de Chubut y los operadores. Cada sección enlaza a la guía con todas las fuentes.</p>
+
 <h2>La respuesta corta</h2>
-<p>Para la mayoría de los viajeros, la mejor época para recorrer la Patagonia va de mediados de octubre a mediados de abril: los días son largos, los senderos están abiertos y casi todas las excursiones funcionan. Pero la respuesta cambia mucho según lo que busques. Si querés ver ballenas, el momento es el invierno y la primavera en la costa atlántica. Si querés esquiar, el invierno en la cordillera. Y si preferís evitar la gente y ver los bosques teñidos de rojo, el otoño es difícil de superar.</p>
-<p>También importa la zona. La Patagonia es enorme: entre la región de los lagos, en el norte, y Tierra del Fuego hay más de 1.500 kilómetros, y el clima de la cordillera no tiene nada que ver con el de la costa. Por eso, en esta guía vas a encontrar cada estación explicada y, después, un resumen por región.</p>
-
-<h2>Verano (diciembre a febrero): la temporada alta</h2>
-<p>Es la época más elegida y tiene sus motivos. Los días son larguísimos: en el extremo sur hay luz hasta muy tarde, lo que permite caminar muchas horas o encadenar excursiones. Los refugios y campings de los parques nacionales están abiertos, las navegaciones salen con regularidad y hay más frecuencias de buses y vuelos.</p>
-<p>La contracara es que es la temporada más cara y más concurrida. En El Chaltén, en Torres del Paine y en el Perito Moreno vas a compartir los senderos y los miradores con mucha gente, y los alojamientos se llenan con meses de anticipación. Si viajás en estas fechas, reservá temprano el alojamiento y las excursiones que más te interesan.</p>
-<p>Un detalle que sorprende a muchos: el verano patagónico no es caluroso. En el sur, las temperaturas suelen ser templadas de día y frescas de noche, y el viento es protagonista, sobre todo en la estepa y en la zona de El Calafate y El Chaltén. En la región de los lagos, en cambio, el verano es más agradable y hay días ideales para la playa de lago.</p>
-
-<h2>Otoño (marzo a mayo): colores y tranquilidad</h2>
-<p>Para muchos, es la mejor estación de todas. Desde fines de marzo, y sobre todo en abril, los bosques de lenga y ñire se tiñen de amarillo, naranja y rojo. El paisaje alrededor de El Chaltén, Villa La Angostura, San Martín de los Andes o Ushuaia se vuelve espectacular, y hay mucha menos gente que en enero.</p>
-<p>El clima suele ser más estable y con menos viento que en verano, aunque los días se acortan rápido y las noches son frías. A medida que avanza la estación, algunos servicios reducen horarios o cierran hasta la primavera, sobre todo en los pueblos chicos del sur. Si viajás en mayo, confirmá antes qué excursiones y refugios siguen funcionando.</p>
-<p>En la costa atlántica, el otoño también tiene su atractivo: en Península Valdés es una época conocida para la observación de orcas en la zona de Punta Norte, siempre como un avistaje posible y nunca garantizado.</p>
-
-<h2>Invierno (junio a agosto): nieve, esquí y ballenas</h2>
-<p>El invierno divide a la Patagonia en dos. En la cordillera es temporada de nieve: Bariloche, San Martín de los Andes, Esquel y Ushuaia tienen centros de esquí, y la temporada suele ir de mediados de junio hasta septiembre, según cómo venga el año. Las vacaciones de invierno de julio son la semana más concurrida y cara.</p>
-<p>En el sur profundo, en cambio, muchos viajeros no saben que se puede viajar en invierno. El Perito Moreno se visita todo el año y en invierno lo vas a ver con mucha menos gente. Eso sí: los días son cortos, hace frío y algunas actividades sobre el hielo, las navegaciones o los alojamientos pueden no operar. El Chaltén queda muy tranquilo y buena parte de sus servicios cierra.</p>
-<p>En la costa atlántica empieza una de las mejores temporadas del año: a partir de junio, aproximadamente, llegan las ballenas francas australes al golfo Nuevo y al golfo San José, en Península Valdés. Puerto Madryn es la base para salir a verlas.</p>
-
-<h2>Primavera (septiembre a noviembre): el despertar</h2>
-<p>La primavera es una buena opción para quien quiere buen equilibrio entre clima, precios y gente. En la costa atlántica es el mejor momento para las ballenas, que suelen quedarse hasta fines de la primavera, y llegan los pingüinos de Magallanes a sus colonias, como Punta Tombo, también aproximadamente desde septiembre.</p>
-<p>En el sur y en la cordillera, la temporada de trekking arranca de a poco: en septiembre todavía puede haber nieve en los senderos altos y el clima es muy cambiante, mientras que noviembre ya se parece bastante al verano, con días largos y menos gente que en enero. Es una época con mucho viento, así que conviene llevar buen abrigo y un rompevientos.</p>
-
-<h2>Qué época conviene según cada región</h2>
-<h3>Sur: El Calafate, El Chaltén, Torres del Paine y Ushuaia</h3>
-<p>La mejor ventana es de octubre a abril, con noviembre, marzo y abril como meses ideales si querés menos gente. El Calafate y Ushuaia funcionan todo el año; El Chaltén y Torres del Paine se disfrutan mucho más en temporada, porque en invierno buena parte de los senderos y servicios no están disponibles.</p>
-<h3>Lagos y cordillera norte: Bariloche, Villa La Angostura, San Martín de los Andes, El Bolsón y Esquel</h3>
-<p>Es la zona con temporada más pareja: verano para el lago, la playa, el trekking y el Camino de los Siete Lagos; invierno para la nieve; otoño para los colores. La primavera es la estación más tranquila.</p>
-<h3>Costa atlántica: Península Valdés y Puerto Madryn</h3>
-<p>Acá el calendario lo marca la fauna. Ballenas, más o menos de junio a diciembre; pingüinos, de septiembre a marzo aproximadamente; lobos y elefantes marinos con distintas etapas a lo largo del año. El verano es la mejor época para la playa y el buceo en el golfo.</p>
-<h3>Carretera Austral y Aysén</h3>
-<p>Del lado chileno, en lugares como Puerto Río Tranquilo y las Capillas de Mármol, la temporada fuerte va de diciembre a marzo. Fuera de esa época, la lluvia y la menor cantidad de servicios hacen el viaje más complicado.</p>
-
-<h2>Lo que conviene saber antes de elegir la fecha</h2>
 <ul>
-<li><strong>El clima cambia en minutos:</strong> en cualquier estación podés tener sol, viento, lluvia y hasta nieve en un mismo día. Vestite en capas.</li>
-<li><strong>El viento es parte del viaje:</strong> sobre todo en primavera y verano, y en la estepa. Puede demorar navegaciones y cerrar algún sendero.</li>
-<li><strong>Las fechas clave se llenan:</strong> enero, febrero, Semana Santa y las vacaciones de invierno son las semanas más pedidas.</li>
-<li><strong>Los horarios y servicios cambian por temporada:</strong> antes de viajar fuera del verano, confirmá qué excursiones, buses y refugios funcionan en tus fechas.</li>
-<li><strong>La fauna no tiene agenda fija:</strong> los períodos de ballenas, pingüinos u orcas son aproximados y varían de un año a otro.</li>
+<li><strong>Para trekking, glaciares y Torres del Paine:</strong> de octubre a abril, con noviembre y marzo como los mejores equilibrios entre clima, días largos y cantidad de gente.</li>
+<li><strong>Para ballenas y pingüinos juntos:</strong> de septiembre a mediados de diciembre en Puerto Madryn y Península Valdés.</li>
+<li><strong>Para colores de otoño:</strong> abril y principios de mayo en El Chaltén, Bariloche y el Camino de los Siete Lagos.</li>
+<li><strong>Para nieve:</strong> de junio a septiembre en Bariloche, Ushuaia y los centros de esquí.</li>
 </ul>
 
-<h2>En resumen</h2>
-<p>Si es tu primer viaje y querés ver glaciares, montañas y hacer trekking, apuntá a noviembre, diciembre, marzo o abril. Si tu prioridad son las ballenas, planificá entre julio y noviembre en Península Valdés. Si buscás nieve, el invierno en Bariloche, Chapelco, Esquel o Ushuaia. Y si podés elegir libremente, el otoño tiene una combinación difícil de igualar: colores, menos gente y un paisaje que parece otro.</p>
+<h2>Calendario de temporadas 2026-2027</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Atracción</th><th>Temporada</th></tr></thead>
+<tbody>
+<tr><td>Ballena franca austral (Península Valdés)</td><td>Junio a diciembre; temporada alta del 1 de septiembre al 15 de diciembre</td></tr>
+<tr><td>Pingüinos en Punta Tombo</td><td>14 de septiembre de 2026 al 30 de marzo de 2027</td></tr>
+<tr><td>Pingüinos en Isla Martillo (Ushuaia)</td><td>Principios de octubre a principios de abril</td></tr>
+<tr><td>Orcas en Punta Norte (Península Valdés)</td><td>Marzo y abril</td></tr>
+<tr><td>Big Ice sobre el Perito Moreno</td><td>15 de septiembre al 30 de abril</td></tr>
+<tr><td>Minitrekking y Safari Náutico en el Perito Moreno</td><td>Todo el año</td></tr>
+<tr><td>Senda Costera (PN Tierra del Fuego)</td><td>Noviembre a abril</td></tr>
+<tr><td>Circuito O en Torres del Paine (sector Coirón – Paine Grande)</td><td>Temporada hasta el 31 de marzo de 2027, con registro obligatorio</td></tr>
+<tr><td>Nieve y esquí (Bariloche, Ushuaia)</td><td>Junio a septiembre</td></tr>
+</tbody>
+</table></div>
+
+<h2>Mes por mes</h2>
+<h3>Enero y febrero: pleno verano</h3>
+<p>Los días son larguísimos (en Ushuaia oscurece pasadas las 22), todos los servicios funcionan y es la época con más gente y precios más altos. Ideal para el Circuito W, la Laguna de los Tres, el Perito Moreno y las pingüineras con pichones. El viento es frecuente en todo el sur. Reservá alojamiento y excursiones con mucha anticipación.</p>
+
+<h3>Marzo: el mejor equilibrio</h3>
+<p>Baja la cantidad de turistas, el clima suele ser estable y empiezan los primeros colores de otoño. Todavía hay pingüinos en Punta Tombo e Isla Martillo, y en Punta Norte empieza la temporada de orcas. El Circuito O cierra el 31 de marzo.</p>
+
+<h3>Abril: otoño patagónico</h3>
+<p>Lengas y ñires se tiñen de rojo y amarillo en El Chaltén, Bariloche y los Siete Lagos. Los días se acortan y hace más frío. En el Perito Moreno, el Big Ice opera hasta el 30 de abril; el horario del parque cambia a invierno el 1 de mayo. Semana Santa trae un pico de visitantes.</p>
+
+<h3>Mayo a agosto: invierno</h3>
+<p>En el sur muchos servicios cierran o reducen horarios: en el sector del Perito Moreno el ingreso es de 9 a 16, Punta Tombo cierra porque los pingüinos están en el mar, en Torres del Paine algunos tramos solo se hacen con guía y en el PN Tierra del Fuego se cierran los senderos Costera, Pampa Alta y Cerro Guanaco. A cambio, es temporada de nieve en Bariloche y Ushuaia, y desde junio llegan las ballenas a Península Valdés.</p>
+
+<h3>Septiembre y octubre: primavera</h3>
+<p>Es la mejor época para la costa atlántica: ballenas en temporada alta y la llegada de los pingüinos (Punta Tombo abre el 14 de septiembre). En el sur cordillerano vuelven los horarios de verano del Perito Moreno desde el 1 de septiembre y el Big Ice desde el 15. El viento de primavera puede ser muy fuerte.</p>
+
+<h3>Noviembre y diciembre: comienzo del verano</h3>
+<p>Días cada vez más largos, senderos abiertos, la Senda Costera habilitada desde noviembre y pingüinos con huevos y pichones. Hasta mediados de diciembre todavía hay ballenas. Es una gran época para combinar el sur cordillerano con la costa, antes de los precios de enero.</p>
+
+<h2>Por destino</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Destino</th><th>Mejor época</th><th>Evitar o tener en cuenta</th></tr></thead>
+<tbody>
+<tr><td>El Calafate y Perito Moreno</td><td>Octubre a abril</td><td>Se visita todo el año; en invierno el horario es más corto y no hay Big Ice</td></tr>
+<tr><td>El Chaltén</td><td>Noviembre a abril</td><td>En invierno muchos servicios cierran y los senderos se complican</td></tr>
+<tr><td>Torres del Paine</td><td>Noviembre a marzo</td><td>Reservas de refugios con meses de anticipación</td></tr>
+<tr><td>Ushuaia</td><td>Noviembre a marzo para navegar y caminar; junio a septiembre para nieve</td><td>Clima cambiante todo el año</td></tr>
+<tr><td>Puerto Madryn y Península Valdés</td><td>Septiembre a mediados de diciembre</td><td>Punta Tombo cerrada de mayo a agosto</td></tr>
+<tr><td>Bariloche y Siete Lagos</td><td>Diciembre a marzo y abril para el otoño; julio para nieve</td><td>Vacaciones de invierno y enero con mucha demanda</td></tr>
+</tbody>
+</table></div>
+
+<h2>Horarios de los parques que cambian según la temporada</h2>
+<ul>
+<li><strong>Perito Moreno (corredor Mitre – Glaciar):</strong> del 1 de septiembre al 30 de abril, ingreso de 8 a 18 con permanencia hasta las 20; del 1 de mayo al 31 de agosto, de 9 a 16 con permanencia hasta las 18.</li>
+<li><strong>Torres del Paine:</strong> porterías de 7 a 21 de octubre a febrero, hasta las 20 en marzo y septiembre, hasta las 19 en abril y de 8:30 a 18 de mayo a agosto.</li>
+<li><strong>Punta Tombo:</strong> de 8 a 20, con último ingreso a las 18, durante la temporada.</li>
+</ul>
+
+<h2>Precios según la temporada</h2>
+<p>Las entradas a los parques nacionales argentinos tienen el mismo valor todo el año (desde el 1 de junio de 2026, por ejemplo, $50.000 para extranjeros en Los Glaciares). Lo que cambia es el resto: el avistaje de ballenas tiene tarifa más baja del 15 de junio al 31 de agosto, algunas navegaciones en Ushuaia cuestan más de enero a marzo, y el alojamiento sube mucho en enero, febrero, Semana Santa y vacaciones de invierno.</p>
+
+<h2>Preguntas frecuentes</h2>
+<h3>¿Cuál es el mejor mes para viajar a la Patagonia?</h3>
+<p>Depende de qué quieras hacer. Para trekking y glaciares, noviembre o marzo. Para ballenas y pingüinos, octubre o noviembre.</p>
+<h3>¿Vale la pena ir en invierno?</h3>
+<p>Sí, si buscás nieve (Bariloche, Ushuaia) o ballenas desde junio. Para el sur cordillerano hay menos servicios y días cortos.</p>
+<h3>¿Cuándo hay menos gente?</h3>
+<p>Fuera de enero, febrero, Semana Santa y las vacaciones de invierno. Noviembre y marzo combinan buen clima y menos turistas.</p>
+
+<h2>Para armar el viaje</h2>
+<p>Armá el recorrido con nuestro <a href="/blog/patagonia-en-10-dias.html">itinerario de 10 días</a> y revisá <a href="/blog/que-llevar-a-la-patagonia.html">qué llevar a la Patagonia</a> según la estación.</p>
+
+<h3>Fuentes</h3>
+<p class="article-sources">Horarios del Perito Moreno y tarifas de parques: <a href="https://www.argentina.gob.ar/parquesnacionales/tarifas" rel="nofollow noopener" target="_blank">Parques Nacionales</a>. Torres del Paine: <a href="https://www.pasesparques.cl/en/torres-del-paine-300/parque-nacional-torres-del-paine-3412" rel="nofollow noopener" target="_blank">Pases Parques (CONAF)</a> e información de CONAF publicada por guías del parque. Ballenas, Punta Tombo y orcas: Gobierno del Chubut y reservas provinciales (2026). Big Ice: Hielo &amp; Aventura (temporada 2026-2027). Senderos de Tierra del Fuego: Parque Nacional Tierra del Fuego.</p>
 
 === en
-title: When to visit Patagonia: a guide by season and region
-meta: The best time to visit Patagonia for trekking, glaciers, whales, skiing or autumn colours, explained season by season and region by region.
-excerpt: There is no single best time to visit Patagonia: it depends on what you want to see and which area you're heading to. Here's what each season is like in the far south, the Lake District and the Atlantic coast.
+title: When to visit Patagonia: month by month, wildlife seasons and 2026-2027 calendar
+meta: When to visit Patagonia: a month-by-month calendar with whale, penguin and orca seasons, hiking, snow, park hours and 2026-2027 dates.
+excerpt: What you can do each month in Patagonia, with official 2026-2027 season dates for whales, penguins, Big Ice, trails and snow.
 category: Practical tips
-read_time: 8
+read_time: 11
 ---
+<p class="article-updated"><strong>Information updated in December 2026.</strong> Season dates and hours are those published for 2026-2027 by National Parks, CONAF, Chubut's reserves and operators. Each section links to the guide with full sources.</p>
+
 <h2>The short answer</h2>
-<p>For most travellers, the best time to explore Patagonia runs from mid-October to mid-April: days are long, trails are open and almost every excursion is running. But the answer changes a lot depending on what you're after. If you want to see whales, go in winter and spring on the Atlantic coast. If you want to ski, winter in the Andes. And if you'd rather avoid the crowds and see the forests turn red, autumn is hard to beat.</p>
-<p>Location matters too. Patagonia is huge: more than 1,500 kilometres separate the Lake District in the north from Tierra del Fuego, and the weather in the mountains has nothing in common with the coast. That's why this guide explains each season first and then sums things up region by region.</p>
-
-<h2>Summer (December to February): high season</h2>
-<p>This is the most popular time to travel, and for good reason. The days are extremely long: in the far south it stays light until late in the evening, so you can hike for hours or fit in several outings. National park refuges and campsites are open, boat trips run regularly and there are more buses and flights.</p>
-<p>The downside is that it's the busiest and most expensive season. In El Chaltén, Torres del Paine and at the Perito Moreno Glacier you'll share trails and viewpoints with plenty of people, and accommodation fills up months ahead. If you're travelling in these months, book your lodging and your must-do excursions early.</p>
-<p>One thing that surprises many visitors: Patagonian summer isn't hot. In the south, days are usually mild and nights cool, and the wind takes centre stage, especially on the steppe and around El Calafate and El Chaltén. The Lake District has a gentler summer, with some perfect days for a lakeside beach.</p>
-
-<h2>Autumn (March to May): colours and calm</h2>
-<p>Many people think this is the best season of all. From late March, and especially in April, the lenga and ñire forests turn yellow, orange and red. The scenery around El Chaltén, Villa La Angostura, San Martín de los Andes and Ushuaia becomes spectacular, with far fewer people than in January.</p>
-<p>The weather tends to be more stable and less windy than in summer, although the days get shorter quickly and nights are cold. As the season goes on, some services reduce their hours or close until spring, especially in the small towns of the south. If you're travelling in May, check which excursions and refuges are still open.</p>
-<p>Autumn also has its appeal on the Atlantic coast: Península Valdés is known for orca sightings around Punta Norte at this time of year, always as a possibility rather than a guarantee.</p>
-
-<h2>Winter (June to August): snow, skiing and whales</h2>
-<p>Winter splits Patagonia in two. In the mountains it's snow season: Bariloche, San Martín de los Andes, Esquel and Ushuaia all have ski resorts, and the season usually runs from mid-June into September, depending on the year. The July school holidays are the busiest and priciest week.</p>
-<p>Many travellers don't realise you can visit the far south in winter. The Perito Moreno Glacier is open all year and in winter you'll see it with far fewer people. Bear in mind that days are short, it's cold and some ice activities, boat trips or lodgings may not operate. El Chaltén becomes very quiet and many of its services close.</p>
-<p>On the Atlantic coast, one of the best seasons of the year begins: from around June, southern right whales arrive in Golfo Nuevo and Golfo San José, on Península Valdés. Puerto Madryn is the base for whale-watching trips.</p>
-
-<h2>Spring (September to November): waking up</h2>
-<p>Spring is a good choice if you want a balance of weather, prices and crowds. On the Atlantic coast it's the best time for whales, which usually stay until late spring, and Magellanic penguins return to colonies such as Punta Tombo, also from around September.</p>
-<p>In the south and in the mountains, the hiking season starts gradually: in September there can still be snow on higher trails and the weather is very changeable, while November already feels a lot like summer, with long days and fewer people than in January. It's a very windy time of year, so bring warm layers and a good windbreaker.</p>
-
-<h2>The best time for each region</h2>
-<h3>The far south: El Calafate, El Chaltén, Torres del Paine and Ushuaia</h3>
-<p>The best window is October to April, with November, March and April ideal if you want fewer people. El Calafate and Ushuaia work all year round; El Chaltén and Torres del Paine are far more rewarding in season, as many trails and services aren't available in winter.</p>
-<h3>Lake District and northern Andes: Bariloche, Villa La Angostura, San Martín de los Andes, El Bolsón and Esquel</h3>
-<p>This is the area with the most even year: summer for lakes, beaches, hiking and the Seven Lakes Road; winter for snow; autumn for colours. Spring is the quietest season.</p>
-<h3>Atlantic coast: Península Valdés and Puerto Madryn</h3>
-<p>Here the calendar is set by wildlife. Whales roughly from June to December; penguins from about September to March; sea lions and elephant seals with different stages throughout the year. Summer is the best time for the beach and diving in the gulf.</p>
-<h3>Carretera Austral and Aysén</h3>
-<p>On the Chilean side, in places like Puerto Río Tranquilo and the Marble Caves, the main season runs from December to March. Outside those months, rain and fewer services make the trip harder.</p>
-
-<h2>Things to know before choosing your dates</h2>
 <ul>
-<li><strong>The weather changes in minutes:</strong> in any season you can get sun, wind, rain and even snow on the same day. Dress in layers.</li>
-<li><strong>Wind is part of the trip:</strong> especially in spring and summer, and on the steppe. It can delay boat trips and close the odd trail.</li>
-<li><strong>Peak dates fill up:</strong> January, February, Easter and the July winter holidays are the most in-demand weeks.</li>
-<li><strong>Schedules and services change by season:</strong> before travelling outside summer, check which excursions, buses and refuges run on your dates.</li>
-<li><strong>Wildlife keeps no fixed schedule:</strong> the periods for whales, penguins or orcas are approximate and vary from year to year.</li>
+<li><strong>For hiking, glaciers and Torres del Paine:</strong> October to April, with November and March offering the best balance of weather, long days and crowds.</li>
+<li><strong>For whales and penguins together:</strong> September to mid-December in Puerto Madryn and Península Valdés.</li>
+<li><strong>For autumn colors:</strong> April and early May in El Chaltén, Bariloche and the Seven Lakes Road.</li>
+<li><strong>For snow:</strong> June to September in Bariloche, Ushuaia and the ski resorts.</li>
 </ul>
 
-<h2>In short</h2>
-<p>If it's your first trip and you want glaciers, mountains and hiking, aim for November, December, March or April. If whales are your priority, plan for July to November on Península Valdés. If you're after snow, winter in Bariloche, Chapelco, Esquel or Ushuaia. And if you're free to choose, autumn offers a combination that's hard to match: colours, fewer people and a landscape that looks like a different place.</p>
+<h2>2026-2027 season calendar</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Attraction</th><th>Season</th></tr></thead>
+<tbody>
+<tr><td>Southern right whale (Península Valdés)</td><td>June to December; high season September 1 to December 15</td></tr>
+<tr><td>Penguins at Punta Tombo</td><td>September 14, 2026 to March 30, 2027</td></tr>
+<tr><td>Penguins on Martillo Island (Ushuaia)</td><td>Early October to early April</td></tr>
+<tr><td>Orcas at Punta Norte (Península Valdés)</td><td>March and April</td></tr>
+<tr><td>Big Ice on Perito Moreno</td><td>September 15 to April 30</td></tr>
+<tr><td>Minitrekking and Safari Náutico at Perito Moreno</td><td>All year</td></tr>
+<tr><td>Coastal Trail (Tierra del Fuego NP)</td><td>November to April</td></tr>
+<tr><td>Torres del Paine O Circuit (Coirón – Paine Grande section)</td><td>Season until March 31, 2027, with mandatory registration</td></tr>
+<tr><td>Snow and skiing (Bariloche, Ushuaia)</td><td>June to September</td></tr>
+</tbody>
+</table></div>
+
+<h2>Month by month</h2>
+<h3>January and February: high summer</h3>
+<p>Days are extremely long (in Ushuaia it gets dark after 22:00), every service runs and it is the busiest and priciest time. Ideal for the W Trek, Laguna de los Tres, Perito Moreno and penguin colonies with chicks. Wind is common across the south. Book lodging and tours well ahead.</p>
+
+<h3>March: the best balance</h3>
+<p>Crowds thin, the weather is often stable and the first autumn colors appear. Penguins are still at Punta Tombo and Martillo Island, and the orca season begins at Punta Norte. The O Circuit closes on March 31.</p>
+
+<h3>April: Patagonian autumn</h3>
+<p>Lenga and ñire forests turn red and yellow in El Chaltén, Bariloche and the Seven Lakes. Days shorten and it gets colder. At Perito Moreno, Big Ice runs until April 30; park hours switch to winter on May 1. Easter week brings a peak in visitors.</p>
+
+<h3>May to August: winter</h3>
+<p>In the south many services close or cut hours: at Perito Moreno entry is 9:00 to 16:00, Punta Tombo closes because the penguins are at sea, some Torres del Paine sections require a guide and Tierra del Fuego NP closes the Coastal, Pampa Alta and Cerro Guanaco trails. In exchange, it is snow season in Bariloche and Ushuaia, and from June whales arrive at Península Valdés.</p>
+
+<h3>September and October: spring</h3>
+<p>The best time for the Atlantic coast: peak whale season and the penguins' return (Punta Tombo opens September 14). In the Andean south, Perito Moreno's summer hours return on September 1 and Big Ice on the 15th. Spring wind can be very strong.</p>
+
+<h3>November and December: early summer</h3>
+<p>Ever-longer days, trails open, the Coastal Trail from November and penguins with eggs and chicks. Whales stay until mid-December. A great time to combine the Andes with the coast, before January prices.</p>
+
+<h2>By destination</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Destination</th><th>Best time</th><th>Avoid or bear in mind</th></tr></thead>
+<tbody>
+<tr><td>El Calafate and Perito Moreno</td><td>October to April</td><td>Open all year; shorter winter hours and no Big Ice</td></tr>
+<tr><td>El Chaltén</td><td>November to April</td><td>Many services close in winter and trails get harder</td></tr>
+<tr><td>Torres del Paine</td><td>November to March</td><td>Refuge bookings months in advance</td></tr>
+<tr><td>Ushuaia</td><td>November to March for cruises and hiking; June to September for snow</td><td>Changeable weather all year</td></tr>
+<tr><td>Puerto Madryn and Península Valdés</td><td>September to mid-December</td><td>Punta Tombo closed May to August</td></tr>
+<tr><td>Bariloche and Seven Lakes</td><td>December to March, April for autumn; July for snow</td><td>High demand in winter holidays and January</td></tr>
+</tbody>
+</table></div>
+
+<h2>Park hours that change by season</h2>
+<ul>
+<li><strong>Perito Moreno (Mitre – Glacier road):</strong> September 1 to April 30, entry 8:00 to 18:00, stay until 20:00; May 1 to August 31, 9:00 to 16:00, stay until 18:00.</li>
+<li><strong>Torres del Paine:</strong> gates 7:00 to 21:00 from October to February, until 20:00 in March and September, until 19:00 in April and 8:30 to 18:00 from May to August.</li>
+<li><strong>Punta Tombo:</strong> 8:00 to 20:00, last entry 18:00, during the season.</li>
+</ul>
+
+<h2>Prices by season</h2>
+<p>Argentine national park fees are the same all year (since June 1, 2026, for example, ARS 50,000 for foreign visitors at Los Glaciares). What changes is the rest: whale watching has a lower rate from June 15 to August 31, some Ushuaia cruises cost more from January to March, and lodging rises sharply in January, February, Easter and winter holidays.</p>
+
+<h2>Frequently asked questions</h2>
+<h3>What is the best month to visit Patagonia?</h3>
+<p>It depends on what you want to do. For hiking and glaciers, November or March. For whales and penguins, October or November.</p>
+<h3>Is winter worth it?</h3>
+<p>Yes, for snow (Bariloche, Ushuaia) or whales from June. The Andean south has fewer services and short days.</p>
+<h3>When is it least crowded?</h3>
+<p>Outside January, February, Easter and winter holidays. November and March combine good weather and fewer tourists.</p>
+
+<h2>Plan your trip</h2>
+<p>Build your route with our <a href="/en/blog/patagonia-en-10-dias.html">10-day itinerary</a> and check <a href="/en/blog/que-llevar-a-la-patagonia.html">what to pack for Patagonia</a> by season.</p>
+
+<h3>Sources</h3>
+<p class="article-sources">Perito Moreno hours and park fees: <a href="https://www.argentina.gob.ar/parquesnacionales/tarifas" rel="nofollow noopener" target="_blank">National Parks</a>. Torres del Paine: <a href="https://www.pasesparques.cl/en/torres-del-paine-300/parque-nacional-torres-del-paine-3412" rel="nofollow noopener" target="_blank">Pases Parques (CONAF)</a> and CONAF information published by park guides. Whales, Punta Tombo and orcas: Chubut government and provincial reserves (2026). Big Ice: Hielo &amp; Aventura (2026-2027 season). Tierra del Fuego trails: Tierra del Fuego National Park.</p>
 
 === pt
-title: Quando viajar para a Patagônia: guia por estação e por região
-meta: A melhor época para viajar para a Patagônia segundo o que você quer fazer: trekking, geleiras, baleias, esqui ou cores de outono. Estação por estação.
-excerpt: Não existe uma única melhor época para a Patagônia: depende do que você quer ver e da região para onde vai. Explicamos como é cada estação no sul, nos lagos e no litoral atlântico.
+title: Quando viajar para a Patagônia: mês a mês, temporadas de fauna e calendário 2026-2027
+meta: Quando viajar para a Patagônia: calendário mês a mês com temporadas de baleias, pinguins e orcas, trilhas, neve, horários dos parques e datas 2026-2027.
+excerpt: O que dá para fazer em cada mês na Patagônia, com as datas oficiais da temporada 2026-2027 para baleias, pinguins, Big Ice, trilhas e neve.
 category: Dicas práticas
-read_time: 8
+read_time: 11
 ---
+<p class="article-updated"><strong>Informações atualizadas em dezembro de 2026.</strong> As datas de temporada e os horários são os publicados para 2026-2027 pelos Parques Nacionais, pela CONAF, pelas reservas de Chubut e pelos operadores. Cada seção tem link para o guia com todas as fontes.</p>
+
 <h2>A resposta curta</h2>
-<p>Para a maioria dos viajantes, a melhor época para percorrer a Patagônia vai de meados de outubro a meados de abril: os dias são longos, as trilhas estão abertas e quase todos os passeios funcionam. Mas a resposta muda bastante conforme o que você procura. Se quer ver baleias, o momento é o inverno e a primavera no litoral atlântico. Se quer esquiar, o inverno na cordilheira. E se prefere fugir das multidões e ver os bosques ficarem vermelhos, o outono é imbatível.</p>
-<p>A região também importa. A Patagônia é enorme: entre a região dos lagos, no norte, e a Terra do Fogo há mais de 1.500 quilômetros, e o clima da cordilheira não tem nada a ver com o do litoral. Por isso, neste guia você vai encontrar cada estação explicada e, depois, um resumo por região.</p>
-
-<h2>Verão (dezembro a fevereiro): alta temporada</h2>
-<p>É a época mais procurada, e por bons motivos. Os dias são longuíssimos: no extremo sul há luz até muito tarde, o que permite caminhar muitas horas ou encadear passeios. Os refúgios e campings dos parques nacionais estão abertos, as navegações saem com regularidade e há mais ônibus e voos.</p>
-<p>O outro lado é que é a temporada mais cara e mais cheia. Em El Chaltén, em Torres del Paine e no Perito Moreno você vai dividir as trilhas e os mirantes com muita gente, e as hospedagens lotam com meses de antecedência. Se for viajar nessas datas, reserve cedo a hospedagem e os passeios que mais te interessam.</p>
-<p>Um detalhe que surpreende muita gente: o verão patagônico não é quente. No sul, as temperaturas costumam ser amenas de dia e frescas à noite, e o vento é protagonista, principalmente na estepe e na região de El Calafate e El Chaltén. Na região dos lagos, o verão é mais agradável e há dias ideais para a praia de lago.</p>
-
-<h2>Outono (março a maio): cores e tranquilidade</h2>
-<p>Para muitos, é a melhor estação de todas. A partir do fim de março, e principalmente em abril, os bosques de lenga e ñire ficam amarelos, laranja e vermelhos. A paisagem ao redor de El Chaltén, Villa La Angostura, San Martín de los Andes ou Ushuaia fica espetacular, com muito menos gente do que em janeiro.</p>
-<p>O clima costuma ser mais estável e com menos vento do que no verão, embora os dias encurtem rápido e as noites sejam frias. Com o avanço da estação, alguns serviços reduzem horários ou fecham até a primavera, principalmente nas cidades pequenas do sul. Se for viajar em maio, confirme antes quais passeios e refúgios continuam funcionando.</p>
-<p>No litoral atlântico, o outono também tem seu atrativo: a Península Valdés é conhecida pela observação de orcas na região de Punta Norte nessa época, sempre como um avistamento possível e nunca garantido.</p>
-
-<h2>Inverno (junho a agosto): neve, esqui e baleias</h2>
-<p>O inverno divide a Patagônia em duas. Na cordilheira é temporada de neve: Bariloche, San Martín de los Andes, Esquel e Ushuaia têm estações de esqui, e a temporada costuma ir de meados de junho até setembro, conforme o ano. As férias de inverno de julho são a semana mais cheia e cara.</p>
-<p>No extremo sul, muitos viajantes não sabem que dá para viajar no inverno. O Perito Moreno pode ser visitado o ano todo e no inverno você vai vê-lo com muito menos gente. Mas os dias são curtos, faz frio e algumas atividades no gelo, navegações ou hospedagens podem não operar. El Chaltén fica muito tranquilo e boa parte dos serviços fecha.</p>
-<p>No litoral atlântico começa uma das melhores temporadas do ano: a partir de junho, aproximadamente, chegam as baleias-francas-austrais ao golfo Nuevo e ao golfo San José, na Península Valdés. Puerto Madryn é a base para sair para vê-las.</p>
-
-<h2>Primavera (setembro a novembro): o despertar</h2>
-<p>A primavera é uma boa opção para quem busca equilíbrio entre clima, preços e movimento. No litoral atlântico é o melhor momento para as baleias, que costumam ficar até o fim da primavera, e os pinguins-de-magalhães chegam às suas colônias, como Punta Tombo, também a partir de setembro, aproximadamente.</p>
-<p>No sul e na cordilheira, a temporada de trekking começa aos poucos: em setembro ainda pode haver neve nas trilhas mais altas e o clima é muito instável, enquanto novembro já se parece bastante com o verão, com dias longos e menos gente do que em janeiro. É uma época de muito vento, então leve bons agasalhos e um corta-vento.</p>
-
-<h2>A melhor época para cada região</h2>
-<h3>Sul: El Calafate, El Chaltén, Torres del Paine e Ushuaia</h3>
-<p>A melhor janela vai de outubro a abril, com novembro, março e abril como meses ideais se você quer menos gente. El Calafate e Ushuaia funcionam o ano todo; El Chaltén e Torres del Paine são muito mais aproveitados na temporada, porque no inverno boa parte das trilhas e serviços não está disponível.</p>
-<h3>Lagos e cordilheira norte: Bariloche, Villa La Angostura, San Martín de los Andes, El Bolsón e Esquel</h3>
-<p>É a região com a temporada mais equilibrada: verão para lagos, praia, trekking e o Caminho dos Sete Lagos; inverno para a neve; outono para as cores. A primavera é a estação mais tranquila.</p>
-<h3>Litoral atlântico: Península Valdés e Puerto Madryn</h3>
-<p>Aqui quem dita o calendário é a fauna. Baleias, mais ou menos de junho a dezembro; pinguins, de setembro a março aproximadamente; lobos e elefantes-marinhos com diferentes etapas ao longo do ano. O verão é a melhor época para a praia e o mergulho no golfo.</p>
-<h3>Carretera Austral e Aysén</h3>
-<p>Do lado chileno, em lugares como Puerto Río Tranquilo e as Capillas de Mármol, a temporada forte vai de dezembro a março. Fora dessa época, a chuva e a menor quantidade de serviços tornam a viagem mais complicada.</p>
-
-<h2>O que vale saber antes de escolher a data</h2>
 <ul>
-<li><strong>O clima muda em minutos:</strong> em qualquer estação você pode ter sol, vento, chuva e até neve no mesmo dia. Vista-se em camadas.</li>
-<li><strong>O vento faz parte da viagem:</strong> principalmente na primavera e no verão, e na estepe. Pode atrasar navegações e fechar alguma trilha.</li>
-<li><strong>As datas mais procuradas lotam:</strong> janeiro, fevereiro, a Semana Santa e as férias de inverno de julho são as semanas mais disputadas.</li>
-<li><strong>Horários e serviços mudam conforme a temporada:</strong> antes de viajar fora do verão, confirme quais passeios, ônibus e refúgios funcionam nas suas datas.</li>
-<li><strong>A fauna não tem agenda fixa:</strong> os períodos de baleias, pinguins ou orcas são aproximados e variam de um ano para outro.</li>
+<li><strong>Para trilhas, glaciares e Torres del Paine:</strong> de outubro a abril, com novembro e março como os melhores equilíbrios entre clima, dias longos e movimento.</li>
+<li><strong>Para baleias e pinguins juntos:</strong> de setembro a meados de dezembro em Puerto Madryn e na Península Valdés.</li>
+<li><strong>Para as cores do outono:</strong> abril e início de maio em El Chaltén, Bariloche e no Caminho dos Sete Lagos.</li>
+<li><strong>Para neve:</strong> de junho a setembro em Bariloche, Ushuaia e nas estações de esqui.</li>
 </ul>
 
-<h2>Em resumo</h2>
-<p>Se é a sua primeira viagem e você quer ver geleiras, montanhas e fazer trekking, mire em novembro, dezembro, março ou abril. Se a prioridade são as baleias, planeje entre julho e novembro na Península Valdés. Se busca neve, o inverno em Bariloche, Chapelco, Esquel ou Ushuaia. E se puder escolher livremente, o outono tem uma combinação difícil de igualar: cores, menos gente e uma paisagem que parece outra.</p>
+<h2>Calendário de temporadas 2026-2027</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Atração</th><th>Temporada</th></tr></thead>
+<tbody>
+<tr><td>Baleia-franca-austral (Península Valdés)</td><td>Junho a dezembro; alta temporada de 1º de setembro a 15 de dezembro</td></tr>
+<tr><td>Pinguins em Punta Tombo</td><td>14 de setembro de 2026 a 30 de março de 2027</td></tr>
+<tr><td>Pinguins na Isla Martillo (Ushuaia)</td><td>Início de outubro ao início de abril</td></tr>
+<tr><td>Orcas em Punta Norte (Península Valdés)</td><td>Março e abril</td></tr>
+<tr><td>Big Ice no Perito Moreno</td><td>15 de setembro a 30 de abril</td></tr>
+<tr><td>Minitrekking e Safari Náutico no Perito Moreno</td><td>O ano todo</td></tr>
+<tr><td>Senda Costera (PN Terra do Fogo)</td><td>Novembro a abril</td></tr>
+<tr><td>Circuito O em Torres del Paine (setor Coirón – Paine Grande)</td><td>Temporada até 31 de março de 2027, com registro obrigatório</td></tr>
+<tr><td>Neve e esqui (Bariloche, Ushuaia)</td><td>Junho a setembro</td></tr>
+</tbody>
+</table></div>
+
+<h2>Mês a mês</h2>
+<h3>Janeiro e fevereiro: auge do verão</h3>
+<p>Os dias são longuíssimos (em Ushuaia escurece depois das 22h), todos os serviços funcionam e é a época mais movimentada e cara. Ideal para o Circuito W, a Laguna de los Tres, o Perito Moreno e as pinguineiras com filhotes. O vento é frequente em todo o sul. Reserve hospedagem e passeios com bastante antecedência.</p>
+
+<h3>Março: o melhor equilíbrio</h3>
+<p>Diminui o número de turistas, o tempo costuma ser estável e aparecem as primeiras cores do outono. Ainda há pinguins em Punta Tombo e na Isla Martillo, e em Punta Norte começa a temporada de orcas. O Circuito O fecha em 31 de março.</p>
+
+<h3>Abril: outono patagônico</h3>
+<p>Lengas e ñires ficam vermelhos e amarelos em El Chaltén, Bariloche e nos Sete Lagos. Os dias encurtam e esfria. No Perito Moreno, o Big Ice funciona até 30 de abril; o horário do parque muda para inverno em 1º de maio. A Semana Santa traz um pico de visitantes.</p>
+
+<h3>Maio a agosto: inverno</h3>
+<p>No sul muitos serviços fecham ou reduzem horários: no setor do Perito Moreno a entrada é das 9h às 16h, Punta Tombo fecha porque os pinguins estão no mar, em Torres del Paine alguns trechos só com guia e no PN Terra do Fogo fecham as trilhas Costera, Pampa Alta e Cerro Guanaco. Em troca, é temporada de neve em Bariloche e Ushuaia, e a partir de junho as baleias chegam à Península Valdés.</p>
+
+<h3>Setembro e outubro: primavera</h3>
+<p>A melhor época para a costa atlântica: alta temporada de baleias e a chegada dos pinguins (Punta Tombo abre em 14 de setembro). No sul andino, o horário de verão do Perito Moreno volta em 1º de setembro e o Big Ice no dia 15. O vento da primavera pode ser muito forte.</p>
+
+<h3>Novembro e dezembro: começo do verão</h3>
+<p>Dias cada vez mais longos, trilhas abertas, a Senda Costera liberada a partir de novembro e pinguins com ovos e filhotes. Até meados de dezembro ainda há baleias. Ótima época para combinar o sul andino com a costa, antes dos preços de janeiro.</p>
+
+<h2>Por destino</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Destino</th><th>Melhor época</th><th>Evitar ou considerar</th></tr></thead>
+<tbody>
+<tr><td>El Calafate e Perito Moreno</td><td>Outubro a abril</td><td>Aberto o ano todo; no inverno horário mais curto e sem Big Ice</td></tr>
+<tr><td>El Chaltén</td><td>Novembro a abril</td><td>No inverno muitos serviços fecham e as trilhas ficam difíceis</td></tr>
+<tr><td>Torres del Paine</td><td>Novembro a março</td><td>Reservas de refúgios com meses de antecedência</td></tr>
+<tr><td>Ushuaia</td><td>Novembro a março para navegar e caminhar; junho a setembro para neve</td><td>Tempo instável o ano todo</td></tr>
+<tr><td>Puerto Madryn e Península Valdés</td><td>Setembro a meados de dezembro</td><td>Punta Tombo fechada de maio a agosto</td></tr>
+<tr><td>Bariloche e Sete Lagos</td><td>Dezembro a março, abril para o outono; julho para neve</td><td>Muita procura nas férias de inverno e em janeiro</td></tr>
+</tbody>
+</table></div>
+
+<h2>Horários dos parques que mudam com a temporada</h2>
+<ul>
+<li><strong>Perito Moreno (corredor Mitre – Glaciar):</strong> de 1º de setembro a 30 de abril, entrada das 8h às 18h com permanência até as 20h; de 1º de maio a 31 de agosto, das 9h às 16h com permanência até as 18h.</li>
+<li><strong>Torres del Paine:</strong> portarias das 7h às 21h de outubro a fevereiro, até as 20h em março e setembro, até as 19h em abril e das 8h30 às 18h de maio a agosto.</li>
+<li><strong>Punta Tombo:</strong> das 8h às 20h, último ingresso às 18h, durante a temporada.</li>
+</ul>
+
+<h2>Preços conforme a temporada</h2>
+<p>As entradas dos parques nacionais argentinos têm o mesmo valor o ano todo (desde 1º de junho de 2026, por exemplo, ARS 50.000 para estrangeiros em Los Glaciares). O que muda é o resto: a observação de baleias tem tarifa mais baixa de 15 de junho a 31 de agosto, algumas navegações em Ushuaia custam mais de janeiro a março e a hospedagem sobe muito em janeiro, fevereiro, Semana Santa e férias de inverno.</p>
+
+<h2>Perguntas frequentes</h2>
+<h3>Qual é o melhor mês para viajar para a Patagônia?</h3>
+<p>Depende do que você quer fazer. Para trilhas e glaciares, novembro ou março. Para baleias e pinguins, outubro ou novembro.</p>
+<h3>Vale a pena ir no inverno?</h3>
+<p>Sim, se você busca neve (Bariloche, Ushuaia) ou baleias a partir de junho. No sul andino há menos serviços e dias curtos.</p>
+<h3>Quando há menos gente?</h3>
+<p>Fora de janeiro, fevereiro, Semana Santa e férias de inverno. Novembro e março combinam bom clima e menos turistas.</p>
+
+<h2>Para montar a viagem</h2>
+<p>Monte o percurso com nosso <a href="/pt/blog/patagonia-en-10-dias.html">roteiro de 10 dias</a> e confira <a href="/pt/blog/que-llevar-a-la-patagonia.html">o que levar para a Patagônia</a> conforme a estação.</p>
+
+<h3>Fontes</h3>
+<p class="article-sources">Horários do Perito Moreno e tarifas dos parques: <a href="https://www.argentina.gob.ar/parquesnacionales/tarifas" rel="nofollow noopener" target="_blank">Parques Nacionais</a>. Torres del Paine: <a href="https://www.pasesparques.cl/en/torres-del-paine-300/parque-nacional-torres-del-paine-3412" rel="nofollow noopener" target="_blank">Pases Parques (CONAF)</a> e informações da CONAF publicadas por guias do parque. Baleias, Punta Tombo e orcas: Governo de Chubut e reservas provinciais (2026). Big Ice: Hielo &amp; Aventura (temporada 2026-2027). Trilhas da Terra do Fogo: Parque Nacional Tierra del Fuego.</p>
