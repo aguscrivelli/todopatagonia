@@ -4,285 +4,331 @@ image_author: Stefan.straub (CC BY-SA 4.0)
 image_source: https://commons.wikimedia.org/wiki/File:Cerro_torre_laguna_torre.jpg
 emoji: 🎒
 date: 2026-12-08
+updated: 2026-12-10
 
 === es
-title: Qué llevar a la Patagonia: lista completa para tu valija
-meta: Qué ropa y equipo llevar a la Patagonia en cualquier estación: sistema de capas, calzado para trekking, accesorios, botiquín y documentos.
-excerpt: En la Patagonia podés tener sol, viento, lluvia y frío en un mismo día. Te dejamos una lista práctica para armar la valija sin llevar de más ni quedarte corto.
+title: Qué llevar a la Patagonia: lista completa por estación y actividad (2026-2027)
+meta: Qué llevar a la Patagonia: lista de ropa por capas, calzado, equipo de trekking, documentos, entradas online, efectivo y lo que no podés pasar a Chile.
+excerpt: La lista completa para armar la valija a la Patagonia: ropa en capas, calzado, equipo para trekking y glaciares, documentos, qué comprar online antes de viajar y qué no cruzar a Chile.
 category: Consejos prácticos
-read_time: 7
+read_time: 10
 ---
-<h2>La regla de oro: vestirse en capas</h2>
-<p>Si hay un consejo que se repite entre todos los que viajaron a la Patagonia es este: el clima cambia en minutos. Podés arrancar una caminata con sol, enfrentar una ráfaga de viento helado en un mirador y terminar con lluvia o aguanieve. Por eso, más que llevar mucha ropa, conviene llevar la ropa correcta y combinarla en capas que te puedas sacar y poner según el momento.</p>
-<p>El sistema de tres capas funciona en cualquier estación:</p>
-<ul>
-<li><strong>Primera capa (térmica):</strong> remera o camiseta de manga larga que saque la humedad del cuerpo. Las de tela sintética o de lana merino son ideales; el algodón tarda en secarse y da frío cuando se moja.</li>
-<li><strong>Segunda capa (abrigo):</strong> un buzo de polar o una campera liviana de pluma o sintética. Es la que retiene el calor.</li>
-<li><strong>Tercera capa (protección):</strong> una campera impermeable y rompevientos con capucha. En la Patagonia, el viento es tan importante como la lluvia, así que esta prenda es indispensable incluso en verano.</li>
-</ul>
+<p class="article-updated"><strong>Datos actualizados en diciembre de 2026.</strong> Las reglas de compra de entradas, pagos y controles de frontera son las vigentes para la temporada 2026-2027. Las fuentes están al final.</p>
 
-<h2>Ropa: la lista básica</h2>
-<ul>
-<li>Dos o tres camisetas térmicas de manga larga y alguna de manga corta.</li>
-<li>Un polar o abrigo intermedio, y en invierno o temporada baja, una campera de pluma.</li>
-<li>Campera impermeable y rompevientos con capucha.</li>
-<li>Pantalón de trekking (mejor si es de secado rápido) y, si vas a caminar mucho, un pantalón impermeable liviano.</li>
-<li>Calzas o pantalón térmico para usar debajo en días fríos.</li>
-<li>Medias de trekking gruesas, suficientes para cambiarte si se mojan.</li>
-<li>Gorro de abrigo, cuello o bufanda tubular y guantes, también en verano.</li>
-<li>Gorra o sombrero para el sol, con algo que se ajuste: el viento se lleva todo.</li>
-<li>Ropa cómoda para la noche en el alojamiento y, en la región de los lagos en verano, traje de baño.</li>
-</ul>
+<h2>La regla de oro: capas</h2>
+<p>En la Patagonia podés tener sol, viento, lluvia y nieve en el mismo día, incluso en enero. En lugar de una campera muy abrigada, llevá capas que se suman y se sacan:</p>
+<ol>
+<li><strong>Primera capa:</strong> remera térmica de manga larga, de tela sintética o de lana merino; evitá el algodón.</li>
+<li><strong>Capa intermedia:</strong> polar o campera de pluma liviana.</li>
+<li><strong>Capa exterior:</strong> campera impermeable y rompeviento con capucha. Es la prenda más importante del viaje.</li>
+</ol>
+
+<h2>Lista de ropa</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Prenda</th><th>Verano (nov-mar)</th><th>Invierno (jun-sep)</th></tr></thead>
+<tbody>
+<tr><td>Remeras térmicas</td><td>2 o 3</td><td>3 o 4</td></tr>
+<tr><td>Polar o pluma liviana</td><td>1</td><td>1 polar + 1 pluma gruesa</td></tr>
+<tr><td>Campera impermeable y rompeviento</td><td>1</td><td>1</td></tr>
+<tr><td>Pantalón de trekking</td><td>2 (uno desmontable)</td><td>2 + calza térmica</td></tr>
+<tr><td>Pantalón impermeable</td><td>Recomendado</td><td>Imprescindible</td></tr>
+<tr><td>Gorro, cuello y guantes</td><td>Livianos</td><td>Abrigados</td></tr>
+<tr><td>Gorra para el sol</td><td>Sí</td><td>Opcional</td></tr>
+<tr><td>Medias de trekking</td><td>3 o 4 pares</td><td>4 pares gruesas</td></tr>
+<tr><td>Traje de baño</td><td>Para los lagos del norte</td><td>Para termas o el hotel</td></tr>
+</tbody>
+</table></div>
 
 <h2>Calzado</h2>
-<p>Si pensás caminar senderos como los de El Chaltén, Torres del Paine o el Parque Nacional Tierra del Fuego, el calzado es lo más importante de la valija. Llevá zapatillas o botas de trekking con buena suela y, si es posible, impermeables. Usalas antes del viaje: estrenar calzado en una caminata larga es la receta segura para las ampollas.</p>
-<p>Sumá un calzado cómodo y liviano para el pueblo y, en invierno, uno que aguante nieve y barro.</p>
-
-<h2>Protección contra el sol y el viento</h2>
-<p>En la Patagonia el sol pega fuerte, aunque haga frío. El aire es limpio, el reflejo en el hielo, la nieve y el agua es intenso, y muchos viajeros vuelven quemados sin haber sentido calor.</p>
 <ul>
-<li>Anteojos de sol con buen filtro, indispensables si vas a glaciares o a la nieve.</li>
-<li>Protector solar de factor alto y protector labial: el viento reseca muchísimo.</li>
-<li>Crema humectante para manos y cara.</li>
+<li><strong>Botas de trekking impermeables y ya usadas:</strong> imprescindibles para El Chaltén, Torres del Paine y los senderos fueguinos, que tienen barro y turba.</li>
+<li><strong>Zapatillas cómodas:</strong> para la ciudad y los traslados.</li>
+<li><strong>Para el Minitrekking o el Big Ice:</strong> el operador provee los crampones, pero pide calzado de trekking. Algunos operadores alquilan botas como opcional.</li>
 </ul>
 
-<h2>Equipo para excursiones y trekking</h2>
+<h2>Equipo según la actividad</h2>
+<h3>Trekking de un día (Laguna de los Tres, Base Torres, Laguna Esmeralda)</h3>
 <ul>
-<li>Una mochila chica de día, de unos 20 a 30 litros, para llevar abrigo, agua y comida en las salidas.</li>
-<li>Botella o cantimplora reutilizable: en muchos senderos se puede cargar agua de los arroyos, pero informate en cada parque.</li>
-<li>Bastones de trekking si tenés rodillas sensibles o pensás hacer subidas y bajadas largas.</li>
-<li>Una funda o bolsa impermeable para el celular y los documentos dentro de la mochila.</li>
-<li>Linterna frontal, sobre todo si vas a salir temprano para ver el amanecer en algún mirador o si vas a acampar.</li>
-<li>Snacks energéticos: frutos secos, barras o chocolate.</li>
-<li>Bolsa para traer de vuelta tu basura: en los parques nacionales todo lo que entra, sale con vos.</li>
+<li>Mochila de 20 a 30 litros con funda para lluvia.</li>
+<li>Bastones de trekking: salvan las rodillas en las bajadas.</li>
+<li>Botella de agua de 1 litro o más y comida para todo el día: no hay servicios en los senderos.</li>
+<li>Botiquín básico, curitas para ampollas y protector labial.</li>
+<li>Una bolsa para traer toda tu basura, incluidas cáscaras y yerba: en los parques está prohibido dejar residuos.</li>
+</ul>
+<h3>Trekking de varios días (Circuito W, campamentos)</h3>
+<ul>
+<li>Bolsa de dormir apta para temperaturas bajo cero, aislante y calentador a gas: en los parques está prohibido hacer fuego.</li>
+<li>Reservas de refugios o campings impresas o en el teléfono.</li>
+</ul>
+<h3>Navegaciones (Canal Beagle, Perito Moreno, ballenas)</h3>
+<ul>
+<li>Campera impermeable, gorro y guantes: en cubierta el viento es frío aun en verano.</li>
+<li>Algo para el mareo si sos sensible.</li>
+<li>Funda o bolsa estanca para el celular y la cámara.</li>
 </ul>
 
-<h2>Botiquín y cuidado personal</h2>
+<h2>Protección solar</h2>
+<p>El sol patagónico quema, sobre todo en el hielo y en la nieve. Llevá protector solar de factor alto, anteojos de sol con filtro UV y protector labial.</p>
+
+<h2>Documentos, entradas y dinero</h2>
 <ul>
-<li>Tus medicamentos habituales, en cantidad suficiente para todo el viaje.</li>
-<li>Curitas, apósitos para ampollas y algo para el dolor o la fiebre.</li>
-<li>Pastillas para el mareo si vas a navegar: algunos tramos, como el canal Beagle o los lagos con viento, pueden moverse.</li>
-<li>Repelente de insectos si vas a la región de los lagos o a la cordillera en verano.</li>
+<li><strong>Documento:</strong> DNI o pasaporte. Te lo piden para aplicar la tarifa en los parques nacionales y para cruzar a Chile. Los extranjeros, pasaporte.</li>
+<li><strong>Entradas que se compran por internet antes de ir:</strong> los senderos de El Chaltén (solo online), Torres del Paine (solo online en Pases Parques de CONAF) y Punta Tombo (solo online, con tarjeta, sin efectivo). En el Parque Nacional Tierra del Fuego, comprar online te da el descuento del segundo día.</li>
+<li><strong>Efectivo en pesos:</strong> para las tasas de terminal (por ejemplo, $4.000 en El Calafate y $2.000 en El Chaltén), el shuttle de Torres del Paine (CLP 5.000, en efectivo) y la entrada a la Estancia Harberton.</li>
+<li><strong>Tarjeta de crédito y débito:</strong> se aceptan en la mayoría de los comercios y en las portadas de los parques con cobro presencial.</li>
+<li><strong>Seguro de viaje:</strong> recomendable, sobre todo para trekking y actividades sobre el hielo.</li>
 </ul>
 
-<h2>Documentos, dinero y tecnología</h2>
+<h2>Si cruzás a Chile: lo que no podés llevar</h2>
+<p>Chile controla con mucho rigor los productos de origen animal y vegetal. No lleves frutas, verduras, carnes, fiambres, lácteos, miel, semillas ni plantas. Todo producto de ese tipo se declara en el formulario del SAG; si no está permitido, lo descartan sin multa, pero no declararlo puede terminar en una multa importante. Llevá snacks envasados. Más en la <a href="/blog/como-cruzar-de-el-calafate-a-torres-del-paine.html">guía del cruce a Puerto Natales</a>.</p>
+
+<h2>Tecnología</h2>
 <ul>
-<li>DNI o pasaporte vigente. Si vas a cruzar a Chile, por ejemplo a Torres del Paine o a Puerto Natales, revisá antes qué documentación te piden según tu nacionalidad.</li>
-<li>Seguro de viaje con cobertura para las actividades que vas a hacer, como trekking o esquí.</li>
-<li>Algo de efectivo: en pueblos chicos y en algunas rutas no siempre hay cajeros o señal para pagar con tarjeta.</li>
-<li>Cargador portátil: el frío descarga las baterías más rápido.</li>
-<li>Mapas descargados en el celular, porque en muchas rutas y senderos no hay señal.</li>
-<li>Adaptador de enchufe si venís de otro país.</li>
+<li><strong>Batería externa:</strong> en los senderos no hay dónde cargar, y el frío descarga rápido el teléfono.</li>
+<li><strong>Mapas descargados:</strong> en muchos tramos de ruta y senderos no hay señal.</li>
+<li><strong>Adaptador:</strong> en Argentina los enchufes son de tipo I (tres patas planas en V); en Chile, tipo C y L.</li>
+<li><strong>Linterna frontal:</strong> para salir temprano a los trekkings.</li>
 </ul>
 
-<h2>Según la estación</h2>
-<h3>Verano</h3>
-<p>No te dejes engañar por la palabra verano: en el sur las noches son frescas y el viento es frío. Las tres capas siguen siendo necesarias. En la región de los lagos podés sumar ropa más liviana y traje de baño.</p>
-<h3>Otoño y primavera</h3>
-<p>Días más cortos y temperaturas más bajas. Sumá una campera de pluma, guantes más abrigados y un gorro de lana. En primavera, prepárate para mucho viento.</p>
-<h3>Invierno</h3>
-<p>Ropa de nieve si vas a esquiar (campera y pantalón impermeables), primera capa térmica completa, guantes impermeables y calzado para nieve. Muchos centros de esquí alquilan equipo, así que no hace falta llevar todo.</p>
-
-<h2>Lo que podés dejar en casa</h2>
+<h2>Lista rápida para no olvidarte</h2>
 <ul>
-<li>El paraguas: con el viento patagónico dura poco. Mejor una buena capucha.</li>
-<li>Mucha ropa de algodón: tarda en secarse y abriga poco cuando se moja.</li>
-<li>Ropa elegante: el estilo en la Patagonia es informal en casi todos lados.</li>
-<li>Una valija enorme: en buses y vuelos regionales el equipaje puede tener límites, y moverse con una mochila o valija mediana es mucho más cómodo.</li>
+<li>Campera impermeable y rompeviento.</li>
+<li>Polar o pluma liviana.</li>
+<li>Remeras térmicas.</li>
+<li>Botas de trekking ya usadas.</li>
+<li>Gorro, guantes y cuello.</li>
+<li>Protector solar, anteojos y protector labial.</li>
+<li>Mochila de día con funda para lluvia.</li>
+<li>Botella de agua y bolsa para residuos.</li>
+<li>Documento, tarjeta y efectivo en pesos.</li>
+<li>Entradas online ya compradas.</li>
 </ul>
 
-<h2>Consejos prácticos</h2>
-<ul>
-<li><strong>Probá todo antes de viajar:</strong> sobre todo el calzado y la mochila.</li>
-<li><strong>Llevá siempre la campera impermeable:</strong> aunque el día amanezca despejado.</li>
-<li><strong>Armá la mochila de día la noche anterior:</strong> abrigo, agua, comida, protector solar y anteojos.</li>
-<li><strong>Si te olvidás algo, no pasa nada:</strong> en El Calafate, El Chaltén, Bariloche o Ushuaia hay negocios de ropa y equipo de montaña.</li>
-</ul>
+<h2>Preguntas frecuentes</h2>
+<h3>¿Hace frío en la Patagonia en verano?</h3>
+<p>Sí, sobre todo con viento y en altura. En el sur puede haber días de menos de 10 °C en enero. Las capas resuelven todo.</p>
+<h3>¿Hace falta ropa de montaña técnica?</h3>
+<p>Para los trekkings largos, una buena campera impermeable y botas adecuadas son lo más importante. El resto puede ser ropa deportiva que ya tengas.</p>
+<h3>¿Puedo comprar o alquilar equipo allá?</h3>
+<p>Sí. En El Calafate, El Chaltén, Puerto Natales, Ushuaia y Bariloche hay tiendas y alquiler de equipo de trekking y camping.</p>
+
+<h3>Fuentes</h3>
+<p class="article-sources">Compra de entradas y medios de pago: <a href="https://www.argentina.gob.ar/parquesnacionales/tarifas" rel="nofollow noopener" target="_blank">Parques Nacionales</a>, <a href="https://www.pasesparques.cl/en/torres-del-paine-300/parque-nacional-torres-del-paine-3412" rel="nofollow noopener" target="_blank">Pases Parques (CONAF)</a> y la reserva Punta Tombo (2026). Tasas de terminal: Bus-Sur y operadores de El Chaltén (2026-2027). Reglas de los parques: folletos oficiales de Parques Nacionales. Productos prohibidos en Chile: Servicio Agrícola y Ganadero (SAG).</p>
 
 === en
-title: What to pack for Patagonia: a complete packing list
-meta: What to bring to Patagonia in any season: the layering system, hiking footwear, key accessories, first-aid kit and documents.
-excerpt: In Patagonia you can get sun, wind, rain and cold all in the same day. Here's a practical packing list so you don't bring too much or end up short.
+title: What to pack for Patagonia: full list by season and activity (2026-2027)
+meta: What to pack for Patagonia: layered clothing, footwear, hiking gear, documents, tickets to buy online, cash and what you cannot bring into Chile.
+excerpt: The complete packing list for Patagonia: layers, footwear, gear for hiking and glaciers, documents, what to buy online before you go and what not to take into Chile.
 category: Practical tips
-read_time: 7
+read_time: 10
 ---
-<h2>The golden rule: dress in layers</h2>
-<p>If there's one piece of advice everyone who has travelled to Patagonia repeats, it's this: the weather changes in minutes. You can start a hike in sunshine, face an icy gust of wind at a viewpoint and finish in rain or sleet. So rather than packing lots of clothes, it's better to pack the right ones and combine them in layers you can take off and put on as needed.</p>
-<p>The three-layer system works in any season:</p>
-<ul>
-<li><strong>Base layer:</strong> a long-sleeved top that wicks moisture away from your body. Synthetic fabrics or merino wool are ideal; cotton takes a long time to dry and feels cold when wet.</li>
-<li><strong>Mid layer:</strong> a fleece or a light down or synthetic jacket. This is the layer that keeps you warm.</li>
-<li><strong>Outer layer:</strong> a waterproof, windproof jacket with a hood. In Patagonia the wind matters as much as the rain, so this is essential even in summer.</li>
-</ul>
+<p class="article-updated"><strong>Information updated in December 2026.</strong> Ticket-buying rules, payments and border controls are those in force for the 2026-2027 season. Sources are listed at the end.</p>
 
-<h2>Clothing: the basics</h2>
-<ul>
-<li>Two or three long-sleeved base layers and a short-sleeved top or two.</li>
-<li>A fleece or mid layer, plus a down jacket in winter or the shoulder seasons.</li>
-<li>A waterproof, windproof jacket with a hood.</li>
-<li>Hiking trousers (quick-drying if possible) and, if you'll be walking a lot, light waterproof overtrousers.</li>
-<li>Thermal leggings to wear underneath on cold days.</li>
-<li>Thick hiking socks, enough to change if they get wet.</li>
-<li>A warm hat, a neck gaiter and gloves, even in summer.</li>
-<li>A cap or sun hat with a strap: the wind takes everything.</li>
-<li>Comfortable clothes for the evenings and, in the Lake District in summer, swimwear.</li>
-</ul>
+<h2>The golden rule: layers</h2>
+<p>In Patagonia you can get sun, wind, rain and snow on the same day, even in January. Rather than one very warm jacket, bring layers you can add and remove:</p>
+<ol>
+<li><strong>Base layer:</strong> long-sleeve thermal top (synthetic or merino, not cotton).</li>
+<li><strong>Mid layer:</strong> fleece or light down jacket.</li>
+<li><strong>Outer layer:</strong> waterproof, windproof hooded jacket. The most important item of the trip.</li>
+</ol>
+
+<h2>Clothing list</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Item</th><th>Summer (Nov-Mar)</th><th>Winter (Jun-Sep)</th></tr></thead>
+<tbody>
+<tr><td>Thermal tops</td><td>2 or 3</td><td>3 or 4</td></tr>
+<tr><td>Fleece or light down</td><td>1</td><td>1 fleece + 1 heavy down</td></tr>
+<tr><td>Waterproof windproof jacket</td><td>1</td><td>1</td></tr>
+<tr><td>Hiking pants</td><td>2 (one zip-off)</td><td>2 + thermal leggings</td></tr>
+<tr><td>Waterproof pants</td><td>Recommended</td><td>Essential</td></tr>
+<tr><td>Hat, neck gaiter and gloves</td><td>Light</td><td>Warm</td></tr>
+<tr><td>Sun cap</td><td>Yes</td><td>Optional</td></tr>
+<tr><td>Hiking socks</td><td>3 or 4 pairs</td><td>4 thick pairs</td></tr>
+<tr><td>Swimsuit</td><td>For the northern lakes</td><td>For hot springs or the hotel</td></tr>
+</tbody>
+</table></div>
 
 <h2>Footwear</h2>
-<p>If you plan to hike trails like those in El Chaltén, Torres del Paine or Tierra del Fuego National Park, footwear is the most important thing in your bag. Bring hiking shoes or boots with good grip and, ideally, waterproofing. Break them in before the trip: wearing new boots on a long hike is a sure way to get blisters.</p>
-<p>Add a pair of comfortable, light shoes for town and, in winter, something that can handle snow and mud.</p>
-
-<h2>Protection from sun and wind</h2>
-<p>The sun is strong in Patagonia, even when it's cold. The air is clear, the glare off ice, snow and water is intense, and many travellers come home sunburnt without ever feeling hot.</p>
 <ul>
-<li>Good sunglasses, essential if you're visiting glaciers or going into the snow.</li>
-<li>High-factor sunscreen and lip balm: the wind is very drying.</li>
-<li>Moisturiser for your hands and face.</li>
+<li><strong>Waterproof, broken-in hiking boots:</strong> essential for El Chaltén, Torres del Paine and Fuegian trails, which are muddy and boggy.</li>
+<li><strong>Comfortable sneakers:</strong> for towns and travel days.</li>
+<li><strong>For the Minitrekking or Big Ice:</strong> the operator provides crampons but requires hiking boots. Some operators rent boots as an extra.</li>
 </ul>
 
-<h2>Gear for excursions and hiking</h2>
+<h2>Gear by activity</h2>
+<h3>Day hikes (Laguna de los Tres, Base Torres, Laguna Esmeralda)</h3>
 <ul>
-<li>A small daypack of around 20 to 30 litres for layers, water and food on outings.</li>
-<li>A reusable water bottle: on many trails you can refill from streams, but check the rules in each park.</li>
-<li>Trekking poles if you have sensitive knees or plan long climbs and descents.</li>
-<li>A waterproof pouch or dry bag for your phone and documents inside your pack.</li>
-<li>A head torch, especially if you'll set off early to catch sunrise at a viewpoint or go camping.</li>
-<li>Energy snacks: nuts, bars or chocolate.</li>
-<li>A bag to carry your rubbish out: in national parks, everything you bring in leaves with you.</li>
+<li>20 to 30-liter daypack with rain cover.</li>
+<li>Trekking poles: they save your knees on descents.</li>
+<li>A water bottle of 1 liter or more and food for the whole day: there are no services on the trails.</li>
+<li>Basic first-aid kit, blister plasters and lip balm.</li>
+<li>A bag to carry out all your trash, including peels and yerba mate: littering is prohibited in the parks.</li>
+</ul>
+<h3>Multi-day treks (W Trek, campsites)</h3>
+<ul>
+<li>Sleeping bag rated below freezing, sleeping pad and gas stove: fires are prohibited in the parks.</li>
+<li>Refuge or campsite bookings printed or on your phone.</li>
+</ul>
+<h3>Boat trips (Beagle Channel, Perito Moreno, whales)</h3>
+<ul>
+<li>Waterproof jacket, hat and gloves: on deck the wind is cold even in summer.</li>
+<li>Seasickness remedy if you are prone.</li>
+<li>Dry bag or case for your phone and camera.</li>
 </ul>
 
-<h2>First aid and personal care</h2>
+<h2>Sun protection</h2>
+<p>The Patagonian sun burns, especially on ice and snow. Bring high-factor sunscreen, UV sunglasses and lip balm.</p>
+
+<h2>Documents, tickets and money</h2>
 <ul>
-<li>Your regular medication, enough for the whole trip.</li>
-<li>Plasters, blister dressings and something for pain or fever.</li>
-<li>Seasickness tablets if you're taking boat trips: some stretches, like the Beagle Channel or windy lakes, can get choppy.</li>
-<li>Insect repellent if you're heading to the Lake District or the mountains in summer.</li>
+<li><strong>ID:</strong> passport. It is checked to apply the rate at national parks and to cross into Chile.</li>
+<li><strong>Tickets bought online before you go:</strong> El Chaltén trails (online only), Torres del Paine (online only on CONAF's Pases Parques) and Punta Tombo (online only, by card, no cash). At Tierra del Fuego National Park, buying online gets you the second-day discount.</li>
+<li><strong>Cash in pesos:</strong> for terminal fees (for example ARS 4,000 in El Calafate and ARS 2,000 in El Chaltén), the Torres del Paine shuttle (CLP 5,000, cash) and Estancia Harberton entry.</li>
+<li><strong>Credit and debit cards:</strong> accepted in most shops and at park gates that sell tickets in person.</li>
+<li><strong>Travel insurance:</strong> recommended, especially for hiking and ice activities.</li>
 </ul>
 
-<h2>Documents, money and tech</h2>
+<h2>Crossing into Chile: what you cannot bring</h2>
+<p>Chile strictly controls animal and plant products. Do not bring fruit, vegetables, meat, cold cuts, dairy, honey, seeds or plants. Any such product must be declared on the SAG form; if it is not allowed, it is discarded with no fine, but failing to declare can lead to a hefty fine. Carry packaged snacks. More in our <a href="/en/blog/como-cruzar-de-el-calafate-a-torres-del-paine.html">Puerto Natales crossing guide</a>.</p>
+
+<h2>Tech</h2>
 <ul>
-<li>A valid passport or ID. If you're crossing into Chile, for example to Torres del Paine or Puerto Natales, check the entry requirements for your nationality beforehand.</li>
-<li>Travel insurance that covers your planned activities, such as hiking or skiing.</li>
-<li>Some cash: in small towns and on some roads there isn't always an ATM or signal to pay by card.</li>
-<li>A power bank: cold drains batteries faster.</li>
-<li>Offline maps on your phone, as many roads and trails have no signal.</li>
-<li>A plug adapter if you're coming from abroad.</li>
+<li><strong>Power bank:</strong> there is nowhere to charge on the trails, and cold drains phones fast.</li>
+<li><strong>Offline maps:</strong> many roads and trails have no signal.</li>
+<li><strong>Adapter:</strong> Argentina uses type I plugs (three flat pins in a V); Chile uses types C and L.</li>
+<li><strong>Headlamp:</strong> for early starts.</li>
 </ul>
 
-<h2>By season</h2>
-<h3>Summer</h3>
-<p>Don't be fooled by the word summer: in the south, nights are cool and the wind is cold. You still need all three layers. In the Lake District you can add lighter clothes and swimwear.</p>
-<h3>Autumn and spring</h3>
-<p>Shorter days and lower temperatures. Add a down jacket, warmer gloves and a wool hat. In spring, be ready for lots of wind.</p>
-<h3>Winter</h3>
-<p>Snow gear if you're skiing (waterproof jacket and trousers), a full thermal base layer, waterproof gloves and snow boots. Many ski resorts rent equipment, so you don't need to bring everything.</p>
-
-<h2>What you can leave at home</h2>
+<h2>Quick checklist</h2>
 <ul>
-<li>An umbrella: it won't last long in the Patagonian wind. A good hood is better.</li>
-<li>Lots of cotton clothing: it's slow to dry and gives little warmth when wet.</li>
-<li>Smart clothes: the style is casual almost everywhere.</li>
-<li>A huge suitcase: buses and regional flights may have luggage limits, and travelling with a backpack or medium bag is much easier.</li>
+<li>Waterproof, windproof jacket.</li>
+<li>Fleece or light down.</li>
+<li>Thermal tops.</li>
+<li>Broken-in hiking boots.</li>
+<li>Hat, gloves and neck gaiter.</li>
+<li>Sunscreen, sunglasses and lip balm.</li>
+<li>Daypack with rain cover.</li>
+<li>Water bottle and trash bag.</li>
+<li>Passport, card and some cash.</li>
+<li>Online tickets already bought.</li>
 </ul>
 
-<h2>Practical tips</h2>
-<ul>
-<li><strong>Test everything before you go:</strong> especially your footwear and daypack.</li>
-<li><strong>Always carry your waterproof jacket:</strong> even if the day starts clear.</li>
-<li><strong>Pack your daypack the night before:</strong> layers, water, food, sunscreen and sunglasses.</li>
-<li><strong>If you forget something, don't worry:</strong> El Calafate, El Chaltén, Bariloche and Ushuaia all have outdoor clothing and gear shops.</li>
-</ul>
+<h2>Frequently asked questions</h2>
+<h3>Is Patagonia cold in summer?</h3>
+<p>Yes, especially with wind and at altitude. In the south there can be days below 10 °C in January. Layers solve everything.</p>
+<h3>Do I need technical mountain clothing?</h3>
+<p>For long hikes, a good waterproof jacket and proper boots matter most. The rest can be sportswear you already own.</p>
+<h3>Can I buy or rent gear there?</h3>
+<p>Yes. El Calafate, El Chaltén, Puerto Natales, Ushuaia and Bariloche have shops and hiking and camping gear rental.</p>
+
+<h3>Sources</h3>
+<p class="article-sources">Ticket purchase and payment methods: <a href="https://www.argentina.gob.ar/parquesnacionales/tarifas" rel="nofollow noopener" target="_blank">National Parks</a>, <a href="https://www.pasesparques.cl/en/torres-del-paine-300/parque-nacional-torres-del-paine-3412" rel="nofollow noopener" target="_blank">Pases Parques (CONAF)</a> and the Punta Tombo reserve (2026). Terminal fees: Bus-Sur and El Chaltén operators (2026-2027). Park rules: official National Parks leaflets. Prohibited products in Chile: Agricultural and Livestock Service (SAG).</p>
 
 === pt
-title: O que levar para a Patagônia: lista completa para fazer a mala
-meta: Que roupas e equipamentos levar para a Patagônia em qualquer estação: o sistema de camadas, calçado para trekking, acessórios, farmácia e documentos.
-excerpt: Na Patagônia você pode ter sol, vento, chuva e frio no mesmo dia. Preparamos uma lista prática para fazer a mala sem levar demais nem ficar sem o essencial.
+title: O que levar para a Patagônia: lista completa por estação e atividade (2026-2027)
+meta: O que levar para a Patagônia: roupas em camadas, calçado, equipamento de trilha, documentos, entradas online, dinheiro e o que não pode entrar no Chile.
+excerpt: A lista completa para fazer a mala para a Patagônia: camadas, calçado, equipamento para trilhas e glaciares, documentos, o que comprar online antes e o que não levar ao Chile.
 category: Dicas práticas
-read_time: 7
+read_time: 10
 ---
-<h2>A regra de ouro: vestir-se em camadas</h2>
-<p>Se existe um conselho que todo mundo que viajou para a Patagônia repete, é este: o clima muda em minutos. Você pode começar uma caminhada com sol, enfrentar uma rajada de vento gelado num mirante e terminar com chuva ou neve molhada. Por isso, mais do que levar muita roupa, vale levar a roupa certa e combiná-la em camadas que você tira e coloca conforme o momento.</p>
-<p>O sistema de três camadas funciona em qualquer estação:</p>
+<p class="article-updated"><strong>Informações atualizadas em dezembro de 2026.</strong> As regras de compra de entradas, pagamentos e controles de fronteira são as vigentes na temporada 2026-2027. As fontes estão no final.</p>
+
+<h2>A regra de ouro: camadas</h2>
+<p>Na Patagônia pode fazer sol, ventar, chover e nevar no mesmo dia, mesmo em janeiro. Em vez de uma jaqueta muito quente, leve camadas que se somam e se tiram:</p>
+<ol>
+<li><strong>Primeira camada:</strong> camiseta térmica de manga longa (sintética ou de lã merino, não de algodão).</li>
+<li><strong>Camada intermediária:</strong> fleece ou jaqueta de pluma leve.</li>
+<li><strong>Camada externa:</strong> jaqueta impermeável e corta-vento com capuz. É a peça mais importante da viagem.</li>
+</ol>
+
+<h2>Lista de roupas</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Peça</th><th>Verão (nov-mar)</th><th>Inverno (jun-set)</th></tr></thead>
+<tbody>
+<tr><td>Camisetas térmicas</td><td>2 ou 3</td><td>3 ou 4</td></tr>
+<tr><td>Fleece ou pluma leve</td><td>1</td><td>1 fleece + 1 pluma grossa</td></tr>
+<tr><td>Jaqueta impermeável corta-vento</td><td>1</td><td>1</td></tr>
+<tr><td>Calça de trilha</td><td>2 (uma removível)</td><td>2 + legging térmica</td></tr>
+<tr><td>Calça impermeável</td><td>Recomendada</td><td>Imprescindível</td></tr>
+<tr><td>Gorro, gola e luvas</td><td>Leves</td><td>Grossos</td></tr>
+<tr><td>Boné para o sol</td><td>Sim</td><td>Opcional</td></tr>
+<tr><td>Meias de trilha</td><td>3 ou 4 pares</td><td>4 pares grossas</td></tr>
+<tr><td>Roupa de banho</td><td>Para os lagos do norte</td><td>Para termas ou o hotel</td></tr>
+</tbody>
+</table></div>
+
+<h2>Calçado</h2>
 <ul>
-<li><strong>Primeira camada (térmica):</strong> camiseta de manga longa que tire a umidade do corpo. As de tecido sintético ou de lã merino são ideais; o algodão demora a secar e dá frio quando molha.</li>
-<li><strong>Segunda camada (aquecimento):</strong> um fleece ou uma jaqueta leve de pluma ou sintética. É a que segura o calor.</li>
-<li><strong>Terceira camada (proteção):</strong> uma jaqueta impermeável e corta-vento com capuz. Na Patagônia, o vento é tão importante quanto a chuva, então essa peça é indispensável mesmo no verão.</li>
+<li><strong>Botas de trilha impermeáveis e já amaciadas:</strong> imprescindíveis para El Chaltén, Torres del Paine e as trilhas fueguinas, que têm lama e turfa.</li>
+<li><strong>Tênis confortável:</strong> para a cidade e os traslados.</li>
+<li><strong>Para o Minitrekking ou o Big Ice:</strong> o operador fornece os grampos, mas exige calçado de trilha. Alguns operadores alugam botas como opcional.</li>
 </ul>
 
-<h2>Roupas: a lista básica</h2>
+<h2>Equipamento por atividade</h2>
+<h3>Trilhas de um dia (Laguna de los Tres, Base Torres, Laguna Esmeralda)</h3>
 <ul>
-<li>Duas ou três camisetas térmicas de manga longa e alguma de manga curta.</li>
-<li>Um fleece ou agasalho intermediário e, no inverno ou na baixa temporada, uma jaqueta de pluma.</li>
-<li>Jaqueta impermeável e corta-vento com capuz.</li>
-<li>Calça de trekking (de preferência de secagem rápida) e, se for caminhar muito, uma calça impermeável leve.</li>
-<li>Calça térmica para usar por baixo nos dias frios.</li>
-<li>Meias de trekking grossas, em quantidade suficiente para trocar se molharem.</li>
-<li>Gorro, gola tubular e luvas, também no verão.</li>
-<li>Boné ou chapéu para o sol, com algo que prenda: o vento leva tudo.</li>
-<li>Roupa confortável para a noite na hospedagem e, na região dos lagos no verão, roupa de banho.</li>
+<li>Mochila de 20 a 30 litros com capa de chuva.</li>
+<li>Bastões de caminhada: poupam os joelhos nas descidas.</li>
+<li>Garrafa de água de 1 litro ou mais e comida para o dia todo: não há serviços nas trilhas.</li>
+<li>Kit básico de primeiros socorros, curativos para bolhas e protetor labial.</li>
+<li>Um saco para trazer todo o seu lixo, incluindo cascas e erva-mate: é proibido deixar resíduos nos parques.</li>
+</ul>
+<h3>Trilhas de vários dias (Circuito W, acampamentos)</h3>
+<ul>
+<li>Saco de dormir para temperaturas abaixo de zero, isolante e fogareiro a gás: é proibido fazer fogo nos parques.</li>
+<li>Reservas de refúgios ou campings impressas ou no celular.</li>
+</ul>
+<h3>Navegações (Canal Beagle, Perito Moreno, baleias)</h3>
+<ul>
+<li>Jaqueta impermeável, gorro e luvas: no convés o vento é frio mesmo no verão.</li>
+<li>Remédio para enjoo se você é sensível.</li>
+<li>Capa ou saco estanque para o celular e a câmera.</li>
 </ul>
 
-<h2>Calçados</h2>
-<p>Se você pretende fazer trilhas como as de El Chaltén, Torres del Paine ou do Parque Nacional Terra do Fogo, o calçado é o item mais importante da mala. Leve tênis ou botas de trekking com boa sola e, se possível, impermeáveis. Use antes da viagem: estrear calçado numa caminhada longa é receita certa para bolhas.</p>
-<p>Inclua um calçado confortável e leve para a cidade e, no inverno, um que aguente neve e barro.</p>
+<h2>Proteção solar</h2>
+<p>O sol patagônico queima, principalmente no gelo e na neve. Leve protetor solar de fator alto, óculos de sol com filtro UV e protetor labial.</p>
 
-<h2>Proteção contra o sol e o vento</h2>
-<p>Na Patagônia o sol é forte, mesmo com frio. O ar é limpo, o reflexo no gelo, na neve e na água é intenso, e muitos viajantes voltam queimados sem ter sentido calor.</p>
+<h2>Documentos, entradas e dinheiro</h2>
 <ul>
-<li>Óculos de sol com bom filtro, indispensáveis se você for a geleiras ou à neve.</li>
-<li>Protetor solar de fator alto e protetor labial: o vento resseca muito.</li>
-<li>Creme hidratante para mãos e rosto.</li>
+<li><strong>Documento:</strong> passaporte ou RG em bom estado. É pedido para aplicar a tarifa nos parques nacionais e para entrar no Chile.</li>
+<li><strong>Entradas compradas pela internet antes de ir:</strong> as trilhas de El Chaltén (só online), Torres del Paine (só online no Pases Parques da CONAF) e Punta Tombo (só online, com cartão, sem dinheiro). No Parque Nacional Terra do Fogo, comprar online dá o desconto do segundo dia.</li>
+<li><strong>Dinheiro em espécie:</strong> para as taxas de terminal (por exemplo, ARS 4.000 em El Calafate e ARS 2.000 em El Chaltén), o shuttle de Torres del Paine (CLP 5.000, em dinheiro) e a entrada da Estancia Harberton.</li>
+<li><strong>Cartão de crédito e débito:</strong> aceitos na maioria dos comércios e nas portarias dos parques com venda presencial.</li>
+<li><strong>Seguro viagem:</strong> recomendável, sobretudo para trilhas e atividades no gelo.</li>
 </ul>
 
-<h2>Equipamento para passeios e trekking</h2>
+<h2>Se for ao Chile: o que não pode levar</h2>
+<p>O Chile controla com muito rigor produtos de origem animal e vegetal. Não leve frutas, verduras, carnes, frios, laticínios, mel, sementes nem plantas. Qualquer produto desse tipo deve ser declarado no formulário do SAG; se não for permitido, é descartado sem multa, mas não declarar pode render uma multa alta. Leve lanches embalados. Mais no <a href="/pt/blog/como-cruzar-de-el-calafate-a-torres-del-paine.html">guia da travessia a Puerto Natales</a>.</p>
+
+<h2>Tecnologia</h2>
 <ul>
-<li>Uma mochila pequena de ataque, de uns 20 a 30 litros, para levar agasalho, água e comida nos passeios.</li>
-<li>Garrafa reutilizável: em muitas trilhas é possível pegar água dos riachos, mas informe-se em cada parque.</li>
-<li>Bastões de caminhada se você tem joelhos sensíveis ou vai fazer subidas e descidas longas.</li>
-<li>Uma capa ou saco impermeável para o celular e os documentos dentro da mochila.</li>
-<li>Lanterna de cabeça, principalmente se for sair cedo para ver o nascer do sol num mirante ou se for acampar.</li>
-<li>Lanches energéticos: castanhas, barrinhas ou chocolate.</li>
-<li>Um saco para trazer seu lixo de volta: nos parques nacionais, tudo o que entra sai com você.</li>
+<li><strong>Bateria externa:</strong> nas trilhas não há onde carregar, e o frio descarrega o celular rápido.</li>
+<li><strong>Mapas baixados:</strong> em muitos trechos de estrada e trilha não há sinal.</li>
+<li><strong>Adaptador:</strong> na Argentina as tomadas são do tipo I (três pinos chatos em V); no Chile, tipos C e L.</li>
+<li><strong>Lanterna de cabeça:</strong> para sair cedo nas trilhas.</li>
 </ul>
 
-<h2>Farmácia e cuidados pessoais</h2>
+<h2>Lista rápida</h2>
 <ul>
-<li>Seus remédios de uso habitual, em quantidade suficiente para toda a viagem.</li>
-<li>Curativos, adesivos para bolhas e algo para dor ou febre.</li>
-<li>Remédio para enjoo se for navegar: alguns trechos, como o canal Beagle ou os lagos com vento, podem balançar.</li>
-<li>Repelente de insetos se for à região dos lagos ou à cordilheira no verão.</li>
+<li>Jaqueta impermeável e corta-vento.</li>
+<li>Fleece ou pluma leve.</li>
+<li>Camisetas térmicas.</li>
+<li>Botas de trilha já amaciadas.</li>
+<li>Gorro, luvas e gola.</li>
+<li>Protetor solar, óculos e protetor labial.</li>
+<li>Mochila de dia com capa de chuva.</li>
+<li>Garrafa de água e saco de lixo.</li>
+<li>Documento, cartão e algum dinheiro em espécie.</li>
+<li>Entradas online já compradas.</li>
 </ul>
 
-<h2>Documentos, dinheiro e tecnologia</h2>
-<ul>
-<li>Passaporte ou documento de identidade válido. Brasileiros podem entrar na Argentina e no Chile com o RG em bom estado, mas confirme as regras vigentes antes de viajar, principalmente se for cruzar para Torres del Paine ou Puerto Natales.</li>
-<li>Seguro-viagem com cobertura para as atividades que você vai fazer, como trekking ou esqui.</li>
-<li>Algum dinheiro em espécie: em cidades pequenas e em algumas estradas nem sempre há caixa eletrônico ou sinal para pagar com cartão.</li>
-<li>Carregador portátil: o frio descarrega as baterias mais rápido.</li>
-<li>Mapas baixados no celular, porque em muitas estradas e trilhas não há sinal.</li>
-<li>Adaptador de tomada.</li>
-</ul>
+<h2>Perguntas frequentes</h2>
+<h3>Faz frio na Patagônia no verão?</h3>
+<p>Sim, principalmente com vento e na altitude. No sul pode haver dias abaixo de 10 °C em janeiro. As camadas resolvem tudo.</p>
+<h3>É preciso roupa técnica de montanha?</h3>
+<p>Para as trilhas longas, uma boa jaqueta impermeável e botas adequadas são o mais importante. O resto pode ser roupa esportiva que você já tem.</p>
+<h3>Dá para comprar ou alugar equipamento lá?</h3>
+<p>Sim. Em El Calafate, El Chaltén, Puerto Natales, Ushuaia e Bariloche há lojas e aluguel de equipamento de trilha e camping.</p>
 
-<h2>Conforme a estação</h2>
-<h3>Verão</h3>
-<p>Não se engane com a palavra verão: no sul as noites são frescas e o vento é frio. As três camadas continuam necessárias. Na região dos lagos dá para incluir roupas mais leves e roupa de banho.</p>
-<h3>Outono e primavera</h3>
-<p>Dias mais curtos e temperaturas mais baixas. Inclua uma jaqueta de pluma, luvas mais quentes e um gorro de lã. Na primavera, prepare-se para muito vento.</p>
-<h3>Inverno</h3>
-<p>Roupa de neve se for esquiar (jaqueta e calça impermeáveis), primeira camada térmica completa, luvas impermeáveis e calçado para neve. Muitas estações de esqui alugam equipamento, então não é preciso levar tudo.</p>
-
-<h2>O que você pode deixar em casa</h2>
-<ul>
-<li>O guarda-chuva: com o vento patagônico dura pouco. Melhor um bom capuz.</li>
-<li>Muita roupa de algodão: demora a secar e esquenta pouco quando molhada.</li>
-<li>Roupa social: o estilo na Patagônia é informal em quase todo lugar.</li>
-<li>Uma mala enorme: em ônibus e voos regionais a bagagem pode ter limites, e circular com uma mochila ou mala média é muito mais prático.</li>
-</ul>
-
-<h2>Dicas práticas</h2>
-<ul>
-<li><strong>Teste tudo antes de viajar:</strong> principalmente o calçado e a mochila.</li>
-<li><strong>Leve sempre a jaqueta impermeável:</strong> mesmo que o dia amanheça limpo.</li>
-<li><strong>Arrume a mochila de ataque na noite anterior:</strong> agasalho, água, comida, protetor solar e óculos.</li>
-<li><strong>Se esquecer alguma coisa, sem problema:</strong> em El Calafate, El Chaltén, Bariloche e Ushuaia há lojas de roupa e equipamento de montanha.</li>
-</ul>
+<h3>Fontes</h3>
+<p class="article-sources">Compra de entradas e formas de pagamento: <a href="https://www.argentina.gob.ar/parquesnacionales/tarifas" rel="nofollow noopener" target="_blank">Parques Nacionais</a>, <a href="https://www.pasesparques.cl/en/torres-del-paine-300/parque-nacional-torres-del-paine-3412" rel="nofollow noopener" target="_blank">Pases Parques (CONAF)</a> e a reserva Punta Tombo (2026). Taxas de terminal: Bus-Sur e operadores de El Chaltén (2026-2027). Regras dos parques: folhetos oficiais dos Parques Nacionais. Produtos proibidos no Chile: Serviço Agrícola e Pecuário (SAG).</p>
