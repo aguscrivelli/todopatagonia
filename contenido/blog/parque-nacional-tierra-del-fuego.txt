@@ -4,159 +4,335 @@ image_author: Liam Quinn (CC BY-SA 2.0)
 image_source: https://commons.wikimedia.org/wiki/File:Ushuaia_and_the_Beagle_Channel_(5525434752).jpg
 emoji: 🌲
 date: 2026-12-09
+updated: 2026-12-10
 
 === es
-title: Parque Nacional Tierra del Fuego: senderos y cómo visitarlo
-meta: Guía del Parque Nacional Tierra del Fuego, cerca de Ushuaia: cómo llegar, bahía Lapataia, Senda Costera, lago Roca, cerro Guanaco y consejos.
-excerpt: A pocos kilómetros de Ushuaia, el Parque Nacional Tierra del Fuego combina bosque, lagos, montañas y mar. Te contamos cómo llegar, qué senderos hacer y cómo aprovechar la visita.
+title: Parque Nacional Tierra del Fuego 2026-2027: entrada, senderos, tren y cómo llegar
+meta: Parque Nacional Tierra del Fuego: precio de la entrada 2026, senderos con distancias oficiales, Tren del Fin del Mundo, cómo llegar desde Ushuaia y qué ver en un día.
+excerpt: Cuánto cuesta entrar, qué senderos hacer según el tiempo que tengas, cuánto sale el Tren del Fin del Mundo y cómo llegar desde Ushuaia al parque donde termina la Ruta 3.
 category: Destinos
-read_time: 7
+read_time: 11
 ---
-<h2>Bosque, montaña y mar en el fin del mundo</h2>
-<p>El Parque Nacional Tierra del Fuego está a unos 11 kilómetros al oeste de Ushuaia, sobre el límite con Chile. Protege un paisaje que no se ve en otros parques del país: bosques de lenga y ñire que llegan hasta la costa del canal Beagle, lagos, turberas y montañas nevadas. Es la salida más fácil desde Ushuaia para estar en plena naturaleza, y se puede visitar en medio día o en un día completo.</p>
+<p class="article-updated"><strong>Datos actualizados en diciembre de 2026.</strong> Precios en pesos argentinos de la temporada 2026-2027. Las tarifas del parque rigen desde el 1 de junio de 2026 y las del tren desde octubre de 2026. Las fuentes están al final.</p>
 
-<h2>Cómo llegar</h2>
+<h2>El parque donde termina la Ruta 3</h2>
+<p>A unos 12 km al oeste de Ushuaia, la Ruta Nacional 3 deja atrás la ciudad, entra en el Parque Nacional Tierra del Fuego y termina en la bahía Lapataia, a más de 3.000 km de Buenos Aires. El parque, creado en 1960, es el único de la Argentina con costa marina sobre el Canal Beagle y protege bosques de lenga, guindo y canelo, turberas, lagos y montañas que llegan hasta el límite con Chile. Se recorre en un día, en auto, en excursión o combinando el tren con los senderos.</p>
+
+<h2>Cuánto cuesta la entrada</h2>
+<p>La cobra la Administración de Parques Nacionales en la portada, sobre la Ruta 3. Estas son las tarifas del pase diario vigentes desde el 1 de junio de 2026:</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Categoría</th><th>Pase diario</th></tr></thead>
+<tbody>
+<tr><td>General (visitantes extranjeros)</td><td>$40.000</td></tr>
+<tr><td>Nacional (argentinos de otras provincias)</td><td>$18.000</td></tr>
+<tr><td>Residentes de Tierra del Fuego</td><td>$8.000</td></tr>
+<tr><td>Estudiantes (DNI argentino y constancia de alumno regular)</td><td>$12.000</td></tr>
+</tbody>
+</table></div>
 <ul>
-<li><strong>Excursión:</strong> la opción más cómoda. Recorre los puntos principales con guía y suele combinarse con el Tren del Fin del Mundo.</li>
-<li><strong>Traslado o bus:</strong> en temporada hay servicios que salen desde Ushuaia hacia distintos puntos del parque, con horarios de ida y vuelta. Te dejan hacer los senderos a tu ritmo.</li>
-<li><strong>Auto:</strong> te da libertad total. El camino dentro del parque es de ripio.</li>
-<li><strong>Tren del Fin del Mundo:</strong> llega hasta una estación dentro del parque. Es más un paseo en sí mismo que un medio de transporte.</li>
+<li><strong>No pagan:</strong> chicos de hasta 6 años, jubilados y pensionados con DNI argentino, personas con Certificado Único de Discapacidad y su acompañante, residentes locales y veteranos de Malvinas.</li>
+<li><strong>Segundo día:</strong> tiene un 50% de descuento si volvés dentro de las 72 horas, pero en este parque el beneficio vale <strong>solo si compraste la entrada por internet</strong>.</li>
+<li><strong>Flexipass:</strong> el de 3 días cuesta $80.000 (general) o $36.000 (nacional), y el de 7 días, $140.000 o $63.000.</li>
 </ul>
-<p>Al ingresar se paga una entrada al parque nacional. Consultá la tarifa vigente antes de ir.</p>
+<p>Si vas en tren, la entrada se paga aparte: el pasaje no la incluye y es obligatoria, porque el recorrido termina dentro del parque.</p>
 
-<h2>Qué ver</h2>
-<h3>Bahía Lapataia</h3>
-<p>Es el punto más fotografiado del parque: el lugar donde termina la Ruta Nacional 3, la ruta que recorre la Argentina de norte a sur. Hay un cartel que marca el final del camino y pasarelas cortas con vistas a la bahía y las islas.</p>
-<h3>Lago Roca</h3>
-<p>Un lago grande rodeado de montañas, que cruza la frontera con Chile. En su orilla hay un área de servicios y nace un sendero que bordea la costa.</p>
-<h3>Bahía Ensenada</h3>
-<p>Sobre el canal Beagle, con un pequeño muelle desde donde salen algunas navegaciones. Es el punto de partida de la Senda Costera.</p>
-<h3>Laguna Negra y la castorera</h3>
-<p>Dos senderos cortos y fáciles. La laguna Negra es una turbera de aguas oscuras rodeada de bosque. En la castorera se ven los diques que construyen los castores, una especie introducida que transformó el paisaje de la isla.</p>
+<h2>El Tren del Fin del Mundo</h2>
+<p>Es un tren turístico a vapor que recorre unos 7 km del antiguo ferrocarril del presidio de Ushuaia, desde la Estación del Fin del Mundo hasta la Estación Parque Nacional, dentro del área protegida. Es un paseo, no un medio de transporte práctico: conviene si te interesa la historia del presidio y el paisaje del valle del río Pipo.</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Tarifa desde octubre de 2026</th><th>Precio</th></tr></thead>
+<tbody>
+<tr><td>Clase Turista, adultos desde 13 años</td><td>$80.000</td></tr>
+<tr><td>Clase Turista, residentes de Tierra del Fuego (desde 7 años)</td><td>$40.000</td></tr>
+<tr><td>Clase Premium, adultos</td><td>$250.000</td></tr>
+</tbody>
+</table></div>
+<p>Los chicos pagan una tarifa reducida (alrededor de la mitad). De julio a septiembre la clase Turista costaba $70.000. Sumando la entrada, un adulto argentino gasta unos $98.000 entre tren y parque, y un extranjero, unos $120.000.</p>
+<p>Muchos viajeros combinan: ida en tren, senderos y vuelta en transfer, o compran una excursión que incluye todo. Podés comparar opciones en las <a href="https://www.getyourguide.com/ushuaia-department-l137178/">excursiones al Parque Nacional Tierra del Fuego en GetYourGuide</a>.</p>
 
-<h2>Senderos</h2>
+<h2>Cómo llegar desde Ushuaia</h2>
 <ul>
-<li><strong>Senda Costera:</strong> el sendero más recomendado. Une la bahía Ensenada con la zona del lago Roca bordeando la costa del canal, entre bosque y pequeñas playas. Son unos 8 kilómetros, de dificultad moderada, y lleva unas tres o cuatro horas.</li>
-<li><strong>Cerro Guanaco:</strong> la caminata más exigente. Sube por el bosque y una turbera hasta una cumbre con vistas amplias del canal Beagle, el lago Roca y las montañas. Es una subida larga y empinada, para personas con experiencia y buen estado físico.</li>
-<li><strong>Senderos cortos:</strong> laguna Negra, castorera, mirador de Lapataia y otros recorridos de pocos minutos, ideales para ir con chicos o si tenés poco tiempo.</li>
+<li><strong>En auto:</strong> unos 12 km por la Ruta 3 hasta la portada; dentro del parque los caminos son de ripio.</li>
+<li><strong>En transfer regular:</strong> hay combis que funcionan como colectivos, salen del centro de Ushuaia (esquina de Fadul y Maipú) y tienen varias paradas dentro del parque, así podés bajar en un sendero y volver desde otro. Consultá horarios y tarifa al comprar.</li>
+<li><strong>En excursión:</strong> la opción más cómoda, con guía; suele durar medio día.</li>
+<li><strong>En tren:</strong> hasta la Estación Parque Nacional, y desde ahí transfer o excursión para recorrer el resto.</li>
 </ul>
-<p>Antes de salir, consultá en el parque el estado de los senderos: algunos pueden cerrarse por clima o por mantenimiento.</p>
 
-<h2>Fauna</h2>
-<p>Con paciencia podés ver cauquenes, que suelen andar en parejas, el carpintero gigante en el bosque, cóndores en las alturas, zorros colorados y, en la costa, aves marinas. Recordá observar siempre a distancia y no dar de comer a los animales.</p>
+<h2>Senderos: cuál hacer según el tiempo</h2>
+<p>El parque tiene unos diez senderos habilitados y señalizados. Estos son los principales, con los datos de Parques Nacionales:</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Sendero</th><th>Distancia</th><th>Tiempo</th><th>Dificultad</th></tr></thead>
+<tbody>
+<tr><td>Laguna Negra</td><td>500 m</td><td>15 min</td><td>Baja</td></tr>
+<tr><td>Mirador Lapataia</td><td>1 km</td><td>Corto</td><td>Baja</td></tr>
+<tr><td>Hito XXIV (hasta el límite con Chile)</td><td>3,5 km (ida)</td><td>3 h ida y vuelta</td><td>Media</td></tr>
+<tr><td>Pampa Alta</td><td>4,7 km (ida)</td><td>2 h</td><td>Media</td></tr>
+<tr><td>Senda Costera</td><td>8 km (ida)</td><td>4 h</td><td>Media</td></tr>
+<tr><td>Cerro Guanaco</td><td>Unos 4 km de subida</td><td>Unas 4 h hasta la cumbre</td><td>Alta</td></tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Senda Costera:</strong> la más linda del parque. Va por la costa del Beagle entre Ensenada Zaratiegui y la zona del lago Acigami (Roca), entre bosques y playas de canto rodado. Está habilitada de noviembre a abril.</li>
+<li><strong>Hito XXIV:</strong> bordea el lago Acigami hasta el mojón que marca la frontera con Chile. Plana y muy agradable.</li>
+<li><strong>Cerro Guanaco:</strong> subida empinada hasta casi 1.000 metros, con vista a la cordillera fueguina y las turberas. Es exigente y el registro en el Centro de Visitantes Alakush es obligatorio.</li>
+<li><strong>Laguna Negra y Lapataia:</strong> caminatas cortas para todas las edades; en Lapataia está el cartel del final de la Ruta 3.</li>
+</ul>
+<p>En invierno, por seguridad, los senderos Cerro Guanaco, Pampa Alta y Costera se cierran al público.</p>
 
-<h2>Cuándo ir</h2>
-<p>El parque abre todo el año. En verano los días son muy largos y es la mejor época para los senderos. En otoño los bosques se tiñen de rojo y amarillo. En invierno el paisaje nevado es hermoso, pero los días son cortos y algunos senderos pueden quedar cerrados o necesitar equipo adecuado.</p>
+<h2>Un día en el parque: propuesta</h2>
+<ol>
+<li><strong>Mañana:</strong> Senda Costera desde Ensenada Zaratiegui (con el correo más austral del mundo cerca) hasta el lago Acigami.</li>
+<li><strong>Mediodía:</strong> almuerzo en el área del Centro de Visitantes Alakush o vianda propia.</li>
+<li><strong>Tarde:</strong> Hito XXIV o, si te queda poco tiempo, Laguna Negra y bahía Lapataia.</li>
+</ol>
+<p>Si tenés solo medio día, alcanza para Lapataia, Laguna Negra y un tramo de la costa.</p>
+
+<h2>Ejemplo de presupuesto por persona</h2>
+<ul>
+<li><strong>Extranjero en auto:</strong> entrada $40.000.</li>
+<li><strong>Argentino con tren clase Turista:</strong> $80.000 + $18.000 = $98.000.</li>
+<li><strong>Extranjero con tren clase Turista:</strong> $80.000 + $40.000 = $120.000.</li>
+<li>Si además navegás el Beagle el mismo viaje, mirá la <a href="/blog/canal-beagle-navegaciones-y-que-se-ve.html">guía de navegaciones por el Canal Beagle</a>.</li>
+</ul>
+
+<h2>Preguntas frecuentes</h2>
+<h3>¿Cuánto cuesta entrar al Parque Nacional Tierra del Fuego?</h3>
+<p>Desde el 1 de junio de 2026, $40.000 para extranjeros, $18.000 para argentinos de otras provincias y $8.000 para fueguinos. Jubilados argentinos y chicos de hasta 6 años no pagan.</p>
+<h3>¿El Tren del Fin del Mundo incluye la entrada al parque?</h3>
+<p>No. Se paga aparte y es obligatoria.</p>
+<h3>¿Se puede ir sin excursión?</h3>
+<p>Sí, en auto o en los transfers regulares que salen del centro de Ushuaia.</p>
+<h3>¿Cuál es el mejor sendero?</h3>
+<p>La Senda Costera, de noviembre a abril. Si buscás algo corto, Laguna Negra y Lapataia.</p>
 
 <h2>Consejos prácticos</h2>
 <ul>
-<li><strong>Vestite en capas e impermeable:</strong> el clima fueguino cambia en minutos.</li>
-<li><strong>Llevá comida y agua:</strong> los servicios dentro del parque son pocos.</li>
-<li><strong>No hagas fuego</strong> fuera de los lugares habilitados.</li>
-<li><strong>Combiná con el canal Beagle:</strong> el parque por la mañana y una navegación por la tarde es un gran día en Ushuaia.</li>
-<li><strong>Llevá tu basura de vuelta:</strong> el parque es un área protegida.</li>
+<li><strong>Comprá la entrada por internet</strong> si pensás volver: así tenés el descuento del segundo día.</li>
+<li><strong>Abrigo e impermeable:</strong> el clima cambia rápido aun en verano.</li>
+<li><strong>Calzado que se pueda mojar:</strong> las turberas y la costa tienen tramos barrosos.</li>
+<li><strong>Respetá la fauna:</strong> vas a ver zorros colorados, cauquenes y, en la costa, aves marinas.</li>
+<li><strong>Sin señal:</strong> en buena parte del parque no hay cobertura de celular.</li>
 </ul>
+<p>Para dormir, buscá <a href="https://www.booking.com/city/ar/ushuaia.html">alojamiento en Ushuaia en Booking</a>.</p>
+
+<h3>Fuentes</h3>
+<p class="article-sources">Entrada, exenciones, descuento del segundo día y Flexipass: <a href="https://www.argentina.gob.ar/parquesnacionales/tarifas" rel="nofollow noopener" target="_blank">Administración de Parques Nacionales</a> (Resolución 132/2026, desde el 1/6/2026). Senderos: <a href="https://www.argentina.gob.ar/senderos-del-parque-nacional-tierra-del-fuego" rel="nofollow noopener" target="_blank">Parque Nacional Tierra del Fuego</a> y mapa oficial del parque. Tarifas del Tren del Fin del Mundo: tarifario de la empresa publicado por medios y agencias de Ushuaia (octubre-diciembre de 2026). Transfers: información de agencias de Ushuaia (2026).</p>
 
 === en
-title: Tierra del Fuego National Park: trails and how to visit
-meta: A guide to Tierra del Fuego National Park near Ushuaia: getting there, Lapataia Bay, the Coastal Trail, Lake Roca, Cerro Guanaco and tips for your visit.
-excerpt: Just a few kilometres from Ushuaia, Tierra del Fuego National Park brings together forest, lakes, mountains and sea. Here's how to get there, which trails to walk and how to make the most of your visit.
+title: Tierra del Fuego National Park 2026-2027: entry fee, trails, train and getting there
+meta: Tierra del Fuego National Park: 2026 entry fee, trails with official distances, the End of the World Train, how to get there from Ushuaia and a one-day plan.
+excerpt: What entry costs, which trails to hike depending on your time, the End of the World Train fares and how to get from Ushuaia to the park where Route 3 ends.
 category: Destinations
-read_time: 7
+read_time: 11
 ---
-<h2>Forest, mountains and sea at the end of the world</h2>
-<p>Tierra del Fuego National Park lies about 11 kilometres west of Ushuaia, on the border with Chile. It protects a landscape you won't find in other parks in the country: lenga and ñire forests that reach down to the shore of the Beagle Channel, lakes, peat bogs and snowy mountains. It's the easiest escape from Ushuaia into nature, and you can visit it in half a day or a full day.</p>
+<p class="article-updated"><strong>Information updated in December 2026.</strong> Prices in Argentine pesos (ARS) for the 2026-2027 season. Park fees apply from June 1, 2026 and train fares from October 2026. Sources are listed at the end.</p>
 
-<h2>Getting there</h2>
+<h2>The park where Route 3 ends</h2>
+<p>About 12 km west of Ushuaia, National Route 3 leaves the city, enters Tierra del Fuego National Park and ends at Lapataia Bay, more than 3,000 km from Buenos Aires. Created in 1960, it is Argentina's only national park with a sea coast on the Beagle Channel, protecting lenga, guindo and canelo forests, peat bogs, lakes and mountains that reach the Chilean border. You can see it in a day, by car, on a tour or combining the train with the trails.</p>
+
+<h2>Entry fee</h2>
+<p>The National Parks Administration charges entry at the gate on Route 3. These are the day-pass rates in force since June 1, 2026:</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Category</th><th>Day pass</th></tr></thead>
+<tbody>
+<tr><td>General (foreign visitors)</td><td>ARS 40,000</td></tr>
+<tr><td>National (Argentines from other provinces)</td><td>ARS 18,000</td></tr>
+<tr><td>Tierra del Fuego residents</td><td>ARS 8,000</td></tr>
+<tr><td>Students (Argentine ID and proof of enrollment)</td><td>ARS 12,000</td></tr>
+</tbody>
+</table></div>
 <ul>
-<li><strong>Tour:</strong> the most comfortable option. It covers the main spots with a guide and is often combined with the End of the World Train.</li>
-<li><strong>Shuttle or bus:</strong> in season, services run from Ushuaia to different points in the park, with outbound and return times. They let you walk the trails at your own pace.</li>
-<li><strong>Car:</strong> total freedom. The road inside the park is gravel.</li>
-<li><strong>End of the World Train:</strong> it reaches a station inside the park. It's more of an outing in itself than a way to get around.</li>
+<li><strong>Free entry:</strong> children up to 6, retirees and pensioners with an Argentine ID, people with an Argentine disability certificate and their companion, local residents and Malvinas veterans.</li>
+<li><strong>Second day:</strong> 50% off if you return within 72 hours, but in this park the discount applies <strong>only to tickets bought online</strong>.</li>
+<li><strong>Flexipass:</strong> the 3-day pass costs ARS 80,000 at the general rate and the 7-day pass ARS 140,000.</li>
 </ul>
-<p>There's an entry fee for the national park. Check the current price before you go.</p>
+<p>If you take the train, park entry is paid separately: the ticket does not include it and it is mandatory, because the ride ends inside the park.</p>
 
-<h2>What to see</h2>
-<h3>Lapataia Bay</h3>
-<p>The park's most photographed spot: the place where National Route 3, the road that runs the length of Argentina, comes to an end. A sign marks the end of the road, and short boardwalks offer views of the bay and its islands.</p>
-<h3>Lake Roca</h3>
-<p>A large lake surrounded by mountains that crosses the border into Chile. On its shore there's a services area and the start of a trail along the water.</p>
-<h3>Ensenada Bay</h3>
-<p>On the Beagle Channel, with a small pier where some boat trips depart. It's the starting point of the Coastal Trail.</p>
-<h3>Laguna Negra and the beaver dams</h3>
-<p>Two short, easy trails. Laguna Negra is a dark-water peat bog surrounded by forest. At the beaver dams you can see the structures built by beavers, an introduced species that has transformed the island's landscape.</p>
+<h2>The End of the World Train</h2>
+<p>A tourist steam train running along about 7 km of the old Ushuaia prison railway, from End of the World Station to National Park Station, inside the protected area. It is an outing rather than practical transport: worth it if you are interested in the prison's history and the Pipo river valley.</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Fares from October 2026</th><th>Price</th></tr></thead>
+<tbody>
+<tr><td>Tourist class, adults 13 and over</td><td>ARS 80,000</td></tr>
+<tr><td>Tourist class, Tierra del Fuego residents (7 and over)</td><td>ARS 40,000</td></tr>
+<tr><td>Premium class, adults</td><td>ARS 250,000</td></tr>
+</tbody>
+</table></div>
+<p>Children pay a reduced fare (about half). From July to September Tourist class cost ARS 70,000. Adding park entry, a foreign adult spends about ARS 120,000 on train and park.</p>
+<p>Many travelers combine: train one way, trails, and back by shuttle, or book a tour that covers everything. Compare options among the <a href="https://www.getyourguide.com/ushuaia-department-l137178/">Tierra del Fuego National Park tours on GetYourGuide</a>.</p>
 
-<h2>Trails</h2>
+<h2>Getting there from Ushuaia</h2>
 <ul>
-<li><strong>Coastal Trail (Senda Costera):</strong> the most recommended walk. It links Ensenada Bay with the Lake Roca area along the channel shore, through forest and past small beaches. It's about 8 kilometres, moderate, and takes around three to four hours.</li>
-<li><strong>Cerro Guanaco:</strong> the toughest hike. It climbs through forest and a peat bog to a summit with sweeping views of the Beagle Channel, Lake Roca and the mountains. It's a long, steep ascent for experienced, fit walkers.</li>
-<li><strong>Short trails:</strong> Laguna Negra, the beaver dams, the Lapataia viewpoint and other walks of a few minutes, ideal with children or if you're short on time.</li>
+<li><strong>By car:</strong> about 12 km on Route 3 to the gate; roads inside the park are gravel.</li>
+<li><strong>By scheduled shuttle:</strong> minibuses that work like buses leave downtown Ushuaia (corner of Fadul and Maipú) and make several stops inside the park, so you can get off at one trail and return from another. Check times and fares when you buy.</li>
+<li><strong>On a tour:</strong> the most comfortable option, with a guide; usually half a day.</li>
+<li><strong>By train:</strong> to National Park Station, then a shuttle or tour for the rest.</li>
 </ul>
-<p>Before setting off, check trail conditions at the park: some may close because of weather or maintenance.</p>
 
-<h2>Wildlife</h2>
-<p>With patience you may see upland geese, usually in pairs, Magellanic woodpeckers in the forest, condors overhead, red foxes and, along the coast, seabirds. Always watch from a distance and don't feed the animals.</p>
+<h2>Trails: which to hike for the time you have</h2>
+<p>The park has about ten marked trails. These are the main ones, with National Parks data:</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Trail</th><th>Distance</th><th>Time</th><th>Difficulty</th></tr></thead>
+<tbody>
+<tr><td>Laguna Negra</td><td>500 m</td><td>15 min</td><td>Easy</td></tr>
+<tr><td>Lapataia viewpoint</td><td>1 km</td><td>Short</td><td>Easy</td></tr>
+<tr><td>Hito XXIV (to the Chilean border)</td><td>3.5 km (one way)</td><td>3 h round trip</td><td>Moderate</td></tr>
+<tr><td>Pampa Alta</td><td>4.7 km (one way)</td><td>2 h</td><td>Moderate</td></tr>
+<tr><td>Coastal Trail (Senda Costera)</td><td>8 km (one way)</td><td>4 h</td><td>Moderate</td></tr>
+<tr><td>Cerro Guanaco</td><td>About 4 km of climbing</td><td>About 4 h to the summit</td><td>Hard</td></tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Coastal Trail:</strong> the park's finest. It follows the Beagle shore between Ensenada Zaratiegui and Lake Acigami (Roca), through forest and pebble beaches. Open November to April.</li>
+<li><strong>Hito XXIV:</strong> runs along Lake Acigami to the marker on the Chilean border. Flat and very pleasant.</li>
+<li><strong>Cerro Guanaco:</strong> a steep climb to almost 1,000 meters, with views of the Fuegian range and peat bogs. Demanding, and registration at the Alakush Visitor Center is mandatory.</li>
+<li><strong>Laguna Negra and Lapataia:</strong> short walks for all ages; Lapataia has the sign marking the end of Route 3.</li>
+</ul>
+<p>In winter, for safety, the Cerro Guanaco, Pampa Alta and Coastal trails are closed.</p>
 
-<h2>When to go</h2>
-<p>The park is open all year. In summer the days are very long and it's the best time for hiking. In autumn the forests turn red and yellow. In winter the snowy scenery is beautiful, but days are short and some trails may be closed or require proper gear.</p>
+<h2>A day in the park</h2>
+<ol>
+<li><strong>Morning:</strong> the Coastal Trail from Ensenada Zaratiegui (near the world's southernmost post office) to Lake Acigami.</li>
+<li><strong>Midday:</strong> lunch near the Alakush Visitor Center or your own packed lunch.</li>
+<li><strong>Afternoon:</strong> Hito XXIV or, if short on time, Laguna Negra and Lapataia Bay.</li>
+</ol>
+<p>With only half a day you can cover Lapataia, Laguna Negra and a stretch of the coast.</p>
+
+<h2>Sample budget per person</h2>
+<ul>
+<li><strong>Foreign visitor by car:</strong> entry ARS 40,000.</li>
+<li><strong>Foreign visitor with Tourist-class train:</strong> ARS 80,000 + ARS 40,000 = ARS 120,000.</li>
+<li>If you also sail the Beagle on the same trip, see our <a href="/en/blog/canal-beagle-navegaciones-y-que-se-ve.html">Beagle Channel boat trip guide</a>.</li>
+</ul>
+
+<h2>Frequently asked questions</h2>
+<h3>How much is Tierra del Fuego National Park entry?</h3>
+<p>Since June 1, 2026, ARS 40,000 for foreign visitors, ARS 18,000 for Argentines from other provinces and ARS 8,000 for Fuegians. Argentine retirees and children up to 6 enter free.</p>
+<h3>Does the End of the World Train include park entry?</h3>
+<p>No. It is paid separately and is mandatory.</p>
+<h3>Can I go without a tour?</h3>
+<p>Yes, by car or on the scheduled shuttles from downtown Ushuaia.</p>
+<h3>Which is the best trail?</h3>
+<p>The Coastal Trail, from November to April. For something short, Laguna Negra and Lapataia.</p>
 
 <h2>Practical tips</h2>
 <ul>
-<li><strong>Dress in layers and bring waterproofs:</strong> the weather in Tierra del Fuego changes in minutes.</li>
-<li><strong>Bring food and water:</strong> there are few services inside the park.</li>
-<li><strong>Don't light fires</strong> outside designated areas.</li>
-<li><strong>Pair it with the Beagle Channel:</strong> the park in the morning and a boat trip in the afternoon makes a great day in Ushuaia.</li>
-<li><strong>Take your rubbish with you:</strong> the park is a protected area.</li>
+<li><strong>Buy your ticket online</strong> if you plan to return: that is the only way to get the second-day discount.</li>
+<li><strong>Warm and waterproof layers:</strong> the weather changes fast even in summer.</li>
+<li><strong>Shoes that can get wet:</strong> peat bogs and the coast have muddy stretches.</li>
+<li><strong>Respect wildlife:</strong> you will see red foxes, upland geese and seabirds on the coast.</li>
+<li><strong>No signal:</strong> much of the park has no mobile coverage.</li>
 </ul>
+<p>To stay, look at <a href="https://www.booking.com/city/ar/ushuaia.html">accommodation in Ushuaia on Booking</a>.</p>
+
+<h3>Sources</h3>
+<p class="article-sources">Entry, exemptions, second-day discount and Flexipass: <a href="https://www.argentina.gob.ar/parquesnacionales/tarifas" rel="nofollow noopener" target="_blank">Argentine National Parks Administration</a> (Resolution 132/2026, from June 1, 2026). Trails: <a href="https://www.argentina.gob.ar/senderos-del-parque-nacional-tierra-del-fuego" rel="nofollow noopener" target="_blank">Tierra del Fuego National Park</a> and the official park map. End of the World Train fares: company rates as published by Ushuaia media and agencies (October-December 2026). Shuttles: Ushuaia agency information (2026).</p>
 
 === pt
-title: Parque Nacional Terra do Fogo: trilhas e como visitar
-meta: Guia do Parque Nacional Terra do Fogo, perto de Ushuaia: como chegar, baía Lapataia, Senda Costera, lago Roca, cerro Guanaco e dicas para a visita.
-excerpt: A poucos quilômetros de Ushuaia, o Parque Nacional Terra do Fogo combina bosque, lagos, montanhas e mar. Contamos como chegar, que trilhas fazer e como aproveitar a visita.
+title: Parque Nacional Terra do Fogo 2026-2027: entrada, trilhas, trem e como chegar
+meta: Parque Nacional Terra do Fogo: preço da entrada 2026, trilhas com distâncias oficiais, Trem do Fim do Mundo, como chegar de Ushuaia e roteiro de um dia.
+excerpt: Quanto custa entrar, que trilhas fazer conforme o tempo disponível, quanto custa o Trem do Fim do Mundo e como chegar de Ushuaia ao parque onde termina a Rota 3.
 category: Destinos
-read_time: 7
+read_time: 11
 ---
-<h2>Bosque, montanha e mar no fim do mundo</h2>
-<p>O Parque Nacional Terra do Fogo fica a cerca de 11 quilômetros a oeste de Ushuaia, na fronteira com o Chile. Protege uma paisagem que não se vê em outros parques do país: bosques de lenga e ñire que chegam até a margem do canal Beagle, lagos, turfeiras e montanhas nevadas. É a saída mais fácil de Ushuaia para estar em plena natureza, e dá para visitar em meio dia ou em um dia inteiro.</p>
+<p class="article-updated"><strong>Informações atualizadas em dezembro de 2026.</strong> Preços em pesos argentinos (ARS) da temporada 2026-2027. As tarifas do parque valem desde 1º de junho de 2026 e as do trem desde outubro de 2026. As fontes estão no final.</p>
 
-<h2>Como chegar</h2>
+<h2>O parque onde termina a Rota 3</h2>
+<p>A cerca de 12 km a oeste de Ushuaia, a Rota Nacional 3 deixa a cidade, entra no Parque Nacional Terra do Fogo e termina na baía Lapataia, a mais de 3.000 km de Buenos Aires. Criado em 1960, é o único parque nacional argentino com costa marinha no Canal Beagle e protege bosques de lenga, guindo e canelo, turfeiras, lagos e montanhas que chegam à fronteira com o Chile. Dá para conhecê-lo em um dia, de carro, com passeio ou combinando o trem com as trilhas.</p>
+
+<h2>Quanto custa a entrada</h2>
+<p>A Administração de Parques Nacionais cobra a entrada na portaria, na Rota 3. Estas são as tarifas do passe diário em vigor desde 1º de junho de 2026:</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Categoria</th><th>Passe diário</th></tr></thead>
+<tbody>
+<tr><td>Geral (visitantes estrangeiros)</td><td>ARS 40.000</td></tr>
+<tr><td>Nacional (argentinos de outras províncias)</td><td>ARS 18.000</td></tr>
+<tr><td>Residentes da Terra do Fogo</td><td>ARS 8.000</td></tr>
+<tr><td>Estudantes (documento argentino e comprovante de matrícula)</td><td>ARS 12.000</td></tr>
+</tbody>
+</table></div>
 <ul>
-<li><strong>Passeio:</strong> a opção mais confortável. Percorre os pontos principais com guia e costuma ser combinado com o Trem do Fim do Mundo.</li>
-<li><strong>Traslado ou ônibus:</strong> na temporada há serviços que saem de Ushuaia para diferentes pontos do parque, com horários de ida e volta. Permitem fazer as trilhas no seu ritmo.</li>
-<li><strong>Carro:</strong> dá liberdade total. A estrada dentro do parque é de cascalho.</li>
-<li><strong>Trem do Fim do Mundo:</strong> chega até uma estação dentro do parque. É mais um passeio em si do que um meio de transporte.</li>
+<li><strong>Não pagam:</strong> crianças de até 6 anos, aposentados e pensionistas com documento argentino, pessoas com certificado argentino de deficiência e seu acompanhante, moradores locais e veteranos das Malvinas.</li>
+<li><strong>Segundo dia:</strong> 50% de desconto se você voltar dentro de 72 horas, mas neste parque o benefício vale <strong>só para entradas compradas pela internet</strong>.</li>
+<li><strong>Flexipass:</strong> o de 3 dias custa ARS 80.000 na tarifa geral e o de 7 dias, ARS 140.000.</li>
 </ul>
-<p>Na entrada se paga uma taxa do parque nacional. Confira a tarifa vigente antes de ir.</p>
+<p>Se for de trem, a entrada é paga à parte: a passagem não a inclui e ela é obrigatória, porque o percurso termina dentro do parque.</p>
 
-<h2>O que ver</h2>
-<h3>Baía Lapataia</h3>
-<p>É o ponto mais fotografado do parque: o lugar onde termina a Rota Nacional 3, a estrada que percorre a Argentina de norte a sul. Há uma placa que marca o fim do caminho e passarelas curtas com vista para a baía e as ilhas.</p>
-<h3>Lago Roca</h3>
-<p>Um lago grande cercado de montanhas, que atravessa a fronteira com o Chile. Na margem há uma área de serviços e começa uma trilha que acompanha a costa.</p>
-<h3>Baía Ensenada</h3>
-<p>Sobre o canal Beagle, com um pequeno cais de onde saem algumas navegações. É o ponto de partida da Senda Costera.</p>
-<h3>Laguna Negra e a castoreira</h3>
-<p>Duas trilhas curtas e fáceis. A Laguna Negra é uma turfeira de águas escuras cercada de bosque. Na castoreira se veem as represas construídas pelos castores, uma espécie introduzida que transformou a paisagem da ilha.</p>
+<h2>O Trem do Fim do Mundo</h2>
+<p>É um trem turístico a vapor que percorre cerca de 7 km da antiga ferrovia do presídio de Ushuaia, da Estação do Fim do Mundo até a Estação Parque Nacional, dentro da área protegida. É um passeio, não um meio de transporte prático: vale a pena se você se interessa pela história do presídio e pela paisagem do vale do rio Pipo.</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Tarifa desde outubro de 2026</th><th>Preço</th></tr></thead>
+<tbody>
+<tr><td>Classe Turista, adultos a partir de 13 anos</td><td>ARS 80.000</td></tr>
+<tr><td>Classe Turista, residentes da Terra do Fogo (a partir de 7 anos)</td><td>ARS 40.000</td></tr>
+<tr><td>Classe Premium, adultos</td><td>ARS 250.000</td></tr>
+</tbody>
+</table></div>
+<p>Crianças pagam tarifa reduzida (cerca da metade). De julho a setembro a classe Turista custava ARS 70.000. Somando a entrada, um adulto estrangeiro gasta cerca de ARS 120.000 entre trem e parque.</p>
+<p>Muitos viajantes combinam: ida de trem, trilhas e volta de transfer, ou compram um passeio que inclui tudo. Compare opções nos <a href="https://www.getyourguide.com/ushuaia-department-l137178/">passeios ao Parque Nacional Terra do Fogo no GetYourGuide</a>.</p>
 
-<h2>Trilhas</h2>
+<h2>Como chegar de Ushuaia</h2>
 <ul>
-<li><strong>Senda Costera:</strong> a trilha mais recomendada. Liga a baía Ensenada à região do lago Roca pela margem do canal, entre bosque e pequenas praias. São cerca de 8 quilômetros, de dificuldade moderada, e leva umas três ou quatro horas.</li>
-<li><strong>Cerro Guanaco:</strong> a caminhada mais exigente. Sobe pelo bosque e por uma turfeira até um cume com vistas amplas do canal Beagle, do lago Roca e das montanhas. É uma subida longa e íngreme, para pessoas com experiência e bom preparo físico.</li>
-<li><strong>Trilhas curtas:</strong> Laguna Negra, castoreira, mirante de Lapataia e outros percursos de poucos minutos, ideais com crianças ou se você tem pouco tempo.</li>
+<li><strong>De carro:</strong> cerca de 12 km pela Rota 3 até a portaria; dentro do parque as estradas são de cascalho.</li>
+<li><strong>De transfer regular:</strong> vans que funcionam como ônibus saem do centro de Ushuaia (esquina da Fadul com a Maipú) e fazem várias paradas dentro do parque, então dá para descer numa trilha e voltar de outra. Consulte horários e tarifa ao comprar.</li>
+<li><strong>Com passeio:</strong> a opção mais cômoda, com guia; costuma durar meio dia.</li>
+<li><strong>De trem:</strong> até a Estação Parque Nacional e, de lá, transfer ou passeio para o resto.</li>
 </ul>
-<p>Antes de sair, confira no parque as condições das trilhas: algumas podem fechar por causa do clima ou de manutenção.</p>
 
-<h2>Fauna</h2>
-<p>Com paciência você pode ver gansos-de-magalhães (os cauquenes), que costumam andar em casais, o pica-pau-de-magalhães no bosque, condores nas alturas, raposas-vermelhas e, no litoral, aves marinhas. Lembre-se de observar sempre à distância e não alimentar os animais.</p>
+<h2>Trilhas: qual fazer conforme o tempo</h2>
+<p>O parque tem cerca de dez trilhas sinalizadas. Estas são as principais, com dados dos Parques Nacionais:</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Trilha</th><th>Distância</th><th>Tempo</th><th>Dificuldade</th></tr></thead>
+<tbody>
+<tr><td>Laguna Negra</td><td>500 m</td><td>15 min</td><td>Baixa</td></tr>
+<tr><td>Mirante Lapataia</td><td>1 km</td><td>Curta</td><td>Baixa</td></tr>
+<tr><td>Hito XXIV (até a fronteira com o Chile)</td><td>3,5 km (ida)</td><td>3 h ida e volta</td><td>Média</td></tr>
+<tr><td>Pampa Alta</td><td>4,7 km (ida)</td><td>2 h</td><td>Média</td></tr>
+<tr><td>Senda Costera</td><td>8 km (ida)</td><td>4 h</td><td>Média</td></tr>
+<tr><td>Cerro Guanaco</td><td>Cerca de 4 km de subida</td><td>Cerca de 4 h até o cume</td><td>Alta</td></tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Senda Costera:</strong> a mais bonita do parque. Segue a costa do Beagle entre Ensenada Zaratiegui e o lago Acigami (Roca), entre bosques e praias de seixos. Aberta de novembro a abril.</li>
+<li><strong>Hito XXIV:</strong> margeia o lago Acigami até o marco da fronteira com o Chile. Plana e muito agradável.</li>
+<li><strong>Cerro Guanaco:</strong> subida íngreme até quase 1.000 metros, com vista para a cordilheira fueguina e as turfeiras. É exigente e o registro no Centro de Visitantes Alakush é obrigatório.</li>
+<li><strong>Laguna Negra e Lapataia:</strong> caminhadas curtas para todas as idades; em Lapataia fica a placa do fim da Rota 3.</li>
+</ul>
+<p>No inverno, por segurança, as trilhas Cerro Guanaco, Pampa Alta e Costera ficam fechadas.</p>
 
-<h2>Quando ir</h2>
-<p>O parque abre o ano todo. No verão os dias são muito longos e é a melhor época para as trilhas. No outono os bosques ficam vermelhos e amarelos. No inverno a paisagem com neve é linda, mas os dias são curtos e algumas trilhas podem ficar fechadas ou exigir equipamento adequado.</p>
+<h2>Um dia no parque</h2>
+<ol>
+<li><strong>Manhã:</strong> Senda Costera desde Ensenada Zaratiegui (perto do correio mais austral do mundo) até o lago Acigami.</li>
+<li><strong>Meio-dia:</strong> almoço perto do Centro de Visitantes Alakush ou lanche próprio.</li>
+<li><strong>Tarde:</strong> Hito XXIV ou, com pouco tempo, Laguna Negra e baía Lapataia.</li>
+</ol>
+<p>Com só meio dia, dá para Lapataia, Laguna Negra e um trecho da costa.</p>
+
+<h2>Exemplo de orçamento por pessoa</h2>
+<ul>
+<li><strong>Estrangeiro de carro:</strong> entrada ARS 40.000.</li>
+<li><strong>Estrangeiro com trem classe Turista:</strong> ARS 80.000 + ARS 40.000 = ARS 120.000.</li>
+<li>Se também navegar pelo Beagle na mesma viagem, veja o <a href="/pt/blog/canal-beagle-navegaciones-y-que-se-ve.html">guia de navegações pelo Canal Beagle</a>.</li>
+</ul>
+
+<h2>Perguntas frequentes</h2>
+<h3>Quanto custa entrar no Parque Nacional Terra do Fogo?</h3>
+<p>Desde 1º de junho de 2026, ARS 40.000 para estrangeiros, ARS 18.000 para argentinos de outras províncias e ARS 8.000 para fueguinos. Aposentados argentinos e crianças de até 6 anos não pagam.</p>
+<h3>O Trem do Fim do Mundo inclui a entrada do parque?</h3>
+<p>Não. Ela é paga à parte e é obrigatória.</p>
+<h3>Dá para ir sem passeio?</h3>
+<p>Sim, de carro ou nos transfers regulares que saem do centro de Ushuaia.</p>
+<h3>Qual é a melhor trilha?</h3>
+<p>A Senda Costera, de novembro a abril. Para algo curto, Laguna Negra e Lapataia.</p>
 
 <h2>Dicas práticas</h2>
 <ul>
-<li><strong>Vista-se em camadas e leve roupa impermeável:</strong> o clima fueguino muda em minutos.</li>
-<li><strong>Leve comida e água:</strong> os serviços dentro do parque são poucos.</li>
-<li><strong>Não faça fogo</strong> fora dos lugares permitidos.</li>
-<li><strong>Combine com o canal Beagle:</strong> o parque de manhã e uma navegação à tarde rendem um ótimo dia em Ushuaia.</li>
-<li><strong>Leve seu lixo de volta:</strong> o parque é uma área protegida.</li>
+<li><strong>Compre a entrada pela internet</strong> se pensa em voltar: só assim há desconto no segundo dia.</li>
+<li><strong>Agasalho e impermeável:</strong> o tempo muda rápido mesmo no verão.</li>
+<li><strong>Calçado que possa molhar:</strong> as turfeiras e a costa têm trechos enlameados.</li>
+<li><strong>Respeite a fauna:</strong> você vai ver raposas-vermelhas, gansos-de-magalhães e aves marinhas na costa.</li>
+<li><strong>Sem sinal:</strong> em boa parte do parque não há cobertura de celular.</li>
 </ul>
+<p>Para dormir, procure <a href="https://www.booking.com/city/ar/ushuaia.html">hospedagem em Ushuaia no Booking</a>.</p>
+
+<h3>Fontes</h3>
+<p class="article-sources">Entrada, isenções, desconto do segundo dia e Flexipass: <a href="https://www.argentina.gob.ar/parquesnacionales/tarifas" rel="nofollow noopener" target="_blank">Administração de Parques Nacionais da Argentina</a> (Resolução 132/2026, desde 1º/6/2026). Trilhas: <a href="https://www.argentina.gob.ar/senderos-del-parque-nacional-tierra-del-fuego" rel="nofollow noopener" target="_blank">Parque Nacional Tierra del Fuego</a> e mapa oficial do parque. Tarifas do Trem do Fim do Mundo: tabela da empresa publicada por imprensa e agências de Ushuaia (outubro-dezembro de 2026). Transfers: informações de agências de Ushuaia (2026).</p>
