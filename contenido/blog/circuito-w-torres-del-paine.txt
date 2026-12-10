@@ -4,210 +4,412 @@ image_author: Elvis Boaventura (CC BY 3.0)
 image_source: https://commons.wikimedia.org/wiki/File:Cuernos_del_Paine_(Lago_Peho%C3%A9)_-_panoramio.jpg
 emoji: 🥾
 date: 2026-12-09
+updated: 2026-12-10
 
 === es
-title: Circuito W en Torres del Paine: guía para planificarlo
-meta: Cómo planificar el Circuito W en Torres del Paine: tramos, cuántos días lleva, en qué sentido hacerlo, reservas de refugios y campings, y qué llevar.
-excerpt: El Circuito W es el trekking más famoso de la Patagonia chilena: cuatro o cinco días entre las Torres, el valle del Francés y el glaciar Grey. Te contamos cómo organizarlo paso a paso.
+title: Circuito W en Torres del Paine 2026-2027: días, tramos, reservas y costos
+meta: Cómo hacer el Circuito W en Torres del Paine: tramos con distancias, itinerario de 4 o 5 días, entrada CONAF 2026, catamarán, buses desde Puerto Natales y reservas.
+excerpt: Tramos con distancias y tiempos oficiales, itinerario de cuatro y cinco días, entrada al parque, catamarán, buses y los horarios límite que tenés que conocer para planificar la W.
 category: Consejos prácticos
-read_time: 9
+read_time: 12
 ---
+<p class="article-updated"><strong>Datos actualizados en diciembre de 2026.</strong> Tarifas en pesos chilenos (CLP). CONAF actualiza la entrada cada año según el IPC y en diciembre de 2026 abrió la venta de las entradas 2027 con valores nuevos: confirmalos al comprar. Las fuentes están al final.</p>
+
 <h2>Qué es el Circuito W</h2>
-<p>El Circuito W es la travesía de varios días más conocida del Parque Nacional Torres del Paine, en el sur de Chile. Su nombre viene de la forma del recorrido: tres valles que se internan en el macizo del Paine, unidos por un sendero que bordea los lagos al pie de las montañas. En total suma alrededor de 70 a 80 kilómetros, según desde dónde empieces y qué desvíos hagas.</p>
-<p>Los tres "brazos" de la W son los grandes momentos del trekking: la base de las Torres, el valle del Francés y el glaciar Grey. Entre uno y otro, el sendero recorre la costa del lago Nordenskjöld y pasa frente a los Cuernos del Paine, con vistas que cambian a cada rato.</p>
+<p>El Circuito W es la travesía de varios días más conocida del Parque Nacional Torres del Paine, en el sur de Chile. Su nombre viene de la forma del recorrido: tres valles que se internan en el macizo del Paine (la base de las Torres, el valle del Francés y el glaciar Grey), unidos por un sendero que bordea los lagos Nordenskjöld y Pehoé. Suma unos 70 a 80 km, según dónde empieces y qué desvíos hagas, y la mayoría lo camina en cuatro o cinco días.</p>
+<p>Si buscás algo más largo, el Circuito O (Macizo Paine) rodea todo el macizo e incluye la W. Hasta el 31 de marzo de 2027, para transitar el tramo entre la Guardería Coirón y Paine Grande es obligatorio registrarse antes en la plataforma Booking Patagonia Safety Passport, además de tener la entrada y las reservas de camping.</p>
 
-<h2>Cuántos días lleva</h2>
-<p>La mayoría de los viajeros lo hace en cuatro o cinco días, durmiendo en refugios o campings del circuito. Con buen estado físico se puede hacer en cuatro; cinco días permiten caminar con menos apuro y tener un margen por si el clima obliga a esperar. Hay quienes eligen hacer solo uno o dos de los brazos en excursiones de día, con base en Puerto Natales.</p>
-<p>Si buscás algo más largo, existe el Circuito O (o Macizo Paine), que rodea todo el macizo e incluye la W. Lleva bastantes días más y tiene tramos más exigentes y aislados.</p>
+<h2>Cuánto cuesta: entrada, transporte y catamarán</h2>
+<h3>Entrada al parque (CONAF)</h3>
+<p>Se compra solo por internet, en Pases Parques, la plataforma oficial de CONAF, y no tiene cambios ni devoluciones. Para la W necesitás la entrada de varios días, que vale hasta 10 días consecutivos desde la fecha de inicio que elegís.</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Adultos de 18 a 59 años</th><th>Entrada diaria</th><th>Entrada de 2 a 10 días</th></tr></thead>
+<tbody>
+<tr><td>Extranjeros</td><td>CLP 32.400</td><td>CLP 48.500</td></tr>
+<tr><td>Chilenos y residentes</td><td>CLP 9.400</td><td>CLP 14.200</td></tr>
+</tbody>
+</table></div>
+<p>Son las tarifas del sistema vigente desde el 1 de mayo de 2026. Los menores de 12 años entran sin cargo y los adolescentes tienen tarifa reducida. Tener una reserva para dormir dentro del parque te garantiza la disponibilidad de entrada para esas fechas.</p>
 
-<h2>Los tramos de la W</h2>
+<h3>Bus desde Puerto Natales</h3>
+<p>La base para la W es Puerto Natales. Desde el terminal rodoviario (Av. España 1455) salen buses regulares, como los de Bus-Sur, que recorren Laguna Amarga, Pudeto, la Sede Administrativa y Lago Grey. En temporada hay salidas a primera hora de la mañana (alrededor de las 7:00) y otra a primera hora de la tarde; hasta Laguna Amarga se tarda unas dos horas. La tarifa varía según la empresa y el tramo: consultala al reservar.</p>
+<p>Si empezás por las Torres, en Laguna Amarga hay un shuttle hasta el Centro de Bienvenida (Hotel Las Torres) que cuesta <strong>CLP 5.000 por tramo y por persona</strong>, en efectivo.</p>
+
+<h3>Catamarán del lago Pehoé</h3>
+<p>Une Pudeto con Paine Grande en unos 30 minutos y es el inicio o el final de la W por el oeste. En la temporada 2025-2026 el tramo costaba CLP 27.000 por persona, con salidas a la mañana y a la tarde, y los horarios más buscados se agotaban. Se compra por internet con anticipación; confirmá la tarifa de la temporada 2026-2027 al reservar. Opera sujeto al clima.</p>
+
+<h2>Los tramos de la W con distancias y tiempos</h2>
+<p>Estos son los tramos oficiales de CONAF que forman la W. Los tiempos son de caminata, sin paradas.</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Tramo</th><th>Distancia</th><th>Tiempo</th></tr></thead>
+<tbody>
+<tr><td>Hotel Las Torres – Refugio Chileno</td><td>5 km</td><td>2 h</td></tr>
+<tr><td>Refugio Chileno – Guardería Torres</td><td>3 km</td><td>1 h 30</td></tr>
+<tr><td>Guardería Torres – Mirador Base Torres</td><td>1,4 km</td><td>1 h (muy exigente)</td></tr>
+<tr><td>Hotel Las Torres – Refugio Los Cuernos</td><td>11,6 km</td><td>4 h 30</td></tr>
+<tr><td>Refugio Los Cuernos – Guardería Italiano</td><td>5 km</td><td>2 h 30</td></tr>
+<tr><td>Guardería Italiano – Mirador Británico</td><td>5,4 km</td><td>3 h (exigente)</td></tr>
+<tr><td>Guardería Italiano – Paine Grande</td><td>7,5 km</td><td>2 h 30</td></tr>
+<tr><td>Paine Grande – Guardería Grey</td><td>11 km</td><td>3 h 30</td></tr>
+</tbody>
+</table></div>
+<p>Los tramos entre Italiano, Los Cuernos y Las Torres atraviesan tierras privadas de la estancia Cerro Paine. En la temporada 2026-2027 los campamentos de CONAF en Torres, Italiano y Paso están cerrados, así que hay que dormir en los refugios y campings de las concesiones.</p>
+
 <h3>Base de las Torres</h3>
-<p>Es la imagen más famosa del parque: las tres torres de granito sobre una laguna glaciar. Se sube por el valle del río Ascencio, y la última hora es una trepada empinada por una morena de piedras sueltas. Es el día más exigente para muchos, pero también el más recordado. Si las nubes tapan las torres, a veces vale la pena esperar un rato: el cielo cambia rápido.</p>
+<p>Es la imagen más famosa del parque: tres torres de granito sobre una laguna glaciar. Desde el Hotel Las Torres son unos 9,4 km de subida por el valle del río Ascencio, y la última hora es una trepada empinada por una morena de piedras sueltas. Ida y vuelta, es una jornada de ocho a nueve horas. Si las nubes tapan las torres, vale la pena esperar un rato: el cielo cambia rápido.</p>
+
 <h3>Valle del Francés</h3>
-<p>Es el brazo central de la W y, para muchos, el más espectacular. El sendero sube entre el glaciar Francés, que se escucha crujir desde lejos, y paredes de roca que forman un anfiteatro natural. Según el tiempo y las condiciones, se puede llegar a distintos miradores dentro del valle.</p>
+<p>El brazo central de la W y, para muchos, el más espectacular. Desde la Guardería Italiano el sendero sube junto al glaciar Francés, que se escucha crujir, hasta el Mirador Británico, rodeado de paredes de roca. Es exigente: si el día viene feo, el Mirador Francés, más bajo, es una buena alternativa.</p>
+
 <h3>Glaciar Grey</h3>
-<p>El brazo oeste lleva hasta el lago Grey, con témpanos flotando y el frente del glaciar al fondo. El camino tiene miradores sobre el lago y, más adelante, puentes colgantes. Desde la zona del lago Pehoé se cruza en catamarán hacia o desde el sector de Pudeto, que conecta con los buses.</p>
+<p>El brazo oeste va de Paine Grande hacia el lago Grey, con témpanos flotando y el frente del glaciar al fondo. El camino tiene miradores sobre el lago y, pasando el refugio Grey, puentes colgantes.</p>
+
+<h2>Horarios límite: lo que más se olvida</h2>
+<p>CONAF fija horarios máximos para empezar algunos tramos y para salir de los miradores. Si llegás tarde al punto de control, un guardaparques te hace volver. Estos son los límites publicados para la temporada:</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Sendero</th><th>Último ingreso</th><th>Salida del mirador</th></tr></thead>
+<tbody>
+<tr><td>Base Torres (diciembre a febrero)</td><td>10:00 desde Portería Laguna Amarga</td><td>16:00</td></tr>
+<tr><td>Base Torres (octubre-noviembre)</td><td>10:00</td><td>15:00</td></tr>
+<tr><td>Base Torres (marzo-abril)</td><td>9:30</td><td>15:00</td></tr>
+<tr><td>Mirador Británico</td><td>14:00</td><td>16:00</td></tr>
+<tr><td>Mirador Francés</td><td>14:00</td><td>17:00</td></tr>
+<tr><td>Mirador Glaciar Grey</td><td>15:00</td><td>17:00</td></tr>
+</tbody>
+</table></div>
+<p>Las porterías abren de 7:00 a 21:00 de octubre a febrero, hasta las 20:00 en marzo y septiembre, hasta las 19:00 en abril y de 8:30 a 18:00 de mayo a agosto. Los horarios pueden cambiar por el clima: confirmalos con CONAF antes de salir.</p>
+
+<h2>Itinerario de 5 días (de este a oeste)</h2>
+<ol>
+<li><strong>Día 1:</strong> bus de Puerto Natales a Laguna Amarga, shuttle al Centro de Bienvenida y subida al Refugio Chileno (5 km).</li>
+<li><strong>Día 2:</strong> temprano, Mirador Base Torres (ida y vuelta desde Chileno, unos 8,8 km); bajada y traslado al Refugio Los Cuernos.</li>
+<li><strong>Día 3:</strong> Los Cuernos – Italiano (5 km) y subida al Mirador Británico (5,4 km por tramo); noche en el área de Francés o en Los Cuernos según tu reserva.</li>
+<li><strong>Día 4:</strong> Italiano – Paine Grande (7,5 km) y, si tenés piernas, ida a Grey (11 km); noche en Grey.</li>
+<li><strong>Día 5:</strong> mirador del glaciar Grey, regreso a Paine Grande y catamarán a Pudeto para tomar el bus a Puerto Natales.</li>
+</ol>
+<p>En cuatro días se puede hacer juntando los días 3 y 4, pero con jornadas largas y poco margen para el clima.</p>
 
 <h2>¿De este a oeste o de oeste a este?</h2>
-<p>Las dos opciones son válidas y dependen sobre todo de la disponibilidad de refugios y campings.</p>
+<p>Las dos son válidas, y en la práctica lo decide la disponibilidad de refugios y campings. De este a oeste empezás por la base de las Torres con las piernas frescas y terminás con el catamarán. De oeste a este arrancás cruzando el lago Pehoé y dejás las Torres para el final, aunque llegás a la subida más dura con varios días encima.</p>
+
+<h2>Reservas: lo primero que hay que resolver</h2>
+<p>Para dormir dentro del parque hay que tener reservado el refugio o el camping de cada noche antes de llegar, directamente con las concesionarias que operan cada sector. En temporada alta los lugares se agotan con meses de anticipación. Armá primero el itinerario según la disponibilidad y recién después comprá la entrada, el catamarán y los pasajes.</p>
+<p>Si preferís no ocuparte de la logística, hay programas guiados de varios días con alojamiento incluido. Podés compararlos entre las <a href="https://www.getyourguide.com/torres-del-paine-l177394/">excursiones a Torres del Paine en GetYourGuide</a>. Para la noche antes y después del trekking, mirá el <a href="https://www.booking.com/city/cl/puerto-natales.html">alojamiento en Puerto Natales en Booking</a>.</p>
+
+<h2>Ejemplo de presupuesto fijo para un extranjero</h2>
 <ul>
-<li><strong>De este a oeste:</strong> empezás por la base de las Torres, con las piernas frescas, y terminás en el glaciar Grey o el lago Pehoé, desde donde sale el catamarán.</li>
-<li><strong>De oeste a este:</strong> arrancás cruzando en catamarán y dejás las Torres para el final. Tiene la ventaja de terminar con el gran clásico, aunque llegás a la subida más dura con varios días de caminata encima.</li>
+<li>Entrada de varios días: CLP 48.500.</li>
+<li>Shuttle Laguna Amarga – Centro de Bienvenida: CLP 5.000.</li>
+<li>Catamarán Paine Grande – Pudeto: unos CLP 27.000 (tarifa 2025-2026).</li>
+<li>A eso sumá los buses desde y hacia Puerto Natales y las noches en refugio o camping, que son el gasto más grande y varían mucho según la opción.</li>
 </ul>
 
-<h2>Reservas: lo más importante</h2>
-<p>Para pasar la noche dentro del parque hay que tener reservados el refugio o el camping de cada noche antes de llegar. Los alojamientos del circuito los administran distintas concesiones y el sistema de parques nacionales de Chile, y en temporada alta los lugares se agotan con meses de anticipación. Sin reserva no se permite pernoctar en el circuito.</p>
-<p>Conviene armar primero el itinerario según los lugares disponibles y recién después confirmar vuelos y traslados. La entrada al parque también se gestiona de antemano: revisá en la web oficial de parques nacionales de Chile la tarifa vigente y cómo comprarla.</p>
-
-<h2>Cómo llegar</h2>
-<p>La base para el Circuito W es Puerto Natales. Desde ahí salen buses diarios hacia el parque en temporada; el trayecto hasta la portería lleva alrededor de dos horas. Si venís desde Argentina, muchos viajeros cruzan desde El Calafate a Puerto Natales: el paso fronterizo se hace por tierra y requiere los trámites de migración y aduana de ambos países.</p>
-
 <h2>Cuándo hacerlo</h2>
-<p>La temporada fuerte va de octubre a abril, con los refugios abiertos y transporte regular. Diciembre a febrero tiene los días más largos y también la mayor cantidad de gente. Noviembre, marzo y abril suelen ser más tranquilos. En temporada baja, algunos sectores solo se pueden recorrer acompañado por guías autorizados y muchos servicios cierran: consultá las reglas vigentes antes de planificar.</p>
+<p>La temporada fuerte va de octubre a abril, con refugios abiertos y transporte regular. De diciembre a febrero los días son más largos y hay más gente; noviembre, marzo y abril suelen ser más tranquilos. En invierno, tramos como Paine Grande – Italiano – Británico solo se pueden hacer con guía, y muchos servicios cierran.</p>
+<p>El clima manda: el viento puede ser muy fuerte, sobre todo en primavera y verano, y en un mismo día podés tener sol, lluvia y aguanieve. Los guardaparques pueden cerrar senderos si las condiciones lo exigen.</p>
 
-<h2>El clima, el gran protagonista</h2>
-<p>En Torres del Paine el viento puede ser muy fuerte, sobre todo en primavera y verano, y en un mismo día podés tener sol, lluvia y aguanieve. Los guardaparques pueden cerrar temporalmente algún sendero si las condiciones lo exigen. Planificá con margen y respetá siempre las indicaciones del parque.</p>
+<h2>Si venís desde Argentina</h2>
+<p>Muchos viajeros llegan desde El Calafate, cruzando a Puerto Natales por tierra con trámites de migración y aduana en los dos países. Te lo explicamos en la <a href="/blog/como-cruzar-de-el-calafate-a-torres-del-paine.html">guía para cruzar de El Calafate a Torres del Paine</a>.</p>
 
 <h2>Qué llevar</h2>
 <ul>
 <li>Botas de trekking ya usadas y medias de repuesto.</li>
-<li>Campera impermeable y rompevientos, abrigo intermedio y capa térmica.</li>
-<li>Mochila con funda para lluvia: el viento y el agua no perdonan.</li>
-<li>Bastones de trekking, muy útiles en las bajadas.</li>
+<li>Campera impermeable, rompevientos, abrigo intermedio y capa térmica.</li>
+<li>Mochila con funda para lluvia y bastones de trekking.</li>
 <li>Protector solar, anteojos de sol y gorro.</li>
-<li>Comida según el régimen que elijas: algunos refugios ofrecen comidas, en los campings tenés que llevar todo.</li>
-<li>Bolsa para traer tu basura de vuelta.</li>
+<li>Comida según tu régimen: algunos refugios venden comidas; en los campings llevás todo.</li>
+<li>Efectivo en pesos chilenos para el shuttle y gastos menores.</li>
+<li>Una bolsa para traer tu basura de vuelta.</li>
 </ul>
 
 <h2>Reglas del parque</h2>
 <ul>
-<li><strong>Fuego, prohibido:</strong> el parque sufrió incendios graves. Solo se puede cocinar en las zonas habilitadas de los campings.</li>
-<li><strong>Quedate en el sendero:</strong> los atajos erosionan el suelo y dañan la vegetación.</li>
-<li><strong>No alimentes a los animales:</strong> vas a ver guanacos, zorros y aves; observalos a distancia.</li>
+<li><strong>Fuego prohibido:</strong> el parque sufrió incendios graves. Solo se cocina en las zonas habilitadas de los campings.</li>
+<li><strong>Quedate en el sendero:</strong> los atajos erosionan el suelo.</li>
+<li><strong>No alimentes a los animales:</strong> guanacos, zorros y aves se observan a distancia.</li>
 </ul>
 
-<h2>Consejos prácticos</h2>
-<ul>
-<li><strong>Reservá primero el alojamiento del circuito:</strong> es lo que se agota antes.</li>
-<li><strong>Arrancá temprano los días largos:</strong> sobre todo el de la base de las Torres.</li>
-<li><strong>Dejá un día de margen</strong> en Puerto Natales por si el clima te obliga a cambiar planes.</li>
-<li><strong>Llevá efectivo y tarjeta:</strong> dentro del parque los servicios son limitados.</li>
-</ul>
+<h2>Preguntas frecuentes</h2>
+<h3>¿Cuántos días hacen falta para la W?</h3>
+<p>Cuatro o cinco. Cinco permiten caminar sin apuro y tener margen si el clima obliga a esperar.</p>
+<h3>¿Se puede hacer la W sin reservas?</h3>
+<p>No. Sin reserva de refugio o camping no se permite pernoctar en el circuito.</p>
+<h3>¿Se puede ver la base de las Torres en el día desde Puerto Natales?</h3>
+<p>Sí, con el bus de la mañana y el shuttle, pero hay que respetar el horario límite de ingreso y la jornada es larga.</p>
+<h3>¿La entrada se puede pagar en la portería?</h3>
+<p>Se compra por internet en Pases Parques, antes de ir.</p>
+
+<h3>Fuentes</h3>
+<p class="article-sources">Entradas, validez, registro del Circuito O y reservas: <a href="https://www.pasesparques.cl/en/torres-del-paine-300/parque-nacional-torres-del-paine-3412" rel="nofollow noopener" target="_blank">Pases Parques (CONAF)</a>. Valores de entrada desde el 1 de mayo de 2026, tramos oficiales, horarios límite, campamentos cerrados y shuttle: información de CONAF publicada por guías del parque (diciembre de 2026). Catamarán: tarifas publicadas por el operador del lago Pehoé para la temporada 2025-2026. Buses: recorrido publicado por Bus-Sur.</p>
 
 === en
-title: The W Trek in Torres del Paine: a planning guide
-meta: How to plan the W Trek in Torres del Paine: the sections, how many days it takes, which direction to walk, booking refuges and campsites, and what to pack.
-excerpt: The W Trek is the most famous hike in Chilean Patagonia: four or five days between the Towers, the French Valley and Grey Glacier. Here's how to organise it step by step.
+title: W Trek in Torres del Paine 2026-2027: days, sections, bookings and costs
+meta: How to hike the W Trek in Torres del Paine: sections with distances, 4 or 5-day itinerary, 2026 CONAF entry fee, catamaran, buses from Puerto Natales and bookings.
+excerpt: Official section distances and times, four and five-day itineraries, park entry, catamaran, buses and the cut-off times you need to know to plan the W.
 category: Practical tips
-read_time: 9
+read_time: 12
 ---
+<p class="article-updated"><strong>Information updated in December 2026.</strong> Prices in Chilean pesos (CLP). CONAF adjusts entry fees every year in line with inflation and opened sales of 2027 tickets with new rates in December 2026: confirm them when you buy. Sources are listed at the end.</p>
+
 <h2>What the W Trek is</h2>
-<p>The W Trek is the best-known multi-day hike in Torres del Paine National Park, in southern Chile. Its name comes from the shape of the route: three valleys that cut into the Paine massif, joined by a trail that follows the lakes at the foot of the mountains. In total it covers around 70 to 80 kilometres, depending on where you start and which side trips you take.</p>
-<p>The three "arms" of the W are the highlights: the base of the Towers, the French Valley and Grey Glacier. In between, the trail runs along the shore of Lake Nordenskjöld and passes in front of the Cuernos del Paine, with views that change at every turn.</p>
+<p>The W is the best-known multi-day trek in Torres del Paine National Park, in southern Chile. It is named after its shape: three valleys that cut into the Paine massif (the base of the Towers, the French Valley and Grey Glacier), linked by a trail along lakes Nordenskjöld and Pehoé. It covers about 70 to 80 km, depending on where you start and which side trips you take, and most people walk it in four or five days.</p>
+<p>For something longer, the O Circuit (Paine Massif) loops around the whole massif and includes the W. Until March 31, 2027, walking the section between Guardería Coirón and Paine Grande requires advance registration on the Booking Patagonia Safety Passport platform, in addition to your park ticket and campsite bookings.</p>
 
-<h2>How many days it takes</h2>
-<p>Most hikers do it in four or five days, staying in refuges or campsites along the route. Fit walkers can manage four; five days let you go at an easier pace and leave room if the weather forces you to wait. Some people choose to do just one or two of the arms as day trips from Puerto Natales.</p>
-<p>If you want something longer, there's the O Circuit (or Paine Massif circuit), which loops around the whole massif and includes the W. It takes considerably more days and has tougher, more remote sections.</p>
+<h2>What it costs: entry, transport and catamaran</h2>
+<h3>Park entry (CONAF)</h3>
+<p>Tickets are sold online only, on Pases Parques, CONAF's official platform, with no changes or refunds. For the W you need the multi-day ticket, valid for up to 10 consecutive days from the start date you choose.</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Adults aged 18 to 59</th><th>Daily ticket</th><th>2 to 10-day ticket</th></tr></thead>
+<tbody>
+<tr><td>Foreign visitors</td><td>CLP 32,400</td><td>CLP 48,500</td></tr>
+<tr><td>Chileans and residents</td><td>CLP 9,400</td><td>CLP 14,200</td></tr>
+</tbody>
+</table></div>
+<p>These are the rates of the system in force since May 1, 2026. Children under 12 enter free and teenagers pay a reduced rate. Holding an overnight booking inside the park guarantees ticket availability for those dates.</p>
 
-<h2>The sections of the W</h2>
+<h3>Bus from Puerto Natales</h3>
+<p>Puerto Natales is the base for the W. Scheduled buses, such as Bus-Sur, leave from the bus terminal (Av. España 1455) and stop at Laguna Amarga, Pudeto, the park headquarters and Lago Grey. In season there is an early-morning departure (around 7:00) and another in the early afternoon; Laguna Amarga is about two hours away. Fares vary by company and stop: check when you book.</p>
+<p>If you start at the Towers, a shuttle runs from Laguna Amarga to the Welcome Center (Hotel Las Torres) for <strong>CLP 5,000 per person each way</strong>, cash only.</p>
+
+<h3>Lake Pehoé catamaran</h3>
+<p>It links Pudeto and Paine Grande in about 30 minutes and is where the W starts or ends in the west. In the 2025-2026 season a one-way crossing cost CLP 27,000 per person, with morning and afternoon departures, and the most popular times sold out. Book online in advance and confirm the 2026-2027 fare. It runs weather permitting.</p>
+
+<h2>W Trek sections with distances and times</h2>
+<p>These are the official CONAF sections that make up the W. Times are walking times, without breaks.</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Section</th><th>Distance</th><th>Time</th></tr></thead>
+<tbody>
+<tr><td>Hotel Las Torres – Refugio Chileno</td><td>5 km</td><td>2 h</td></tr>
+<tr><td>Refugio Chileno – Guardería Torres</td><td>3 km</td><td>1 h 30</td></tr>
+<tr><td>Guardería Torres – Base Torres viewpoint</td><td>1.4 km</td><td>1 h (very demanding)</td></tr>
+<tr><td>Hotel Las Torres – Refugio Los Cuernos</td><td>11.6 km</td><td>4 h 30</td></tr>
+<tr><td>Refugio Los Cuernos – Guardería Italiano</td><td>5 km</td><td>2 h 30</td></tr>
+<tr><td>Guardería Italiano – Británico viewpoint</td><td>5.4 km</td><td>3 h (demanding)</td></tr>
+<tr><td>Guardería Italiano – Paine Grande</td><td>7.5 km</td><td>2 h 30</td></tr>
+<tr><td>Paine Grande – Guardería Grey</td><td>11 km</td><td>3 h 30</td></tr>
+</tbody>
+</table></div>
+<p>The sections between Italiano, Los Cuernos and Las Torres cross the private land of Estancia Cerro Paine. In the 2026-2027 season the CONAF campsites at Torres, Italiano and Paso are closed, so you sleep at the concession refuges and campsites.</p>
+
 <h3>Base of the Towers</h3>
-<p>This is the park's most famous view: three granite towers above a glacial lake. You climb up the Ascencio River valley, and the last hour is a steep scramble over a moraine of loose rock. For many it's the hardest day, but also the most memorable. If clouds hide the towers, it's sometimes worth waiting a while: the sky changes quickly.</p>
+<p>The park's most famous view: three granite towers above a glacial lake. From Hotel Las Torres it is about 9.4 km uphill through the Ascencio valley, and the last hour is a steep scramble up a loose-rock moraine. The round trip takes eight to nine hours. If clouds hide the towers, it is worth waiting a while: the sky changes fast.</p>
+
 <h3>French Valley</h3>
-<p>The central arm of the W, and for many the most spectacular. The trail climbs between the French Glacier, which you can hear cracking from afar, and rock walls that form a natural amphitheatre. Depending on the weather and conditions, you can reach different viewpoints within the valley.</p>
+<p>The central arm of the W and, for many, the most spectacular. From Guardería Italiano the trail climbs beside the creaking French Glacier to the Británico viewpoint, surrounded by rock walls. It is demanding: in poor weather, the lower Francés viewpoint is a good alternative.</p>
+
 <h3>Grey Glacier</h3>
-<p>The western arm leads to Lake Grey, with icebergs floating on the water and the glacier front in the distance. The trail has viewpoints over the lake and, further on, suspension bridges. From the Lake Pehoé area, a catamaran crosses to or from the Pudeto sector, which connects with the buses.</p>
+<p>The western arm runs from Paine Grande to Lake Grey, with floating icebergs and the glacier front in the distance. There are viewpoints over the lake and, past Refugio Grey, suspension bridges.</p>
+
+<h2>Cut-off times: what people forget</h2>
+<p>CONAF sets latest start times for some trails and times by which you must leave the viewpoints. If you reach the checkpoint late, a ranger will turn you back. These are the published limits:</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Trail</th><th>Latest start</th><th>Leave viewpoint by</th></tr></thead>
+<tbody>
+<tr><td>Base Torres (December to February)</td><td>10:00 from Laguna Amarga gate</td><td>16:00</td></tr>
+<tr><td>Base Torres (October-November)</td><td>10:00</td><td>15:00</td></tr>
+<tr><td>Base Torres (March-April)</td><td>9:30</td><td>15:00</td></tr>
+<tr><td>Británico viewpoint</td><td>14:00</td><td>16:00</td></tr>
+<tr><td>Francés viewpoint</td><td>14:00</td><td>17:00</td></tr>
+<tr><td>Grey Glacier viewpoint</td><td>15:00</td><td>17:00</td></tr>
+</tbody>
+</table></div>
+<p>Park gates open 7:00 to 21:00 from October to February, until 20:00 in March and September, until 19:00 in April and 8:30 to 18:00 from May to August. Times may change with the weather: confirm with CONAF before you set off.</p>
+
+<h2>5-day itinerary (east to west)</h2>
+<ol>
+<li><strong>Day 1:</strong> bus from Puerto Natales to Laguna Amarga, shuttle to the Welcome Center and hike up to Refugio Chileno (5 km).</li>
+<li><strong>Day 2:</strong> early start for the Base Torres viewpoint (about 8.8 km round trip from Chileno); descend and continue to Refugio Los Cuernos.</li>
+<li><strong>Day 3:</strong> Los Cuernos – Italiano (5 km) and up to the Británico viewpoint (5.4 km each way); night at Francés or Los Cuernos depending on your booking.</li>
+<li><strong>Day 4:</strong> Italiano – Paine Grande (7.5 km) and, if your legs allow, on to Grey (11 km); night at Grey.</li>
+<li><strong>Day 5:</strong> Grey Glacier viewpoint, back to Paine Grande and the catamaran to Pudeto for the bus to Puerto Natales.</li>
+</ol>
+<p>Four days is possible by merging days 3 and 4, but the days are long and leave little margin for weather.</p>
 
 <h2>East to west or west to east?</h2>
-<p>Both work, and the choice mostly depends on refuge and campsite availability.</p>
+<p>Both work, and in practice refuge and campsite availability decides. East to west, you tackle the Towers with fresh legs and finish with the catamaran. West to east, you start by crossing Lake Pehoé and save the Towers for last, though you face the hardest climb with several days in your legs.</p>
+
+<h2>Bookings: the first thing to sort out</h2>
+<p>To sleep inside the park you must book the refuge or campsite for every night in advance, directly with the concessions that run each sector. In high season places sell out months ahead. Build your itinerary around availability first, then buy the park ticket, catamaran and bus tickets.</p>
+<p>If you would rather skip the logistics, there are guided multi-day programs with lodging included. Compare them among the <a href="https://www.getyourguide.com/torres-del-paine-l177394/">Torres del Paine tours on GetYourGuide</a>. For the nights before and after the trek, look at <a href="https://www.booking.com/city/cl/puerto-natales.html">accommodation in Puerto Natales on Booking</a>.</p>
+
+<h2>Sample fixed costs for a foreign visitor</h2>
 <ul>
-<li><strong>East to west:</strong> you start with the base of the Towers while your legs are fresh, and finish at Grey Glacier or Lake Pehoé, where the catamaran leaves.</li>
-<li><strong>West to east:</strong> you start by crossing on the catamaran and save the Towers for last. You finish with the big classic, although you reach the hardest climb with several days of walking behind you.</li>
+<li>Multi-day park ticket: CLP 48,500.</li>
+<li>Laguna Amarga – Welcome Center shuttle: CLP 5,000.</li>
+<li>Paine Grande – Pudeto catamaran: about CLP 27,000 (2025-2026 fare).</li>
+<li>Add buses to and from Puerto Natales and your nights in refuges or campsites, the biggest cost, which varies widely by option.</li>
 </ul>
 
-<h2>Bookings: the most important part</h2>
-<p>To spend the night inside the park you must have each night's refuge or campsite booked before you arrive. Accommodation on the trek is run by different concessions and by Chile's national park system, and in high season places sell out months in advance. You can't stay overnight on the trail without a booking.</p>
-<p>It's best to build your itinerary around the places available first, and only then confirm flights and transfers. Park entry is also arranged in advance: check the current fee and how to buy it on the official website of Chile's national parks.</p>
-
-<h2>Getting there</h2>
-<p>The base for the W Trek is Puerto Natales. In season, buses leave daily for the park; the ride to the park entrance takes around two hours. If you're coming from Argentina, many travellers cross from El Calafate to Puerto Natales: the border crossing is by land and requires immigration and customs formalities in both countries.</p>
-
 <h2>When to go</h2>
-<p>The main season runs from October to April, with refuges open and regular transport. December to February has the longest days and also the most people. November, March and April tend to be quieter. In the low season, some sections can only be walked with authorised guides and many services close: check the current rules before planning.</p>
+<p>The main season runs from October to April, with refuges open and regular transport. December to February has the longest days and the most people; November, March and April are usually quieter. In winter, sections such as Paine Grande – Italiano – Británico can only be walked with a guide, and many services close.</p>
+<p>The weather rules: wind can be very strong, especially in spring and summer, and you can get sun, rain and sleet in a single day. Rangers may close trails when conditions require.</p>
 
-<h2>The weather is the star</h2>
-<p>In Torres del Paine the wind can be very strong, especially in spring and summer, and in a single day you can get sun, rain and sleet. Rangers may temporarily close a trail if conditions require it. Plan with some slack and always follow the park's instructions.</p>
+<h2>Coming from Argentina</h2>
+<p>Many travelers come from El Calafate, crossing overland to Puerto Natales with immigration and customs on both sides. See our <a href="/en/blog/como-cruzar-de-el-calafate-a-torres-del-paine.html">guide to crossing from El Calafate to Torres del Paine</a>.</p>
 
 <h2>What to pack</h2>
 <ul>
 <li>Broken-in hiking boots and spare socks.</li>
-<li>A waterproof, windproof jacket, a mid layer and a base layer.</li>
-<li>A backpack with a rain cover: wind and water are relentless.</li>
-<li>Trekking poles, very helpful on the descents.</li>
+<li>Waterproof jacket, windbreaker, mid layer and base layer.</li>
+<li>Backpack with rain cover and trekking poles.</li>
 <li>Sunscreen, sunglasses and a hat.</li>
-<li>Food to match your plan: some refuges serve meals, at campsites you need to carry everything.</li>
-<li>A bag to carry your rubbish out.</li>
+<li>Food to match your plan: some refuges sell meals; at campsites you carry everything.</li>
+<li>Cash in Chilean pesos for the shuttle and small expenses.</li>
+<li>A bag to carry your trash out.</li>
 </ul>
 
 <h2>Park rules</h2>
 <ul>
-<li><strong>No fires:</strong> the park has suffered serious wildfires. You can only cook in the designated areas of the campsites.</li>
-<li><strong>Stay on the trail:</strong> shortcuts erode the soil and damage the vegetation.</li>
-<li><strong>Don't feed the animals:</strong> you'll see guanacos, foxes and birds; watch them from a distance.</li>
+<li><strong>No fires:</strong> the park has suffered severe wildfires. Cook only in designated campsite areas.</li>
+<li><strong>Stay on the trail:</strong> shortcuts erode the soil.</li>
+<li><strong>Do not feed wildlife:</strong> watch guanacos, foxes and birds from a distance.</li>
 </ul>
 
-<h2>Practical tips</h2>
-<ul>
-<li><strong>Book the trek accommodation first:</strong> it's what sells out earliest.</li>
-<li><strong>Start early on the long days:</strong> especially the one to the base of the Towers.</li>
-<li><strong>Leave a spare day</strong> in Puerto Natales in case the weather forces a change of plans.</li>
-<li><strong>Bring cash and a card:</strong> services inside the park are limited.</li>
-</ul>
+<h2>Frequently asked questions</h2>
+<h3>How many days do I need for the W?</h3>
+<p>Four or five. Five lets you walk at an easy pace and gives you a buffer if the weather forces you to wait.</p>
+<h3>Can I do the W without bookings?</h3>
+<p>No. Without a refuge or campsite booking you are not allowed to stay overnight on the circuit.</p>
+<h3>Can I see the base of the Towers as a day trip from Puerto Natales?</h3>
+<p>Yes, with the morning bus and the shuttle, but you must meet the latest start time and it is a long day.</p>
+<h3>Can I pay at the park gate?</h3>
+<p>Tickets are bought online on Pases Parques before you go.</p>
+
+<h3>Sources</h3>
+<p class="article-sources">Tickets, validity, O Circuit registration and bookings: <a href="https://www.pasesparques.cl/en/torres-del-paine-300/parque-nacional-torres-del-paine-3412" rel="nofollow noopener" target="_blank">Pases Parques (CONAF)</a>. Entry rates since May 1, 2026, official sections, cut-off times, closed campsites and shuttle: CONAF information published by park guides (December 2026). Catamaran: fares published by the Lake Pehoé operator for the 2025-2026 season. Buses: route published by Bus-Sur.</p>
 
 === pt
-title: Circuito W em Torres del Paine: guia para planejar
-meta: Como planejar o Circuito W em Torres del Paine: trechos, quantos dias leva, em que sentido fazer, reservas de refúgios e campings e o que levar.
-excerpt: O Circuito W é o trekking mais famoso da Patagônia chilena: quatro ou cinco dias entre as Torres, o vale do Francês e a geleira Grey. Contamos como organizá-lo passo a passo.
+title: Circuito W em Torres del Paine 2026-2027: dias, trechos, reservas e custos
+meta: Como fazer o Circuito W em Torres del Paine: trechos com distâncias, roteiro de 4 ou 5 dias, entrada CONAF 2026, catamarã, ônibus de Puerto Natales e reservas.
+excerpt: Distâncias e tempos oficiais dos trechos, roteiros de quatro e cinco dias, entrada do parque, catamarã, ônibus e os horários-limite que você precisa conhecer para planejar o W.
 category: Dicas práticas
-read_time: 9
+read_time: 12
 ---
+<p class="article-updated"><strong>Informações atualizadas em dezembro de 2026.</strong> Preços em pesos chilenos (CLP). A CONAF reajusta a entrada todo ano pela inflação e em dezembro de 2026 abriu a venda das entradas 2027 com valores novos: confirme ao comprar. As fontes estão no final.</p>
+
 <h2>O que é o Circuito W</h2>
-<p>O Circuito W é a travessia de vários dias mais conhecida do Parque Nacional Torres del Paine, no sul do Chile. O nome vem do formato do percurso: três vales que entram no maciço do Paine, ligados por uma trilha que margeia os lagos ao pé das montanhas. No total soma entre 70 e 80 quilômetros, aproximadamente, conforme o ponto de partida e os desvios que você fizer.</p>
-<p>Os três "braços" do W são os grandes momentos do trekking: a base das Torres, o vale do Francês e a geleira Grey. Entre um e outro, a trilha percorre a margem do lago Nordenskjöld e passa diante dos Cuernos del Paine, com vistas que mudam o tempo todo.</p>
+<p>O W é a travessia de vários dias mais conhecida do Parque Nacional Torres del Paine, no sul do Chile. O nome vem do formato do percurso: três vales que entram no maciço do Paine (a base das Torres, o vale do Francés e o glaciar Grey), ligados por uma trilha à beira dos lagos Nordenskjöld e Pehoé. São cerca de 70 a 80 km, conforme o ponto de partida e os desvios, e a maioria caminha em quatro ou cinco dias.</p>
+<p>Para algo mais longo, o Circuito O (Maciço Paine) contorna todo o maciço e inclui o W. Até 31 de março de 2027, para percorrer o trecho entre a Guardería Coirón e Paine Grande é obrigatório se registrar antes na plataforma Booking Patagonia Safety Passport, além de ter a entrada e as reservas de camping.</p>
 
-<h2>Quantos dias leva</h2>
-<p>A maioria dos viajantes faz em quatro ou cinco dias, dormindo em refúgios ou campings do circuito. Com bom preparo físico dá para fazer em quatro; cinco dias permitem caminhar sem pressa e ter uma margem caso o clima obrigue a esperar. Há quem prefira fazer só um ou dois braços em passeios de um dia, com base em Puerto Natales.</p>
-<p>Se você busca algo mais longo, existe o Circuito O (ou Maciço Paine), que contorna todo o maciço e inclui o W. Leva bem mais dias e tem trechos mais exigentes e isolados.</p>
+<h2>Quanto custa: entrada, transporte e catamarã</h2>
+<h3>Entrada do parque (CONAF)</h3>
+<p>É vendida somente pela internet, no Pases Parques, a plataforma oficial da CONAF, sem trocas nem reembolsos. Para o W você precisa da entrada de vários dias, válida por até 10 dias consecutivos a partir da data de início escolhida.</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Adultos de 18 a 59 anos</th><th>Entrada diária</th><th>Entrada de 2 a 10 dias</th></tr></thead>
+<tbody>
+<tr><td>Estrangeiros</td><td>CLP 32.400</td><td>CLP 48.500</td></tr>
+<tr><td>Chilenos e residentes</td><td>CLP 9.400</td><td>CLP 14.200</td></tr>
+</tbody>
+</table></div>
+<p>São as tarifas do sistema em vigor desde 1º de maio de 2026. Menores de 12 anos não pagam e adolescentes têm tarifa reduzida. Ter uma reserva para dormir dentro do parque garante a disponibilidade de entrada nessas datas.</p>
 
-<h2>Os trechos do W</h2>
+<h3>Ônibus desde Puerto Natales</h3>
+<p>A base para o W é Puerto Natales. Do terminal rodoviário (Av. España 1455) saem ônibus regulares, como os da Bus-Sur, que param em Laguna Amarga, Pudeto, na sede administrativa e no Lago Grey. Na temporada há uma saída no começo da manhã (por volta das 7h) e outra no começo da tarde; até Laguna Amarga são cerca de duas horas. A tarifa varia conforme a empresa e o trecho: consulte ao reservar.</p>
+<p>Se começar pelas Torres, em Laguna Amarga há um shuttle até o Centro de Boas-Vindas (Hotel Las Torres) que custa <strong>CLP 5.000 por trecho e por pessoa</strong>, em dinheiro.</p>
+
+<h3>Catamarã do lago Pehoé</h3>
+<p>Liga Pudeto a Paine Grande em cerca de 30 minutos e é o início ou o fim do W pelo oeste. Na temporada 2025-2026 o trecho custava CLP 27.000 por pessoa, com saídas de manhã e à tarde, e os horários mais procurados esgotavam. Compre pela internet com antecedência e confirme a tarifa 2026-2027. Funciona sujeito ao clima.</p>
+
+<h2>Os trechos do W com distâncias e tempos</h2>
+<p>Estes são os trechos oficiais da CONAF que formam o W. Os tempos são de caminhada, sem paradas.</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Trecho</th><th>Distância</th><th>Tempo</th></tr></thead>
+<tbody>
+<tr><td>Hotel Las Torres – Refugio Chileno</td><td>5 km</td><td>2 h</td></tr>
+<tr><td>Refugio Chileno – Guardería Torres</td><td>3 km</td><td>1h30</td></tr>
+<tr><td>Guardería Torres – Mirante Base Torres</td><td>1,4 km</td><td>1 h (muito exigente)</td></tr>
+<tr><td>Hotel Las Torres – Refugio Los Cuernos</td><td>11,6 km</td><td>4h30</td></tr>
+<tr><td>Refugio Los Cuernos – Guardería Italiano</td><td>5 km</td><td>2h30</td></tr>
+<tr><td>Guardería Italiano – Mirante Británico</td><td>5,4 km</td><td>3 h (exigente)</td></tr>
+<tr><td>Guardería Italiano – Paine Grande</td><td>7,5 km</td><td>2h30</td></tr>
+<tr><td>Paine Grande – Guardería Grey</td><td>11 km</td><td>3h30</td></tr>
+</tbody>
+</table></div>
+<p>Os trechos entre Italiano, Los Cuernos e Las Torres atravessam terras privadas da estância Cerro Paine. Na temporada 2026-2027 os acampamentos da CONAF em Torres, Italiano e Paso estão fechados, então é preciso dormir nos refúgios e campings das concessionárias.</p>
+
 <h3>Base das Torres</h3>
-<p>É a imagem mais famosa do parque: as três torres de granito sobre uma lagoa glacial. A subida é pelo vale do rio Ascencio, e a última hora é uma escalada íngreme por uma morena de pedras soltas. Para muitos é o dia mais puxado, mas também o mais marcante. Se as nuvens cobrirem as torres, às vezes vale esperar um pouco: o céu muda rápido.</p>
-<h3>Vale do Francês</h3>
-<p>É o braço central do W e, para muitos, o mais espetacular. A trilha sobe entre a geleira Francês, que se ouve estalar de longe, e paredões de rocha que formam um anfiteatro natural. Conforme o tempo e as condições, dá para chegar a diferentes mirantes dentro do vale.</p>
-<h3>Geleira Grey</h3>
-<p>O braço oeste leva até o lago Grey, com icebergs flutuando e a frente da geleira ao fundo. O caminho tem mirantes sobre o lago e, mais adiante, pontes suspensas. Da região do lago Pehoé se atravessa de catamarã para ou desde o setor de Pudeto, que se conecta com os ônibus.</p>
+<p>A imagem mais famosa do parque: três torres de granito sobre uma lagoa glacial. Do Hotel Las Torres são cerca de 9,4 km de subida pelo vale do rio Ascencio, e a última hora é uma escalada íngreme por uma morena de pedras soltas. Ida e volta, é uma jornada de oito a nove horas. Se as nuvens cobrirem as torres, vale esperar um pouco: o céu muda rápido.</p>
 
-<h2>De leste para oeste ou de oeste para leste?</h2>
-<p>As duas opções funcionam e dependem principalmente da disponibilidade de refúgios e campings.</p>
+<h3>Vale do Francés</h3>
+<p>O braço central do W e, para muitos, o mais espetacular. Da Guardería Italiano a trilha sobe ao lado do glaciar Francés, que range ao longe, até o Mirante Británico, cercado de paredes de rocha. É exigente: com tempo ruim, o Mirante Francés, mais baixo, é uma boa alternativa.</p>
+
+<h3>Glaciar Grey</h3>
+<p>O braço oeste vai de Paine Grande até o lago Grey, com icebergs flutuando e a frente do glaciar ao fundo. Há mirantes sobre o lago e, depois do refúgio Grey, pontes suspensas.</p>
+
+<h2>Horários-limite: o que mais se esquece</h2>
+<p>A CONAF fixa horários máximos para começar algumas trilhas e para sair dos mirantes. Quem chega atrasado ao ponto de controle é mandado de volta por um guarda-parque. Estes são os limites publicados:</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Trilha</th><th>Último ingresso</th><th>Saída do mirante</th></tr></thead>
+<tbody>
+<tr><td>Base Torres (dezembro a fevereiro)</td><td>10h00 desde a Portería Laguna Amarga</td><td>16h00</td></tr>
+<tr><td>Base Torres (outubro-novembro)</td><td>10h00</td><td>15h00</td></tr>
+<tr><td>Base Torres (março-abril)</td><td>9h30</td><td>15h00</td></tr>
+<tr><td>Mirante Británico</td><td>14h00</td><td>16h00</td></tr>
+<tr><td>Mirante Francés</td><td>14h00</td><td>17h00</td></tr>
+<tr><td>Mirante Glaciar Grey</td><td>15h00</td><td>17h00</td></tr>
+</tbody>
+</table></div>
+<p>As portarias abrem das 7h às 21h de outubro a fevereiro, até as 20h em março e setembro, até as 19h em abril e das 8h30 às 18h de maio a agosto. Os horários podem mudar por causa do clima: confirme com a CONAF antes de sair.</p>
+
+<h2>Roteiro de 5 dias (de leste a oeste)</h2>
+<ol>
+<li><strong>Dia 1:</strong> ônibus de Puerto Natales a Laguna Amarga, shuttle até o Centro de Boas-Vindas e subida ao Refugio Chileno (5 km).</li>
+<li><strong>Dia 2:</strong> cedo, Mirante Base Torres (ida e volta desde Chileno, cerca de 8,8 km); descida e caminhada até o Refugio Los Cuernos.</li>
+<li><strong>Dia 3:</strong> Los Cuernos – Italiano (5 km) e subida ao Mirante Británico (5,4 km por trecho); noite em Francés ou Los Cuernos, conforme a reserva.</li>
+<li><strong>Dia 4:</strong> Italiano – Paine Grande (7,5 km) e, se as pernas aguentarem, até Grey (11 km); noite em Grey.</li>
+<li><strong>Dia 5:</strong> mirante do glaciar Grey, volta a Paine Grande e catamarã até Pudeto para pegar o ônibus a Puerto Natales.</li>
+</ol>
+<p>Em quatro dias é possível juntando os dias 3 e 4, mas com jornadas longas e pouca margem para o clima.</p>
+
+<h2>De leste a oeste ou de oeste a leste?</h2>
+<p>Os dois funcionam, e na prática quem decide é a disponibilidade de refúgios e campings. De leste a oeste, você encara as Torres com as pernas descansadas e termina com o catamarã. De oeste a leste, começa cruzando o lago Pehoé e deixa as Torres para o final, mas chega à subida mais dura com vários dias de caminhada nas costas.</p>
+
+<h2>Reservas: a primeira coisa a resolver</h2>
+<p>Para dormir dentro do parque é preciso reservar o refúgio ou o camping de cada noite antes de chegar, direto com as concessionárias de cada setor. Na alta temporada as vagas esgotam com meses de antecedência. Monte primeiro o roteiro conforme a disponibilidade e só depois compre a entrada, o catamarã e as passagens.</p>
+<p>Se preferir não cuidar da logística, há programas guiados de vários dias com hospedagem incluída. Compare-os entre os <a href="https://www.getyourguide.com/torres-del-paine-l177394/">passeios a Torres del Paine no GetYourGuide</a>. Para as noites antes e depois do trekking, veja as <a href="https://www.booking.com/city/cl/puerto-natales.html">hospedagens em Puerto Natales no Booking</a>.</p>
+
+<h2>Exemplo de custos fixos para um estrangeiro</h2>
 <ul>
-<li><strong>De leste para oeste:</strong> você começa pela base das Torres, com as pernas descansadas, e termina na geleira Grey ou no lago Pehoé, de onde sai o catamarã.</li>
-<li><strong>De oeste para leste:</strong> você começa atravessando de catamarã e deixa as Torres para o final. Termina com o grande clássico, mas chega à subida mais dura com vários dias de caminhada nas costas.</li>
+<li>Entrada de vários dias: CLP 48.500.</li>
+<li>Shuttle Laguna Amarga – Centro de Boas-Vindas: CLP 5.000.</li>
+<li>Catamarã Paine Grande – Pudeto: cerca de CLP 27.000 (tarifa 2025-2026).</li>
+<li>Some os ônibus de ida e volta a Puerto Natales e as noites em refúgio ou camping, o maior gasto, que varia muito conforme a opção.</li>
 </ul>
 
-<h2>Reservas: o mais importante</h2>
-<p>Para passar a noite dentro do parque é preciso ter reservado o refúgio ou o camping de cada noite antes de chegar. As hospedagens do circuito são administradas por diferentes concessões e pelo sistema de parques nacionais do Chile, e na alta temporada as vagas esgotam com meses de antecedência. Sem reserva não é permitido pernoitar no circuito.</p>
-<p>O ideal é montar primeiro o roteiro conforme as vagas disponíveis e só depois confirmar voos e traslados. A entrada no parque também se compra com antecedência: confira no site oficial dos parques nacionais do Chile a tarifa vigente e como comprá-la.</p>
+<h2>Quando ir</h2>
+<p>A temporada principal vai de outubro a abril, com refúgios abertos e transporte regular. De dezembro a fevereiro os dias são mais longos e há mais gente; novembro, março e abril costumam ser mais tranquilos. No inverno, trechos como Paine Grande – Italiano – Británico só podem ser feitos com guia, e muitos serviços fecham.</p>
+<p>O clima manda: o vento pode ser muito forte, sobretudo na primavera e no verão, e num mesmo dia pode haver sol, chuva e granizo. Os guarda-parques podem fechar trilhas quando as condições exigem.</p>
 
-<h2>Como chegar</h2>
-<p>A base para o Circuito W é Puerto Natales. Na temporada, saem ônibus diários para o parque; o trajeto até a portaria leva cerca de duas horas. Se você vem da Argentina, muitos viajantes atravessam de El Calafate para Puerto Natales: a passagem de fronteira é por terra e exige os trâmites de migração e alfândega dos dois países.</p>
-
-<h2>Quando fazer</h2>
-<p>A temporada forte vai de outubro a abril, com refúgios abertos e transporte regular. De dezembro a fevereiro os dias são mais longos e também há mais gente. Novembro, março e abril costumam ser mais tranquilos. Na baixa temporada, alguns setores só podem ser percorridos com guias autorizados e muitos serviços fecham: confira as regras vigentes antes de planejar.</p>
-
-<h2>O clima é o protagonista</h2>
-<p>Em Torres del Paine o vento pode ser muito forte, principalmente na primavera e no verão, e num mesmo dia você pode ter sol, chuva e neve molhada. Os guarda-parques podem fechar temporariamente alguma trilha se as condições exigirem. Planeje com margem e respeite sempre as indicações do parque.</p>
+<h2>Se você vem da Argentina</h2>
+<p>Muitos viajantes chegam de El Calafate, cruzando por terra até Puerto Natales, com migração e alfândega nos dois países. Explicamos tudo no <a href="/pt/blog/como-cruzar-de-el-calafate-a-torres-del-paine.html">guia para cruzar de El Calafate a Torres del Paine</a>.</p>
 
 <h2>O que levar</h2>
 <ul>
-<li>Botas de trekking já amaciadas e meias de reserva.</li>
-<li>Jaqueta impermeável e corta-vento, agasalho intermediário e camada térmica.</li>
-<li>Mochila com capa de chuva: o vento e a água não perdoam.</li>
-<li>Bastões de caminhada, muito úteis nas descidas.</li>
+<li>Botas de trekking já amaciadas e meias extras.</li>
+<li>Jaqueta impermeável, corta-vento, agasalho intermediário e camada térmica.</li>
+<li>Mochila com capa de chuva e bastões de caminhada.</li>
 <li>Protetor solar, óculos de sol e gorro.</li>
-<li>Comida conforme o esquema que você escolher: alguns refúgios servem refeições; nos campings é preciso levar tudo.</li>
+<li>Comida conforme o plano: alguns refúgios vendem refeições; nos campings você leva tudo.</li>
+<li>Dinheiro em pesos chilenos para o shuttle e pequenos gastos.</li>
 <li>Um saco para trazer seu lixo de volta.</li>
 </ul>
 
 <h2>Regras do parque</h2>
 <ul>
-<li><strong>Fogo proibido:</strong> o parque já sofreu incêndios graves. Só é permitido cozinhar nas áreas autorizadas dos campings.</li>
-<li><strong>Fique na trilha:</strong> os atalhos causam erosão e danificam a vegetação.</li>
-<li><strong>Não alimente os animais:</strong> você vai ver guanacos, raposas e aves; observe-os à distância.</li>
+<li><strong>Fogo proibido:</strong> o parque já sofreu incêndios graves. Só se cozinha nas áreas habilitadas dos campings.</li>
+<li><strong>Fique na trilha:</strong> os atalhos causam erosão.</li>
+<li><strong>Não alimente os animais:</strong> guanacos, raposas e aves se observam à distância.</li>
 </ul>
 
-<h2>Dicas práticas</h2>
-<ul>
-<li><strong>Reserve primeiro a hospedagem do circuito:</strong> é o que esgota antes.</li>
-<li><strong>Comece cedo nos dias longos:</strong> principalmente no da base das Torres.</li>
-<li><strong>Deixe um dia de folga</strong> em Puerto Natales caso o clima obrigue a mudar os planos.</li>
-<li><strong>Leve dinheiro e cartão:</strong> dentro do parque os serviços são limitados.</li>
-</ul>
+<h2>Perguntas frequentes</h2>
+<h3>Quantos dias são necessários para o W?</h3>
+<p>Quatro ou cinco. Cinco permitem caminhar sem pressa e ter margem se o clima obrigar a esperar.</p>
+<h3>Dá para fazer o W sem reservas?</h3>
+<p>Não. Sem reserva de refúgio ou camping não é permitido pernoitar no circuito.</p>
+<h3>Dá para ver a base das Torres em um dia saindo de Puerto Natales?</h3>
+<p>Sim, com o ônibus da manhã e o shuttle, mas é preciso respeitar o horário-limite de ingresso e o dia é longo.</p>
+<h3>Dá para pagar a entrada na portaria?</h3>
+<p>A entrada é comprada pela internet no Pases Parques, antes de ir.</p>
+
+<h3>Fontes</h3>
+<p class="article-sources">Entradas, validade, registro do Circuito O e reservas: <a href="https://www.pasesparques.cl/en/torres-del-paine-300/parque-nacional-torres-del-paine-3412" rel="nofollow noopener" target="_blank">Pases Parques (CONAF)</a>. Valores de entrada desde 1º de maio de 2026, trechos oficiais, horários-limite, acampamentos fechados e shuttle: informações da CONAF publicadas por guias do parque (dezembro de 2026). Catamarã: tarifas publicadas pelo operador do lago Pehoé para a temporada 2025-2026. Ônibus: percurso publicado pela Bus-Sur.</p>
