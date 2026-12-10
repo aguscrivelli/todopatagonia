@@ -66,6 +66,15 @@ read_time: 10
 <p>Si no vas a hacer el circuito completo, la opción más económica y flexible es dormir en Puerto Natales, a unas dos horas en bus, y entrar al parque en el día. Hay hostales, hosterías y hoteles de todos los rangos, y desde el terminal salen los buses al parque a la mañana temprano. Mirá el <a href="https://www.booking.com/city/cl/puerto-natales.html">alojamiento en Puerto Natales en Booking</a>.</p>
 <p>Si llegás desde Argentina, te explicamos el cruce en la <a href="/blog/como-cruzar-de-el-calafate-a-torres-del-paine.html">guía de El Calafate a Puerto Natales</a>, y todo el circuito en la <a href="/blog/circuito-w-torres-del-paine.html">guía del Circuito W</a>.</p>
 
+<h2>Qué llevar si dormís en refugios o campings</h2>
+<ul>
+<li><strong>Bolsa de dormir</strong> si elegís la cama simple o el camping; en los campings conviene que sea apta para temperaturas bajo cero.</li>
+<li><strong>Candado</strong> para los casilleros de los refugios.</li>
+<li><strong>Calentador a gas y comida</strong> si no contratás pensión: el fuego está prohibido en todo el parque y solo se cocina en las zonas habilitadas.</li>
+<li><strong>Linterna frontal y tapones para los oídos:</strong> los dormitorios son compartidos.</li>
+<li><strong>Las reservas impresas o en el teléfono:</strong> te las pueden pedir en los controles de los senderos.</li>
+</ul>
+
 <h2>Preguntas frecuentes</h2>
 <h3>¿Cuánto cuesta dormir en un refugio de Torres del Paine?</h3>
 <p>En la temporada 2026-2027, desde USD 46 (cama simple en Grey) hasta USD 230 o más (cama en los refugios de Las Torres en verano), sin comidas.</p>
@@ -144,6 +153,15 @@ read_time: 10
 <p>If you are not doing the full circuit, the cheapest and most flexible option is to stay in Puerto Natales, about two hours away by bus, and enter the park for the day. There are hostels, inns and hotels at every price, and park buses leave the terminal early in the morning. See <a href="https://www.booking.com/city/cl/puerto-natales.html">accommodation in Puerto Natales on Booking</a>.</p>
 <p>If you are coming from Argentina, the crossing is explained in our <a href="/en/blog/como-cruzar-de-el-calafate-a-torres-del-paine.html">El Calafate to Puerto Natales guide</a>, and the whole route in our <a href="/en/blog/circuito-w-torres-del-paine.html">W Trek guide</a>.</p>
 
+<h2>What to bring if you sleep in refuges or campsites</h2>
+<ul>
+<li><strong>Sleeping bag</strong> if you choose the plain bunk or camping; for campsites it should be rated below freezing.</li>
+<li><strong>Padlock</strong> for refuge lockers.</li>
+<li><strong>Gas stove and food</strong> if you do not buy meals: fires are banned throughout the park and you may only cook in designated areas.</li>
+<li><strong>Headlamp and earplugs:</strong> dorms are shared.</li>
+<li><strong>Bookings printed or on your phone:</strong> they may be checked at trail controls.</li>
+</ul>
+
 <h2>Frequently asked questions</h2>
 <h3>How much is a refuge in Torres del Paine?</h3>
 <p>In 2026-2027, from USD 46 (plain bunk at Grey) to USD 230 or more (Las Torres refuge bed in summer), without meals.</p>
@@ -221,6 +239,15 @@ read_time: 10
 <h2>A alternativa: dormir em Puerto Natales</h2>
 <p>Se você não vai fazer o circuito completo, a opção mais econômica e flexível é dormir em Puerto Natales, a cerca de duas horas de ônibus, e entrar no parque no dia. Há hostels, pousadas e hotéis de todas as faixas, e os ônibus para o parque saem do terminal cedo de manhã. Veja as <a href="https://www.booking.com/city/cl/puerto-natales.html">hospedagens em Puerto Natales no Booking</a>.</p>
 <p>Se você vem da Argentina, explicamos a travessia no <a href="/pt/blog/como-cruzar-de-el-calafate-a-torres-del-paine.html">guia de El Calafate a Puerto Natales</a>, e todo o circuito no <a href="/pt/blog/circuito-w-torres-del-paine.html">guia do Circuito W</a>.</p>
+
+<h2>O que levar se for dormir em refúgios ou campings</h2>
+<ul>
+<li><strong>Saco de dormir</strong> se escolher o beliche simples ou o camping; para camping, deve ser para temperaturas abaixo de zero.</li>
+<li><strong>Cadeado</strong> para os armários dos refúgios.</li>
+<li><strong>Fogareiro a gás e comida</strong> se não contratar refeições: o fogo é proibido em todo o parque e só se cozinha nas áreas habilitadas.</li>
+<li><strong>Lanterna de cabeça e protetores de ouvido:</strong> os dormitórios são compartilhados.</li>
+<li><strong>As reservas impressas ou no celular:</strong> podem ser pedidas nos controles das trilhas.</li>
+</ul>
 
 <h2>Perguntas frequentes</h2>
 <h3>Quanto custa dormir num refúgio de Torres del Paine?</h3>
