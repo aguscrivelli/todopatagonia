@@ -1,130 +1,272 @@
 destination: Bariloche
+updated: 2026-12-10
 
 === es
-title: Bariloche en verano: qué hacer entre lagos y montañas
-meta: Qué hacer en Bariloche en verano: Circuito Chico, Cerro Campanario, Isla Victoria, playas, trekking al Refugio Frey, Tronador y más. Consejos para planificar.
-excerpt: En verano Bariloche cambia la nieve por lagos, playas y senderos. Te contamos los paseos imperdibles y cómo organizar tus días.
+title: Qué hacer en Bariloche en verano: excursiones, precios 2026-2027 e itinerario
+meta: Bariloche en verano con precios 2026-2027: Circuito Chico, Cerro Campanario, Cerro Otto, Isla Victoria y Bosque de Arrayanes, playas, entradas e itinerario de 4 días.
+excerpt: Las mejores actividades de Bariloche en verano con precios de la temporada 2026-2027, cómo moverse en colectivo y un itinerario de cuatro días para aprovechar lagos y cerros.
 category: Destinos
-read_time: 6
+read_time: 11
 ---
-<h2>Bariloche, más allá del invierno</h2>
-<p>San Carlos de Bariloche es conocida por la nieve, pero el verano es quizás su mejor momento. Los días son largos, el lago Nahuel Huapi brilla y los cerros se llenan de senderos, miradores y refugios de montaña. Es una base ideal para combinar naturaleza, gastronomía y paseos tranquilos.</p>
+<p class="article-updated"><strong>Datos actualizados en diciembre de 2026.</strong> Precios en pesos argentinos relevados en noviembre y diciembre de 2026 para la temporada de verano 2026-2027. Las entradas a los parques nacionales rigen desde el 1 de junio de 2026. Las fuentes están al final.</p>
 
-<h2>Circuito Chico</h2>
-<p>Es el paseo clásico y se puede hacer en auto, en bici o en excursión. Recorre la costa del Nahuel Huapi hasta la península Llao Llao, con su hotel histórico y la capilla San Eduardo, y pasa por el Punto Panorámico, una de las vistas más fotografiadas de la zona. En bici es una experiencia muy linda, pero tiene subidas: tomalo con calma.</p>
+<h2>Bariloche en verano</h2>
+<p>En verano, San Carlos de Bariloche cambia la nieve por lagos de agua clara, playas de arena y piedra, senderos de montaña y días largos que se estiran hasta las nueve de la noche. La ciudad está sobre la costa sur del lago Nahuel Huapi, dentro del Parque Nacional del mismo nombre, y es la base para recorrer el Circuito Chico, subir a los cerros y navegar hasta la Isla Victoria.</p>
 
-<h2>Cerro Campanario</h2>
-<p>Una aerosilla te sube en pocos minutos a una de las mejores vistas panorámicas de Bariloche: lagos, islas, la península Llao Llao y los cerros que rodean la ciudad. También se puede subir caminando por un sendero corto pero empinado.</p>
+<h2>Las actividades principales y cuánto cuestan</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Actividad</th><th>Precio adulto (verano 2026-2027)</th><th>Duración</th></tr></thead>
+<tbody>
+<tr><td>Circuito Chico (excursión regular)</td><td>$40.000</td><td>4 horas</td></tr>
+<tr><td>Aerosilla del Cerro Campanario</td><td>$30.000 (chicos de 5 a 12: $15.000)</td><td>7 minutos de subida, 1 a 2 horas en total</td></tr>
+<tr><td>Teleférico del Cerro Otto (ida y vuelta)</td><td>$60.000</td><td>3 a 4 horas</td></tr>
+<tr><td>Isla Victoria y Bosque de Arrayanes (navegación)</td><td>$140.000 (de 5 a 12 años y jubilados argentinos: $92.000)</td><td>7 horas</td></tr>
+<tr><td>Entrada al Parque Nacional Nahuel Huapi</td><td>$35.000 extranjeros / $15.000 argentinos</td><td>Pase diario</td></tr>
+</tbody>
+</table></div>
 
-<h2>Isla Victoria y el Bosque de Arrayanes</h2>
-<p>Las navegaciones por el Nahuel Huapi salen desde Puerto Pañuelo y llevan a la Isla Victoria y a la península de Quetrihué, donde está el Bosque de Arrayanes, un bosque único de árboles de corteza color canela. Es un paseo de día completo y muy recomendable si viajás con chicos.</p>
+<h3>1. Circuito Chico y Cerro Campanario</h3>
+<p>Es el paseo clásico: un recorrido de unos 60 km por la avenida Bustillo y la península Llao Llao, con miradores sobre los lagos Nahuel Huapi y Moreno, el hotel Llao Llao, Puerto Pañuelo, el Punto Panorámico y Colonia Suiza. El recorrido es gratis si vas por tu cuenta; la excursión regular con guía cuesta $40.000 y dura unas cuatro horas.</p>
+<p>En el kilómetro 17,5 está la base del <strong>Cerro Campanario</strong>. La aerosilla sube en siete minutos a una de las vistas más completas de la región y cuesta $30.000 para adultos y $15.000 para chicos de 5 a 12 años; los menores de 4 no pagan. Funciona todos los días, aproximadamente de 9 a 17. Si preferís caminar, hay un sendero empinado por el bosque de unos 30 a 45 minutos.</p>
 
-<h2>Playas y lagos</h2>
-<p>Sí, en Bariloche hay playa. El agua es fría, pero en los días de calor las costas del Nahuel Huapi, del lago Gutiérrez y del lago Moreno se llenan de gente. Son ideales para hacer kayak o stand up paddle, o simplemente para descansar después de una caminata.</p>
+<h3>2. Cerro Otto</h3>
+<p>A unos 5 km del centro, el teleférico sube a una cumbre con confitería giratoria, galería de arte y actividades recreativas. El pasaje ida y vuelta cuesta $60.000 por adulto. Es la mejor opción si tenés poco tiempo y querés una vista de la ciudad y el lago sin salir lejos.</p>
 
-<h2>Trekking y refugios de montaña</h2>
-<p>El verano es la temporada de trekking. Uno de los recorridos más populares es el que lleva al Refugio Frey, en el Cerro Catedral, rodeado de agujas de granito y una laguna de montaña. Se puede hacer en el día o quedarse a dormir en el refugio. Hay muchos otros senderos de distinta dificultad: consultá en el Club Andino o en la oficina de informes del parque nacional antes de salir.</p>
+<h3>3. Isla Victoria y Bosque de Arrayanes</h3>
+<p>La navegación más famosa del Nahuel Huapi sale de Puerto Pañuelo y combina la Isla Victoria con el Bosque de Arrayanes, en la punta de la península de Quetrihué, con sus troncos color canela. Dura unas siete horas y cuesta $140.000 por adulto y $92.000 para chicos de 5 a 12 años y jubilados argentinos, con guía bilingüe; hay opción con traslado al puerto. Las entradas a los parques nacionales se pagan aparte: el Parque Nacional Los Arrayanes cobra $35.000 a extranjeros y $15.000 a argentinos.</p>
 
-<h2>Cerro Tronador</h2>
-<p>Una excursión de día completo lleva hasta la base del Tronador, la montaña más alta de la zona, en el límite con Chile. Desde el área de Pampa Linda se ve el Ventisquero Negro, un glaciar cubierto de sedimentos, y se escuchan los desprendimientos de hielo que le dan nombre al cerro.</p>
+<h3>4. Playas y lagos</h3>
+<p>En verano el agua del Nahuel Huapi es fría, pero hay playas muy concurridas: Playa Bonita y Villa Tacul sobre el Nahuel Huapi, y las del lago Gutiérrez y el lago Moreno, de aguas más templadas. Son ideales para kayak, stand up paddle o simplemente pasar la tarde. Llevá protector: el sol de montaña quema.</p>
 
-<h2>Colonia Suiza y la gastronomía local</h2>
-<p>Colonia Suiza, fundada por inmigrantes a principios del siglo XX, es un buen lugar para conocer la historia de la zona y probar la cocina regional. En la ciudad no pueden faltar el chocolate, la cerveza artesanal y los platos de trucha y ciervo.</p>
+<h3>5. Senderismo</h3>
+<p>Bariloche es uno de los mejores destinos de trekking del país. Algunas ideas para el verano:</p>
+<ul>
+<li><strong>Cerro Llao Llao:</strong> caminata corta por bosque, en el Circuito Chico, con vista a los lagos.</li>
+<li><strong>Refugio Frey:</strong> desde la base del Cerro Catedral, un clásico de día completo hasta un refugio de montaña al pie de agujas de granito.</li>
+<li><strong>Cerro Catedral en verano:</strong> los medios de elevación funcionan para subir a caminar y ver el paisaje.</li>
+</ul>
+<p>Para los senderos de alta montaña conviene registrarse en los puestos de Parques Nacionales y consultar el estado de los caminos.</p>
 
-<h2>Camino de los Siete Lagos</h2>
-<p>Si tenés un día más, el Camino de los Siete Lagos une Villa La Angostura con San Martín de los Andes y es uno de los tramos de ruta más lindos del país. Se puede hacer en excursión o en auto, con paradas en miradores y playas.</p>
+<h3>6. Chocolate y cerveza artesanal</h3>
+<p>El centro de Bariloche concentra chocolaterías tradicionales sobre la calle Mitre y cervecerías artesanales con vista al lago en el kilómetro 24 de Bustillo y en la zona de Circuito Chico. Son el cierre perfecto de un día de excursión.</p>
+
+<h2>Cómo moverse sin auto</h2>
+<p>El colectivo <strong>línea 20</strong> recorre la avenida Bustillo desde el centro hasta Llao Llao y Puerto Pañuelo, con frecuencia de alrededor de 30 minutos, y para en la base del Cerro Campanario. Se paga con la tarjeta SUBE cargada. Otras líneas llegan a la base del Cerro Catedral y a Colonia Suiza. Para el resto, alquilar auto o bicicleta (muy popular en Circuito Chico) da mucha libertad.</p>
+
+<h2>Itinerario de 4 días</h2>
+<ol>
+<li><strong>Día 1:</strong> Circuito Chico en colectivo o bici, con aerosilla al Cerro Campanario y tarde en Colonia Suiza.</li>
+<li><strong>Día 2:</strong> navegación a Isla Victoria y Bosque de Arrayanes.</li>
+<li><strong>Día 3:</strong> trekking a Refugio Frey o subida al Cerro Catedral.</li>
+<li><strong>Día 4:</strong> mañana en Cerro Otto, tarde de playa en Villa Tacul o lago Gutiérrez y cena en el centro.</li>
+</ol>
+<p>Con más días podés sumar el <a href="/blog/camino-de-los-siete-lagos.html">Camino de los Siete Lagos</a> hasta San Martín de los Andes, o El Bolsón.</p>
+
+<h2>Ejemplo de presupuesto de actividades (adulto, 4 días)</h2>
+<ul>
+<li>Aerosilla Campanario $30.000 + Cerro Otto $60.000 + Isla Victoria y Arrayanes $140.000 = $230.000.</li>
+<li>Más la entrada al Parque Nacional Los Arrayanes: $15.000 para argentinos o $35.000 para extranjeros.</li>
+<li>El Circuito Chico en colectivo y los senderos no tienen costo, salvo la entrada al parque donde se cobre.</li>
+</ul>
+<p>Compará excursiones en <a href="https://www.getyourguide.com/san-carlos-de-bariloche-l531/">GetYourGuide en Bariloche</a> y buscá <a href="https://www.booking.com/city/ar/san-carlos-de-bariloche.html">alojamiento en Bariloche en Booking</a>: en enero y febrero conviene reservar con anticipación.</p>
+
+<h2>Preguntas frecuentes</h2>
+<h3>¿Cuántos días hacen falta en Bariloche en verano?</h3>
+<p>Cuatro días alcanzan para lo esencial. Con una semana sumás los Siete Lagos, El Bolsón o más trekking.</p>
+<h3>¿Se puede hacer el Circuito Chico sin excursión?</h3>
+<p>Sí: en colectivo línea 20, en auto o en bici. La ruta es gratis; solo pagás la aerosilla y las actividades que elijas.</p>
+<h3>¿Cuánto cuesta subir al Cerro Campanario?</h3>
+<p>$30.000 por adulto y $15.000 por chico de 5 a 12 años en la aerosilla (noviembre de 2026). A pie es gratis.</p>
+<h3>¿Se puede nadar en el Nahuel Huapi?</h3>
+<p>Sí, aunque el agua es muy fría. Los lagos Gutiérrez y Moreno suelen ser más agradables.</p>
 
 <h2>Consejos prácticos</h2>
 <ul>
-<li><strong>Reservá con tiempo:</strong> enero y febrero son temporada alta, y alojamientos y excursiones se llenan.</li>
-<li><strong>Protegete del sol:</strong> el sol de montaña pega fuerte, aunque la temperatura sea agradable.</li>
-<li><strong>Llevá abrigo:</strong> las noches y las alturas son frescas incluso en enero.</li>
-<li><strong>Movete temprano:</strong> en temporada alta los miradores y estacionamientos se llenan a media mañana.</li>
-<li><strong>Cuidá el bosque:</strong> en verano el riesgo de incendios es alto. Respetá las prohibiciones de hacer fuego.</li>
+<li><strong>Cargá la SUBE:</strong> es la forma de pago de los colectivos.</li>
+<li><strong>Sol y viento:</strong> protector solar, anteojos y un abrigo liviano para la tarde.</li>
+<li><strong>Reservá la navegación:</strong> en enero se llena.</li>
+<li><strong>Agua en el sendero:</strong> llevá suficiente; en los cerros no siempre hay dónde cargar.</li>
 </ul>
 
+<h3>Fuentes</h3>
+<p class="article-sources">Aerosilla del Cerro Campanario y teleférico del Cerro Otto: tarifas relevadas en noviembre de 2026 (Infobae, 23/11/2026). Circuito Chico e Isla Victoria: tarifario de excursiones de Bariloche (noviembre de 2026). Entradas a parques nacionales: <a href="https://www.argentina.gob.ar/parquesnacionales/tarifas" rel="nofollow noopener" target="_blank">Parques Nacionales</a> (desde el 1/6/2026). Colectivo línea 20 y horarios de la aerosilla: guías locales de Bariloche (2026).</p>
+
 === en
-title: Bariloche in summer: what to do among lakes and mountains
-meta: What to do in Bariloche in summer: Circuito Chico, Cerro Campanario, Victoria Island, beaches, hiking to Refugio Frey, Tronador and more. Planning tips.
-excerpt: In summer, Bariloche swaps snow for lakes, beaches and trails. Here are the must-do outings and how to plan your days.
+title: Things to do in Bariloche in summer: tours, 2026-2027 prices and itinerary
+meta: Bariloche in summer with 2026-2027 prices: Circuito Chico, Cerro Campanario, Cerro Otto, Victoria Island and Arrayanes Forest, beaches, entry fees and a 4-day itinerary.
+excerpt: The best summer activities in Bariloche with 2026-2027 season prices, how to get around by bus and a four-day itinerary to enjoy lakes and mountains.
 category: Destinations
-read_time: 6
+read_time: 11
 ---
-<h2>Bariloche beyond winter</h2>
-<p>San Carlos de Bariloche is known for snow, but summer may be its best season. Days are long, Lake Nahuel Huapi sparkles and the mountains fill up with trails, viewpoints and mountain huts. It's an ideal base for combining nature, food and relaxed outings.</p>
+<p class="article-updated"><strong>Information updated in December 2026.</strong> Prices in Argentine pesos (ARS) checked in November and December 2026 for the 2026-2027 summer season. National park fees apply from June 1, 2026. Sources are listed at the end.</p>
 
-<h2>Circuito Chico</h2>
-<p>The classic loop can be done by car, by bike or on a tour. It follows the shore of Nahuel Huapi to the Llao Llao Peninsula, with its historic hotel and San Eduardo chapel, and passes Punto Panorámico, one of the most photographed views in the area. By bike it's a lovely experience, but there are hills: take it easy.</p>
+<h2>Bariloche in summer</h2>
+<p>In summer, San Carlos de Bariloche swaps snow for clear lakes, sand and pebble beaches, mountain trails and long days that stretch until nine at night. The city sits on the south shore of Lake Nahuel Huapi, inside the national park of the same name, and is the base for the Circuito Chico loop, the mountain viewpoints and boat trips to Victoria Island.</p>
 
-<h2>Cerro Campanario</h2>
-<p>A chairlift takes you up in a few minutes to one of the best panoramic views in Bariloche: lakes, islands, the Llao Llao Peninsula and the mountains surrounding the city. You can also hike up on a short but steep trail.</p>
+<h2>Main activities and what they cost</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Activity</th><th>Adult price (summer 2026-2027)</th><th>Length</th></tr></thead>
+<tbody>
+<tr><td>Circuito Chico (scheduled tour)</td><td>ARS 40,000</td><td>4 hours</td></tr>
+<tr><td>Cerro Campanario chairlift</td><td>ARS 30,000 (ages 5 to 12: ARS 15,000)</td><td>7-minute ride, 1 to 2 hours in all</td></tr>
+<tr><td>Cerro Otto cable car (round trip)</td><td>ARS 60,000</td><td>3 to 4 hours</td></tr>
+<tr><td>Victoria Island and Arrayanes Forest (boat trip)</td><td>ARS 140,000 (ages 5 to 12: ARS 92,000)</td><td>7 hours</td></tr>
+<tr><td>Nahuel Huapi National Park entry</td><td>ARS 35,000 foreign visitors</td><td>Day pass</td></tr>
+</tbody>
+</table></div>
 
-<h2>Victoria Island and the Arrayanes Forest</h2>
-<p>Boat trips on Nahuel Huapi leave from Puerto Pañuelo and visit Victoria Island and the Quetrihué Peninsula, home to the Arrayanes Forest, a unique forest of cinnamon-colored trees. It's a full-day outing and highly recommended if you're traveling with kids.</p>
+<h3>1. Circuito Chico and Cerro Campanario</h3>
+<p>The classic outing: a loop of about 60 km along Bustillo Avenue and the Llao Llao peninsula, with viewpoints over lakes Nahuel Huapi and Moreno, the Llao Llao hotel, Puerto Pañuelo, Punto Panorámico and Colonia Suiza. The loop is free on your own; the guided scheduled tour costs ARS 40,000 and takes about four hours.</p>
+<p>At km 17.5 is the base of <strong>Cerro Campanario</strong>. The chairlift climbs in seven minutes to one of the region's most complete views and costs ARS 30,000 for adults and ARS 15,000 for children aged 5 to 12; under-4s ride free. It runs daily, roughly 9:00 to 17:00. If you prefer to walk, a steep forest trail takes about 30 to 45 minutes.</p>
 
-<h2>Beaches and lakes</h2>
-<p>Yes, Bariloche has beaches. The water is cold, but on hot days the shores of Nahuel Huapi, Lake Gutiérrez and Lake Moreno get busy. They're great for kayaking or stand-up paddleboarding, or just for resting after a hike.</p>
+<h3>2. Cerro Otto</h3>
+<p>About 5 km from downtown, a cable car climbs to a summit with a revolving café, art gallery and recreational activities. A round-trip ticket costs ARS 60,000 per adult. It is the best choice if you are short on time and want a view of the city and lake close by.</p>
 
-<h2>Hiking and mountain huts</h2>
-<p>Summer is hiking season. One of the most popular routes leads to Refugio Frey, on Cerro Catedral, surrounded by granite spires and a mountain lake. You can do it as a day hike or spend the night at the hut. There are many other trails of varying difficulty: check with the Club Andino or the national park information office before heading out.</p>
+<h3>3. Victoria Island and Arrayanes Forest</h3>
+<p>Nahuel Huapi's most famous boat trip leaves Puerto Pañuelo and combines Victoria Island with the Arrayanes Forest at the tip of the Quetrihué peninsula, with its cinnamon-colored trunks. It takes about seven hours and costs ARS 140,000 per adult and ARS 92,000 for children aged 5 to 12, with a bilingual guide; there is an option with transport to the port. National park fees are paid separately: Los Arrayanes National Park charges ARS 35,000 to foreign visitors.</p>
 
-<h2>Mount Tronador</h2>
-<p>A full-day trip takes you to the base of Tronador, the highest mountain in the area, on the border with Chile. From the Pampa Linda area you can see the Ventisquero Negro, a sediment-covered glacier, and hear the ice falls that give the mountain its name ("the thunderer").</p>
+<h3>4. Beaches and lakes</h3>
+<p>Nahuel Huapi's water is cold even in summer, but there are popular beaches: Playa Bonita and Villa Tacul on Nahuel Huapi, and those on lakes Gutiérrez and Moreno, with milder water. They are great for kayaking, stand-up paddle or simply spending the afternoon. Bring sunscreen: mountain sun burns.</p>
 
-<h2>Colonia Suiza and local food</h2>
-<p>Colonia Suiza, founded by immigrants in the early 20th century, is a good place to learn about the area's history and try regional cooking. In town, don't miss the chocolate, craft beer and dishes made with trout and venison.</p>
+<h3>5. Hiking</h3>
+<p>Bariloche is one of Argentina's best hiking destinations. Some summer ideas:</p>
+<ul>
+<li><strong>Cerro Llao Llao:</strong> a short forest walk on the Circuito Chico with lake views.</li>
+<li><strong>Refugio Frey:</strong> from the base of Cerro Catedral, a classic full-day hike to a mountain hut beneath granite spires.</li>
+<li><strong>Cerro Catedral in summer:</strong> the lifts run so you can ride up to hike and enjoy the views.</li>
+</ul>
+<p>For high-mountain trails, register at National Parks posts and check trail conditions.</p>
 
-<h2>Seven Lakes Road</h2>
-<p>If you have an extra day, the Seven Lakes Road links Villa La Angostura with San Martín de los Andes and is one of the most beautiful drives in the country. You can do it on a tour or by car, stopping at viewpoints and beaches.</p>
+<h3>6. Chocolate and craft beer</h3>
+<p>Downtown Bariloche is packed with traditional chocolate shops on Mitre street, and craft breweries with lake views sit around km 24 of Bustillo and along the Circuito Chico. The perfect end to a day out.</p>
+
+<h2>Getting around without a car</h2>
+<p>Bus <strong>line 20</strong> runs along Bustillo Avenue from downtown to Llao Llao and Puerto Pañuelo about every 30 minutes, stopping at the Cerro Campanario base. You pay with a loaded SUBE card. Other lines reach the Cerro Catedral base and Colonia Suiza. Beyond that, renting a car or a bike (very popular on the Circuito Chico) gives you freedom.</p>
+
+<h2>4-day itinerary</h2>
+<ol>
+<li><strong>Day 1:</strong> Circuito Chico by bus or bike, with the Cerro Campanario chairlift and an afternoon in Colonia Suiza.</li>
+<li><strong>Day 2:</strong> boat trip to Victoria Island and the Arrayanes Forest.</li>
+<li><strong>Day 3:</strong> hike to Refugio Frey or ride up Cerro Catedral.</li>
+<li><strong>Day 4:</strong> morning on Cerro Otto, beach afternoon at Villa Tacul or Lake Gutiérrez and dinner downtown.</li>
+</ol>
+<p>With more days, add the <a href="/en/blog/camino-de-los-siete-lagos.html">Seven Lakes Road</a> to San Martín de los Andes, or El Bolsón.</p>
+
+<h2>Sample activity budget (adult, 4 days)</h2>
+<ul>
+<li>Campanario chairlift ARS 30,000 + Cerro Otto ARS 60,000 + Victoria Island and Arrayanes ARS 140,000 = ARS 230,000.</li>
+<li>Plus Los Arrayanes National Park entry: ARS 35,000 for foreign visitors.</li>
+<li>The Circuito Chico by bus and the trails cost nothing beyond park entry where charged.</li>
+</ul>
+<p>Compare tours on <a href="https://www.getyourguide.com/san-carlos-de-bariloche-l531/">GetYourGuide in Bariloche</a> and look for <a href="https://www.booking.com/city/ar/san-carlos-de-bariloche.html">accommodation in Bariloche on Booking</a>: in January and February, book ahead.</p>
+
+<h2>Frequently asked questions</h2>
+<h3>How many days do I need in Bariloche in summer?</h3>
+<p>Four days cover the essentials. With a week you can add the Seven Lakes, El Bolsón or more hiking.</p>
+<h3>Can I do the Circuito Chico without a tour?</h3>
+<p>Yes: by line 20 bus, car or bike. The road is free; you only pay for the chairlift and the activities you choose.</p>
+<h3>How much is Cerro Campanario?</h3>
+<p>ARS 30,000 per adult and ARS 15,000 per child aged 5 to 12 on the chairlift (November 2026). Walking up is free.</p>
+<h3>Can you swim in Nahuel Huapi?</h3>
+<p>Yes, though the water is very cold. Lakes Gutiérrez and Moreno are usually more pleasant.</p>
 
 <h2>Practical tips</h2>
 <ul>
-<li><strong>Book early:</strong> January and February are high season, and hotels and tours fill up.</li>
-<li><strong>Protect yourself from the sun:</strong> mountain sun is strong, even when the temperature feels mild.</li>
-<li><strong>Bring a warm layer:</strong> nights and high areas are cool even in January.</li>
-<li><strong>Start early:</strong> in high season, viewpoints and parking lots fill up by mid-morning.</li>
-<li><strong>Look after the forest:</strong> fire risk is high in summer. Respect all fire bans.</li>
+<li><strong>Load a SUBE card:</strong> it is how you pay on buses.</li>
+<li><strong>Sun and wind:</strong> sunscreen, sunglasses and a light jacket for the afternoon.</li>
+<li><strong>Book the boat trip:</strong> it fills up in January.</li>
+<li><strong>Water on the trail:</strong> carry enough; there is not always somewhere to refill on the mountains.</li>
 </ul>
 
+<h3>Sources</h3>
+<p class="article-sources">Cerro Campanario chairlift and Cerro Otto cable car: rates checked in November 2026 (Infobae, November 23, 2026). Circuito Chico and Victoria Island: Bariloche excursion rates (November 2026). National park fees: <a href="https://www.argentina.gob.ar/parquesnacionales/tarifas" rel="nofollow noopener" target="_blank">National Parks</a> (from June 1, 2026). Line 20 bus and chairlift hours: local Bariloche guides (2026).</p>
+
 === pt
-title: Bariloche no verão: o que fazer entre lagos e montanhas
-meta: O que fazer em Bariloche no verão: Circuito Chico, Cerro Campanario, Ilha Victoria, praias, trilha ao Refugio Frey, Tronador e mais. Dicas para planejar.
-excerpt: No verão, Bariloche troca a neve por lagos, praias e trilhas. Contamos os passeios imperdíveis e como organizar os seus dias.
+title: O que fazer em Bariloche no verão: passeios, preços 2026-2027 e roteiro
+meta: Bariloche no verão com preços 2026-2027: Circuito Chico, Cerro Campanario, Cerro Otto, Isla Victoria e Bosque de Arrayanes, praias, entradas e roteiro de 4 dias.
+excerpt: As melhores atividades de Bariloche no verão com preços da temporada 2026-2027, como se locomover de ônibus e um roteiro de quatro dias para aproveitar lagos e montanhas.
 category: Destinos
-read_time: 6
+read_time: 11
 ---
-<h2>Bariloche além do inverno</h2>
-<p>San Carlos de Bariloche é famosa pela neve, mas o verão talvez seja a sua melhor época. Os dias são longos, o lago Nahuel Huapi brilha e as montanhas se enchem de trilhas, mirantes e refúgios. É uma base ideal para combinar natureza, gastronomia e passeios tranquilos.</p>
+<p class="article-updated"><strong>Informações atualizadas em dezembro de 2026.</strong> Preços em pesos argentinos (ARS) levantados em novembro e dezembro de 2026 para a temporada de verão 2026-2027. As entradas dos parques nacionais valem desde 1º de junho de 2026. As fontes estão no final.</p>
 
-<h2>Circuito Chico</h2>
-<p>É o passeio clássico e pode ser feito de carro, de bicicleta ou com agência. Percorre a margem do Nahuel Huapi até a península Llao Llao, com o seu hotel histórico e a capela San Eduardo, e passa pelo Punto Panorámico, uma das vistas mais fotografadas da região. De bicicleta é uma experiência muito bonita, mas tem subidas: vá com calma.</p>
+<h2>Bariloche no verão</h2>
+<p>No verão, San Carlos de Bariloche troca a neve por lagos de água transparente, praias de areia e pedra, trilhas de montanha e dias longos que vão até as nove da noite. A cidade fica na margem sul do lago Nahuel Huapi, dentro do parque nacional de mesmo nome, e é a base para o Circuito Chico, os mirantes nas montanhas e a navegação até a Isla Victoria.</p>
 
-<h2>Cerro Campanario</h2>
-<p>Um teleférico de cadeirinha leva você em poucos minutos a uma das melhores vistas panorâmicas de Bariloche: lagos, ilhas, a península Llao Llao e as montanhas ao redor da cidade. Também é possível subir a pé por uma trilha curta, mas íngreme.</p>
+<h2>As principais atividades e quanto custam</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Atividade</th><th>Preço adulto (verão 2026-2027)</th><th>Duração</th></tr></thead>
+<tbody>
+<tr><td>Circuito Chico (passeio regular)</td><td>ARS 40.000</td><td>4 horas</td></tr>
+<tr><td>Teleférico de cadeira do Cerro Campanario</td><td>ARS 30.000 (crianças de 5 a 12: ARS 15.000)</td><td>7 minutos de subida, 1 a 2 horas no total</td></tr>
+<tr><td>Teleférico do Cerro Otto (ida e volta)</td><td>ARS 60.000</td><td>3 a 4 horas</td></tr>
+<tr><td>Isla Victoria e Bosque de Arrayanes (navegação)</td><td>ARS 140.000 (de 5 a 12 anos: ARS 92.000)</td><td>7 horas</td></tr>
+<tr><td>Entrada do Parque Nacional Nahuel Huapi</td><td>ARS 35.000 estrangeiros</td><td>Passe diário</td></tr>
+</tbody>
+</table></div>
 
-<h2>Ilha Victoria e o Bosque de Arrayanes</h2>
-<p>As navegações pelo Nahuel Huapi saem de Puerto Pañuelo e levam à Ilha Victoria e à península de Quetrihué, onde fica o Bosque de Arrayanes, um bosque único de árvores com casca cor de canela. É um passeio de dia inteiro, muito recomendado para quem viaja com crianças.</p>
+<h3>1. Circuito Chico e Cerro Campanario</h3>
+<p>O passeio clássico: um percurso de cerca de 60 km pela avenida Bustillo e a península Llao Llao, com mirantes sobre os lagos Nahuel Huapi e Moreno, o hotel Llao Llao, Puerto Pañuelo, o Punto Panorámico e Colonia Suiza. O percurso é grátis por conta própria; o passeio regular com guia custa ARS 40.000 e dura cerca de quatro horas.</p>
+<p>No quilômetro 17,5 fica a base do <strong>Cerro Campanario</strong>. A cadeirinha sobe em sete minutos até uma das vistas mais completas da região e custa ARS 30.000 para adultos e ARS 15.000 para crianças de 5 a 12 anos; menores de 4 não pagam. Funciona todos os dias, mais ou menos das 9h às 17h. Se preferir caminhar, há uma trilha íngreme pelo bosque de cerca de 30 a 45 minutos.</p>
 
-<h2>Praias e lagos</h2>
-<p>Sim, Bariloche tem praia. A água é fria, mas nos dias de calor as margens do Nahuel Huapi, do lago Gutiérrez e do lago Moreno ficam cheias. São ideais para caiaque ou stand up paddle, ou simplesmente para descansar depois de uma caminhada.</p>
+<h3>2. Cerro Otto</h3>
+<p>A cerca de 5 km do centro, o teleférico sobe até um cume com confeitaria giratória, galeria de arte e atividades recreativas. A passagem de ida e volta custa ARS 60.000 por adulto. É a melhor opção se você tem pouco tempo e quer uma vista da cidade e do lago sem ir longe.</p>
 
-<h2>Trekking e refúgios de montanha</h2>
-<p>O verão é a temporada de trekking. Um dos percursos mais populares leva ao Refugio Frey, no Cerro Catedral, cercado de agulhas de granito e uma lagoa de montanha. Dá para fazer num dia ou dormir no refúgio. Há muitas outras trilhas de diferentes níveis: consulte o Club Andino ou o escritório de informações do parque nacional antes de sair.</p>
+<h3>3. Isla Victoria e Bosque de Arrayanes</h3>
+<p>A navegação mais famosa do Nahuel Huapi sai de Puerto Pañuelo e combina a Isla Victoria com o Bosque de Arrayanes, na ponta da península de Quetrihué, com seus troncos cor de canela. Dura cerca de sete horas e custa ARS 140.000 por adulto e ARS 92.000 para crianças de 5 a 12 anos, com guia bilíngue; há opção com traslado ao porto. As entradas dos parques nacionais são pagas à parte: o Parque Nacional Los Arrayanes cobra ARS 35.000 de estrangeiros.</p>
 
-<h2>Cerro Tronador</h2>
-<p>Um passeio de dia inteiro leva até a base do Tronador, a montanha mais alta da região, na fronteira com o Chile. Da área de Pampa Linda se vê o Ventisquero Negro, um glaciar coberto de sedimentos, e se ouvem os desprendimentos de gelo que dão nome ao monte ("o trovejador").</p>
+<h3>4. Praias e lagos</h3>
+<p>A água do Nahuel Huapi é fria mesmo no verão, mas há praias muito procuradas: Playa Bonita e Villa Tacul no Nahuel Huapi, e as dos lagos Gutiérrez e Moreno, de águas mais amenas. São ótimas para caiaque, stand up paddle ou simplesmente passar a tarde. Leve protetor: o sol da montanha queima.</p>
 
-<h2>Colonia Suiza e a gastronomia local</h2>
-<p>Colonia Suiza, fundada por imigrantes no início do século XX, é um bom lugar para conhecer a história da região e provar a cozinha regional. Na cidade, não deixe de experimentar o chocolate, a cerveja artesanal e os pratos de truta e cervo.</p>
+<h3>5. Trilhas</h3>
+<p>Bariloche é um dos melhores destinos de trekking do país. Algumas ideias para o verão:</p>
+<ul>
+<li><strong>Cerro Llao Llao:</strong> caminhada curta pelo bosque, no Circuito Chico, com vista para os lagos.</li>
+<li><strong>Refugio Frey:</strong> a partir da base do Cerro Catedral, um clássico de dia inteiro até um refúgio de montanha ao pé de agulhas de granito.</li>
+<li><strong>Cerro Catedral no verão:</strong> os meios de elevação funcionam para subir, caminhar e ver a paisagem.</li>
+</ul>
+<p>Para trilhas de alta montanha, registre-se nos postos dos Parques Nacionais e consulte o estado dos caminhos.</p>
 
-<h2>Caminho dos Sete Lagos</h2>
-<p>Se você tiver mais um dia, o Caminho dos Sete Lagos liga Villa La Angostura a San Martín de los Andes e é um dos trechos de estrada mais bonitos do país. Dá para fazer com agência ou de carro, com paradas em mirantes e praias.</p>
+<h3>6. Chocolate e cerveja artesanal</h3>
+<p>O centro de Bariloche concentra chocolaterias tradicionais na rua Mitre, e há cervejarias artesanais com vista para o lago perto do km 24 da Bustillo e ao longo do Circuito Chico. O fechamento perfeito para um dia de passeio.</p>
+
+<h2>Como se locomover sem carro</h2>
+<p>O ônibus da <strong>linha 20</strong> percorre a avenida Bustillo do centro até Llao Llao e Puerto Pañuelo a cada 30 minutos aproximadamente, com parada na base do Cerro Campanario. Paga-se com o cartão SUBE carregado. Outras linhas vão à base do Cerro Catedral e a Colonia Suiza. Para o resto, alugar carro ou bicicleta (muito popular no Circuito Chico) dá bastante liberdade.</p>
+
+<h2>Roteiro de 4 dias</h2>
+<ol>
+<li><strong>Dia 1:</strong> Circuito Chico de ônibus ou bicicleta, com a cadeirinha do Cerro Campanario e a tarde em Colonia Suiza.</li>
+<li><strong>Dia 2:</strong> navegação à Isla Victoria e ao Bosque de Arrayanes.</li>
+<li><strong>Dia 3:</strong> trilha ao Refugio Frey ou subida ao Cerro Catedral.</li>
+<li><strong>Dia 4:</strong> manhã no Cerro Otto, tarde de praia em Villa Tacul ou no lago Gutiérrez e jantar no centro.</li>
+</ol>
+<p>Com mais dias dá para incluir o <a href="/pt/blog/camino-de-los-siete-lagos.html">Caminho dos Sete Lagos</a> até San Martín de los Andes, ou El Bolsón.</p>
+
+<h2>Exemplo de orçamento de atividades (adulto, 4 dias)</h2>
+<ul>
+<li>Cadeirinha do Campanario ARS 30.000 + Cerro Otto ARS 60.000 + Isla Victoria e Arrayanes ARS 140.000 = ARS 230.000.</li>
+<li>Mais a entrada do Parque Nacional Los Arrayanes: ARS 35.000 para estrangeiros.</li>
+<li>O Circuito Chico de ônibus e as trilhas não custam nada além da entrada do parque onde houver cobrança.</li>
+</ul>
+<p>Compare passeios no <a href="https://www.getyourguide.com/san-carlos-de-bariloche-l531/">GetYourGuide em Bariloche</a> e procure <a href="https://www.booking.com/city/ar/san-carlos-de-bariloche.html">hospedagem em Bariloche no Booking</a>: em janeiro e fevereiro, reserve com antecedência.</p>
+
+<h2>Perguntas frequentes</h2>
+<h3>Quantos dias são necessários em Bariloche no verão?</h3>
+<p>Quatro dias bastam para o essencial. Com uma semana dá para incluir os Sete Lagos, El Bolsón ou mais trilhas.</p>
+<h3>Dá para fazer o Circuito Chico sem passeio?</h3>
+<p>Sim: de ônibus da linha 20, de carro ou de bicicleta. A estrada é grátis; você só paga a cadeirinha e as atividades que escolher.</p>
+<h3>Quanto custa subir o Cerro Campanario?</h3>
+<p>ARS 30.000 por adulto e ARS 15.000 por criança de 5 a 12 anos na cadeirinha (novembro de 2026). A pé é grátis.</p>
+<h3>Dá para nadar no Nahuel Huapi?</h3>
+<p>Sim, mas a água é muito fria. Os lagos Gutiérrez e Moreno costumam ser mais agradáveis.</p>
 
 <h2>Dicas práticas</h2>
 <ul>
-<li><strong>Reserve com antecedência:</strong> janeiro e fevereiro são alta temporada, e hospedagens e passeios lotam.</li>
-<li><strong>Proteja-se do sol:</strong> o sol de montanha é forte, mesmo quando a temperatura está agradável.</li>
-<li><strong>Leve agasalho:</strong> as noites e as partes altas são frescas mesmo em janeiro.</li>
-<li><strong>Saia cedo:</strong> na alta temporada, mirantes e estacionamentos lotam no meio da manhã.</li>
-<li><strong>Cuide do bosque:</strong> no verão o risco de incêndio é alto. Respeite as proibições de fazer fogo.</li>
+<li><strong>Carregue o SUBE:</strong> é a forma de pagamento dos ônibus.</li>
+<li><strong>Sol e vento:</strong> protetor solar, óculos e um agasalho leve para a tarde.</li>
+<li><strong>Reserve a navegação:</strong> em janeiro lota.</li>
+<li><strong>Água na trilha:</strong> leve bastante; nas montanhas nem sempre há onde reabastecer.</li>
 </ul>
+
+<h3>Fontes</h3>
+<p class="article-sources">Cadeirinha do Cerro Campanario e teleférico do Cerro Otto: tarifas levantadas em novembro de 2026 (Infobae, 23/11/2026). Circuito Chico e Isla Victoria: tabela de passeios de Bariloche (novembro de 2026). Entradas dos parques nacionais: <a href="https://www.argentina.gob.ar/parquesnacionales/tarifas" rel="nofollow noopener" target="_blank">Parques Nacionais</a> (desde 1º/6/2026). Ônibus linha 20 e horários da cadeirinha: guias locais de Bariloche (2026).</p>
