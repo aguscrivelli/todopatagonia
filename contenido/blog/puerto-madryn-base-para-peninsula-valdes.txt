@@ -1,147 +1,287 @@
 destination: Península Valdés
 emoji: 🦭
 date: 2026-12-09
+updated: 2026-12-10
 
 === es
-title: Puerto Madryn: base para Península Valdés
-meta: Puerto Madryn como base para Península Valdés: cómo llegar, qué hacer en la ciudad, lobos marinos en Punta Loma, buceo y excursiones cercanas.
-excerpt: Puerto Madryn es la puerta de entrada a Península Valdés y una ciudad con mucho para hacer frente al golfo Nuevo. Te contamos cómo llegar, qué ver y cómo organizar las excursiones desde ahí.
+title: Puerto Madryn 2026-2027: qué hacer, Península Valdés, Punta Tombo y precios
+meta: Qué hacer en Puerto Madryn: entradas 2026 a Península Valdés, Punta Tombo y Punta Loma, avistaje de ballenas, temporadas de fauna e itinerario de 3 días.
+excerpt: Puerto Madryn es la base para ver ballenas, pingüinos y lobos marinos. Te contamos qué hacer, cuánto cuestan las entradas a cada reserva en 2026-2027 y cómo repartir los días.
 category: Destinos
-read_time: 5
+read_time: 11
 ---
-<h2>Por qué elegir Puerto Madryn como base</h2>
-<p>Puerto Madryn está sobre el golfo Nuevo, en la costa de Chubut, y es la ciudad más cómoda para recorrer Península Valdés. Tiene la mayor oferta de alojamiento y servicios de la zona, y desde ahí salen la mayoría de las excursiones hacia la península, Punta Tombo y el valle del río Chubut. Además, es una ciudad con costanera, playas y un mar en el que se puede bucear, así que los días que no salís de excursión también tienen planes.</p>
-<p>Puerto Pirámides, el único pueblo dentro de la península, es otra opción para dormir, más chica y tranquila. Muchos viajeros combinan las dos: unas noches en Madryn y alguna en Pirámides para estar cerca del avistaje embarcado.</p>
+<p class="article-updated"><strong>Datos actualizados en diciembre de 2026.</strong> Precios en pesos argentinos de la temporada 2026-2027, informados por las administraciones de las áreas protegidas de Chubut y por operadores. Las fuentes están al final.</p>
 
-<h2>Cómo llegar</h2>
-<p>La ruta nacional 3 une Puerto Madryn con Buenos Aires: son alrededor de 1400 km, todos asfaltados. En avión, la opción más habitual es volar a Trelew, a unos 65 km al sur, y seguir por ruta en menos de una hora. Puerto Madryn también tiene su propio aeropuerto, aunque con menos vuelos; conviene revisar qué rutas operan en tus fechas.</p>
-<p>Para moverte por la zona, un auto de alquiler te da mucha libertad, sobre todo en la península, donde las distancias son largas y gran parte de los caminos son de ripio. Si no manejás, hay excursiones regulares a los puntos principales.</p>
+<h2>Por qué Puerto Madryn es la base</h2>
+<p>Puerto Madryn, sobre el golfo Nuevo, en Chubut, es la ciudad desde la que se visitan las grandes reservas de fauna marina de la costa patagónica: Península Valdés, Punta Tombo y Punta Loma. Tiene buena oferta de alojamiento, una costanera larga para caminar y playas donde, en temporada, las ballenas se acercan a la orilla. Está a unos 1.300 km de Buenos Aires y a unos 65 km del aeropuerto de Trelew.</p>
 
-<h2>Qué hacer en la ciudad</h2>
-<h3>La costanera y las playas</h3>
-<p>La costanera acompaña la bahía a lo largo de varios kilómetros y es ideal para caminar o andar en bici. En verano, las playas de la ciudad se llenan y el mar del golfo, más calmo que el de mar abierto, invita a meterse, aunque el agua siempre es fresca.</p>
-<h3>Punta Cuevas y la historia galesa</h3>
-<p>Hacia el sur de la costanera está Punta Cuevas, el lugar donde desembarcaron los colonos galeses en 1865. Ahí se conservan restos de las primeras viviendas que excavaron en la barranca y hay un pequeño museo dedicado a esa llegada, que marcó el inicio de la colonización galesa en la Patagonia.</p>
-<h3>El Ecocentro</h3>
-<p>Sobre la barranca, cerca de Punta Cuevas, el Ecocentro es un centro de interpretación dedicado al mar patagónico, con salas sobre la fauna marina y una torre con vista al golfo. En temporada de ballenas, desde la costa de esta zona a veces se las ve respirar.</p>
+<h2>Calendario de fauna</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Especie</th><th>Dónde</th><th>Cuándo</th></tr></thead>
+<tbody>
+<tr><td>Ballena franca austral</td><td>Puerto Pirámides (avistaje embarcado) y playa El Doradillo</td><td>Junio a diciembre; temporada alta del 1 de septiembre al 15 de diciembre</td></tr>
+<tr><td>Pingüino de Magallanes</td><td>Punta Tombo</td><td>Del 14 de septiembre de 2026 al 30 de marzo de 2027</td></tr>
+<tr><td>Lobo marino de un pelo</td><td>Punta Loma y Península Valdés</td><td>Todo el año</td></tr>
+<tr><td>Elefante marino</td><td>Península Valdés (Punta Delgada, Caleta Valdés)</td><td>Sobre todo de septiembre a marzo</td></tr>
+<tr><td>Orcas</td><td>Punta Norte, Península Valdés</td><td>Marzo y abril, con suerte</td></tr>
+</tbody>
+</table></div>
 
-<h2>Lobos marinos y buceo cerca de Madryn</h2>
-<p>A unos 14 km al sudeste de la ciudad, por camino de ripio, está la Reserva Natural Punta Loma. Desde un mirador en la barranca se observa una colonia permanente de lobos marinos de un pelo, además de cormoranes y otras aves. Los pichones nacen aproximadamente entre diciembre y enero, una época muy linda para visitarla.</p>
-<p>Puerto Madryn es también uno de los destinos de buceo más conocidos de la Argentina. Hay bautismos para principiantes, inmersiones en parques submarinos y en barcos hundidos que funcionan como arrecifes artificiales, y salidas de snorkel o buceo con lobos marinos, que suelen ser muy curiosos con las personas. El agua es fría, así que se usan trajes gruesos que provee el prestador.</p>
-
-<h2>Excursiones desde Puerto Madryn</h2>
+<h2>Entradas a las áreas protegidas (2026-2027)</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Reserva</th><th>Extranjeros (12+)</th><th>Argentinos (12+)</th><th>Residentes de Chubut</th></tr></thead>
+<tbody>
+<tr><td>Península Valdés</td><td>$50.000</td><td>$20.000</td><td>$10.000</td></tr>
+<tr><td>Punta Tombo</td><td>$35.000</td><td>$20.000</td><td>$10.000</td></tr>
+<tr><td>Punta Loma</td><td>$20.000</td><td>$5.000</td><td>Consultar</td></tr>
+</tbody>
+</table></div>
 <ul>
-<li><strong>Península Valdés:</strong> Puerto Pirámides queda a unos 100 km. Es una excursión de día completo, con avistaje de ballenas en temporada y miradores de lobos y elefantes marinos.</li>
-<li><strong>El Doradillo:</strong> a unos 15 km al norte de la ciudad, es el lugar para ver ballenas desde la costa, aproximadamente entre junio y diciembre.</li>
-<li><strong>Punta Tombo:</strong> la gran colonia de pingüinos de Magallanes queda a unos 180 km. Se visita en el día, aproximadamente de septiembre a abril.</li>
-<li><strong>Trelew y Gaiman:</strong> a menos de una hora y media de ruta, ideales para conocer la herencia galesa, sus capillas y la tradición del té.</li>
+<li><strong>Península Valdés:</strong> la entrada vale para dos ingresos dentro de siete días. Menores de 6 a 11 años: $25.000 extranjeros, $10.000 argentinos.</li>
+<li><strong>Punta Tombo:</strong> la entrada se compra solo por internet, en el sitio oficial de la reserva, con tarjeta (no se acepta efectivo). Menores de 6 a 11: $20.000 extranjeros, $10.000 argentinos. Jubilados argentinos: $10.000.</li>
+<li><strong>Gratis en las tres:</strong> chicos menores de 6 años, personas con discapacidad y excombatientes de Malvinas.</li>
 </ul>
 
-<h2>Cuándo ir</h2>
-<p>Cada época tiene su atractivo. Entre junio y diciembre llegan las ballenas francas australes, con el pico de avistajes aproximadamente entre septiembre y noviembre. Desde septiembre vuelven los pingüinos, y en verano la ciudad se vive como un balneario, con días largos y más actividad en las playas. Si querés combinar ballenas y pingüinos, la primavera es la mejor apuesta.</p>
+<h2>Qué hacer desde Puerto Madryn</h2>
+<h3>1. Península Valdés y el avistaje de ballenas</h3>
+<p>Patrimonio de la Humanidad, a unos 100 km de la ciudad. Entre junio y diciembre, el avistaje embarcado desde Puerto Pirámides es la gran experiencia: en la temporada 2026 costaba $195.000 por adulto (tradicional) y $292.500 en semisumergible. El resto del año se recorre el circuito de la península con lobos y elefantes marinos. Todos los detalles en la <a href="/blog/peninsula-valdes-guia-para-ver-ballenas.html">guía para ver ballenas en Península Valdés</a>.</p>
+
+<h3>2. Punta Tombo: caminar entre pingüinos</h3>
+<p>La colonia continental de pingüinos de Magallanes más grande, a unos 180 km al sur de Madryn (alrededor de dos horas, con los últimos 22 km de ripio). Un sendero de pasarelas atraviesa la colonia y los pingüinos anidan a centímetros del camino. La temporada 2026-2027 va del 14 de septiembre al 30 de marzo, con horario de 8 a 20 y último ingreso a las 18. Entre mayo y agosto la reserva cierra porque los pingüinos están en el mar.</p>
+<p>Las excursiones de día completo desde Madryn, que suelen sumar Gaiman o Isla Escondida, costaban desde unos $155.000 (pago en efectivo) a $180.000 por adulto en septiembre de 2026, sin incluir la entrada a la reserva.</p>
+
+<h3>3. Punta Loma: lobos marinos a 17 km</h3>
+<p>Una reserva chica al sudeste de la ciudad, con un mirador sobre un apostadero de lobos marinos de un pelo y aves marinas. Es la salida más corta y se combina bien con medio día libre. También salen de Madryn excursiones de snorkel y buceo con lobos marinos en temporada.</p>
+
+<h3>4. El Doradillo: ballenas desde la playa, gratis</h3>
+<p>A unos 15 km al norte del centro, sobre el golfo Nuevo. Entre junio y diciembre las ballenas se acercan tanto a la costa que se las ve a pocos metros, sobre todo con marea alta. No se paga entrada.</p>
+
+<h3>5. La ciudad: costanera, playas y Gaiman</h3>
+<p>La costanera de Madryn es ideal para caminar o andar en bici al atardecer. A una hora, Gaiman y Trelew muestran la herencia de la colonización galesa, con las casas de té y sus tortas.</p>
+
+<h2>Itinerario de 3 días</h2>
+<ol>
+<li><strong>Día 1:</strong> Península Valdés con avistaje en Puerto Pirámides (junio a diciembre) o circuito de lobos y elefantes marinos.</li>
+<li><strong>Día 2:</strong> Punta Tombo (septiembre a marzo), con parada en Gaiman a la vuelta para un té galés.</li>
+<li><strong>Día 3:</strong> mañana en Punta Loma; tarde en El Doradillo o en la costanera.</li>
+</ol>
+<p>Entre septiembre y diciembre coinciden ballenas y pingüinos: es la mejor época para un viaje completo.</p>
+
+<h2>Ejemplo de presupuesto de entradas (extranjero adulto)</h2>
+<ul>
+<li>Península Valdés $50.000 + Punta Tombo $35.000 + Punta Loma $20.000 = $105.000 en entradas.</li>
+<li>Sumá el avistaje de ballenas (desde $195.000 en temporada alta 2026) y las excursiones o el alquiler de auto.</li>
+</ul>
+<p>Para un argentino, las mismas tres entradas suman $45.000.</p>
+
+<h2>Cómo moverse</h2>
+<p>La opción más flexible es alquilar un auto: las distancias son largas y muchos caminos son de ripio, así que manejá despacio y cargá combustible antes de salir. Sin auto, las agencias de Madryn venden excursiones de día completo a cada reserva. Podés compararlas en <a href="https://www.getyourguide.com/puerto-madryn-l1143/">GetYourGuide en Puerto Madryn</a>. Para dormir, mirá el <a href="https://www.booking.com/city/ar/puerto-madryn.html">alojamiento en Puerto Madryn en Booking</a>.</p>
+
+<h2>Preguntas frecuentes</h2>
+<h3>¿Cuál es la mejor época para ir a Puerto Madryn?</h3>
+<p>De septiembre a mediados de diciembre, cuando hay ballenas y pingüinos al mismo tiempo.</p>
+<h3>¿Cuántos días hacen falta?</h3>
+<p>Tres días completos: uno para Península Valdés, uno para Punta Tombo y uno para Punta Loma y la ciudad.</p>
+<h3>¿Las entradas se pagan en efectivo?</h3>
+<p>En Punta Tombo no: solo por internet, con tarjeta. En Península Valdés se puede pagar en el acceso o comprar online.</p>
+<h3>¿Se puede ir a Punta Tombo en invierno?</h3>
+<p>No. La reserva cierra entre mayo y agosto porque los pingüinos están en el mar.</p>
 
 <h2>Consejos prácticos</h2>
 <ul>
-<li><strong>Quedate al menos tres días:</strong> uno para la península, otro para Punta Tombo o el valle galés y otro para la ciudad y Punta Loma.</li>
-<li><strong>Reservá con tiempo en primavera:</strong> la temporada de ballenas es la de mayor demanda.</li>
-<li><strong>Consultá la tarifa vigente:</strong> las áreas protegidas y las excursiones tienen costo; revisá los valores antes de ir.</li>
-<li><strong>Dejá margen por el viento:</strong> las salidas embarcadas y de buceo se suspenden con mal tiempo.</li>
-<li><strong>Cargá combustible antes de salir:</strong> en la península y la estepa hay pocos lugares para hacerlo.</li>
-<li><strong>Abrigate en capas:</strong> incluso en verano, el viento y el mar enfrían rápido.</li>
+<li><strong>Viento:</strong> suspende el avistaje embarcado; dejá un día de margen.</li>
+<li><strong>Ripio:</strong> si alquilás auto, revisá la cobertura del seguro en caminos de tierra.</li>
+<li><strong>Respetá la fauna:</strong> en Punta Tombo no toques a los pingüinos y dales siempre el paso.</li>
+<li><strong>Protector solar y rompeviento:</strong> en la costa patagónica el sol y el viento son intensos.</li>
 </ul>
+
+<h3>Fuentes</h3>
+<p class="article-sources">Punta Tombo (temporada, horarios, tarifas y compra online): información oficial de la reserva publicada por medios y guías de Puerto Madryn (septiembre-noviembre de 2026). Península Valdés y Punta Loma: Administración de las áreas protegidas de Chubut, según medios provinciales (agosto-septiembre de 2026). Avistaje de ballenas: empresas de Puerto Pirámides (agosto de 2026). Excursiones a Punta Tombo: tarifario de operadores de Puerto Madryn (septiembre de 2026).</p>
 
 === en
-title: Puerto Madryn: your base for Península Valdés
-meta: Puerto Madryn as a base for Península Valdés: how to get there, things to do in town, sea lions at Punta Loma, diving and nearby day trips.
-excerpt: Puerto Madryn is the gateway to Península Valdés and a city with plenty to do on the shores of Golfo Nuevo. Here's how to get there, what to see and how to plan your day trips from town.
+title: Puerto Madryn 2026-2027: things to do, Península Valdés, Punta Tombo and prices
+meta: Things to do in Puerto Madryn: 2026 entry fees for Península Valdés, Punta Tombo and Punta Loma, whale watching, wildlife seasons and a 3-day itinerary.
+excerpt: Puerto Madryn is the base for whales, penguins and sea lions. Here is what to do, what each reserve costs to enter in 2026-2027 and how to split your days.
 category: Destinations
-read_time: 5
+read_time: 11
 ---
-<h2>Why choose Puerto Madryn as your base</h2>
-<p>Puerto Madryn sits on Golfo Nuevo, on the coast of Chubut, and is the most convenient city for exploring Península Valdés. It has the widest range of places to stay and services in the area, and most tours to the peninsula, Punta Tombo and the Chubut River valley leave from here. It's also a city with a waterfront, beaches and a sea you can dive in, so the days you're not on a tour still have plenty to offer.</p>
-<p>Puerto Pirámides, the only village inside the peninsula, is another place to stay, smaller and quieter. Many travelers combine both: a few nights in Madryn and one or two in Pirámides to be close to the whale-watching boats.</p>
+<p class="article-updated"><strong>Information updated in December 2026.</strong> Prices in Argentine pesos (ARS) for the 2026-2027 season, as reported by Chubut's protected area administrations and operators. Sources are listed at the end.</p>
 
-<h2>Getting there</h2>
-<p>National Route 3 links Puerto Madryn with Buenos Aires: it's around 1,400 km, all paved. By air, the most common option is to fly into Trelew, about 65 km to the south, and continue by road in under an hour. Puerto Madryn also has its own airport, though with fewer flights; check which routes operate on your dates.</p>
-<p>To get around the area, a rental car gives you a lot of freedom, especially on the peninsula, where distances are long and many roads are gravel. If you don't drive, there are regular tours to the main sights.</p>
+<h2>Why Puerto Madryn is the base</h2>
+<p>Puerto Madryn, on the Nuevo gulf in Chubut province, is the city from which you visit the great marine wildlife reserves of the Patagonian coast: Península Valdés, Punta Tombo and Punta Loma. It has plenty of lodging, a long waterfront for walking and beaches where, in season, whales come close to shore. It is about 1,300 km from Buenos Aires and about 65 km from Trelew airport.</p>
 
-<h2>Things to do in town</h2>
-<h3>The waterfront and beaches</h3>
-<p>The waterfront promenade runs along the bay for several kilometers and is perfect for walking or cycling. In summer the city beaches fill up, and the waters of the gulf, calmer than the open ocean, are inviting, although the water is always cool.</p>
-<h3>Punta Cuevas and Welsh history</h3>
-<p>At the southern end of the waterfront is Punta Cuevas, where Welsh settlers landed in 1865. The remains of the first homes they dug into the cliff are preserved there, along with a small museum about their arrival, which marked the beginning of Welsh settlement in Patagonia.</p>
-<h3>The Ecocentro</h3>
-<p>On the cliffs near Punta Cuevas, the Ecocentro is an interpretation center devoted to the Patagonian sea, with exhibits on marine wildlife and a tower overlooking the gulf. In whale season, you can sometimes see them blowing from the shore in this area.</p>
+<h2>Wildlife calendar</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Species</th><th>Where</th><th>When</th></tr></thead>
+<tbody>
+<tr><td>Southern right whale</td><td>Puerto Pirámides (boat tours) and El Doradillo beach</td><td>June to December; high season September 1 to December 15</td></tr>
+<tr><td>Magellanic penguin</td><td>Punta Tombo</td><td>September 14, 2026 to March 30, 2027</td></tr>
+<tr><td>South American sea lion</td><td>Punta Loma and Península Valdés</td><td>All year</td></tr>
+<tr><td>Elephant seal</td><td>Península Valdés (Punta Delgada, Caleta Valdés)</td><td>Mainly September to March</td></tr>
+<tr><td>Orcas</td><td>Punta Norte, Península Valdés</td><td>March and April, with luck</td></tr>
+</tbody>
+</table></div>
 
-<h2>Sea lions and diving near Madryn</h2>
-<p>About 14 km southeast of the city, along a gravel road, lies the Punta Loma Nature Reserve. From a lookout on the cliff you can watch a permanent colony of South American sea lions, along with cormorants and other seabirds. Pups are born roughly between December and January, a lovely time to visit.</p>
-<p>Puerto Madryn is also one of Argentina's best-known diving destinations. There are introductory dives for beginners, dives in underwater parks and on sunken ships that serve as artificial reefs, and snorkeling or diving trips with sea lions, which tend to be very curious about people. The water is cold, so thick wetsuits are used, provided by the operator.</p>
-
-<h2>Day trips from Puerto Madryn</h2>
+<h2>Protected area entry fees (2026-2027)</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Reserve</th><th>Foreign visitors (12+)</th><th>Argentines (12+)</th><th>Chubut residents</th></tr></thead>
+<tbody>
+<tr><td>Península Valdés</td><td>ARS 50,000</td><td>ARS 20,000</td><td>ARS 10,000</td></tr>
+<tr><td>Punta Tombo</td><td>ARS 35,000</td><td>ARS 20,000</td><td>ARS 10,000</td></tr>
+<tr><td>Punta Loma</td><td>ARS 20,000</td><td>ARS 5,000</td><td>Ask</td></tr>
+</tbody>
+</table></div>
 <ul>
-<li><strong>Península Valdés:</strong> Puerto Pirámides is about 100 km away. It's a full-day trip, with whale watching in season and viewpoints over sea lion and elephant seal colonies.</li>
-<li><strong>El Doradillo:</strong> about 15 km north of the city, this is the place to watch whales from the shore, roughly between June and December.</li>
-<li><strong>Punta Tombo:</strong> the large Magellanic penguin colony is about 180 km away. It's a day trip, roughly from September to April.</li>
-<li><strong>Trelew and Gaiman:</strong> less than an hour and a half by road, ideal for discovering the Welsh heritage, its chapels and the tradition of afternoon tea.</li>
+<li><strong>Península Valdés:</strong> the ticket covers two entries within seven days. Ages 6 to 11: ARS 25,000 for foreign visitors.</li>
+<li><strong>Punta Tombo:</strong> tickets are sold online only, on the reserve's official website, by card (no cash). Ages 6 to 11: ARS 20,000 for foreign visitors.</li>
+<li><strong>Free at all three:</strong> children under 6, people with disabilities and Malvinas veterans.</li>
 </ul>
 
-<h2>When to go</h2>
-<p>Every season has its appeal. Southern right whales arrive between June and December, with the peak of sightings roughly between September and November. Penguins return from September, and in summer the city feels like a beach resort, with long days and busy beaches. If you want to combine whales and penguins, spring is your best bet.</p>
+<h2>Things to do from Puerto Madryn</h2>
+<h3>1. Península Valdés and whale watching</h3>
+<p>A UNESCO World Heritage Site about 100 km from the city. From June to December, the boat tour from Puerto Pirámides is the big experience: in the 2026 season it cost ARS 195,000 per adult (standard) and ARS 292,500 by semi-submarine. The rest of the year you drive the peninsula loop for sea lions and elephant seals. All details in our <a href="/en/blog/peninsula-valdes-guia-para-ver-ballenas.html">Península Valdés whale-watching guide</a>.</p>
+
+<h3>2. Punta Tombo: walk among penguins</h3>
+<p>The largest mainland Magellanic penguin colony, about 180 km south of Madryn (around two hours, the last 22 km on gravel). A boardwalk trail crosses the colony and penguins nest inches from the path. The 2026-2027 season runs from September 14 to March 30, open 8:00 to 20:00 with last entry at 18:00. From May to August the reserve is closed because the penguins are at sea.</p>
+<p>Full-day tours from Madryn, often adding Gaiman or Isla Escondida, cost from about ARS 155,000 (cash) to ARS 180,000 per adult in September 2026, excluding reserve entry.</p>
+
+<h3>3. Punta Loma: sea lions 17 km away</h3>
+<p>A small reserve southeast of the city, with a viewpoint over a South American sea lion colony and seabirds. It is the shortest outing and fits a free half day. In season, snorkeling and diving trips with sea lions also leave from Madryn.</p>
+
+<h3>4. El Doradillo: whales from the beach, free</h3>
+<p>About 15 km north of downtown on the Nuevo gulf. From June to December the whales come so close you can see them just meters away, especially at high tide. There is no fee.</p>
+
+<h3>5. The city: waterfront, beaches and Gaiman</h3>
+<p>Madryn's waterfront is ideal for walking or cycling at sunset. An hour away, Gaiman and Trelew showcase the legacy of Welsh settlement, with tea houses and their cakes.</p>
+
+<h2>3-day itinerary</h2>
+<ol>
+<li><strong>Day 1:</strong> Península Valdés with whale watching at Puerto Pirámides (June to December) or the sea lion and elephant seal loop.</li>
+<li><strong>Day 2:</strong> Punta Tombo (September to March), stopping in Gaiman on the way back for Welsh tea.</li>
+<li><strong>Day 3:</strong> morning at Punta Loma; afternoon at El Doradillo or on the waterfront.</li>
+</ol>
+<p>From September to December whales and penguins overlap: the best time for a complete trip.</p>
+
+<h2>Sample entry-fee budget (foreign adult)</h2>
+<ul>
+<li>Península Valdés ARS 50,000 + Punta Tombo ARS 35,000 + Punta Loma ARS 20,000 = ARS 105,000 in entry fees.</li>
+<li>Add whale watching (from ARS 195,000 in 2026 high season) and tours or car rental.</li>
+</ul>
+
+<h2>Getting around</h2>
+<p>Renting a car is the most flexible option: distances are long and many roads are gravel, so drive slowly and fill up before you leave. Without a car, Madryn agencies sell full-day tours to each reserve. Compare them on <a href="https://www.getyourguide.com/puerto-madryn-l1143/">GetYourGuide in Puerto Madryn</a>. For lodging, look at <a href="https://www.booking.com/city/ar/puerto-madryn.html">accommodation in Puerto Madryn on Booking</a>.</p>
+
+<h2>Frequently asked questions</h2>
+<h3>When is the best time to visit Puerto Madryn?</h3>
+<p>September to mid-December, when whales and penguins are both present.</p>
+<h3>How many days do I need?</h3>
+<p>Three full days: one for Península Valdés, one for Punta Tombo and one for Punta Loma and the city.</p>
+<h3>Can I pay entry fees in cash?</h3>
+<p>Not at Punta Tombo: online only, by card. At Península Valdés you can pay at the gate or buy online.</p>
+<h3>Can I visit Punta Tombo in winter?</h3>
+<p>No. The reserve closes from May to August because the penguins are at sea.</p>
 
 <h2>Practical tips</h2>
 <ul>
-<li><strong>Stay at least three days:</strong> one for the peninsula, one for Punta Tombo or the Welsh valley, and one for the city and Punta Loma.</li>
-<li><strong>Book ahead in spring:</strong> whale season is the busiest time of year.</li>
-<li><strong>Check current prices:</strong> protected areas and tours charge fees; check the latest rates before you go.</li>
-<li><strong>Leave room for the wind:</strong> boat trips and dives are canceled in bad weather.</li>
-<li><strong>Fill up before heading out:</strong> there are few places to get fuel on the peninsula and in the steppe.</li>
-<li><strong>Dress in layers:</strong> even in summer, the wind and the sea cool things down quickly.</li>
+<li><strong>Wind:</strong> it cancels boat tours; keep a spare day.</li>
+<li><strong>Gravel roads:</strong> if you rent a car, check insurance coverage on dirt roads.</li>
+<li><strong>Respect wildlife:</strong> at Punta Tombo, never touch the penguins and always give them right of way.</li>
+<li><strong>Sunscreen and windbreaker:</strong> sun and wind are intense on the Patagonian coast.</li>
 </ul>
+
+<h3>Sources</h3>
+<p class="article-sources">Punta Tombo (season, hours, fees and online sales): official reserve information as published by Puerto Madryn media and guides (September-November 2026). Península Valdés and Punta Loma: Chubut protected area administration, as reported by provincial media (August-September 2026). Whale watching: Puerto Pirámides companies (August 2026). Punta Tombo tours: Puerto Madryn operator rates (September 2026).</p>
 
 === pt
-title: Puerto Madryn: base para a Península Valdés
-meta: Puerto Madryn como base para a Península Valdés: como chegar, o que fazer na cidade, lobos-marinhos em Punta Loma, mergulho e passeios próximos.
-excerpt: Puerto Madryn é a porta de entrada da Península Valdés e uma cidade com muito para fazer de frente para o golfo Nuevo. Contamos como chegar, o que ver e como organizar os passeios a partir de lá.
+title: Puerto Madryn 2026-2027: o que fazer, Península Valdés, Punta Tombo e preços
+meta: O que fazer em Puerto Madryn: entradas 2026 para Península Valdés, Punta Tombo e Punta Loma, observação de baleias, temporadas de fauna e roteiro de 3 dias.
+excerpt: Puerto Madryn é a base para ver baleias, pinguins e lobos-marinhos. Contamos o que fazer, quanto custa a entrada em cada reserva em 2026-2027 e como dividir os dias.
 category: Destinos
-read_time: 5
+read_time: 11
 ---
-<h2>Por que escolher Puerto Madryn como base</h2>
-<p>Puerto Madryn fica às margens do golfo Nuevo, no litoral de Chubut, e é a cidade mais prática para conhecer a Península Valdés. Tem a maior oferta de hospedagem e serviços da região, e dali saem a maioria dos passeios para a península, Punta Tombo e o vale do rio Chubut. Além disso, é uma cidade com orla, praias e um mar onde dá para mergulhar, então os dias sem passeio também têm programação.</p>
-<p>Puerto Pirámides, o único povoado dentro da península, é outra opção para dormir, menor e mais tranquila. Muitos viajantes combinam as duas: algumas noites em Madryn e uma ou duas em Pirámides para ficar perto dos passeios de barco para ver baleias.</p>
+<p class="article-updated"><strong>Informações atualizadas em dezembro de 2026.</strong> Preços em pesos argentinos (ARS) da temporada 2026-2027, informados pelas administrações das áreas protegidas de Chubut e por operadores. As fontes estão no final.</p>
 
-<h2>Como chegar</h2>
-<p>A rodovia nacional 3 liga Puerto Madryn a Buenos Aires: são cerca de 1.400 km, todos asfaltados. De avião, a opção mais comum é voar para Trelew, a uns 65 km ao sul, e seguir pela estrada em menos de uma hora. Puerto Madryn também tem aeroporto próprio, mas com menos voos; vale conferir quais rotas operam nas suas datas.</p>
-<p>Para circular pela região, um carro alugado dá muita liberdade, principalmente na península, onde as distâncias são longas e boa parte das estradas é de cascalho. Se você não dirige, há passeios regulares aos pontos principais.</p>
+<h2>Por que Puerto Madryn é a base</h2>
+<p>Puerto Madryn, no golfo Nuevo, na província de Chubut, é a cidade de onde se visitam as grandes reservas de fauna marinha da costa patagônica: Península Valdés, Punta Tombo e Punta Loma. Tem boa oferta de hospedagem, uma orla longa para caminhar e praias onde, na temporada, as baleias chegam perto da areia. Fica a cerca de 1.300 km de Buenos Aires e a uns 65 km do aeroporto de Trelew.</p>
 
-<h2>O que fazer na cidade</h2>
-<h3>A orla e as praias</h3>
-<p>A orla acompanha a baía por vários quilômetros e é ideal para caminhar ou pedalar. No verão, as praias da cidade lotam, e o mar do golfo, mais calmo que o mar aberto, convida a entrar, embora a água seja sempre fresca.</p>
-<h3>Punta Cuevas e a história galesa</h3>
-<p>No extremo sul da orla fica Punta Cuevas, onde os colonos galeses desembarcaram em 1865. Ali estão preservados restos das primeiras moradias que eles escavaram na encosta, além de um pequeno museu dedicado a essa chegada, que marcou o início da colonização galesa na Patagônia.</p>
-<h3>O Ecocentro</h3>
-<p>No alto da encosta, perto de Punta Cuevas, o Ecocentro é um centro de interpretação dedicado ao mar patagônico, com salas sobre a fauna marinha e uma torre com vista para o golfo. Na temporada de baleias, às vezes dá para vê-las respirando a partir da costa nessa região.</p>
+<h2>Calendário de fauna</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Espécie</th><th>Onde</th><th>Quando</th></tr></thead>
+<tbody>
+<tr><td>Baleia-franca-austral</td><td>Puerto Pirámides (passeio de barco) e praia El Doradillo</td><td>Junho a dezembro; alta temporada de 1º de setembro a 15 de dezembro</td></tr>
+<tr><td>Pinguim-de-magalhães</td><td>Punta Tombo</td><td>De 14 de setembro de 2026 a 30 de março de 2027</td></tr>
+<tr><td>Lobo-marinho-de-um-pelo</td><td>Punta Loma e Península Valdés</td><td>O ano todo</td></tr>
+<tr><td>Elefante-marinho</td><td>Península Valdés (Punta Delgada, Caleta Valdés)</td><td>Principalmente de setembro a março</td></tr>
+<tr><td>Orcas</td><td>Punta Norte, Península Valdés</td><td>Março e abril, com sorte</td></tr>
+</tbody>
+</table></div>
 
-<h2>Lobos-marinhos e mergulho perto de Madryn</h2>
-<p>A uns 14 km a sudeste da cidade, por estrada de cascalho, fica a Reserva Natural Punta Loma. De um mirante no alto da encosta se observa uma colônia permanente de lobos-marinhos, além de cormorões e outras aves. Os filhotes nascem aproximadamente entre dezembro e janeiro, uma época linda para visitar.</p>
-<p>Puerto Madryn também é um dos destinos de mergulho mais conhecidos da Argentina. Há batismos para iniciantes, mergulhos em parques submarinos e em navios afundados que funcionam como recifes artificiais, e saídas de snorkel ou mergulho com lobos-marinhos, que costumam ser muito curiosos com as pessoas. A água é fria, por isso se usam roupas de neoprene grossas, fornecidas pela operadora.</p>
-
-<h2>Passeios a partir de Puerto Madryn</h2>
+<h2>Entradas das áreas protegidas (2026-2027)</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Reserva</th><th>Estrangeiros (12+)</th><th>Argentinos (12+)</th><th>Residentes de Chubut</th></tr></thead>
+<tbody>
+<tr><td>Península Valdés</td><td>ARS 50.000</td><td>ARS 20.000</td><td>ARS 10.000</td></tr>
+<tr><td>Punta Tombo</td><td>ARS 35.000</td><td>ARS 20.000</td><td>ARS 10.000</td></tr>
+<tr><td>Punta Loma</td><td>ARS 20.000</td><td>ARS 5.000</td><td>Consultar</td></tr>
+</tbody>
+</table></div>
 <ul>
-<li><strong>Península Valdés:</strong> Puerto Pirámides fica a uns 100 km. É um passeio de dia inteiro, com avistamento de baleias na temporada e mirantes de lobos e elefantes-marinhos.</li>
-<li><strong>El Doradillo:</strong> a uns 15 km ao norte da cidade, é o lugar para ver baleias da costa, aproximadamente entre junho e dezembro.</li>
-<li><strong>Punta Tombo:</strong> a grande colônia de pinguins-de-magalhães fica a uns 180 km. Dá para visitar em um dia, aproximadamente de setembro a abril.</li>
-<li><strong>Trelew e Gaiman:</strong> a menos de uma hora e meia de estrada, ideais para conhecer a herança galesa, suas capelas e a tradição do chá da tarde.</li>
+<li><strong>Península Valdés:</strong> a entrada vale para dois ingressos dentro de sete dias. Crianças de 6 a 11 anos: ARS 25.000 para estrangeiros.</li>
+<li><strong>Punta Tombo:</strong> a entrada é vendida só pela internet, no site oficial da reserva, com cartão (não aceita dinheiro). Crianças de 6 a 11: ARS 20.000 para estrangeiros.</li>
+<li><strong>Grátis nas três:</strong> crianças menores de 6 anos, pessoas com deficiência e ex-combatentes das Malvinas.</li>
 </ul>
 
-<h2>Quando ir</h2>
-<p>Cada época tem seu encanto. Entre junho e dezembro chegam as baleias-francas-austrais, com o pico de avistamentos aproximadamente entre setembro e novembro. A partir de setembro voltam os pinguins, e no verão a cidade vira um balneário, com dias longos e praias movimentadas. Se você quer combinar baleias e pinguins, a primavera é a melhor aposta.</p>
+<h2>O que fazer a partir de Puerto Madryn</h2>
+<h3>1. Península Valdés e a observação de baleias</h3>
+<p>Patrimônio da Humanidade, a cerca de 100 km da cidade. De junho a dezembro, o passeio de barco saindo de Puerto Pirámides é a grande experiência: na temporada 2026 custava ARS 195.000 por adulto (tradicional) e ARS 292.500 no semissubmarino. No resto do ano se percorre o circuito da península com lobos e elefantes-marinhos. Todos os detalhes no <a href="/pt/blog/peninsula-valdes-guia-para-ver-ballenas.html">guia para ver baleias na Península Valdés</a>.</p>
+
+<h3>2. Punta Tombo: caminhar entre pinguins</h3>
+<p>A maior colônia continental de pinguins-de-magalhães, a cerca de 180 km ao sul de Madryn (umas duas horas, com os últimos 22 km de cascalho). Uma trilha com passarelas atravessa a colônia e os pinguins fazem ninho a centímetros do caminho. A temporada 2026-2027 vai de 14 de setembro a 30 de março, das 8h às 20h, com último ingresso às 18h. De maio a agosto a reserva fecha porque os pinguins estão no mar.</p>
+<p>Os passeios de dia inteiro saindo de Madryn, que costumam incluir Gaiman ou Isla Escondida, custavam de cerca de ARS 155.000 (em dinheiro) a ARS 180.000 por adulto em setembro de 2026, sem a entrada da reserva.</p>
+
+<h3>3. Punta Loma: lobos-marinhos a 17 km</h3>
+<p>Uma reserva pequena a sudeste da cidade, com mirante sobre uma colônia de lobos-marinhos-de-um-pelo e aves marinhas. É o passeio mais curto e cabe numa meia manhã livre. Na temporada também saem de Madryn passeios de snorkel e mergulho com lobos-marinhos.</p>
+
+<h3>4. El Doradillo: baleias da praia, de graça</h3>
+<p>A cerca de 15 km ao norte do centro, no golfo Nuevo. De junho a dezembro as baleias chegam tão perto que dá para vê-las a poucos metros, principalmente com maré alta. Não se paga entrada.</p>
+
+<h3>5. A cidade: orla, praias e Gaiman</h3>
+<p>A orla de Madryn é ideal para caminhar ou pedalar ao entardecer. A uma hora, Gaiman e Trelew mostram a herança da colonização galesa, com suas casas de chá e bolos.</p>
+
+<h2>Roteiro de 3 dias</h2>
+<ol>
+<li><strong>Dia 1:</strong> Península Valdés com observação de baleias em Puerto Pirámides (junho a dezembro) ou o circuito de lobos e elefantes-marinhos.</li>
+<li><strong>Dia 2:</strong> Punta Tombo (setembro a março), com parada em Gaiman na volta para um chá galês.</li>
+<li><strong>Dia 3:</strong> manhã em Punta Loma; tarde em El Doradillo ou na orla.</li>
+</ol>
+<p>De setembro a dezembro baleias e pinguins coincidem: a melhor época para uma viagem completa.</p>
+
+<h2>Exemplo de orçamento de entradas (adulto estrangeiro)</h2>
+<ul>
+<li>Península Valdés ARS 50.000 + Punta Tombo ARS 35.000 + Punta Loma ARS 20.000 = ARS 105.000 em entradas.</li>
+<li>Some o passeio de baleias (a partir de ARS 195.000 na alta temporada de 2026) e os passeios ou o aluguel de carro.</li>
+</ul>
+
+<h2>Como se locomover</h2>
+<p>A opção mais flexível é alugar um carro: as distâncias são longas e muitas estradas são de cascalho, então dirija devagar e abasteça antes de sair. Sem carro, as agências de Madryn vendem passeios de dia inteiro para cada reserva. Compare-os no <a href="https://www.getyourguide.com/puerto-madryn-l1143/">GetYourGuide em Puerto Madryn</a>. Para dormir, veja as <a href="https://www.booking.com/city/ar/puerto-madryn.html">hospedagens em Puerto Madryn no Booking</a>.</p>
+
+<h2>Perguntas frequentes</h2>
+<h3>Qual é a melhor época para ir a Puerto Madryn?</h3>
+<p>De setembro a meados de dezembro, quando há baleias e pinguins ao mesmo tempo.</p>
+<h3>Quantos dias são necessários?</h3>
+<p>Três dias inteiros: um para a Península Valdés, um para Punta Tombo e um para Punta Loma e a cidade.</p>
+<h3>As entradas são pagas em dinheiro?</h3>
+<p>Em Punta Tombo não: só pela internet, com cartão. Na Península Valdés dá para pagar na entrada ou comprar online.</p>
+<h3>Dá para ir a Punta Tombo no inverno?</h3>
+<p>Não. A reserva fecha de maio a agosto porque os pinguins estão no mar.</p>
 
 <h2>Dicas práticas</h2>
 <ul>
-<li><strong>Fique pelo menos três dias:</strong> um para a península, outro para Punta Tombo ou o vale galês e outro para a cidade e Punta Loma.</li>
-<li><strong>Reserve com antecedência na primavera:</strong> a temporada de baleias é a de maior procura.</li>
-<li><strong>Consulte a tarifa vigente:</strong> as áreas protegidas e os passeios são pagos; confira os valores antes de ir.</li>
-<li><strong>Deixe margem para o vento:</strong> as saídas de barco e de mergulho são canceladas com mau tempo.</li>
-<li><strong>Abasteça antes de sair:</strong> na península e na estepe há poucos lugares para abastecer.</li>
-<li><strong>Vista-se em camadas:</strong> mesmo no verão, o vento e o mar esfriam rápido.</li>
+<li><strong>Vento:</strong> cancela os passeios de barco; deixe um dia de folga.</li>
+<li><strong>Cascalho:</strong> se alugar carro, confira a cobertura do seguro em estradas de terra.</li>
+<li><strong>Respeite a fauna:</strong> em Punta Tombo, não toque nos pinguins e sempre dê passagem a eles.</li>
+<li><strong>Protetor solar e corta-vento:</strong> na costa patagônica o sol e o vento são intensos.</li>
 </ul>
+
+<h3>Fontes</h3>
+<p class="article-sources">Punta Tombo (temporada, horários, tarifas e venda online): informações oficiais da reserva publicadas por imprensa e guias de Puerto Madryn (setembro-novembro de 2026). Península Valdés e Punta Loma: administração das áreas protegidas de Chubut, segundo a imprensa provincial (agosto-setembro de 2026). Observação de baleias: empresas de Puerto Pirámides (agosto de 2026). Passeios a Punta Tombo: tarifas de operadores de Puerto Madryn (setembro de 2026).</p>
