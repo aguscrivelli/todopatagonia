@@ -1,150 +1,280 @@
 destination: Torres del Paine
 emoji: 🛂
 date: 2026-12-04
+updated: 2026-12-10
 
 === es
-title: Cómo cruzar de El Calafate a Torres del Paine
-meta: Cómo ir de El Calafate a Torres del Paine: bus a Puerto Natales, paso fronterizo, control del SAG, auto alquilado y entrada al parque. Consejos para el cruce.
-excerpt: Torres del Paine queda del lado chileno, pero muchos viajeros llegan desde El Calafate. Te contamos cómo es el cruce, qué pasa en la frontera y cómo seguir hasta el parque.
+title: Cómo ir de El Calafate a Puerto Natales y Torres del Paine: bus, frontera y precios 2026-2027
+meta: Bus de El Calafate a Puerto Natales: horarios y precios 2026-2027, paso Cancha Carrera–Río Don Guillermo, qué no se puede llevar a Chile y cómo seguir a Torres del Paine.
+excerpt: Horarios y tarifas del bus internacional entre El Calafate y Puerto Natales, cómo es el cruce de frontera, qué alimentos no pasan a Chile y cómo conectar con Torres del Paine.
 category: Consejos prácticos
-read_time: 5
+read_time: 10
 ---
-<h2>Dos países, un mismo viaje</h2>
-<p>El Calafate y Torres del Paine son dos de los grandes imperdibles de la Patagonia austral, y aunque estén en países distintos, combinarlos en un mismo viaje es de lo más común. El glaciar Perito Moreno de un lado, las Torres y los Cuernos del Paine del otro: entre ambos hay estepa, una frontera y una jornada de ruta.</p>
-<p>Lo habitual es cruzar primero a Puerto Natales, el pueblo chileno que funciona como base para el parque, y desde ahí seguir hacia Torres del Paine. Te contamos cómo es cada tramo y qué tener en cuenta para que el cruce sea tranquilo.</p>
+<p class="article-updated"><strong>Datos actualizados en diciembre de 2026.</strong> Horarios de la temporada alta 2026-2027 (septiembre a abril). Las tarifas de Bus-Sur están en pesos chilenos (CLP) y las tasas argentinas en pesos argentinos (ARS). Las fuentes están al final.</p>
 
-<h2>El recorrido</h2>
-<p>Desde El Calafate se sale por la ruta provincial 11 hasta empalmar con la Ruta Nacional 40, que baja hacia el sur por la estepa santacruceña. A mitad de camino aparece el paraje La Esperanza, donde suelen parar los buses. Más adelante, la ruta llega al paso fronterizo de Cancha Carrera, del lado argentino, y a Cerro Castillo, ya en Chile. Desde ahí, una ruta pavimentada lleva hasta Puerto Natales.</p>
-<p>En total son algo más de 300 kilómetros y, en bus, el viaje suele llevar alrededor de seis horas, con los trámites de frontera incluidos. Existe otra alternativa por el paso Dorotea, cerca de Río Turbio, que también desemboca en Puerto Natales.</p>
-
-<h2>En bus</h2>
-<p>Es la opción más simple. Varias empresas unen la terminal de El Calafate con Puerto Natales, sobre todo en temporada alta, más o menos de noviembre a marzo, cuando conviene reservar el pasaje con anticipación. Fuera de esos meses la oferta suele achicarse, así que confirmá los días de salida antes de armar el itinerario.</p>
-<p>Una vez en Puerto Natales, salen buses y traslados hacia los distintos sectores del parque. El trayecto hasta la entrada lleva alrededor de dos horas. Si querés aprovechar el día, lo más cómodo suele ser dormir una noche en Natales y entrar al parque a la mañana siguiente.</p>
-
-<h2>Qué pasa en la frontera</h2>
-<p>El cruce tiene dos controles: primero hacés la salida de la Argentina y después la entrada a Chile. En total, los trámites pueden llevar alrededor de una hora, según cuánta gente haya.</p>
+<h2>Lo esencial en un vistazo</h2>
 <ul>
-<li><strong>Documentos:</strong> llevá el pasaporte o el documento que corresponda según tu nacionalidad. Al entrar a Chile te dan un comprobante de ingreso que tenés que guardar hasta salir del país.</li>
-<li><strong>Control del SAG:</strong> Chile es muy estricto con los productos de origen vegetal y animal. No se pueden ingresar frutas ni verduras frescas, carnes, lácteos, semillas ni miel, entre otros. Hay que completar una declaración jurada, que se puede hacer en línea antes de cruzar.</li>
-<li><strong>Revisión de equipaje:</strong> del lado chileno se bajan todos los bolsos y pasan por rayos X. Ante la duda, declará el producto: no declararlo puede terminar en una multa.</li>
+<li><strong>Distancia y tiempo:</strong> el viaje en bus lleva entre 5 y 6 horas, según la demora en la frontera.</li>
+<li><strong>Paso fronterizo:</strong> Cancha Carrera, del lado argentino, y Río Don Guillermo, junto al pueblo chileno de Cerro Castillo.</li>
+<li><strong>Bus:</strong> Bus-Sur, con salidas desde la terminal de El Calafate seis días por semana en temporada alta.</li>
+<li><strong>Precio Bus-Sur 2026-2027:</strong> desde CLP 51.000 en semicama y CLP 64.000 en salón cama, por tramo.</li>
+<li><strong>Tasa de embarque en El Calafate:</strong> ARS 4.000, en efectivo, antes de subir.</li>
 </ul>
+
+<h2>Horarios del bus El Calafate – Puerto Natales</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Sentido</th><th>Días</th><th>Salida</th></tr></thead>
+<tbody>
+<tr><td>El Calafate → Puerto Natales</td><td>Miércoles, viernes y domingo</td><td>8:00 (todo el año)</td></tr>
+<tr><td>El Calafate → Puerto Natales</td><td>Martes, jueves y sábado</td><td>16:30 (de noviembre a marzo)</td></tr>
+<tr><td>Puerto Natales → El Calafate</td><td>Según temporada</td><td>7:30 y, de octubre a abril, también 15:30</td></tr>
+</tbody>
+</table></div>
+<p>La salida de las 8:00 llega a Puerto Natales alrededor de las 14:00 y permite conectar el mismo día con los buses a Punta Arenas. Con la de las 16:30 llegás de noche, así que conviene tener reservado el alojamiento en Natales.</p>
+<p>Además de Bus-Sur, agencias de El Calafate venden pasajes en otros servicios internacionales con salidas diarias (por ejemplo, a las 8:00 y 11:45) y tarifas en pesos argentinos; en octubre-diciembre de 2026 rondaban los ARS 90.000 por tramo. Confirmá la empresa, el tipo de asiento y si el precio incluye la tasa de embarque.</p>
+
+<h2>Cuánto cuesta</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Concepto</th><th>Precio</th></tr></thead>
+<tbody>
+<tr><td>Bus-Sur semicama, un tramo (temporada alta 2026-2027)</td><td>CLP 51.000</td></tr>
+<tr><td>Bus-Sur salón cama, un tramo</td><td>CLP 64.000</td></tr>
+<tr><td>Tasa municipal de embarque en la terminal de El Calafate</td><td>ARS 4.000 (efectivo)</td></tr>
+</tbody>
+</table></div>
+<p>Los pasajes se compran en la web de la empresa, en su oficina de la terminal o en agencias. En enero y febrero los cupos se agotan: comprá con varios días de anticipación.</p>
+
+<h2>Cómo es el cruce de frontera</h2>
+<p>Desde El Calafate el bus toma la Ruta 40 hacia el sur y cruza la estepa hasta el paso Cancha Carrera, a unas dos horas y media. Ahí se hace la salida de Argentina. Unos kilómetros después está el control chileno de Río Don Guillermo, junto al pueblo de Cerro Castillo, con migraciones, aduana y el control del SAG (Servicio Agrícola y Ganadero). Desde ahí falta alrededor de una hora hasta Puerto Natales.</p>
+<p>El trámite lleva entre media hora y bastante más en temporada alta, según cuántos buses y autos coincidan. Todos bajan con su equipaje de mano y, en el control chileno, el equipaje de bodega suele pasar por escáner.</p>
+
+<h3>Qué documentos llevar</h3>
+<ul>
+<li><strong>Argentinos:</strong> DNI vigente (tarjeta) o pasaporte.</li>
+<li><strong>Extranjeros:</strong> pasaporte; algunos países necesitan visa para Chile. Guardá el comprobante de entrada a la Argentina.</li>
+<li><strong>Menores:</strong> los menores argentinos que viajan sin uno de los padres necesitan autorización. Consultá los requisitos con Migraciones antes de viajar.</li>
+</ul>
+
+<h3>Qué no se puede llevar a Chile</h3>
+<p>Chile controla con mucho rigor el ingreso de productos de origen animal y vegetal para proteger su sanidad agropecuaria. No pases frutas, verduras, carnes, fiambres, lácteos, miel, semillas ni plantas. Todo producto de ese tipo se declara en el formulario del SAG; si declarás y no se permite, lo descartan sin multa, pero no declararlo puede terminar en una multa importante. Lo más simple: comé lo fresco antes de salir y llevá snacks envasados.</p>
 
 <h2>En auto</h2>
-<p>Manejar te da libertad para frenar donde quieras y entrar al parque sin depender de horarios. La ruta está asfaltada en casi todo el recorrido, pero hay algunos puntos a tener en cuenta:</p>
+<p>Se puede cruzar en auto propio o alquilado, pero con un permiso especial: el auto argentino necesita el formulario para salir del país y, si es alquilado, la autorización de la rentadora para cruzar a Chile, que suele tener un costo extra y hay que pedir con anticipación. También necesitás el seguro obligatorio para circular en Chile. Cargá combustible en El Calafate.</p>
+
+<h2>De Puerto Natales a Torres del Paine</h2>
+<p>Puerto Natales es la base para Torres del Paine. Desde el terminal rodoviario salen buses regulares al parque (Laguna Amarga, Pudeto, Sede Administrativa y Lago Grey), con salidas a la mañana temprano y a primera hora de la tarde. La entrada al parque se compra antes, solo por internet, en la plataforma oficial de CONAF. Todos los detalles, en la <a href="/blog/circuito-w-torres-del-paine.html">guía del Circuito W</a>.</p>
+<p>Con los horarios del bus internacional, lo habitual es dormir una noche en Puerto Natales y entrar al parque al día siguiente. Buscá <a href="https://www.booking.com/city/cl/puerto-natales.html">alojamiento en Puerto Natales en Booking</a>.</p>
+
+<h2>¿Se puede ir y volver en el día?</h2>
+<p>Hay excursiones de día completo desde El Calafate a Torres del Paine, con salida de madrugada y regreso a la noche. Son muchas horas de viaje y poco tiempo en el parque, pero sirven si solo querés ver los paisajes principales. Podés compararlas entre las <a href="https://www.getyourguide.com/torres-del-paine-l177394/">excursiones a Torres del Paine en GetYourGuide</a>.</p>
+
+<h2>Ejemplo de presupuesto por persona</h2>
 <ul>
-<li><strong>Auto alquilado:</strong> no todas las empresas permiten cruzar a Chile. Si lo hacen, piden aviso previo y te entregan una autorización especial para la frontera; además necesitás un seguro válido en Chile. Pedilo con tiempo.</li>
-<li><strong>Combustible:</strong> las estaciones de servicio son escasas en la estepa. Cargá el tanque lleno en El Calafate.</li>
-<li><strong>Horario de los pasos:</strong> los pasos fronterizos tienen horarios de atención que pueden cambiar según la temporada. Verificalo antes de salir para no llegar con el paso cerrado.</li>
-<li><strong>Viento y fauna:</strong> las ráfagas laterales son fuertes y es habitual cruzarse guanacos y ñandúes cerca de la ruta.</li>
+<li><strong>Ida y vuelta en Bus-Sur semicama:</strong> 2 × CLP 51.000 = CLP 102.000, más ARS 4.000 de tasa en El Calafate.</li>
+<li><strong>Más la entrada de varios días a Torres del Paine (extranjero):</strong> CLP 48.500.</li>
 </ul>
 
-<h2>La entrada al parque</h2>
-<p>La entrada a Torres del Paine se compra por anticipado en el sitio oficial de la CONAF. Llega por correo con un código QR que los guardaparques escanean al ingresar, así que llevalo en el celular con batería o impreso. Ojo: la fecha de ingreso no se puede cambiar después de la compra. Consultá la tarifa vigente antes de viajar.</p>
-<p>Si pensás hacer el circuito W o el O, recordá que los refugios y campings del recorrido también se reservan con anticipación.</p>
+<h2>Preguntas frecuentes</h2>
+<h3>¿Cuánto tarda el bus de El Calafate a Puerto Natales?</h3>
+<p>Entre 5 y 6 horas, según la espera en la frontera.</p>
+<h3>¿Hay bus todos los días?</h3>
+<p>En temporada alta, Bus-Sur sale seis días por semana (miércoles, viernes y domingo a las 8:00, y martes, jueves y sábado a las 16:30 de noviembre a marzo). Hay otros servicios diarios que venden las agencias.</p>
+<h3>¿Puedo pagar en pesos argentinos?</h3>
+<p>La tasa de embarque de El Calafate, sí, en efectivo. Las tarifas de Bus-Sur están en pesos chilenos; consultá los medios de pago al comprar.</p>
+<h3>¿Puedo llevar un sándwich?</h3>
+<p>Mejor no: si tiene fiambre, queso o verdura fresca, entra en los productos prohibidos. Llevá snacks envasados y declarar ante la duda.</p>
 
 <h2>Consejos prácticos</h2>
 <ul>
-<li><strong>Dejá margen:</strong> la frontera, el viento o la nieve pueden demorar el viaje; no ajustes el cruce con una excursión el mismo día.</li>
-<li><strong>Terminá la fruta antes de salir:</strong> mejor comer en el bus lo que no se puede ingresar que tirarlo en la frontera.</li>
-<li><strong>Llevá algo de pesos chilenos:</strong> en Puerto Natales se usa la moneda local, aunque muchos lugares aceptan tarjeta.</li>
-<li><strong>Sumá un día:</strong> el clima de la Patagonia es cambiante; un día extra en el parque aumenta tus chances de ver las Torres despejadas.</li>
-<li><strong>Revisá tu celular:</strong> al cruzar cambia la red; activá el roaming o descargá mapas sin conexión antes de salir.</li>
+<li><strong>Pesos chilenos:</strong> llevá algo de efectivo para el primer día en Natales.</li>
+<li><strong>Celular:</strong> revisá el roaming o comprá un chip chileno; en el camino casi no hay señal.</li>
+<li><strong>Horario:</strong> Chile y Argentina pueden tener distinto huso horario en parte del año; confirmá la hora local de llegada.</li>
+<li><strong>Abrigo a mano:</strong> en la frontera se baja del bus y suele haber mucho viento.</li>
 </ul>
+
+<h3>Fuentes</h3>
+<p class="article-sources">Horarios, tarifas y tasa de embarque: <a href="https://www.bussur.com/destinos/" rel="nofollow noopener" target="_blank">Bus-Sur</a> (catálogo de temporada alta 2026-2027). Servicios diarios vendidos por agencias: tarifario de agencias de El Calafate (octubre-diciembre de 2026). Paso fronterizo y tiempos: información de guías de viaje de Puerto Natales (2026). Productos prohibidos: normas del Servicio Agrícola y Ganadero (SAG) de Chile.</p>
 
 === en
-title: How to cross from El Calafate to Torres del Paine
-meta: How to get from El Calafate to Torres del Paine: bus to Puerto Natales, border crossing, Chile's SAG inspection, rental cars and park entry. Tips for the trip.
-excerpt: Torres del Paine is on the Chilean side, but many travelers arrive from El Calafate. Here's how the crossing works, what happens at the border and how to continue to the park.
+title: El Calafate to Puerto Natales and Torres del Paine: bus, border and 2026-2027 prices
+meta: Bus from El Calafate to Puerto Natales: 2026-2027 times and fares, the Cancha Carrera–Río Don Guillermo crossing, what you cannot bring into Chile and how to reach Torres del Paine.
+excerpt: Times and fares for the international bus between El Calafate and Puerto Natales, what the border crossing is like, which foods you cannot take into Chile and how to connect to Torres del Paine.
 category: Practical tips
-read_time: 5
+read_time: 10
 ---
-<h2>Two countries, one trip</h2>
-<p>El Calafate and Torres del Paine are two of the highlights of southern Patagonia, and even though they sit in different countries, combining them in one trip is very common. The Perito Moreno Glacier on one side, the Towers and Horns of Paine on the other: in between lie steppe, a border and a day on the road.</p>
-<p>The usual plan is to cross first to Puerto Natales, the Chilean town that serves as the base for the park, and continue to Torres del Paine from there. Here's what each leg looks like and what to keep in mind for a smooth crossing.</p>
+<p class="article-updated"><strong>Information updated in December 2026.</strong> High-season 2026-2027 timetable (September to April). Bus-Sur fares are in Chilean pesos (CLP) and Argentine fees in Argentine pesos (ARS). Sources are listed at the end.</p>
 
-<h2>The route</h2>
-<p>From El Calafate you take provincial road 11 to the junction with National Route 40, which heads south across the Santa Cruz steppe. Halfway along is the small stop of La Esperanza, where buses usually pause. Further on, the road reaches the Cancha Carrera border post on the Argentine side and Cerro Castillo, already in Chile. From there, a paved road leads to Puerto Natales.</p>
-<p>It's a little over 300 kilometers in total, and by bus the trip usually takes around six hours, border formalities included. There's another option through the Dorotea crossing, near Río Turbio, which also ends in Puerto Natales.</p>
-
-<h2>By bus</h2>
-<p>This is the simplest option. Several companies connect the El Calafate bus terminal with Puerto Natales, especially in high season, roughly November to March, when it's wise to book your ticket ahead. Outside those months there are usually fewer departures, so confirm the schedule before planning your itinerary.</p>
-<p>Once in Puerto Natales, buses and transfers leave for the different sectors of the park. The ride to the entrance takes about two hours. If you want to make the most of your time, it's usually easiest to spend a night in Natales and enter the park the next morning.</p>
-
-<h2>What happens at the border</h2>
-<p>There are two checkpoints: first you exit Argentina, then you enter Chile. Altogether the formalities can take around an hour, depending on how busy it is.</p>
+<h2>Key facts at a glance</h2>
 <ul>
-<li><strong>Documents:</strong> bring your passport or the document required for your nationality. When you enter Chile you get an entry slip that you must keep until you leave the country.</li>
-<li><strong>SAG inspection:</strong> Chile is very strict about plant and animal products. Fresh fruit and vegetables, meat, dairy, seeds and honey, among other things, are not allowed in. You must fill out a sworn declaration, which can be done online before crossing.</li>
-<li><strong>Luggage check:</strong> on the Chilean side all bags are unloaded and X-rayed. When in doubt, declare the item: failing to declare it can lead to a fine.</li>
+<li><strong>Travel time:</strong> 5 to 6 hours by bus, depending on the border wait.</li>
+<li><strong>Border crossing:</strong> Cancha Carrera on the Argentine side and Río Don Guillermo, next to the Chilean village of Cerro Castillo.</li>
+<li><strong>Bus:</strong> Bus-Sur, leaving El Calafate bus terminal six days a week in high season.</li>
+<li><strong>Bus-Sur fare 2026-2027:</strong> from CLP 51,000 semi-sleeper and CLP 64,000 sleeper, one way.</li>
+<li><strong>Boarding fee in El Calafate:</strong> ARS 4,000, cash, before boarding.</li>
 </ul>
+
+<h2>El Calafate – Puerto Natales bus timetable</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Direction</th><th>Days</th><th>Departure</th></tr></thead>
+<tbody>
+<tr><td>El Calafate → Puerto Natales</td><td>Wednesday, Friday and Sunday</td><td>8:00 (all year)</td></tr>
+<tr><td>El Calafate → Puerto Natales</td><td>Tuesday, Thursday and Saturday</td><td>16:30 (November to March)</td></tr>
+<tr><td>Puerto Natales → El Calafate</td><td>Depending on season</td><td>7:30 and, from October to April, also 15:30</td></tr>
+</tbody>
+</table></div>
+<p>The 8:00 bus reaches Puerto Natales around 14:00, so you can connect the same day with buses to Punta Arenas. The 16:30 bus arrives at night, so book your Natales lodging in advance.</p>
+<p>Besides Bus-Sur, El Calafate agencies sell tickets on other international services with daily departures (for example 8:00 and 11:45) priced in Argentine pesos; in October-December 2026 they were around ARS 90,000 one way. Check the company, seat type and whether the boarding fee is included.</p>
+
+<h2>What it costs</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Item</th><th>Price</th></tr></thead>
+<tbody>
+<tr><td>Bus-Sur semi-sleeper, one way (high season 2026-2027)</td><td>CLP 51,000</td></tr>
+<tr><td>Bus-Sur sleeper, one way</td><td>CLP 64,000</td></tr>
+<tr><td>Municipal boarding fee at El Calafate terminal</td><td>ARS 4,000 (cash)</td></tr>
+</tbody>
+</table></div>
+<p>Tickets are sold on the company website, at its terminal office or through agencies. In January and February seats sell out: buy several days ahead.</p>
+
+<h2>What the border crossing is like</h2>
+<p>From El Calafate the bus heads south on Route 40 across the steppe to the Cancha Carrera post, about two and a half hours away, for Argentine exit formalities. A few kilometers on is the Chilean Río Don Guillermo control next to Cerro Castillo, with immigration, customs and SAG (Agricultural and Livestock Service) inspection. From there it is about an hour to Puerto Natales.</p>
+<p>Formalities take from half an hour to much longer in high season, depending on how many buses and cars arrive at once. Everyone gets off with hand luggage and, at the Chilean post, checked bags are usually scanned.</p>
+
+<h3>Documents</h3>
+<ul>
+<li><strong>Foreign visitors:</strong> passport; some nationalities need a visa for Chile. Keep your Argentine entry record.</li>
+<li><strong>Argentines:</strong> valid national ID card or passport.</li>
+<li><strong>Minors:</strong> Argentine minors traveling without one parent need authorization. Check requirements before traveling.</li>
+</ul>
+
+<h3>What you cannot bring into Chile</h3>
+<p>Chile strictly controls animal and plant products to protect its agriculture. Do not bring fruit, vegetables, meat, cold cuts, dairy, honey, seeds or plants. Any such product must be declared on the SAG form; if you declare it and it is not allowed, it is discarded with no fine, but failing to declare can lead to a hefty fine. Easiest option: eat fresh food before you leave and carry packaged snacks.</p>
 
 <h2>By car</h2>
-<p>Driving gives you the freedom to stop wherever you like and enter the park without depending on timetables. The road is paved for almost the whole way, but keep a few things in mind:</p>
+<p>You can cross in your own or a rental car, but with special paperwork: an Argentine car needs the exit form and, if rented, the rental company's authorization to enter Chile, which usually costs extra and must be requested in advance. You also need the mandatory insurance to drive in Chile. Fill up in El Calafate.</p>
+
+<h2>From Puerto Natales to Torres del Paine</h2>
+<p>Puerto Natales is the base for Torres del Paine. Scheduled buses leave the bus terminal for the park (Laguna Amarga, Pudeto, park headquarters and Lago Grey), with early-morning and early-afternoon departures. Park tickets are bought in advance, online only, on CONAF's official platform. All the details are in our <a href="/en/blog/circuito-w-torres-del-paine.html">W Trek guide</a>.</p>
+<p>Given the international bus times, most people spend a night in Puerto Natales and enter the park the next day. Look for <a href="https://www.booking.com/city/cl/puerto-natales.html">accommodation in Puerto Natales on Booking</a>.</p>
+
+<h2>Can you do it as a day trip?</h2>
+<p>There are full-day tours from El Calafate to Torres del Paine, leaving before dawn and returning at night. It is a lot of driving and little time in the park, but it works if you only want the main views. Compare them among the <a href="https://www.getyourguide.com/torres-del-paine-l177394/">Torres del Paine tours on GetYourGuide</a>.</p>
+
+<h2>Sample budget per person</h2>
 <ul>
-<li><strong>Rental cars:</strong> not every company allows crossing into Chile. Those that do require advance notice and give you a special authorization for the border; you also need insurance valid in Chile. Ask for it early.</li>
-<li><strong>Fuel:</strong> gas stations are few and far between on the steppe. Fill up in El Calafate.</li>
-<li><strong>Border hours:</strong> border posts have opening hours that may change with the season. Check before you leave so you don't arrive to a closed crossing.</li>
-<li><strong>Wind and wildlife:</strong> crosswinds are strong, and guanacos and rheas are often seen near the road.</li>
+<li><strong>Round trip on Bus-Sur semi-sleeper:</strong> 2 × CLP 51,000 = CLP 102,000, plus the ARS 4,000 fee in El Calafate.</li>
+<li><strong>Plus the multi-day Torres del Paine ticket (foreign visitor):</strong> CLP 48,500.</li>
 </ul>
 
-<h2>Park entry</h2>
-<p>Tickets for Torres del Paine are bought in advance on the official CONAF website. They arrive by email with a QR code that rangers scan at the entrance, so keep it on a charged phone or bring a printout. Note that the entry date can't be changed after purchase. Check the current rate before your trip.</p>
-<p>If you plan to hike the W or O circuit, remember that the refuges and campsites along the trail also need to be booked in advance.</p>
+<h2>Frequently asked questions</h2>
+<h3>How long is the bus from El Calafate to Puerto Natales?</h3>
+<p>5 to 6 hours, depending on the border wait.</p>
+<h3>Is there a bus every day?</h3>
+<p>In high season Bus-Sur runs six days a week (Wednesday, Friday and Sunday at 8:00, and Tuesday, Thursday and Saturday at 16:30 from November to March). Agencies sell other daily services.</p>
+<h3>Can I pay in Argentine pesos?</h3>
+<p>The El Calafate boarding fee, yes, in cash. Bus-Sur fares are in Chilean pesos; check payment methods when you book.</p>
+<h3>Can I bring a sandwich?</h3>
+<p>Better not: if it has cold cuts, cheese or fresh vegetables, it counts as a prohibited product. Bring packaged snacks and declare when in doubt.</p>
 
 <h2>Practical tips</h2>
 <ul>
-<li><strong>Leave some slack:</strong> the border, wind or snow can delay the trip; don't schedule a tour for the same day as the crossing.</li>
-<li><strong>Finish your fruit before you go:</strong> better to eat on the bus what you can't bring in than to throw it away at the border.</li>
-<li><strong>Carry some Chilean pesos:</strong> Puerto Natales uses the local currency, although many places accept cards.</li>
-<li><strong>Add an extra day:</strong> Patagonian weather is changeable; one more day in the park improves your chances of seeing the Towers in clear skies.</li>
-<li><strong>Sort out your phone:</strong> the network changes at the border; turn on roaming or download offline maps before you leave.</li>
+<li><strong>Chilean pesos:</strong> carry some cash for your first day in Natales.</li>
+<li><strong>Phone:</strong> check roaming or buy a Chilean SIM; there is almost no signal on the way.</li>
+<li><strong>Time zone:</strong> Chile and Argentina may be on different times part of the year; check the local arrival time.</li>
+<li><strong>Keep a warm layer handy:</strong> you get off the bus at the border and it is often very windy.</li>
 </ul>
+
+<h3>Sources</h3>
+<p class="article-sources">Timetable, fares and boarding fee: <a href="https://www.bussur.com/destinos/" rel="nofollow noopener" target="_blank">Bus-Sur</a> (2026-2027 high-season catalog). Daily services sold by agencies: El Calafate agency rates (October-December 2026). Border crossing and times: Puerto Natales travel guides (2026). Prohibited products: rules of Chile's Agricultural and Livestock Service (SAG).</p>
 
 === pt
-title: Como cruzar de El Calafate a Torres del Paine
-meta: Como ir de El Calafate a Torres del Paine: ônibus até Puerto Natales, fronteira, inspeção do SAG, carro alugado e entrada no parque. Dicas para a travessia.
-excerpt: Torres del Paine fica do lado chileno, mas muitos viajantes chegam de El Calafate. Contamos como é a travessia, o que acontece na fronteira e como seguir até o parque.
+title: Como ir de El Calafate a Puerto Natales e Torres del Paine: ônibus, fronteira e preços 2026-2027
+meta: Ônibus de El Calafate a Puerto Natales: horários e preços 2026-2027, passagem Cancha Carrera–Río Don Guillermo, o que não se pode levar ao Chile e como seguir a Torres del Paine.
+excerpt: Horários e tarifas do ônibus internacional entre El Calafate e Puerto Natales, como é a travessia da fronteira, que alimentos não entram no Chile e como conectar com Torres del Paine.
 category: Dicas práticas
-read_time: 5
+read_time: 10
 ---
-<h2>Dois países, uma mesma viagem</h2>
-<p>El Calafate e Torres del Paine são dois dos grandes destaques da Patagônia austral e, embora fiquem em países diferentes, combiná-los numa mesma viagem é muito comum. O glaciar Perito Moreno de um lado, as Torres e os Cuernos del Paine do outro: entre os dois há estepe, uma fronteira e um dia de estrada.</p>
-<p>O mais comum é cruzar primeiro até Puerto Natales, a cidade chilena que funciona como base para o parque, e de lá seguir para Torres del Paine. Contamos como é cada trecho e o que levar em conta para que a travessia seja tranquila.</p>
+<p class="article-updated"><strong>Informações atualizadas em dezembro de 2026.</strong> Horários da alta temporada 2026-2027 (setembro a abril). As tarifas da Bus-Sur estão em pesos chilenos (CLP) e as taxas argentinas em pesos argentinos (ARS). As fontes estão no final.</p>
 
-<h2>O percurso</h2>
-<p>De El Calafate, sai-se pela estrada provincial 11 até o entroncamento com a Ruta Nacional 40, que desce rumo ao sul pela estepe de Santa Cruz. No meio do caminho fica o pequeno povoado de La Esperanza, onde os ônibus costumam parar. Mais adiante, a estrada chega ao posto de fronteira de Cancha Carrera, do lado argentino, e a Cerro Castillo, já no Chile. De lá, uma estrada asfaltada leva até Puerto Natales.</p>
-<p>No total são pouco mais de 300 quilômetros e, de ônibus, a viagem costuma levar umas seis horas, com os trâmites de fronteira incluídos. Existe outra alternativa pela passagem Dorotea, perto de Río Turbio, que também termina em Puerto Natales.</p>
-
-<h2>De ônibus</h2>
-<p>É a opção mais simples. Várias empresas ligam a rodoviária de El Calafate a Puerto Natales, principalmente na alta temporada, mais ou menos de novembro a março, quando vale reservar a passagem com antecedência. Fora desses meses a oferta costuma diminuir, então confirme os dias de saída antes de montar o roteiro.</p>
-<p>Já em Puerto Natales, saem ônibus e transfers para os diferentes setores do parque. O trajeto até a entrada leva umas duas horas. Para aproveitar bem o tempo, o mais prático costuma ser dormir uma noite em Natales e entrar no parque na manhã seguinte.</p>
-
-<h2>O que acontece na fronteira</h2>
-<p>A travessia tem dois controles: primeiro você faz a saída da Argentina e depois a entrada no Chile. No total, os trâmites podem levar cerca de uma hora, dependendo do movimento.</p>
+<h2>O essencial em resumo</h2>
 <ul>
-<li><strong>Documentos:</strong> leve o passaporte ou o documento exigido para a sua nacionalidade. Ao entrar no Chile você recebe um comprovante de entrada que precisa guardar até sair do país.</li>
-<li><strong>Inspeção do SAG:</strong> o Chile é muito rigoroso com produtos de origem vegetal e animal. Não é permitido entrar com frutas e verduras frescas, carnes, laticínios, sementes nem mel, entre outros. É preciso preencher uma declaração juramentada, que pode ser feita pela internet antes de cruzar.</li>
-<li><strong>Revista da bagagem:</strong> do lado chileno todas as malas são descarregadas e passam pelo raio X. Na dúvida, declare o produto: não declarar pode render uma multa.</li>
+<li><strong>Tempo de viagem:</strong> de 5 a 6 horas de ônibus, conforme a espera na fronteira.</li>
+<li><strong>Passagem de fronteira:</strong> Cancha Carrera, do lado argentino, e Río Don Guillermo, junto ao povoado chileno de Cerro Castillo.</li>
+<li><strong>Ônibus:</strong> Bus-Sur, saindo do terminal de El Calafate seis dias por semana na alta temporada.</li>
+<li><strong>Preço Bus-Sur 2026-2027:</strong> a partir de CLP 51.000 no semileito e CLP 64.000 no leito, por trecho.</li>
+<li><strong>Taxa de embarque em El Calafate:</strong> ARS 4.000, em dinheiro, antes de embarcar.</li>
 </ul>
+
+<h2>Horários do ônibus El Calafate – Puerto Natales</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Sentido</th><th>Dias</th><th>Saída</th></tr></thead>
+<tbody>
+<tr><td>El Calafate → Puerto Natales</td><td>Quarta, sexta e domingo</td><td>8h00 (o ano todo)</td></tr>
+<tr><td>El Calafate → Puerto Natales</td><td>Terça, quinta e sábado</td><td>16h30 (de novembro a março)</td></tr>
+<tr><td>Puerto Natales → El Calafate</td><td>Conforme a temporada</td><td>7h30 e, de outubro a abril, também 15h30</td></tr>
+</tbody>
+</table></div>
+<p>O ônibus das 8h chega a Puerto Natales por volta das 14h e permite conectar no mesmo dia com os ônibus para Punta Arenas. O das 16h30 chega à noite, então reserve a hospedagem em Natales com antecedência.</p>
+<p>Além da Bus-Sur, agências de El Calafate vendem passagens de outros serviços internacionais com saídas diárias (por exemplo, às 8h e 11h45) e preços em pesos argentinos; em outubro-dezembro de 2026 custavam cerca de ARS 90.000 por trecho. Confirme a empresa, o tipo de assento e se o preço inclui a taxa de embarque.</p>
+
+<h2>Quanto custa</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Item</th><th>Preço</th></tr></thead>
+<tbody>
+<tr><td>Bus-Sur semileito, um trecho (alta temporada 2026-2027)</td><td>CLP 51.000</td></tr>
+<tr><td>Bus-Sur leito, um trecho</td><td>CLP 64.000</td></tr>
+<tr><td>Taxa municipal de embarque no terminal de El Calafate</td><td>ARS 4.000 (dinheiro)</td></tr>
+</tbody>
+</table></div>
+<p>As passagens são vendidas no site da empresa, no seu escritório do terminal ou em agências. Em janeiro e fevereiro as vagas esgotam: compre com vários dias de antecedência.</p>
+
+<h2>Como é a travessia da fronteira</h2>
+<p>De El Calafate o ônibus segue para o sul pela Rota 40, cruzando a estepe até o posto de Cancha Carrera, a cerca de duas horas e meia, onde se faz a saída da Argentina. Alguns quilômetros depois fica o controle chileno de Río Don Guillermo, junto a Cerro Castillo, com migração, alfândega e inspeção do SAG (Serviço Agrícola e Pecuário). De lá falta cerca de uma hora até Puerto Natales.</p>
+<p>Os trâmites levam de meia hora a bem mais na alta temporada, conforme quantos ônibus e carros chegam juntos. Todos descem com a bagagem de mão e, no posto chileno, a bagagem do bagageiro costuma passar pelo raio X.</p>
+
+<h3>Documentos</h3>
+<ul>
+<li><strong>Brasileiros:</strong> passaporte ou RG em bom estado, conforme os acordos do Mercosul; confirme os requisitos antes de viajar. Guarde o comprovante de entrada na Argentina.</li>
+<li><strong>Outros estrangeiros:</strong> passaporte; algumas nacionalidades precisam de visto para o Chile.</li>
+<li><strong>Menores:</strong> verifique as autorizações exigidas antes de viajar.</li>
+</ul>
+
+<h3>O que não se pode levar ao Chile</h3>
+<p>O Chile controla com muito rigor a entrada de produtos de origem animal e vegetal para proteger sua agropecuária. Não leve frutas, verduras, carnes, frios, laticínios, mel, sementes nem plantas. Qualquer produto desse tipo deve ser declarado no formulário do SAG; se você declarar e não for permitido, ele é descartado sem multa, mas não declarar pode render uma multa alta. O mais simples: coma o que for fresco antes de sair e leve lanches embalados.</p>
 
 <h2>De carro</h2>
-<p>Dirigir dá liberdade para parar onde quiser e entrar no parque sem depender de horários. A estrada é asfaltada em quase todo o percurso, mas vale prestar atenção em alguns pontos:</p>
+<p>Dá para cruzar com carro próprio ou alugado, mas com documentação especial: o carro argentino precisa do formulário de saída e, se for alugado, da autorização da locadora para entrar no Chile, que costuma ter custo extra e deve ser pedida com antecedência. Também é obrigatório o seguro para circular no Chile. Abasteça em El Calafate.</p>
+
+<h2>De Puerto Natales a Torres del Paine</h2>
+<p>Puerto Natales é a base para Torres del Paine. Do terminal rodoviário saem ônibus regulares ao parque (Laguna Amarga, Pudeto, sede administrativa e Lago Grey), com saídas cedo de manhã e no começo da tarde. A entrada do parque é comprada antes, só pela internet, na plataforma oficial da CONAF. Todos os detalhes no <a href="/pt/blog/circuito-w-torres-del-paine.html">guia do Circuito W</a>.</p>
+<p>Com os horários do ônibus internacional, o normal é dormir uma noite em Puerto Natales e entrar no parque no dia seguinte. Procure <a href="https://www.booking.com/city/cl/puerto-natales.html">hospedagem em Puerto Natales no Booking</a>.</p>
+
+<h2>Dá para ir e voltar no mesmo dia?</h2>
+<p>Há passeios de dia inteiro de El Calafate a Torres del Paine, com saída de madrugada e volta à noite. São muitas horas de estrada e pouco tempo no parque, mas servem se você só quer ver as paisagens principais. Compare-os nos <a href="https://www.getyourguide.com/torres-del-paine-l177394/">passeios a Torres del Paine no GetYourGuide</a>.</p>
+
+<h2>Exemplo de orçamento por pessoa</h2>
 <ul>
-<li><strong>Carro alugado:</strong> nem todas as locadoras permitem cruzar para o Chile. As que permitem pedem aviso prévio e entregam uma autorização especial para a fronteira; além disso, é preciso um seguro válido no Chile. Peça com tempo.</li>
-<li><strong>Combustível:</strong> os postos de gasolina são escassos na estepe. Encha o tanque em El Calafate.</li>
-<li><strong>Horário das fronteiras:</strong> os postos de fronteira têm horários de atendimento que podem mudar conforme a temporada. Confira antes de sair para não encontrar a passagem fechada.</li>
-<li><strong>Vento e fauna:</strong> as rajadas laterais são fortes e é comum cruzar com guanacos e emas perto da estrada.</li>
+<li><strong>Ida e volta na Bus-Sur semileito:</strong> 2 × CLP 51.000 = CLP 102.000, mais ARS 4.000 de taxa em El Calafate.</li>
+<li><strong>Mais a entrada de vários dias em Torres del Paine (estrangeiro):</strong> CLP 48.500.</li>
 </ul>
 
-<h2>A entrada no parque</h2>
-<p>O ingresso para Torres del Paine é comprado com antecedência no site oficial da CONAF. Ele chega por e-mail com um código QR que os guarda-parques escaneiam na entrada, então leve no celular com bateria ou impresso. Atenção: a data de entrada não pode ser alterada depois da compra. Consulte a tarifa vigente antes de viajar.</p>
-<p>Se você pretende fazer o circuito W ou o O, lembre que os refúgios e campings do percurso também precisam ser reservados com antecedência.</p>
+<h2>Perguntas frequentes</h2>
+<h3>Quanto tempo leva o ônibus de El Calafate a Puerto Natales?</h3>
+<p>De 5 a 6 horas, conforme a espera na fronteira.</p>
+<h3>Há ônibus todos os dias?</h3>
+<p>Na alta temporada, a Bus-Sur sai seis dias por semana (quarta, sexta e domingo às 8h, e terça, quinta e sábado às 16h30 de novembro a março). As agências vendem outros serviços diários.</p>
+<h3>Dá para pagar em pesos argentinos?</h3>
+<p>A taxa de embarque de El Calafate, sim, em dinheiro. As tarifas da Bus-Sur estão em pesos chilenos; confira as formas de pagamento ao comprar.</p>
+<h3>Posso levar um sanduíche?</h3>
+<p>Melhor não: se tiver frios, queijo ou verdura fresca, entra nos produtos proibidos. Leve lanches embalados e, na dúvida, declare.</p>
 
 <h2>Dicas práticas</h2>
 <ul>
-<li><strong>Deixe uma folga:</strong> a fronteira, o vento ou a neve podem atrasar a viagem; não marque um passeio para o mesmo dia da travessia.</li>
-<li><strong>Termine as frutas antes de sair:</strong> melhor comer no ônibus o que não pode entrar do que jogar fora na fronteira.</li>
-<li><strong>Leve alguns pesos chilenos:</strong> em Puerto Natales usa-se a moeda local, embora muitos lugares aceitem cartão.</li>
-<li><strong>Some um dia:</strong> o clima da Patagônia é instável; um dia a mais no parque aumenta as chances de ver as Torres sem nuvens.</li>
-<li><strong>Prepare o celular:</strong> ao cruzar a rede muda; ative o roaming ou baixe mapas offline antes de sair.</li>
+<li><strong>Pesos chilenos:</strong> leve algum dinheiro para o primeiro dia em Natales.</li>
+<li><strong>Celular:</strong> confira o roaming ou compre um chip chileno; no caminho quase não há sinal.</li>
+<li><strong>Fuso horário:</strong> Chile e Argentina podem ter horários diferentes em parte do ano; confirme a hora local de chegada.</li>
+<li><strong>Agasalho à mão:</strong> na fronteira se desce do ônibus e costuma ventar muito.</li>
 </ul>
+
+<h3>Fontes</h3>
+<p class="article-sources">Horários, tarifas e taxa de embarque: <a href="https://www.bussur.com/destinos/" rel="nofollow noopener" target="_blank">Bus-Sur</a> (catálogo de alta temporada 2026-2027). Serviços diários vendidos por agências: tarifas de agências de El Calafate (outubro-dezembro de 2026). Passagem de fronteira e tempos: guias de viagem de Puerto Natales (2026). Produtos proibidos: normas do Serviço Agrícola e Pecuário (SAG) do Chile.</p>
