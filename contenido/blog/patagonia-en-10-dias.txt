@@ -4,189 +4,295 @@ image_author: Todor Bozhinov (CC BY-SA 4.0)
 image_source: https://commons.wikimedia.org/wiki/File:Fitz_Roy_Chalten_Argentina_Todor_Bozhinov_2013.jpg
 emoji: 🗺️
 date: 2026-12-09
+updated: 2026-12-10
 
 === es
-title: Patagonia en 10 días: itinerario por el sur, día por día
-meta: Itinerario de 10 días por la Patagonia: Perito Moreno, trekking en El Chaltén, Torres del Paine y Ushuaia. Día por día, con alternativas y consejos.
-excerpt: Diez días alcanzan para conocer lo esencial del sur de la Patagonia: glaciares, montañas y el fin del mundo. Te proponemos un itinerario día por día, con alternativas según tu ritmo.
+title: Patagonia en 10 días: itinerario día por día con costos 2026-2027
+meta: Itinerario de 10 días por la Patagonia sur: Perito Moreno, El Chaltén, Torres del Paine y Ushuaia, con traslados, horarios, entradas y presupuesto 2026-2027.
+excerpt: Un itinerario de diez días por El Calafate, El Chaltén, Torres del Paine y Ushuaia, con los traslados, horarios y entradas de la temporada 2026-2027 y un presupuesto de actividades.
 category: Consejos prácticos
-read_time: 9
+read_time: 12
 ---
-<h2>Antes de empezar: cómo pensar el viaje</h2>
-<p>La Patagonia es enorme y las distancias engañan en el mapa. Con diez días, lo más razonable es elegir una región y recorrerla bien, en vez de intentar verlo todo. Este itinerario se concentra en el sur: El Calafate, El Chaltén, Torres del Paine y Ushuaia, que reúnen los paisajes más famosos de la región.</p>
-<p>La lógica es simple: llegar en avión a El Calafate, moverse por tierra entre El Calafate, El Chaltén y Puerto Natales, y volar a Ushuaia para el cierre. Al final te dejamos alternativas si preferís otro ritmo o la región de los lagos.</p>
+<p class="article-updated"><strong>Datos actualizados en diciembre de 2026.</strong> Precios en pesos argentinos (ARS) y chilenos (CLP) de la temporada 2026-2027, tomados de Parques Nacionales, CONAF y las empresas de transporte y excursiones. Cada tramo enlaza a la guía con todos los detalles y las fuentes.</p>
+
+<h2>Cómo pensar el viaje</h2>
+<p>La Patagonia es enorme y las distancias engañan en el mapa. Con diez días lo razonable es concentrarse en una región. Este itinerario recorre el sur: llegada en avión a El Calafate, traslados por tierra entre El Calafate, El Chaltén y Puerto Natales, y vuelo a Ushuaia para el cierre. Funciona mejor de octubre a abril.</p>
+
+<h2>El itinerario de un vistazo</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Día</th><th>Plan</th><th>Dormís en</th></tr></thead>
+<tbody>
+<tr><td>1</td><td>Llegada a El Calafate</td><td>El Calafate</td></tr>
+<tr><td>2</td><td>Glaciar Perito Moreno</td><td>El Calafate</td></tr>
+<tr><td>3</td><td>Colectivo a El Chaltén y caminata corta</td><td>El Chaltén</td></tr>
+<tr><td>4</td><td>Laguna de los Tres (Fitz Roy)</td><td>El Chaltén</td></tr>
+<tr><td>5</td><td>Laguna Torre y vuelta a El Calafate</td><td>El Calafate</td></tr>
+<tr><td>6</td><td>Bus a Puerto Natales</td><td>Puerto Natales</td></tr>
+<tr><td>7</td><td>Torres del Paine</td><td>Puerto Natales</td></tr>
+<tr><td>8</td><td>Bus a El Calafate y vuelo a Ushuaia</td><td>Ushuaia</td></tr>
+<tr><td>9</td><td>Canal Beagle y Museo del Presidio</td><td>Ushuaia</td></tr>
+<tr><td>10</td><td>Parque Nacional Tierra del Fuego y regreso</td><td>—</td></tr>
+</tbody>
+</table></div>
 
 <h2>Día 1: llegada a El Calafate</h2>
-<p>El Calafate tiene aeropuerto con vuelos desde Buenos Aires y otras ciudades. El primer día conviene tomarlo con calma: instalarte, recorrer la avenida principal y caminar hasta la costa del lago Argentino. Si te quedan energías, la Reserva Laguna Nimez, a pocas cuadras del centro, es un buen paseo para ver aves.</p>
+<p>Tomalo con calma: instalate, recorré la avenida del Libertador y caminá hasta la costa del lago Argentino. Comprá ese mismo día el pasaje de colectivo a El Chaltén para el día 3 y el de Bus-Sur a Puerto Natales para el día 6: en temporada alta se agotan.</p>
 
 <h2>Día 2: Glaciar Perito Moreno</h2>
-<p>El gran clásico. El glaciar queda a unos 80 kilómetros de El Calafate y se visita en el día, en excursión, bus regular o auto. Dedicale varias horas a las pasarelas: los desprendimientos de hielo no tienen horario y la paciencia tiene premio. Si podés, sumá una navegación frente a la pared de hielo o una caminata con crampones, que conviene reservar con anticipación.</p>
+<p>El glaciar está a unos 80 km. El colectivo regular desde la terminal sale a la mañana (por ejemplo, a las 8:30, con regreso a las 14:30) y costaba entre $65.000 y $80.000 ida y vuelta en diciembre de 2026. La entrada al Parque Nacional Los Glaciares cuesta $50.000 para extranjeros y $25.000 para argentinos. Si sumás el Safari Náutico, son $80.000 más. <strong>Truco:</strong> como en los días 4 y 5 vas a pagar la entrada a la zona norte del mismo parque, comprá el Flexipass de 3 días ($100.000 general, $50.000 nacional), que vale para las dos zonas y te ahorra un día de entrada. Todo el detalle en la <a href="/blog/glaciar-perito-moreno-guia-completa.html">guía del Perito Moreno</a>.</p>
 
 <h2>Día 3: de El Calafate a El Chaltén</h2>
-<p>El Chaltén está a unos 215 kilómetros y se llega en alrededor de tres horas por un camino asfaltado, con el Fitz Roy apareciendo en el horizonte. Si salís temprano, por la tarde podés hacer una caminata corta, como el mirador de los Cóndores o el de las Águilas, para tener una primera vista del pueblo y las montañas.</p>
+<p>Son unos 215 km y alrededor de tres horas. En temporada alta hay siete salidas diarias desde El Calafate (la primera a las 8:00) de Cal Tur, Chaltén Travel y TAQSA, a $70.000 por tramo (octubre de 2026) más la tasa de terminal. Por la tarde, una caminata corta a los miradores de los Cóndores y las Águilas o a Laguna Capri. Horarios completos en <a href="/blog/como-ir-de-el-calafate-a-el-chalten.html">cómo ir de El Calafate a El Chaltén</a>.</p>
 
-<h2>Días 4 y 5: trekking en El Chaltén</h2>
-<p>La Capital Nacional del Trekking tiene senderos para todos los niveles, y casi todos salen caminando desde el pueblo. Los dos grandes clásicos son:</p>
-<ul>
-<li><strong>Laguna de los Tres:</strong> la caminata más famosa, hasta los pies del Fitz Roy. Es un día largo y la última hora es una subida exigente.</li>
-<li><strong>Laguna Torre:</strong> un recorrido más llano hasta una laguna con témpanos y el Cerro Torre de fondo, si las nubes lo permiten.</li>
-</ul>
-<p>Tener dos días te da margen: el clima en El Chaltén cambia rápido y las montañas a veces se esconden. Si un día amanece nublado, cambiá el orden y dejá la Laguna de los Tres para cuando esté despejado.</p>
+<h2>Día 4: Laguna de los Tres</h2>
+<p>El día grande: unos 20 km ida y vuelta, entre 8 y 10 horas, con una última hora de subida muy empinada hasta el pie del Fitz Roy. Salí temprano. La entrada a los senderos se compra solo por internet (o con el Flexipass que ya tenés). Ver la <a href="/blog/trekking-fitz-roy-el-chalten.html">guía de trekking al Fitz Roy</a>.</p>
 
-<h2>Día 6: de vuelta a El Calafate y cruce a Puerto Natales</h2>
-<p>Volvés a El Calafate y seguís hacia Puerto Natales, en Chile, la base para visitar Torres del Paine. El cruce es por tierra y tiene trámites de migración y aduana en los dos países, así que es un día de traslado. Otra opción es volver de El Chaltén a El Calafate el día 5 por la tarde y cruzar a Chile temprano el día 6, para llegar con tiempo a Puerto Natales.</p>
+<h2>Día 5: Laguna Torre y regreso</h2>
+<p>Por la mañana, Laguna Torre (9 km de ida, unas 3 horas) o, si el día anterior estuvo nublado, invertí el orden y hacé hoy la Laguna de los Tres. Tomá el colectivo de las 18:00 de vuelta a El Calafate.</p>
+
+<h2>Día 6: cruce a Puerto Natales</h2>
+<p>Bus-Sur sale de la terminal de El Calafate a las 8:00 los miércoles, viernes y domingos todo el año, y a las 16:30 los martes, jueves y sábados de noviembre a marzo. El viaje lleva de 5 a 6 horas con el paso de frontera de Cancha Carrera–Río Don Guillermo, y cuesta desde CLP 51.000 en semicama más ARS 4.000 de tasa de embarque. No lleves frutas, verduras, carnes ni lácteos: Chile los controla. Ajustá el orden del viaje según los días de salida. Más en la <a href="/blog/como-cruzar-de-el-calafate-a-torres-del-paine.html">guía del cruce a Puerto Natales</a>.</p>
 
 <h2>Día 7: Torres del Paine</h2>
-<p>Con un solo día, lo más práctico es una excursión de día completo que recorre los miradores principales del parque: el lago Pehoé, los Cuernos del Paine, el Salto Grande y vistas a las Torres. Si te gusta caminar, otra opción es la caminata hasta la base de las Torres, larga y exigente, saliendo muy temprano. Para el Circuito W completo necesitás cuatro o cinco días.</p>
+<p>Con un solo día, lo práctico es una excursión de día completo por los miradores (lago Pehoé, Cuernos del Paine, Salto Grande) o el bus temprano hasta Laguna Amarga para caminar a la base de las Torres, respetando el horario límite de ingreso de CONAF (10:00 en verano). La entrada diaria para extranjeros costaba CLP 32.400 y se compra solo por internet, antes de ir. Si te gusta caminar, en la <a href="/blog/circuito-w-torres-del-paine.html">guía del Circuito W</a> tenés tramos, horarios y costos.</p>
 
 <h2>Día 8: regreso a El Calafate y vuelo a Ushuaia</h2>
-<p>Volvés por tierra a El Calafate y tomás un vuelo a Ushuaia. Ojo con los horarios: los vuelos entre las dos ciudades no son diarios en todas las épocas, así que conviene definir este tramo antes de armar el resto. Si no hay vuelo conveniente, podés volar a Ushuaia el día 9 y acortar ahí.</p>
+<p>Bus-Sur sale de Puerto Natales a las 7:30 y, de octubre a abril, también a las 15:30. Ojo: los vuelos entre El Calafate y Ushuaia no son diarios en todas las épocas. Definí este tramo antes que el resto y, si no cierra, volá de El Calafate a Ushuaia vía Buenos Aires o cambiá el orden del viaje.</p>
 
-<h2>Día 9: navegación por el canal Beagle</h2>
-<p>La navegación por el canal Beagle es la salida más clásica de Ushuaia: islas con lobos marinos y aves, el faro Les Eclaireurs y, según la excursión y la temporada, la pingüinera de isla Martillo. Por la tarde, recorré la costanera y el centro.</p>
+<h2>Día 9: Canal Beagle y Museo del Presidio</h2>
+<p>Por la mañana, el Museo Marítimo y del Presidio ($50.000 adultos desde octubre de 2026). Por la tarde, navegación por el Canal Beagle al faro Les Éclaireurs y la Isla de los Lobos ($130.000 a $160.000) o, de noviembre a marzo, la salida con pingüinera de Isla Martillo (desde $230.000). Comparativa completa en la <a href="/blog/canal-beagle-navegaciones-y-que-se-ve.html">guía del Canal Beagle</a>.</p>
 
-<h2>Día 10: Parque Nacional Tierra del Fuego y regreso</h2>
-<p>El parque queda a pocos kilómetros de Ushuaia y se puede recorrer en medio día: la bahía Lapataia, donde termina la Ruta Nacional 3, el lago Roca y la Senda Costera. Si tu vuelo de regreso es por la tarde, alcanza para una visita sin apuro.</p>
+<h2>Día 10: Parque Nacional Tierra del Fuego</h2>
+<p>A 12 km de Ushuaia. Entrada: $40.000 extranjeros, $18.000 argentinos. Con medio día alcanza para la Senda Costera (de noviembre a abril), Lapataia y Laguna Negra antes del vuelo de regreso. Ver la <a href="/blog/parque-nacional-tierra-del-fuego.html">guía del parque</a>.</p>
+
+<h2>Presupuesto de actividades y traslados terrestres (extranjero adulto)</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Concepto</th><th>Costo aproximado</th></tr></thead>
+<tbody>
+<tr><td>Flexipass 3 días Los Glaciares (Perito Moreno + El Chaltén)</td><td>ARS 100.000</td></tr>
+<tr><td>Colectivo al Perito Moreno, ida y vuelta</td><td>ARS 65.000 a 80.000</td></tr>
+<tr><td>Safari Náutico (opcional)</td><td>ARS 80.000</td></tr>
+<tr><td>Colectivo El Calafate – El Chaltén, ida y vuelta, con tasas</td><td>Unos ARS 146.000</td></tr>
+<tr><td>Bus-Sur El Calafate – Puerto Natales, ida y vuelta</td><td>CLP 102.000 + ARS 4.000</td></tr>
+<tr><td>Entrada diaria Torres del Paine</td><td>CLP 32.400</td></tr>
+<tr><td>Navegación Canal Beagle</td><td>ARS 130.000 a 160.000</td></tr>
+<tr><td>Museo Marítimo y del Presidio</td><td>ARS 50.000</td></tr>
+<tr><td>Parque Nacional Tierra del Fuego</td><td>ARS 40.000</td></tr>
+</tbody>
+</table></div>
+<p>A eso hay que sumar los vuelos (Buenos Aires – El Calafate, El Calafate – Ushuaia y Ushuaia – Buenos Aires), el alojamiento, las comidas y la excursión a Torres del Paine si no vas por tu cuenta. Para un argentino, las entradas a parques argentinos cuestan la mitad o menos.</p>
 
 <h2>Alternativas según tu ritmo</h2>
-<h3>Si querés menos traslados</h3>
-<p>Sacá Torres del Paine y sumá un día más en El Chaltén y otro en El Calafate, con una navegación a los glaciares Upsala y Spegazzini o una visita a una estancia.</p>
-<h3>Si te gusta el trekking</h3>
-<p>Cambiá Ushuaia por el Circuito W completo en Torres del Paine. Con diez días te alcanza para El Calafate, El Chaltén y la W.</p>
-<h3>Si preferís la región de los lagos</h3>
-<p>Otra forma de usar diez días es en el norte de la Patagonia: Bariloche, Villa La Angostura, el Camino de los Siete Lagos, San Martín de los Andes y El Bolsón, con menos vuelos y más ruta.</p>
+<ul>
+<li><strong>Menos traslados:</strong> sacá Torres del Paine y sumá un día en El Chaltén y otro en El Calafate, con una navegación a los glaciares Upsala y Spegazzini.</li>
+<li><strong>Más trekking:</strong> cambiá Ushuaia por el Circuito W completo (cuatro o cinco días) en Torres del Paine.</li>
+<li><strong>Región de los lagos:</strong> otra forma de usar diez días es el norte de la Patagonia: Bariloche, el <a href="/blog/camino-de-los-siete-lagos.html">Camino de los Siete Lagos</a>, San Martín de los Andes y El Bolsón, con menos vuelos.</li>
+</ul>
 
 <h2>Cuándo hacer este itinerario</h2>
-<p>Funciona mejor entre octubre y abril, con los días largos y todos los servicios abiertos. En invierno, El Chaltén y Torres del Paine tienen muchos servicios cerrados y senderos limitados, así que convendría otro recorrido.</p>
+<p>De octubre a abril, con días largos y todos los servicios abiertos. Diciembre a febrero es la temporada más cara y concurrida; noviembre y marzo tienen un buen equilibrio. En invierno, El Chaltén y Torres del Paine tienen servicios y senderos limitados. Más detalles en <a href="/blog/cuando-viajar-a-la-patagonia.html">cuándo viajar a la Patagonia</a>.</p>
 
 <h2>Consejos prácticos</h2>
 <ul>
-<li><strong>Reservá primero lo que se agota:</strong> los vuelos internos, el alojamiento en El Chaltén y las caminatas sobre el glaciar.</li>
-<li><strong>Revisá la documentación para Chile</strong> según tu nacionalidad antes de viajar.</li>
-<li><strong>Dejá margen para el clima:</strong> no pongas el día más importante justo antes de un vuelo.</li>
-<li><strong>Vestite en capas:</strong> en un mismo día vas a tener sol, viento y frío.</li>
+<li><strong>Reservá primero lo que se agota:</strong> el vuelo El Calafate – Ushuaia, el Bus-Sur y el alojamiento en El Chaltén.</li>
+<li><strong>Dejá margen de clima:</strong> el viento suspende navegaciones y tapa el Fitz Roy; los días de El Chaltén son intercambiables.</li>
+<li><strong>Llevá pesos chilenos y argentinos en efectivo</strong> para tasas de terminal y shuttles.</li>
+<li><strong>Buscá alojamiento con tiempo:</strong> <a href="https://www.booking.com/city/ar/el-calafate.html">El Calafate</a>, <a href="https://www.booking.com/city/ar/el-chalten.html">El Chaltén</a>, <a href="https://www.booking.com/city/cl/puerto-natales.html">Puerto Natales</a> y <a href="https://www.booking.com/city/ar/ushuaia.html">Ushuaia</a> en Booking.</li>
 </ul>
+
+<h3>Fuentes</h3>
+<p class="article-sources">Entradas a parques argentinos y Flexipass: <a href="https://www.argentina.gob.ar/parquesnacionales/tarifas" rel="nofollow noopener" target="_blank">Parques Nacionales</a> (desde el 1/6/2026). Torres del Paine: <a href="https://www.pasesparques.cl/en/torres-del-paine-300/parque-nacional-torres-del-paine-3412" rel="nofollow noopener" target="_blank">Pases Parques (CONAF)</a>. Bus-Sur: <a href="https://www.bussur.com/destinos/" rel="nofollow noopener" target="_blank">catálogo 2026-2027</a>. Colectivos a El Chaltén: portal de turismo de El Chaltén (octubre de 2026). Excursiones, museo y navegaciones: ver las fuentes de cada guía enlazada.</p>
 
 === en
-title: Patagonia in 10 days: a day-by-day itinerary of the south
-meta: A 10-day Patagonia itinerary: Perito Moreno, hiking in El Chaltén, Torres del Paine and Ushuaia. Day by day, with alternatives and tips.
-excerpt: Ten days is enough to see the essentials of southern Patagonia: glaciers, mountains and the end of the world. Here's a day-by-day itinerary, with alternatives to suit your pace.
+title: Patagonia in 10 days: day-by-day itinerary with 2026-2027 costs
+meta: A 10-day southern Patagonia itinerary: Perito Moreno, El Chaltén, Torres del Paine and Ushuaia, with transfers, times, entry fees and a 2026-2027 budget.
+excerpt: A ten-day itinerary through El Calafate, El Chaltén, Torres del Paine and Ushuaia, with 2026-2027 transfers, times and entry fees and an activity budget.
 category: Practical tips
-read_time: 9
+read_time: 12
 ---
-<h2>Before you start: how to think about the trip</h2>
-<p>Patagonia is huge and distances are deceptive on the map. With ten days, the sensible approach is to pick one region and see it properly, rather than trying to cover everything. This itinerary focuses on the south: El Calafate, El Chaltén, Torres del Paine and Ushuaia, which bring together the region's most famous landscapes.</p>
-<p>The logic is simple: fly into El Calafate, travel overland between El Calafate, El Chaltén and Puerto Natales, and fly to Ushuaia to finish. At the end you'll find alternatives if you prefer a different pace or the Lake District.</p>
+<p class="article-updated"><strong>Information updated in December 2026.</strong> Prices in Argentine pesos (ARS) and Chilean pesos (CLP) for the 2026-2027 season, from National Parks, CONAF and transport and tour companies. Each leg links to the guide with full details and sources.</p>
+
+<h2>How to approach the trip</h2>
+<p>Patagonia is huge and distances are deceptive on the map. With ten days it makes sense to focus on one region. This itinerary covers the south: fly into El Calafate, travel overland between El Calafate, El Chaltén and Puerto Natales, and fly to Ushuaia to finish. It works best from October to April.</p>
+
+<h2>The itinerary at a glance</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Day</th><th>Plan</th><th>Overnight</th></tr></thead>
+<tbody>
+<tr><td>1</td><td>Arrive in El Calafate</td><td>El Calafate</td></tr>
+<tr><td>2</td><td>Perito Moreno Glacier</td><td>El Calafate</td></tr>
+<tr><td>3</td><td>Bus to El Chaltén and a short hike</td><td>El Chaltén</td></tr>
+<tr><td>4</td><td>Laguna de los Tres (Fitz Roy)</td><td>El Chaltén</td></tr>
+<tr><td>5</td><td>Laguna Torre and back to El Calafate</td><td>El Calafate</td></tr>
+<tr><td>6</td><td>Bus to Puerto Natales</td><td>Puerto Natales</td></tr>
+<tr><td>7</td><td>Torres del Paine</td><td>Puerto Natales</td></tr>
+<tr><td>8</td><td>Bus to El Calafate and flight to Ushuaia</td><td>Ushuaia</td></tr>
+<tr><td>9</td><td>Beagle Channel and Prison Museum</td><td>Ushuaia</td></tr>
+<tr><td>10</td><td>Tierra del Fuego National Park and departure</td><td>—</td></tr>
+</tbody>
+</table></div>
 
 <h2>Day 1: arrive in El Calafate</h2>
-<p>El Calafate has an airport with flights from Buenos Aires and other cities. Take the first day easy: settle in, stroll the main avenue and walk down to the shore of Lake Argentino. If you have energy left, the Laguna Nimez reserve, a few blocks from the centre, is a nice walk for birdwatching.</p>
+<p>Take it easy: settle in, stroll along Avenida del Libertador and walk down to the shore of Lake Argentino. Buy your bus ticket to El Chaltén for day 3 and your Bus-Sur ticket to Puerto Natales for day 6 the same day: in high season they sell out.</p>
 
 <h2>Day 2: Perito Moreno Glacier</h2>
-<p>The great classic. The glacier is about 80 kilometres from El Calafate and is visited as a day trip, by tour, regular bus or car. Spend several hours on the walkways: ice falls keep no schedule and patience pays off. If you can, add a boat trip in front of the ice wall or a crampon walk, which is best booked ahead.</p>
+<p>The glacier is about 80 km away. The scheduled bus from the terminal leaves in the morning (for example at 8:30, returning at 14:30) and cost ARS 65,000 to 80,000 round trip in December 2026. Los Glaciares National Park entry is ARS 50,000 for foreign visitors. The Safari Náutico boat trip adds ARS 80,000. <strong>Tip:</strong> since on days 4 and 5 you will pay entry to the northern section of the same park, buy the 3-day Flexipass (ARS 100,000 general), valid in both sections, which saves you a day's entry. All details in our <a href="/en/blog/glaciar-perito-moreno-guia-completa.html">Perito Moreno guide</a>.</p>
 
 <h2>Day 3: El Calafate to El Chaltén</h2>
-<p>El Chaltén is about 215 kilometres away, around three hours on a paved road, with Mount Fitz Roy appearing on the horizon. If you leave early, you can do a short hike in the afternoon, such as the Cóndores or Águilas viewpoints, for a first look at the town and the mountains.</p>
+<p>About 215 km and three hours. In high season there are seven daily departures from El Calafate (the first at 8:00) by Cal Tur, Chaltén Travel and TAQSA, at ARS 70,000 one way (October 2026) plus the terminal fee. In the afternoon, a short walk to the Cóndores and Águilas viewpoints or Laguna Capri. Full timetable in our <a href="/en/blog/como-ir-de-el-calafate-a-el-chalten.html">El Calafate to El Chaltén guide</a>.</p>
 
-<h2>Days 4 and 5: hiking in El Chaltén</h2>
-<p>Argentina's National Trekking Capital has trails for every level, and almost all of them start on foot from town. The two big classics are:</p>
-<ul>
-<li><strong>Laguna de los Tres:</strong> the most famous hike, to the foot of Fitz Roy. It's a long day and the last hour is a demanding climb.</li>
-<li><strong>Laguna Torre:</strong> a flatter route to a lake with icebergs and Cerro Torre behind it, if the clouds allow.</li>
-</ul>
-<p>Two days give you some slack: the weather in El Chaltén changes fast and the mountains sometimes hide. If one day dawns cloudy, swap the order and save Laguna de los Tres for a clear day.</p>
+<h2>Day 4: Laguna de los Tres</h2>
+<p>The big day: about 20 km round trip, 8 to 10 hours, with a very steep final hour to the foot of Fitz Roy. Start early. Trail tickets are sold online only (or use the Flexipass you already have). See our <a href="/en/blog/trekking-fitz-roy-el-chalten.html">Fitz Roy trek guide</a>.</p>
 
-<h2>Day 6: back to El Calafate and on to Puerto Natales</h2>
-<p>Head back to El Calafate and continue to Puerto Natales, in Chile, the base for visiting Torres del Paine. The crossing is overland, with immigration and customs formalities in both countries, so it's a travel day. Another option is to return from El Chaltén to El Calafate on the afternoon of day 5 and cross into Chile early on day 6, to reach Puerto Natales with time to spare.</p>
+<h2>Day 5: Laguna Torre and back</h2>
+<p>In the morning, Laguna Torre (9 km one way, about 3 hours) or, if yesterday was cloudy, swap the order and do Laguna de los Tres today. Take the 18:00 bus back to El Calafate.</p>
+
+<h2>Day 6: cross to Puerto Natales</h2>
+<p>Bus-Sur leaves El Calafate terminal at 8:00 on Wednesdays, Fridays and Sundays all year, and at 16:30 on Tuesdays, Thursdays and Saturdays from November to March. The trip takes 5 to 6 hours including the Cancha Carrera–Río Don Guillermo border crossing, and costs from CLP 51,000 semi-sleeper plus a ARS 4,000 boarding fee. Do not carry fruit, vegetables, meat or dairy: Chile checks for them. Adjust the order of your trip to the departure days. More in our <a href="/en/blog/como-cruzar-de-el-calafate-a-torres-del-paine.html">Puerto Natales crossing guide</a>.</p>
 
 <h2>Day 7: Torres del Paine</h2>
-<p>With just one day, the most practical option is a full-day tour of the park's main viewpoints: Lake Pehoé, the Cuernos del Paine, Salto Grande and views of the Towers. If you like hiking, another option is the long, demanding walk to the base of the Towers, setting off very early. The full W Trek takes four or five days.</p>
+<p>With one day, the practical choice is a full-day tour of the viewpoints (Lake Pehoé, Cuernos del Paine, Salto Grande) or the early bus to Laguna Amarga to hike to the base of the Towers, respecting CONAF's latest start time (10:00 in summer). The foreign-visitor day ticket cost CLP 32,400 and is sold online only, in advance. If you love hiking, our <a href="/en/blog/circuito-w-torres-del-paine.html">W Trek guide</a> has sections, times and costs.</p>
 
 <h2>Day 8: back to El Calafate and fly to Ushuaia</h2>
-<p>Return overland to El Calafate and catch a flight to Ushuaia. Watch the schedules: flights between the two cities don't run daily at all times of year, so it's worth fixing this leg before planning the rest. If there's no convenient flight, you can fly to Ushuaia on day 9 and shorten your stay there.</p>
+<p>Bus-Sur leaves Puerto Natales at 7:30 and, from October to April, also at 15:30. Note that flights between El Calafate and Ushuaia do not run daily in every season. Fix this leg before the rest and, if it does not work, fly El Calafate – Ushuaia via Buenos Aires or change the order of the trip.</p>
 
-<h2>Day 9: Beagle Channel boat trip</h2>
-<p>A Beagle Channel boat trip is Ushuaia's classic outing: islands with sea lions and seabirds, the Les Eclaireurs lighthouse and, depending on the tour and the season, the penguin colony on Martillo Island. In the afternoon, explore the waterfront and the town centre.</p>
+<h2>Day 9: Beagle Channel and Prison Museum</h2>
+<p>In the morning, the Maritime and Prison Museum (ARS 50,000 for adults since October 2026). In the afternoon, a Beagle Channel cruise to Les Éclaireurs lighthouse and Sea Lion Island (ARS 130,000 to 160,000) or, from November to March, the Martillo Island penguin trip (from ARS 230,000). Full comparison in our <a href="/en/blog/canal-beagle-navegaciones-y-que-se-ve.html">Beagle Channel guide</a>.</p>
 
-<h2>Day 10: Tierra del Fuego National Park and home</h2>
-<p>The park is a few kilometres from Ushuaia and can be explored in half a day: Lapataia Bay, where National Route 3 ends, Lake Roca and the Coastal Trail. If your flight home is in the afternoon, there's enough time for an unhurried visit.</p>
+<h2>Day 10: Tierra del Fuego National Park</h2>
+<p>12 km from Ushuaia. Entry: ARS 40,000 for foreign visitors. Half a day is enough for the Coastal Trail (November to April), Lapataia and Laguna Negra before your flight home. See our <a href="/en/blog/parque-nacional-tierra-del-fuego.html">park guide</a>.</p>
+
+<h2>Activity and ground-transport budget (foreign adult)</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Item</th><th>Approximate cost</th></tr></thead>
+<tbody>
+<tr><td>3-day Los Glaciares Flexipass (Perito Moreno + El Chaltén)</td><td>ARS 100,000</td></tr>
+<tr><td>Bus to Perito Moreno, round trip</td><td>ARS 65,000 to 80,000</td></tr>
+<tr><td>Safari Náutico (optional)</td><td>ARS 80,000</td></tr>
+<tr><td>El Calafate – El Chaltén bus, round trip, with fees</td><td>About ARS 146,000</td></tr>
+<tr><td>Bus-Sur El Calafate – Puerto Natales, round trip</td><td>CLP 102,000 + ARS 4,000</td></tr>
+<tr><td>Torres del Paine day ticket</td><td>CLP 32,400</td></tr>
+<tr><td>Beagle Channel cruise</td><td>ARS 130,000 to 160,000</td></tr>
+<tr><td>Maritime and Prison Museum</td><td>ARS 50,000</td></tr>
+<tr><td>Tierra del Fuego National Park</td><td>ARS 40,000</td></tr>
+</tbody>
+</table></div>
+<p>Add flights (Buenos Aires – El Calafate, El Calafate – Ushuaia and Ushuaia – Buenos Aires), lodging, meals and the Torres del Paine tour if you do not go on your own.</p>
 
 <h2>Alternatives to suit your pace</h2>
-<h3>If you want fewer transfers</h3>
-<p>Drop Torres del Paine and add an extra day in El Chaltén and another in El Calafate, with a boat trip to the Upsala and Spegazzini glaciers or a visit to an estancia.</p>
-<h3>If you love hiking</h3>
-<p>Swap Ushuaia for the full W Trek in Torres del Paine. Ten days are enough for El Calafate, El Chaltén and the W.</p>
-<h3>If you prefer the Lake District</h3>
-<p>Another way to spend ten days is in northern Patagonia: Bariloche, Villa La Angostura, the Seven Lakes Road, San Martín de los Andes and El Bolsón, with fewer flights and more road.</p>
+<ul>
+<li><strong>Fewer transfers:</strong> drop Torres del Paine and add a day each in El Chaltén and El Calafate, with a boat trip to the Upsala and Spegazzini glaciers.</li>
+<li><strong>More hiking:</strong> swap Ushuaia for the full W Trek (four or five days) in Torres del Paine.</li>
+<li><strong>Lake District:</strong> another way to spend ten days is northern Patagonia: Bariloche, the <a href="/en/blog/camino-de-los-siete-lagos.html">Seven Lakes Road</a>, San Martín de los Andes and El Bolsón, with fewer flights.</li>
+</ul>
 
 <h2>When to do this itinerary</h2>
-<p>It works best between October and April, with long days and all services open. In winter, El Chaltén and Torres del Paine have many services closed and limited trails, so a different route would make more sense.</p>
+<p>October to April, with long days and all services open. December to February is the priciest and busiest season; November and March offer a good balance. In winter, El Chaltén and Torres del Paine have limited services and trails. More in <a href="/en/blog/cuando-viajar-a-la-patagonia.html">when to visit Patagonia</a>.</p>
 
 <h2>Practical tips</h2>
 <ul>
-<li><strong>Book what sells out first:</strong> domestic flights, accommodation in El Chaltén and glacier walks.</li>
-<li><strong>Check the entry requirements for Chile</strong> for your nationality before you travel.</li>
-<li><strong>Leave room for the weather:</strong> don't put your most important day right before a flight.</li>
-<li><strong>Dress in layers:</strong> in a single day you'll get sun, wind and cold.</li>
+<li><strong>Book what sells out first:</strong> the El Calafate – Ushuaia flight, Bus-Sur and lodging in El Chaltén.</li>
+<li><strong>Leave weather margin:</strong> wind cancels cruises and hides Fitz Roy; the El Chaltén days are interchangeable.</li>
+<li><strong>Carry Chilean and Argentine cash</strong> for terminal fees and shuttles.</li>
+<li><strong>Book lodging early:</strong> <a href="https://www.booking.com/city/ar/el-calafate.html">El Calafate</a>, <a href="https://www.booking.com/city/ar/el-chalten.html">El Chaltén</a>, <a href="https://www.booking.com/city/cl/puerto-natales.html">Puerto Natales</a> and <a href="https://www.booking.com/city/ar/ushuaia.html">Ushuaia</a> on Booking.</li>
 </ul>
+
+<h3>Sources</h3>
+<p class="article-sources">Argentine park fees and Flexipass: <a href="https://www.argentina.gob.ar/parquesnacionales/tarifas" rel="nofollow noopener" target="_blank">National Parks</a> (from June 1, 2026). Torres del Paine: <a href="https://www.pasesparques.cl/en/torres-del-paine-300/parque-nacional-torres-del-paine-3412" rel="nofollow noopener" target="_blank">Pases Parques (CONAF)</a>. Bus-Sur: <a href="https://www.bussur.com/destinos/" rel="nofollow noopener" target="_blank">2026-2027 catalog</a>. Buses to El Chaltén: El Chaltén tourism portal (October 2026). Tours, museum and cruises: see the sources in each linked guide.</p>
 
 === pt
-title: Patagônia em 10 dias: roteiro pelo sul, dia a dia
-meta: Roteiro de 10 dias pela Patagônia: Perito Moreno, trekking em El Chaltén, Torres del Paine e Ushuaia. Dia a dia, com alternativas e dicas.
-excerpt: Dez dias bastam para conhecer o essencial do sul da Patagônia: geleiras, montanhas e o fim do mundo. Propomos um roteiro dia a dia, com alternativas conforme o seu ritmo.
+title: Patagônia em 10 dias: roteiro dia a dia com custos 2026-2027
+meta: Roteiro de 10 dias pela Patagônia sul: Perito Moreno, El Chaltén, Torres del Paine e Ushuaia, com traslados, horários, entradas e orçamento 2026-2027.
+excerpt: Um roteiro de dez dias por El Calafate, El Chaltén, Torres del Paine e Ushuaia, com traslados, horários e entradas da temporada 2026-2027 e um orçamento de atividades.
 category: Dicas práticas
-read_time: 9
+read_time: 12
 ---
-<h2>Antes de começar: como pensar a viagem</h2>
-<p>A Patagônia é enorme e as distâncias enganam no mapa. Com dez dias, o mais sensato é escolher uma região e conhecê-la bem, em vez de tentar ver tudo. Este roteiro se concentra no sul: El Calafate, El Chaltén, Torres del Paine e Ushuaia, que reúnem as paisagens mais famosas da região.</p>
-<p>A lógica é simples: chegar de avião a El Calafate, circular por terra entre El Calafate, El Chaltén e Puerto Natales e voar para Ushuaia no final. No fim, deixamos alternativas se você preferir outro ritmo ou a região dos lagos.</p>
+<p class="article-updated"><strong>Informações atualizadas em dezembro de 2026.</strong> Preços em pesos argentinos (ARS) e chilenos (CLP) da temporada 2026-2027, dos Parques Nacionais, da CONAF e das empresas de transporte e passeios. Cada trecho tem link para o guia com todos os detalhes e fontes.</p>
+
+<h2>Como pensar a viagem</h2>
+<p>A Patagônia é enorme e as distâncias enganam no mapa. Com dez dias, o razoável é se concentrar em uma região. Este roteiro percorre o sul: chegada de avião a El Calafate, traslados por terra entre El Calafate, El Chaltén e Puerto Natales, e voo para Ushuaia no final. Funciona melhor de outubro a abril.</p>
+
+<h2>O roteiro em resumo</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Dia</th><th>Plano</th><th>Pernoite</th></tr></thead>
+<tbody>
+<tr><td>1</td><td>Chegada a El Calafate</td><td>El Calafate</td></tr>
+<tr><td>2</td><td>Glaciar Perito Moreno</td><td>El Calafate</td></tr>
+<tr><td>3</td><td>Ônibus a El Chaltén e caminhada curta</td><td>El Chaltén</td></tr>
+<tr><td>4</td><td>Laguna de los Tres (Fitz Roy)</td><td>El Chaltén</td></tr>
+<tr><td>5</td><td>Laguna Torre e volta a El Calafate</td><td>El Calafate</td></tr>
+<tr><td>6</td><td>Ônibus a Puerto Natales</td><td>Puerto Natales</td></tr>
+<tr><td>7</td><td>Torres del Paine</td><td>Puerto Natales</td></tr>
+<tr><td>8</td><td>Ônibus a El Calafate e voo a Ushuaia</td><td>Ushuaia</td></tr>
+<tr><td>9</td><td>Canal Beagle e Museu do Presídio</td><td>Ushuaia</td></tr>
+<tr><td>10</td><td>Parque Nacional Terra do Fogo e volta</td><td>—</td></tr>
+</tbody>
+</table></div>
 
 <h2>Dia 1: chegada a El Calafate</h2>
-<p>El Calafate tem aeroporto com voos de Buenos Aires e de outras cidades. O primeiro dia é para ir com calma: se instalar, percorrer a avenida principal e caminhar até a margem do lago Argentino. Se sobrar energia, a Reserva Laguna Nimez, a poucas quadras do centro, é um bom passeio para observar aves.</p>
+<p>Vá com calma: acomode-se, percorra a avenida del Libertador e caminhe até a margem do lago Argentino. Compre no mesmo dia a passagem de ônibus para El Chaltén do dia 3 e a da Bus-Sur para Puerto Natales do dia 6: na alta temporada esgotam.</p>
 
-<h2>Dia 2: Geleira Perito Moreno</h2>
-<p>O grande clássico. A geleira fica a cerca de 80 quilômetros de El Calafate e se visita em um dia, em passeio, ônibus regular ou carro. Dedique várias horas às passarelas: os desprendimentos de gelo não têm horário e a paciência é recompensada. Se puder, inclua uma navegação diante da parede de gelo ou uma caminhada com crampons, que vale reservar com antecedência.</p>
+<h2>Dia 2: Glaciar Perito Moreno</h2>
+<p>O glaciar fica a cerca de 80 km. O ônibus regular sai do terminal de manhã (por exemplo, às 8h30, com volta às 14h30) e custava de ARS 65.000 a 80.000 ida e volta em dezembro de 2026. A entrada do Parque Nacional Los Glaciares custa ARS 50.000 para estrangeiros. O Safari Náutico acrescenta ARS 80.000. <strong>Dica:</strong> como nos dias 4 e 5 você vai pagar a entrada da zona norte do mesmo parque, compre o Flexipass de 3 dias (ARS 100.000 na tarifa geral), que vale para as duas zonas e economiza um dia de entrada. Todos os detalhes no <a href="/pt/blog/glaciar-perito-moreno-guia-completa.html">guia do Perito Moreno</a>.</p>
 
 <h2>Dia 3: de El Calafate a El Chaltén</h2>
-<p>El Chaltén fica a cerca de 215 quilômetros, umas três horas por estrada asfaltada, com o Fitz Roy aparecendo no horizonte. Se sair cedo, à tarde dá para fazer uma caminhada curta, como o mirante dos Cóndores ou o das Águilas, para ter uma primeira vista da cidade e das montanhas.</p>
+<p>São cerca de 215 km e três horas. Na alta temporada há sete saídas diárias de El Calafate (a primeira às 8h) da Cal Tur, Chaltén Travel e TAQSA, a ARS 70.000 por trecho (outubro de 2026) mais a taxa de terminal. À tarde, uma caminhada curta aos mirantes de los Cóndores e de las Águilas ou à Laguna Capri. Horários completos em <a href="/pt/blog/como-ir-de-el-calafate-a-el-chalten.html">como ir de El Calafate a El Chaltén</a>.</p>
 
-<h2>Dias 4 e 5: trekking em El Chaltén</h2>
-<p>A Capital Nacional do Trekking tem trilhas para todos os níveis, e quase todas saem a pé da cidade. Os dois grandes clássicos são:</p>
-<ul>
-<li><strong>Laguna de los Tres:</strong> a caminhada mais famosa, até o pé do Fitz Roy. É um dia longo e a última hora é uma subida puxada.</li>
-<li><strong>Laguna Torre:</strong> um percurso mais plano até uma lagoa com icebergs e o Cerro Torre ao fundo, se as nuvens deixarem.</li>
-</ul>
-<p>Ter dois dias dá margem: o clima em El Chaltén muda rápido e as montanhas às vezes se escondem. Se um dia amanhecer nublado, troque a ordem e deixe a Laguna de los Tres para quando estiver limpo.</p>
+<h2>Dia 4: Laguna de los Tres</h2>
+<p>O grande dia: cerca de 20 km ida e volta, de 8 a 10 horas, com uma última hora de subida muito íngreme até o pé do Fitz Roy. Saia cedo. A entrada das trilhas é vendida só pela internet (ou use o Flexipass que você já tem). Veja o <a href="/pt/blog/trekking-fitz-roy-el-chalten.html">guia de trekking ao Fitz Roy</a>.</p>
 
-<h2>Dia 6: volta a El Calafate e travessia para Puerto Natales</h2>
-<p>Você volta a El Calafate e segue para Puerto Natales, no Chile, a base para visitar Torres del Paine. A travessia é por terra e tem trâmites de migração e alfândega nos dois países, então é um dia de deslocamento. Outra opção é voltar de El Chaltén a El Calafate na tarde do dia 5 e cruzar para o Chile cedo no dia 6, para chegar com tempo a Puerto Natales.</p>
+<h2>Dia 5: Laguna Torre e volta</h2>
+<p>De manhã, Laguna Torre (9 km de ida, cerca de 3 horas) ou, se o dia anterior estava nublado, inverta a ordem e faça hoje a Laguna de los Tres. Pegue o ônibus das 18h de volta a El Calafate.</p>
+
+<h2>Dia 6: travessia a Puerto Natales</h2>
+<p>A Bus-Sur sai do terminal de El Calafate às 8h às quartas, sextas e domingos o ano todo, e às 16h30 às terças, quintas e sábados de novembro a março. A viagem leva de 5 a 6 horas com a fronteira de Cancha Carrera–Río Don Guillermo e custa a partir de CLP 51.000 no semileito, mais ARS 4.000 de taxa de embarque. Não leve frutas, verduras, carnes nem laticínios: o Chile controla. Ajuste a ordem da viagem aos dias de saída. Mais no <a href="/pt/blog/como-cruzar-de-el-calafate-a-torres-del-paine.html">guia da travessia a Puerto Natales</a>.</p>
 
 <h2>Dia 7: Torres del Paine</h2>
-<p>Com um só dia, o mais prático é um passeio de dia inteiro pelos principais mirantes do parque: o lago Pehoé, os Cuernos del Paine, o Salto Grande e vistas das Torres. Se você gosta de caminhar, outra opção é a trilha até a base das Torres, longa e exigente, saindo bem cedo. Para o Circuito W completo são necessários quatro ou cinco dias.</p>
+<p>Com um só dia, o prático é um passeio de dia inteiro pelos mirantes (lago Pehoé, Cuernos del Paine, Salto Grande) ou o ônibus cedo até Laguna Amarga para caminhar até a base das Torres, respeitando o horário-limite de ingresso da CONAF (10h no verão). A entrada diária para estrangeiros custava CLP 32.400 e é vendida só pela internet, com antecedência. Se você gosta de caminhar, o <a href="/pt/blog/circuito-w-torres-del-paine.html">guia do Circuito W</a> tem trechos, horários e custos.</p>
 
-<h2>Dia 8: volta a El Calafate e voo para Ushuaia</h2>
-<p>Você volta por terra a El Calafate e pega um voo para Ushuaia. Atenção aos horários: os voos entre as duas cidades não são diários em todas as épocas, então vale definir esse trecho antes de montar o resto. Se não houver voo conveniente, dá para voar para Ushuaia no dia 9 e encurtar lá.</p>
+<h2>Dia 8: volta a El Calafate e voo a Ushuaia</h2>
+<p>A Bus-Sur sai de Puerto Natales às 7h30 e, de outubro a abril, também às 15h30. Atenção: os voos entre El Calafate e Ushuaia não são diários em todas as épocas. Defina este trecho antes do resto e, se não fechar, voe El Calafate – Ushuaia via Buenos Aires ou mude a ordem da viagem.</p>
 
-<h2>Dia 9: navegação pelo canal Beagle</h2>
-<p>A navegação pelo canal Beagle é o passeio mais clássico de Ushuaia: ilhas com lobos-marinhos e aves, o farol Les Eclaireurs e, conforme o passeio e a temporada, a pinguineira da ilha Martillo. À tarde, percorra a orla e o centro.</p>
+<h2>Dia 9: Canal Beagle e Museu do Presídio</h2>
+<p>De manhã, o Museu Marítimo e do Presídio (ARS 50.000 para adultos desde outubro de 2026). À tarde, navegação pelo Canal Beagle até o farol Les Éclaireurs e a Isla de los Lobos (ARS 130.000 a 160.000) ou, de novembro a março, a saída com pinguineira da Isla Martillo (a partir de ARS 230.000). Comparação completa no <a href="/pt/blog/canal-beagle-navegaciones-y-que-se-ve.html">guia do Canal Beagle</a>.</p>
 
-<h2>Dia 10: Parque Nacional Terra do Fogo e volta</h2>
-<p>O parque fica a poucos quilômetros de Ushuaia e pode ser percorrido em meio dia: a baía Lapataia, onde termina a Rota Nacional 3, o lago Roca e a Senda Costera. Se o seu voo de volta for à tarde, dá para uma visita sem pressa.</p>
+<h2>Dia 10: Parque Nacional Terra do Fogo</h2>
+<p>A 12 km de Ushuaia. Entrada: ARS 40.000 para estrangeiros. Meio dia basta para a Senda Costera (de novembro a abril), Lapataia e Laguna Negra antes do voo de volta. Veja o <a href="/pt/blog/parque-nacional-tierra-del-fuego.html">guia do parque</a>.</p>
+
+<h2>Orçamento de atividades e traslados terrestres (adulto estrangeiro)</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Item</th><th>Custo aproximado</th></tr></thead>
+<tbody>
+<tr><td>Flexipass 3 dias Los Glaciares (Perito Moreno + El Chaltén)</td><td>ARS 100.000</td></tr>
+<tr><td>Ônibus ao Perito Moreno, ida e volta</td><td>ARS 65.000 a 80.000</td></tr>
+<tr><td>Safari Náutico (opcional)</td><td>ARS 80.000</td></tr>
+<tr><td>Ônibus El Calafate – El Chaltén, ida e volta, com taxas</td><td>Cerca de ARS 146.000</td></tr>
+<tr><td>Bus-Sur El Calafate – Puerto Natales, ida e volta</td><td>CLP 102.000 + ARS 4.000</td></tr>
+<tr><td>Entrada diária Torres del Paine</td><td>CLP 32.400</td></tr>
+<tr><td>Navegação Canal Beagle</td><td>ARS 130.000 a 160.000</td></tr>
+<tr><td>Museu Marítimo e do Presídio</td><td>ARS 50.000</td></tr>
+<tr><td>Parque Nacional Terra do Fogo</td><td>ARS 40.000</td></tr>
+</tbody>
+</table></div>
+<p>Some os voos (Buenos Aires – El Calafate, El Calafate – Ushuaia e Ushuaia – Buenos Aires), hospedagem, refeições e o passeio a Torres del Paine se não for por conta própria.</p>
 
 <h2>Alternativas conforme o seu ritmo</h2>
-<h3>Se você quer menos deslocamentos</h3>
-<p>Tire Torres del Paine e inclua mais um dia em El Chaltén e outro em El Calafate, com uma navegação às geleiras Upsala e Spegazzini ou a visita a uma estância.</p>
-<h3>Se você gosta de trekking</h3>
-<p>Troque Ushuaia pelo Circuito W completo em Torres del Paine. Com dez dias dá para El Calafate, El Chaltén e o W.</p>
-<h3>Se prefere a região dos lagos</h3>
-<p>Outra forma de usar dez dias é no norte da Patagônia: Bariloche, Villa La Angostura, o Caminho dos Sete Lagos, San Martín de los Andes e El Bolsón, com menos voos e mais estrada.</p>
+<ul>
+<li><strong>Menos traslados:</strong> tire Torres del Paine e some um dia em El Chaltén e outro em El Calafate, com uma navegação aos glaciares Upsala e Spegazzini.</li>
+<li><strong>Mais trekking:</strong> troque Ushuaia pelo Circuito W completo (quatro ou cinco dias) em Torres del Paine.</li>
+<li><strong>Região dos lagos:</strong> outra forma de usar dez dias é o norte da Patagônia: Bariloche, o <a href="/pt/blog/camino-de-los-siete-lagos.html">Caminho dos Sete Lagos</a>, San Martín de los Andes e El Bolsón, com menos voos.</li>
+</ul>
 
 <h2>Quando fazer este roteiro</h2>
-<p>Funciona melhor entre outubro e abril, com dias longos e todos os serviços abertos. No inverno, El Chaltén e Torres del Paine têm muitos serviços fechados e trilhas limitadas, então seria melhor outro percurso.</p>
+<p>De outubro a abril, com dias longos e todos os serviços abertos. De dezembro a fevereiro é a temporada mais cara e movimentada; novembro e março têm um bom equilíbrio. No inverno, El Chaltén e Torres del Paine têm serviços e trilhas limitados. Mais em <a href="/pt/blog/cuando-viajar-a-la-patagonia.html">quando viajar para a Patagônia</a>.</p>
 
 <h2>Dicas práticas</h2>
 <ul>
-<li><strong>Reserve primeiro o que esgota:</strong> os voos internos, a hospedagem em El Chaltén e as caminhadas na geleira.</li>
-<li><strong>Confira a documentação para o Chile</strong> conforme a sua nacionalidade antes de viajar.</li>
-<li><strong>Deixe margem para o clima:</strong> não coloque o dia mais importante logo antes de um voo.</li>
-<li><strong>Vista-se em camadas:</strong> no mesmo dia você vai ter sol, vento e frio.</li>
+<li><strong>Reserve primeiro o que esgota:</strong> o voo El Calafate – Ushuaia, a Bus-Sur e a hospedagem em El Chaltén.</li>
+<li><strong>Deixe margem para o clima:</strong> o vento cancela navegações e encobre o Fitz Roy; os dias de El Chaltén são intercambiáveis.</li>
+<li><strong>Leve pesos chilenos e argentinos em espécie</strong> para taxas de terminal e shuttles.</li>
+<li><strong>Reserve hospedagem cedo:</strong> <a href="https://www.booking.com/city/ar/el-calafate.html">El Calafate</a>, <a href="https://www.booking.com/city/ar/el-chalten.html">El Chaltén</a>, <a href="https://www.booking.com/city/cl/puerto-natales.html">Puerto Natales</a> e <a href="https://www.booking.com/city/ar/ushuaia.html">Ushuaia</a> no Booking.</li>
 </ul>
+
+<h3>Fontes</h3>
+<p class="article-sources">Entradas dos parques argentinos e Flexipass: <a href="https://www.argentina.gob.ar/parquesnacionales/tarifas" rel="nofollow noopener" target="_blank">Parques Nacionais</a> (em vigor a partir de 1º/6/2026). Parque de Torres del Paine: <a href="https://www.pasesparques.cl/en/torres-del-paine-300/parque-nacional-torres-del-paine-3412" rel="nofollow noopener" target="_blank">Pases Parques (CONAF)</a>. Bus-Sur: <a href="https://www.bussur.com/destinos/" rel="nofollow noopener" target="_blank">catálogo 2026-2027</a>. Ônibus para El Chaltén: portal de turismo de El Chaltén (outubro de 2026). Passeios, museu e navegações: veja as fontes de cada guia indicado.</p>
