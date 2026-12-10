@@ -13,8 +13,7 @@ Toda nota, nueva o reescrita, cumple con esto. No se publica una nota que no lo 
 - **`updated: AAAA-MM-DD` en la cabecera**, con la fecha de la última verificación.
 - **Búsqueda objetivo:** el título y los subtítulos responden una búsqueda concreta ("cuánto cuesta…", "cómo ir de X a
   Y en colectivo", "X en 3 días", "qué llevar a…"), no un tema genérico.
-- **Profundidad:** las guías de destino o actividad apuntan a 1.500 palabras o más en castellano; ninguna nota baja de 1.000. Lo que manda es cubrir todos los datos que el lector necesita para decidir y reservar, no rellenar. Con tablas cuando ordenan mejor (precios, horarios, circuitos):
-  `<div class="table-wrap"><table>…</table></div>`.
+- **Profundidad:** las guías principales (las de mayor potencial de búsqueda y reservas) llevan 1.500 palabras o más en castellano; el resto no baja de 850. Lo que manda es cubrir todos los datos que el lector necesita para decidir y reservar, no rellenar. Con tablas cuando ordenan mejor (precios, horarios, circuitos): `<div class="table-wrap"><table>…</table></div>`.
 - **Utilidad para reservar:** ejemplos de presupuesto, cómo armar el día o el itinerario y, donde encaje, un enlace
   contextual a GetYourGuide o Booking (se etiquetan solos al publicar).
 - **Tres idiomas con el mismo nivel de detalle:** el inglés y el portugués no son resúmenes.

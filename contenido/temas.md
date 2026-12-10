@@ -1,7 +1,8 @@
 # Temas pendientes del blog
 
-Cada corrida toma el primer tema sin marcar, lo escribe en ES, EN y PT y lo marca con [x].
-Se pueden agregar temas al final. Prioridad: destinos con guía en el sitio y búsquedas frecuentes de viajeros.
+Cada nota nueva toma el primer tema sin marcar, lo escribe en ES, EN y PT siguiendo el
+"Estándar obligatorio" de GUIA_EDITORIAL.md (datos verificados, recuadro de fecha, fuentes, búsqueda objetivo)
+y lo marca con [x]. Prioridad: búsquedas concretas de viajeros sobre destinos que ya tienen guía en el sitio.
 
 - [x] Ushuaia: qué hacer en el fin del mundo (Ushuaia)
 - [x] Península Valdés: guía para ver ballenas (Península Valdés)
@@ -13,23 +14,28 @@ Se pueden agregar temas al final. Prioridad: destinos con guía en el sitio y b�
 - [x] Pingüinos en la Patagonia: dónde y cuándo verlos (Península Valdés)
 - [x] Circuito W en Torres del Paine: guía para planificarlo (Torres del Paine)
 - [x] Camino de los Siete Lagos: guía de ruta (Bariloche)
-- [ ] Villa La Angostura: qué hacer (Bariloche)
-- [ ] Cerro Catedral en invierno: esquí en Bariloche (Bariloche)
-- [ ] Ruta 40 en la Patagonia: cómo planificar el viaje (El Calafate)
 - [x] Qué llevar a la Patagonia: lista completa (El Calafate)
 - [x] Cuándo viajar a la Patagonia: guía por estación (El Calafate)
+- [x] Patagonia en 10 días: itinerario por el sur (El Calafate)
+
+## Pendientes (en orden de prioridad)
+- [ ] Navegación a los glaciares Upsala y Spegazzini: precios y cuál elegir (El Calafate) — búsqueda: "navegación Upsala Spegazzini precio"
+- [ ] El Calafate o El Chaltén: dónde dormir y cuántas noches (El Chaltén) — búsqueda: "Calafate o Chaltén dónde dormir"
+- [ ] Cuánto cuesta viajar a la Patagonia: presupuesto por destino (El Calafate) — búsqueda: "cuánto cuesta viajar a la Patagonia"
+- [ ] Tren del Fin del Mundo: precios, horarios y si vale la pena (Ushuaia) — búsqueda: "tren del fin del mundo precio"
+- [ ] Laguna Esmeralda: cómo llegar y trekking por cuenta propia (Ushuaia) — búsqueda: "laguna esmeralda ushuaia cómo llegar"
+- [ ] Bariloche con chicos: actividades y consejos (Bariloche) — búsqueda: "Bariloche con chicos"
+- [ ] Qué llevar a Torres del Paine en invierno (Torres del Paine) — búsqueda: "Torres del Paine invierno qué llevar"
+- [ ] Punta Tombo: entradas, horarios y cómo llegar (Península Valdés) — búsqueda: "Punta Tombo entrada"
+- [ ] Cerro Catedral: pases y precios de la temporada de esquí (Bariloche) — búsqueda: "Cerro Catedral pase precio"
+- [ ] Ruta 40 en la Patagonia: cómo planificar el viaje (El Calafate)
 - [ ] El Calafate: qué hacer además del Perito Moreno (El Calafate)
-- [ ] Glaciares Upsala y Spegazzini: navegación por el lago Argentino (El Calafate)
-- [ ] Laguna Esmeralda: trekking desde Ushuaia (Ushuaia)
-- [ ] Tren del Fin del Mundo: cómo es el paseo (Ushuaia)
-- [ ] Gastronomía de Ushuaia: centolla y cocina fueguina (Ushuaia)
-- [ ] Gastronomía de Bariloche: chocolate, cerveza y cocina de montaña (Bariloche)
-- [ ] El Bolsón: qué hacer en la comarca andina (Bariloche)
+- [ ] Villa La Angostura: qué hacer (Bariloche)
 - [ ] Puerto Natales: qué hacer más allá del parque (Torres del Paine)
-- [ ] Punta Tombo: la gran pingüinera de Chubut (Península Valdés)
 - [ ] Trelew y Gaiman: la Patagonia galesa (Península Valdés)
 - [ ] Lago del Desierto y Glaciar Huemul (El Chaltén)
+- [ ] El Bolsón: qué hacer en la comarca andina (Bariloche)
+- [ ] Gastronomía de Ushuaia: centolla y cocina fueguina (Ushuaia)
+- [ ] Gastronomía de Bariloche: chocolate, cerveza y cocina de montaña (Bariloche)
 - [ ] El Chaltén en otoño: colores y senderos (El Chaltén)
-- [ ] Patagonia con chicos: destinos y consejos (Bariloche)
-- [x] Patagonia en 10 días: itinerario por el sur (El Calafate)
 - [ ] Viajar a la Patagonia en auto: consejos de ruta (El Calafate)
