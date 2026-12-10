@@ -4,168 +4,247 @@ image_author: Nicolás Pérez (CC BY-SA 3.0)
 image_source: https://commons.wikimedia.org/wiki/File:Punta_Tombo_Argentina_pinguino_ni.jpg
 emoji: 🐧
 date: 2026-12-09
+updated: 2026-12-10
 
 === es
-title: Pingüinos en la Patagonia: dónde y cuándo verlos
-meta: Dónde ver pingüinos en la Patagonia: Punta Tombo, Península Valdés, isla Martillo en Ushuaia, Puerto Deseado y más. Temporadas y consejos.
-excerpt: De la costa de Chubut al canal Beagle, la Patagonia tiene algunas de las colonias de pingüinos más accesibles del mundo. Te contamos dónde verlos, qué especies hay y en qué época ir.
+title: Dónde ver pingüinos en la Patagonia: colonias, temporadas y precios 2026-2027
+meta: Dónde ver pingüinos en la Patagonia: Punta Tombo, Isla Martillo en Ushuaia y Península Valdés, con temporadas, entradas y precios de excursiones 2026-2027.
+excerpt: Las mejores pingüineras de la Patagonia, cuándo hay pingüinos en cada una y cuánto cuestan las entradas y excursiones en la temporada 2026-2027.
 category: Fauna
-read_time: 7
+read_time: 9
 ---
-<h2>Una cita que se repite cada año</h2>
-<p>Cada primavera, miles de pingüinos llegan a la costa patagónica para reproducirse. Arman sus nidos en la tierra, entre arbustos o en cuevas, crían a sus pichones durante el verano y, hacia el otoño, vuelven al mar para pasar el invierno lejos de la costa. Por eso, la temporada para verlos es aproximadamente de septiembre a marzo o abril, según el lugar y el año.</p>
-<p>La especie más común es el pingüino de Magallanes, de tamaño mediano, con dos bandas negras en el pecho. En algunos lugares también se pueden ver otras especies, como el pingüino de penacho amarillo, el papúa o el pingüino rey.</p>
+<p class="article-updated"><strong>Datos actualizados en diciembre de 2026.</strong> Precios en pesos argentinos de la temporada 2026-2027, de las administraciones de las reservas y de operadores. Las fuentes están al final.</p>
 
-<h2>Punta Tombo (Chubut)</h2>
-<p>Es la colonia continental de pingüinos de Magallanes más grande de Sudamérica y una de las experiencias más impactantes de la Patagonia. Un sistema de senderos permite caminar entre los nidos, con los pingüinos cruzándose a pocos metros. Queda al sur de Trelew y se visita en el día desde Puerto Madryn o Trelew, en excursión o en auto, con un tramo final de ripio.</p>
-<p>La reserva abre en la temporada de los pingüinos, aproximadamente de septiembre a abril. Consultá las fechas y la tarifa vigente antes de ir.</p>
+<h2>Cuándo hay pingüinos</h2>
+<p>El pingüino de Magallanes, el más común de la Patagonia, es migratorio: llega a la costa a fines del invierno para anidar y criar, y se va al mar a fines del verano. Según la colonia, la temporada va de septiembre u octubre a marzo o principios de abril. Los mejores meses son de noviembre a febrero, cuando hay pichones en los nidos. Entre mayo y agosto las colonias están vacías.</p>
 
-<h2>Península Valdés y alrededores</h2>
-<p>En Península Valdés hay colonias más pequeñas de pingüinos de Magallanes, por ejemplo en la zona de Caleta Valdés. Muchos viajeros combinan en una misma temporada las ballenas, los elefantes y lobos marinos y los pingüinos. Más al sur, sobre la costa de Chubut, el área de Cabo Dos Bahías, cerca de Camarones, es otra colonia que se puede visitar.</p>
+<h2>Las pingüineras más visitadas</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Colonia</th><th>Desde dónde</th><th>Temporada</th><th>Entrada o excursión 2026-2027</th></tr></thead>
+<tbody>
+<tr><td>Punta Tombo (Chubut)</td><td>Puerto Madryn o Trelew</td><td>14 de septiembre de 2026 al 30 de marzo de 2027</td><td>Entrada $35.000 extranjeros, $20.000 argentinos</td></tr>
+<tr><td>Isla Martillo (Tierra del Fuego)</td><td>Ushuaia</td><td>Octubre a principios de abril</td><td>Navegación con pingüinera desde $230.000</td></tr>
+<tr><td>Península Valdés (Chubut)</td><td>Puerto Madryn</td><td>Septiembre a marzo</td><td>Entrada al área protegida $50.000 extranjeros, $20.000 argentinos</td></tr>
+</tbody>
+</table></div>
 
-<h2>Isla Martillo, en el canal Beagle (Ushuaia)</h2>
-<p>Desde Ushuaia salen navegaciones hacia la isla Martillo, donde anidan pingüinos de Magallanes y papúa, y a veces se ve algún pingüino rey. La mayoría de las excursiones observa la colonia desde el barco; las salidas que permiten caminar por la isla tienen cupos muy limitados y conviene reservarlas con mucha anticipación. La temporada va, aproximadamente, de octubre a marzo.</p>
-
-<h2>Puerto Deseado (Santa Cruz)</h2>
-<p>En la ría Deseado y en la isla Pingüino, frente a Puerto Deseado, se puede ver el pingüino de penacho amarillo, con sus plumas amarillas sobre los ojos. Es un destino menos conocido, ideal para quienes buscan algo distinto. Las salidas en lancha dependen mucho del estado del mar.</p>
-
-<h2>Del lado chileno</h2>
+<h2>Punta Tombo: la más grande del continente</h2>
+<p>Es la colonia continental de pingüinos de Magallanes más grande, a unos 180 km al sur de Puerto Madryn y 110 km de Trelew, con los últimos 22 km de ripio. Un sendero con pasarelas atraviesa la colonia y los pingüinos anidan a centímetros del camino: es el lugar donde se camina literalmente entre ellos.</p>
 <ul>
-<li><strong>Isla Magdalena (Punta Arenas):</strong> una gran colonia de pingüinos de Magallanes, a la que se llega en navegación desde Punta Arenas en temporada.</li>
-<li><strong>Bahía Inútil (Tierra del Fuego chilena):</strong> una colonia de pingüinos rey, que se observa desde la costa a cierta distancia.</li>
+<li><strong>Temporada 2026-2027:</strong> del 14 de septiembre al 30 de marzo, de 8 a 20 (último ingreso a las 18). Cierra de mayo a agosto.</li>
+<li><strong>Entrada (mayores de 12):</strong> extranjeros $35.000, argentinos $20.000, residentes de Chubut y jubilados argentinos $10.000. Menores de 6 a 11: $20.000 extranjeros y $10.000 argentinos. Gratis para menores de 6, personas con discapacidad y excombatientes de Malvinas.</li>
+<li><strong>Cómo pagar:</strong> solo por internet, en el sitio oficial de la reserva, con tarjeta. No se acepta efectivo.</li>
+<li><strong>Excursión desde Madryn:</strong> de unos $155.000 a $180.000 por adulto en septiembre de 2026, sin la entrada.</li>
+</ul>
+<p>Más ideas para combinarla en la <a href="/blog/puerto-madryn-base-para-peninsula-valdes.html">guía de Puerto Madryn</a>.</p>
+
+<h2>Isla Martillo: pingüinos en el Canal Beagle</h2>
+<p>Frente a la Estancia Harberton, a unos 85 km de Ushuaia, hay una colonia de pingüinos de Magallanes y, en algunos períodos, de pingüinos papúa. Hay dos formas de verla:</p>
+<ul>
+<li><strong>Desde el barco:</strong> las navegaciones con pingüinera salen del Muelle Turístico de Ushuaia y observan la colonia desde el catamarán, sin desembarcar. En la temporada 2026-2027 cuestan desde $230.000 por adulto, con salidas a las 9:00 y las 15:00.</li>
+<li><strong>Caminando en la isla:</strong> un único operador está autorizado a desembarcar, con grupos chicos y cupos muy limitados. La entrada a la Estancia Harberton se paga aparte, en efectivo. Se agota con semanas de anticipación en enero y febrero.</li>
+</ul>
+<p>Comparamos las opciones en la <a href="/blog/canal-beagle-navegaciones-y-que-se-ve.html">guía del Canal Beagle</a>.</p>
+
+<h2>Península Valdés</h2>
+<p>En la península hay colonias de pingüinos de Magallanes, por ejemplo en la zona de Caleta Valdés, que se pueden ver en el circuito de la reserva entre septiembre y marzo. Es una buena opción si ya vas a Valdés por las ballenas o los elefantes marinos. La entrada al área protegida cuesta $50.000 para extranjeros y $20.000 para argentinos, y vale para dos ingresos en siete días.</p>
+
+<h2>Otras colonias</h2>
+<p>Hay pingüineras más remotas, como Cabo Vírgenes en el sur de Santa Cruz, la ría de Puerto Deseado (donde también se ve el pingüino de penacho amarillo) y Monte León. Del lado chileno, la Isla Magdalena, en el estrecho de Magallanes, se visita desde Punta Arenas. Consultá tarifas y temporadas directamente con cada reserva u operador.</p>
+
+<h2>Qué especie vas a ver</h2>
+<ul>
+<li><strong>Pingüino de Magallanes:</strong> el más común en toda la costa patagónica; anida en cuevas o bajo arbustos.</li>
+<li><strong>Pingüino papúa:</strong> se ve en Isla Martillo; es fácil de distinguir por el pico naranja.</li>
+<li><strong>Pingüino de penacho amarillo:</strong> en la zona de Puerto Deseado, con plumas amarillas sobre los ojos.</li>
 </ul>
 
-<h2>Cuándo ir: el calendario aproximado</h2>
+<h2>Cómo comportarse en una pingüinera</h2>
 <ul>
-<li><strong>Septiembre y octubre:</strong> llegan los pingüinos y arman los nidos.</li>
-<li><strong>Noviembre y diciembre:</strong> época de incubación y nacimiento de los pichones.</li>
-<li><strong>Enero y febrero:</strong> los pichones crecen y es el momento de mayor actividad en las colonias.</li>
-<li><strong>Marzo y abril:</strong> muda de plumas y partida hacia el mar.</li>
-</ul>
-<p>Estas fechas son aproximadas y cambian según la colonia y el año.</p>
-
-<h2>Cómo visitarlos con respeto</h2>
-<ul>
-<li><strong>Quedate en los senderos marcados:</strong> los nidos están en el suelo y es fácil pisarlos sin darte cuenta.</li>
-<li><strong>Dejales el paso libre:</strong> si un pingüino cruza el sendero, esperá a que pase.</li>
-<li><strong>No los toques ni les des de comer.</strong></li>
-<li><strong>Mantené distancia</strong> y hablá bajo: son animales silvestres.</li>
+<li>No toques ni alimentes a los pingüinos y dales siempre el paso.</li>
+<li>Quedate en los senderos marcados: los nidos están en el suelo y se pisan fácil.</li>
+<li>Mantené la distancia indicada por los guardafaunas y no uses flash.</li>
+<li>Llevá rompeviento y protector solar: en la costa el viento y el sol son intensos.</li>
 </ul>
 
-<h2>Consejos prácticos</h2>
+<h2>Ejemplo de presupuesto por persona (extranjero)</h2>
 <ul>
-<li><strong>Combiná con las ballenas:</strong> en Península Valdés, de septiembre a noviembre aproximadamente, podés ver ballenas y pingüinos en el mismo viaje.</li>
-<li><strong>Llevá rompevientos:</strong> la costa patagónica es muy ventosa.</li>
-<li><strong>Protector solar y gorro:</strong> en las colonias casi no hay sombra.</li>
-<li><strong>Reservá con tiempo</strong> las salidas con cupo limitado, como la caminata en isla Martillo.</li>
+<li><strong>Punta Tombo con excursión:</strong> unos $155.000 a $180.000 de excursión + $35.000 de entrada.</li>
+<li><strong>Isla Martillo desde el barco:</strong> desde $230.000.</li>
 </ul>
+<p>Podés comparar excursiones en <a href="https://www.getyourguide.com/puerto-madryn-l1143/">GetYourGuide en Puerto Madryn</a> y en <a href="https://www.getyourguide.com/ushuaia-department-l137178/">Ushuaia</a>.</p>
+
+<h2>Preguntas frecuentes</h2>
+<h3>¿Cuál es la mejor pingüinera de la Patagonia?</h3>
+<p>Punta Tombo, por tamaño y porque se camina entre los pingüinos. Si estás en Ushuaia, Isla Martillo.</p>
+<h3>¿En qué mes hay más pingüinos?</h3>
+<p>De noviembre a febrero, con pichones en los nidos.</p>
+<h3>¿Se pueden ver pingüinos en invierno?</h3>
+<p>No en las colonias continentales: entre mayo y agosto los pingüinos de Magallanes están en el mar.</p>
+<h3>¿La entrada a Punta Tombo se paga en efectivo?</h3>
+<p>No. Se compra solo por internet, con tarjeta.</p>
+
+<h3>Fuentes</h3>
+<p class="article-sources">Punta Tombo: información oficial de la reserva publicada por medios y guías de Chubut (septiembre-noviembre de 2026). Península Valdés: Administración del área protegida, según medios provinciales (agosto de 2026). Isla Martillo: tarifas de operadores y agencias de Ushuaia (temporada 2026-2027). Temporadas de pingüinos: información de agencias de excursiones (2026).</p>
 
 === en
-title: Penguins in Patagonia: where and when to see them
-meta: Where to see penguins in Patagonia: Punta Tombo, Península Valdés, Martillo Island in Ushuaia, Puerto Deseado and more. Seasons and tips for your visit.
-excerpt: From the coast of Chubut to the Beagle Channel, Patagonia has some of the most accessible penguin colonies in the world. Here's where to see them, which species you'll find and when to go.
+title: Where to see penguins in Patagonia: colonies, seasons and 2026-2027 prices
+meta: Where to see penguins in Patagonia: Punta Tombo, Martillo Island in Ushuaia and Península Valdés, with seasons, entry fees and 2026-2027 tour prices.
+excerpt: Patagonia's best penguin colonies, when the penguins are at each one and what entry and tours cost in the 2026-2027 season.
 category: Wildlife
-read_time: 7
+read_time: 9
 ---
-<h2>An appointment kept every year</h2>
-<p>Every spring, thousands of penguins arrive on the Patagonian coast to breed. They build nests on land, among shrubs or in burrows, raise their chicks over the summer and, towards autumn, head back to sea to spend the winter far from the coast. So the season to see them runs roughly from September to March or April, depending on the place and the year.</p>
-<p>The most common species is the Magellanic penguin, medium-sized, with two black bands across its chest. In some places you can also see other species, such as the rockhopper, the gentoo or the king penguin.</p>
+<p class="article-updated"><strong>Information updated in December 2026.</strong> Prices in Argentine pesos (ARS) for the 2026-2027 season, from reserve administrations and operators. Sources are listed at the end.</p>
 
-<h2>Punta Tombo (Chubut)</h2>
-<p>It's the largest mainland Magellanic penguin colony in South America and one of Patagonia's most striking experiences. A network of trails lets you walk among the nests, with penguins crossing just a few metres away. It lies south of Trelew and is a day trip from Puerto Madryn or Trelew, by tour or car, with a final gravel stretch.</p>
-<p>The reserve opens during penguin season, roughly September to April. Check dates and the current fee before you go.</p>
+<h2>When the penguins are there</h2>
+<p>The Magellanic penguin, Patagonia's most common, is migratory: it reaches the coast in late winter to nest and raise chicks, and heads back to sea in late summer. Depending on the colony, the season runs from September or October to March or early April. The best months are November to February, when chicks are in the nests. From May to August the colonies are empty.</p>
 
-<h2>Península Valdés and around</h2>
-<p>Península Valdés has smaller Magellanic penguin colonies, for example around Caleta Valdés. Many travellers combine whales, elephant seals, sea lions and penguins in the same season. Further south along the Chubut coast, the Cabo Dos Bahías area near Camarones is another colony you can visit.</p>
+<h2>The most visited colonies</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Colony</th><th>Base</th><th>Season</th><th>2026-2027 entry or tour</th></tr></thead>
+<tbody>
+<tr><td>Punta Tombo (Chubut)</td><td>Puerto Madryn or Trelew</td><td>September 14, 2026 to March 30, 2027</td><td>Entry ARS 35,000 foreign visitors</td></tr>
+<tr><td>Martillo Island (Tierra del Fuego)</td><td>Ushuaia</td><td>October to early April</td><td>Penguin cruise from ARS 230,000</td></tr>
+<tr><td>Península Valdés (Chubut)</td><td>Puerto Madryn</td><td>September to March</td><td>Protected area entry ARS 50,000 foreign visitors</td></tr>
+</tbody>
+</table></div>
 
-<h2>Martillo Island on the Beagle Channel (Ushuaia)</h2>
-<p>Boat trips leave Ushuaia for Martillo Island, where Magellanic and gentoo penguins nest, and the odd king penguin is sometimes seen. Most tours watch the colony from the boat; trips that let you walk on the island have very limited places and are best booked well in advance. The season runs roughly from October to March.</p>
-
-<h2>Puerto Deseado (Santa Cruz)</h2>
-<p>In the Deseado estuary and on Penguin Island, off Puerto Deseado, you can see the rockhopper penguin, with its yellow plumes above the eyes. It's a lesser-known destination, ideal if you're looking for something different. Boat trips depend heavily on sea conditions.</p>
-
-<h2>On the Chilean side</h2>
+<h2>Punta Tombo: the largest on the mainland</h2>
+<p>The largest mainland Magellanic penguin colony, about 180 km south of Puerto Madryn and 110 km from Trelew, with the last 22 km on gravel. A boardwalk trail crosses the colony and penguins nest inches from the path: this is where you literally walk among them.</p>
 <ul>
-<li><strong>Magdalena Island (Punta Arenas):</strong> a large Magellanic penguin colony, reached by boat from Punta Arenas in season.</li>
-<li><strong>Bahía Inútil (Chilean Tierra del Fuego):</strong> a king penguin colony, watched from the shore at a distance.</li>
+<li><strong>2026-2027 season:</strong> September 14 to March 30, 8:00 to 20:00 (last entry 18:00). Closed May to August.</li>
+<li><strong>Entry (age 12+):</strong> foreign visitors ARS 35,000, Argentines ARS 20,000. Ages 6 to 11: ARS 20,000 for foreign visitors. Free for under-6s, people with disabilities and Malvinas veterans.</li>
+<li><strong>Payment:</strong> online only, on the reserve's official website, by card. No cash.</li>
+<li><strong>Tour from Madryn:</strong> about ARS 155,000 to 180,000 per adult in September 2026, excluding entry.</li>
+</ul>
+<p>More ideas for combining it in our <a href="/en/blog/puerto-madryn-base-para-peninsula-valdes.html">Puerto Madryn guide</a>.</p>
+
+<h2>Martillo Island: penguins on the Beagle Channel</h2>
+<p>Opposite Estancia Harberton, about 85 km from Ushuaia, there is a colony of Magellanic penguins and, at times, gentoo penguins. There are two ways to see it:</p>
+<ul>
+<li><strong>From the boat:</strong> penguin cruises leave Ushuaia's Tourist Pier and watch the colony from the catamaran without landing. In 2026-2027 they cost from ARS 230,000 per adult, with departures at 9:00 and 15:00.</li>
+<li><strong>Walking on the island:</strong> a single operator is authorized to land, with small groups and very limited places. Estancia Harberton entry is paid separately, in cash. It sells out weeks ahead in January and February.</li>
+</ul>
+<p>We compare the options in our <a href="/en/blog/canal-beagle-navegaciones-y-que-se-ve.html">Beagle Channel guide</a>.</p>
+
+<h2>Península Valdés</h2>
+<p>The peninsula has Magellanic penguin colonies, for example around Caleta Valdés, which you can see on the reserve loop from September to March. A good option if you are already visiting for the whales or elephant seals. Protected area entry costs ARS 50,000 for foreign visitors and is valid for two entries in seven days.</p>
+
+<h2>Other colonies</h2>
+<p>There are more remote colonies such as Cabo Vírgenes in southern Santa Cruz, the Puerto Deseado estuary (where you can also see rockhopper penguins) and Monte León. On the Chilean side, Magdalena Island in the Strait of Magellan is visited from Punta Arenas. Check fees and seasons directly with each reserve or operator.</p>
+
+<h2>Which species you will see</h2>
+<ul>
+<li><strong>Magellanic penguin:</strong> the most common along the Patagonian coast; nests in burrows or under shrubs.</li>
+<li><strong>Gentoo penguin:</strong> seen on Martillo Island; easy to spot by its orange bill.</li>
+<li><strong>Rockhopper penguin:</strong> around Puerto Deseado, with yellow plumes above the eyes.</li>
 </ul>
 
-<h2>When to go: the rough calendar</h2>
+<h2>How to behave at a colony</h2>
 <ul>
-<li><strong>September and October:</strong> the penguins arrive and build their nests.</li>
-<li><strong>November and December:</strong> incubation and hatching.</li>
-<li><strong>January and February:</strong> the chicks grow and the colonies are at their busiest.</li>
-<li><strong>March and April:</strong> moulting and departure to sea.</li>
-</ul>
-<p>These dates are approximate and vary by colony and year.</p>
-
-<h2>How to visit respectfully</h2>
-<ul>
-<li><strong>Stay on marked trails:</strong> nests are on the ground and easy to step on without noticing.</li>
-<li><strong>Give them right of way:</strong> if a penguin crosses the path, wait for it to pass.</li>
-<li><strong>Don't touch or feed them.</strong></li>
-<li><strong>Keep your distance</strong> and speak quietly: they're wild animals.</li>
+<li>Do not touch or feed the penguins and always give them right of way.</li>
+<li>Stay on marked trails: nests are on the ground and easy to step on.</li>
+<li>Keep the distance rangers indicate and do not use flash.</li>
+<li>Bring a windbreaker and sunscreen: wind and sun are intense on the coast.</li>
 </ul>
 
-<h2>Practical tips</h2>
+<h2>Sample budget per person (foreign visitor)</h2>
 <ul>
-<li><strong>Combine with whales:</strong> on Península Valdés, roughly from September to November, you can see whales and penguins on the same trip.</li>
-<li><strong>Bring a windbreaker:</strong> the Patagonian coast is very windy.</li>
-<li><strong>Sunscreen and a hat:</strong> there's almost no shade at the colonies.</li>
-<li><strong>Book ahead</strong> for trips with limited places, such as the walk on Martillo Island.</li>
+<li><strong>Punta Tombo on a tour:</strong> about ARS 155,000 to 180,000 for the tour + ARS 35,000 entry.</li>
+<li><strong>Martillo Island by boat:</strong> from ARS 230,000.</li>
 </ul>
+<p>Compare tours on <a href="https://www.getyourguide.com/puerto-madryn-l1143/">GetYourGuide in Puerto Madryn</a> and <a href="https://www.getyourguide.com/ushuaia-department-l137178/">Ushuaia</a>.</p>
+
+<h2>Frequently asked questions</h2>
+<h3>Which is the best penguin colony in Patagonia?</h3>
+<p>Punta Tombo, for its size and because you walk among the penguins. If you are in Ushuaia, Martillo Island.</p>
+<h3>Which month has the most penguins?</h3>
+<p>November to February, with chicks in the nests.</p>
+<h3>Can I see penguins in winter?</h3>
+<p>Not at the mainland colonies: from May to August Magellanic penguins are at sea.</p>
+<h3>Can I pay Punta Tombo entry in cash?</h3>
+<p>No. Tickets are sold online only, by card.</p>
+
+<h3>Sources</h3>
+<p class="article-sources">Punta Tombo: official reserve information as published by Chubut media and guides (September-November 2026). Península Valdés: protected area administration, as reported by provincial media (August 2026). Martillo Island: Ushuaia operator and agency rates (2026-2027 season). Penguin seasons: excursion agency information (2026).</p>
 
 === pt
-title: Pinguins na Patagônia: onde e quando ver
-meta: Onde ver pinguins na Patagônia: Punta Tombo, Península Valdés, ilha Martillo em Ushuaia, Puerto Deseado e mais. Temporadas e dicas para a visita.
-excerpt: Do litoral de Chubut ao canal Beagle, a Patagônia tem algumas das colônias de pinguins mais acessíveis do mundo. Contamos onde vê-los, que espécies existem e em que época ir.
+title: Onde ver pinguins na Patagônia: colônias, temporadas e preços 2026-2027
+meta: Onde ver pinguins na Patagônia: Punta Tombo, Isla Martillo em Ushuaia e Península Valdés, com temporadas, entradas e preços de passeios 2026-2027.
+excerpt: As melhores pinguineiras da Patagônia, quando há pinguins em cada uma e quanto custam as entradas e passeios na temporada 2026-2027.
 category: Fauna
-read_time: 7
+read_time: 9
 ---
-<h2>Um encontro que se repete todo ano</h2>
-<p>A cada primavera, milhares de pinguins chegam ao litoral patagônico para se reproduzir. Fazem os ninhos em terra, entre arbustos ou em tocas, criam os filhotes durante o verão e, perto do outono, voltam ao mar para passar o inverno longe da costa. Por isso, a temporada para vê-los vai, aproximadamente, de setembro a março ou abril, conforme o lugar e o ano.</p>
-<p>A espécie mais comum é o pinguim-de-magalhães, de tamanho médio, com duas faixas pretas no peito. Em alguns lugares também é possível ver outras espécies, como o pinguim-saltador-da-rocha, o pinguim-gentoo ou o pinguim-rei.</p>
+<p class="article-updated"><strong>Informações atualizadas em dezembro de 2026.</strong> Preços em pesos argentinos (ARS) da temporada 2026-2027, das administrações das reservas e de operadores. As fontes estão no final.</p>
 
-<h2>Punta Tombo (Chubut)</h2>
-<p>É a maior colônia continental de pinguins-de-magalhães da América do Sul e uma das experiências mais marcantes da Patagônia. Um sistema de trilhas permite caminhar entre os ninhos, com os pinguins cruzando a poucos metros. Fica ao sul de Trelew e se visita em um dia saindo de Puerto Madryn ou de Trelew, em passeio ou de carro, com um trecho final de cascalho.</p>
-<p>A reserva abre na temporada dos pinguins, aproximadamente de setembro a abril. Confira as datas e a tarifa vigente antes de ir.</p>
+<h2>Quando há pinguins</h2>
+<p>O pinguim-de-magalhães, o mais comum da Patagônia, é migratório: chega à costa no fim do inverno para fazer ninho e criar os filhotes, e volta ao mar no fim do verão. Conforme a colônia, a temporada vai de setembro ou outubro a março ou início de abril. Os melhores meses são de novembro a fevereiro, quando há filhotes nos ninhos. De maio a agosto as colônias ficam vazias.</p>
 
-<h2>Península Valdés e arredores</h2>
-<p>Na Península Valdés há colônias menores de pinguins-de-magalhães, por exemplo na região de Caleta Valdés. Muitos viajantes combinam na mesma temporada baleias, elefantes e lobos-marinhos e pinguins. Mais ao sul, no litoral de Chubut, a área de Cabo Dos Bahías, perto de Camarones, é outra colônia que pode ser visitada.</p>
+<h2>As pinguineiras mais visitadas</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Colônia</th><th>Base</th><th>Temporada</th><th>Entrada ou passeio 2026-2027</th></tr></thead>
+<tbody>
+<tr><td>Punta Tombo (Chubut)</td><td>Puerto Madryn ou Trelew</td><td>14 de setembro de 2026 a 30 de março de 2027</td><td>Entrada ARS 35.000 estrangeiros</td></tr>
+<tr><td>Isla Martillo (Terra do Fogo)</td><td>Ushuaia</td><td>Outubro ao início de abril</td><td>Navegação com pinguineira a partir de ARS 230.000</td></tr>
+<tr><td>Península Valdés (Chubut)</td><td>Puerto Madryn</td><td>Setembro a março</td><td>Entrada da área protegida ARS 50.000 estrangeiros</td></tr>
+</tbody>
+</table></div>
 
-<h2>Ilha Martillo, no canal Beagle (Ushuaia)</h2>
-<p>De Ushuaia saem navegações para a ilha Martillo, onde fazem ninho pinguins-de-magalhães e gentoo, e às vezes aparece algum pinguim-rei. A maioria dos passeios observa a colônia do barco; as saídas que permitem caminhar pela ilha têm vagas muito limitadas e é bom reservá-las com bastante antecedência. A temporada vai, aproximadamente, de outubro a março.</p>
-
-<h2>Puerto Deseado (Santa Cruz)</h2>
-<p>Na ria Deseado e na ilha Pingüino, diante de Puerto Deseado, dá para ver o pinguim-saltador-da-rocha, com suas penas amarelas sobre os olhos. É um destino menos conhecido, ideal para quem busca algo diferente. As saídas de lancha dependem muito das condições do mar.</p>
-
-<h2>Do lado chileno</h2>
+<h2>Punta Tombo: a maior do continente</h2>
+<p>A maior colônia continental de pinguins-de-magalhães, a cerca de 180 km ao sul de Puerto Madryn e 110 km de Trelew, com os últimos 22 km de cascalho. Uma trilha com passarelas atravessa a colônia e os pinguins fazem ninho a centímetros do caminho: é onde se caminha literalmente entre eles.</p>
 <ul>
-<li><strong>Ilha Magdalena (Punta Arenas):</strong> uma grande colônia de pinguins-de-magalhães, à qual se chega de barco saindo de Punta Arenas na temporada.</li>
-<li><strong>Bahía Inútil (Terra do Fogo chilena):</strong> uma colônia de pinguins-rei, observada da costa a certa distância.</li>
+<li><strong>Temporada 2026-2027:</strong> de 14 de setembro a 30 de março, das 8h às 20h (último ingresso às 18h). Fecha de maio a agosto.</li>
+<li><strong>Entrada (a partir de 12 anos):</strong> estrangeiros ARS 35.000, argentinos ARS 20.000. De 6 a 11 anos: ARS 20.000 para estrangeiros. Grátis para menores de 6, pessoas com deficiência e ex-combatentes das Malvinas.</li>
+<li><strong>Pagamento:</strong> só pela internet, no site oficial da reserva, com cartão. Não aceita dinheiro.</li>
+<li><strong>Passeio desde Madryn:</strong> de cerca de ARS 155.000 a 180.000 por adulto em setembro de 2026, sem a entrada.</li>
+</ul>
+<p>Mais ideias para combiná-la no <a href="/pt/blog/puerto-madryn-base-para-peninsula-valdes.html">guia de Puerto Madryn</a>.</p>
+
+<h2>Isla Martillo: pinguins no Canal Beagle</h2>
+<p>Em frente à Estancia Harberton, a cerca de 85 km de Ushuaia, há uma colônia de pinguins-de-magalhães e, em alguns períodos, de pinguins-gentoo. Há duas formas de vê-la:</p>
+<ul>
+<li><strong>Do barco:</strong> as navegações com pinguineira saem do Píer Turístico de Ushuaia e observam a colônia do catamarã, sem desembarcar. Em 2026-2027 custam a partir de ARS 230.000 por adulto, com saídas às 9h e às 15h.</li>
+<li><strong>Caminhando na ilha:</strong> um único operador tem autorização para desembarcar, com grupos pequenos e vagas muito limitadas. A entrada da Estancia Harberton é paga à parte, em dinheiro. Esgota com semanas de antecedência em janeiro e fevereiro.</li>
+</ul>
+<p>Comparamos as opções no <a href="/pt/blog/canal-beagle-navegaciones-y-que-se-ve.html">guia do Canal Beagle</a>.</p>
+
+<h2>Península Valdés</h2>
+<p>A península tem colônias de pinguins-de-magalhães, por exemplo na região de Caleta Valdés, que podem ser vistas no circuito da reserva entre setembro e março. É uma boa opção se você já vai a Valdés pelas baleias ou pelos elefantes-marinhos. A entrada da área protegida custa ARS 50.000 para estrangeiros e vale para dois ingressos em sete dias.</p>
+
+<h2>Outras colônias</h2>
+<p>Há pinguineiras mais remotas, como Cabo Vírgenes, no sul de Santa Cruz, a ria de Puerto Deseado (onde também se vê o pinguim-de-penacho-amarelo) e Monte León. Do lado chileno, a Isla Magdalena, no estreito de Magalhães, é visitada a partir de Punta Arenas. Consulte tarifas e temporadas diretamente com cada reserva ou operador.</p>
+
+<h2>Que espécie você vai ver</h2>
+<ul>
+<li><strong>Pinguim-de-magalhães:</strong> o mais comum em toda a costa patagônica; faz ninho em tocas ou sob arbustos.</li>
+<li><strong>Pinguim-gentoo:</strong> visto na Isla Martillo; fácil de reconhecer pelo bico laranja.</li>
+<li><strong>Pinguim-de-penacho-amarelo:</strong> na região de Puerto Deseado, com penas amarelas sobre os olhos.</li>
 </ul>
 
-<h2>Quando ir: o calendário aproximado</h2>
+<h2>Como se comportar numa pinguineira</h2>
 <ul>
-<li><strong>Setembro e outubro:</strong> os pinguins chegam e fazem os ninhos.</li>
-<li><strong>Novembro e dezembro:</strong> incubação e nascimento dos filhotes.</li>
-<li><strong>Janeiro e fevereiro:</strong> os filhotes crescem e é o momento de maior movimento nas colônias.</li>
-<li><strong>Março e abril:</strong> troca de penas e partida para o mar.</li>
-</ul>
-<p>Essas datas são aproximadas e mudam conforme a colônia e o ano.</p>
-
-<h2>Como visitá-los com respeito</h2>
-<ul>
-<li><strong>Fique nas trilhas marcadas:</strong> os ninhos ficam no chão e é fácil pisar sem perceber.</li>
-<li><strong>Dê passagem:</strong> se um pinguim cruzar a trilha, espere ele passar.</li>
-<li><strong>Não toque nem alimente os pinguins.</strong></li>
-<li><strong>Mantenha distância</strong> e fale baixo: são animais silvestres.</li>
+<li>Não toque nem alimente os pinguins e sempre dê passagem a eles.</li>
+<li>Fique nas trilhas marcadas: os ninhos ficam no chão e é fácil pisar neles.</li>
+<li>Mantenha a distância indicada pelos guarda-faunas e não use flash.</li>
+<li>Leve corta-vento e protetor solar: na costa o vento e o sol são intensos.</li>
 </ul>
 
-<h2>Dicas práticas</h2>
+<h2>Exemplo de orçamento por pessoa (estrangeiro)</h2>
 <ul>
-<li><strong>Combine com as baleias:</strong> na Península Valdés, mais ou menos de setembro a novembro, dá para ver baleias e pinguins na mesma viagem.</li>
-<li><strong>Leve corta-vento:</strong> o litoral patagônico venta muito.</li>
-<li><strong>Protetor solar e chapéu:</strong> nas colônias quase não há sombra.</li>
-<li><strong>Reserve com antecedência</strong> as saídas com vagas limitadas, como a caminhada na ilha Martillo.</li>
+<li><strong>Punta Tombo com passeio:</strong> cerca de ARS 155.000 a 180.000 de passeio + ARS 35.000 de entrada.</li>
+<li><strong>Isla Martillo de barco:</strong> a partir de ARS 230.000.</li>
 </ul>
+<p>Compare passeios no <a href="https://www.getyourguide.com/puerto-madryn-l1143/">GetYourGuide em Puerto Madryn</a> e em <a href="https://www.getyourguide.com/ushuaia-department-l137178/">Ushuaia</a>.</p>
+
+<h2>Perguntas frequentes</h2>
+<h3>Qual é a melhor pinguineira da Patagônia?</h3>
+<p>Punta Tombo, pelo tamanho e porque se caminha entre os pinguins. Em Ushuaia, a Isla Martillo.</p>
+<h3>Em que mês há mais pinguins?</h3>
+<p>De novembro a fevereiro, com filhotes nos ninhos.</p>
+<h3>Dá para ver pinguins no inverno?</h3>
+<p>Não nas colônias continentais: de maio a agosto os pinguins-de-magalhães estão no mar.</p>
+<h3>A entrada de Punta Tombo pode ser paga em dinheiro?</h3>
+<p>Não. É vendida só pela internet, com cartão.</p>
+
+<h3>Fontes</h3>
+<p class="article-sources">Punta Tombo: informações oficiais da reserva publicadas por imprensa e guias de Chubut (setembro-novembro de 2026). Península Valdés: administração da área protegida, segundo a imprensa provincial (agosto de 2026). Isla Martillo: tarifas de operadores e agências de Ushuaia (temporada 2026-2027). Temporadas de pinguins: informações de agências de passeios (2026).</p>
