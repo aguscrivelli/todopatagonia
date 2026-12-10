@@ -1,0 +1,147 @@
+destination: Península Valdés
+emoji: 🦭
+date: 2026-12-09
+
+=== es
+title: Puerto Madryn: base para Península Valdés
+meta: Puerto Madryn como base para Península Valdés: cómo llegar, qué hacer en la ciudad, lobos marinos en Punta Loma, buceo y excursiones cercanas.
+excerpt: Puerto Madryn es la puerta de entrada a Península Valdés y una ciudad con mucho para hacer frente al golfo Nuevo. Te contamos cómo llegar, qué ver y cómo organizar las excursiones desde ahí.
+category: Destinos
+read_time: 5
+---
+<h2>Por qué elegir Puerto Madryn como base</h2>
+<p>Puerto Madryn está sobre el golfo Nuevo, en la costa de Chubut, y es la ciudad más cómoda para recorrer Península Valdés. Tiene la mayor oferta de alojamiento y servicios de la zona, y desde ahí salen la mayoría de las excursiones hacia la península, Punta Tombo y el valle del río Chubut. Además, es una ciudad con costanera, playas y un mar en el que se puede bucear, así que los días que no salís de excursión también tienen planes.</p>
+<p>Puerto Pirámides, el único pueblo dentro de la península, es otra opción para dormir, más chica y tranquila. Muchos viajeros combinan las dos: unas noches en Madryn y alguna en Pirámides para estar cerca del avistaje embarcado.</p>
+
+<h2>Cómo llegar</h2>
+<p>La ruta nacional 3 une Puerto Madryn con Buenos Aires: son alrededor de 1400 km, todos asfaltados. En avión, la opción más habitual es volar a Trelew, a unos 65 km al sur, y seguir por ruta en menos de una hora. Puerto Madryn también tiene su propio aeropuerto, aunque con menos vuelos; conviene revisar qué rutas operan en tus fechas.</p>
+<p>Para moverte por la zona, un auto de alquiler te da mucha libertad, sobre todo en la península, donde las distancias son largas y gran parte de los caminos son de ripio. Si no manejás, hay excursiones regulares a los puntos principales.</p>
+
+<h2>Qué hacer en la ciudad</h2>
+<h3>La costanera y las playas</h3>
+<p>La costanera acompaña la bahía a lo largo de varios kilómetros y es ideal para caminar o andar en bici. En verano, las playas de la ciudad se llenan y el mar del golfo, más calmo que el de mar abierto, invita a meterse, aunque el agua siempre es fresca.</p>
+<h3>Punta Cuevas y la historia galesa</h3>
+<p>Hacia el sur de la costanera está Punta Cuevas, el lugar donde desembarcaron los colonos galeses en 1865. Ahí se conservan restos de las primeras viviendas que excavaron en la barranca y hay un pequeño museo dedicado a esa llegada, que marcó el inicio de la colonización galesa en la Patagonia.</p>
+<h3>El Ecocentro</h3>
+<p>Sobre la barranca, cerca de Punta Cuevas, el Ecocentro es un centro de interpretación dedicado al mar patagónico, con salas sobre la fauna marina y una torre con vista al golfo. En temporada de ballenas, desde la costa de esta zona a veces se las ve respirar.</p>
+
+<h2>Lobos marinos y buceo cerca de Madryn</h2>
+<p>A unos 14 km al sudeste de la ciudad, por camino de ripio, está la Reserva Natural Punta Loma. Desde un mirador en la barranca se observa una colonia permanente de lobos marinos de un pelo, además de cormoranes y otras aves. Los pichones nacen aproximadamente entre diciembre y enero, una época muy linda para visitarla.</p>
+<p>Puerto Madryn es también uno de los destinos de buceo más conocidos de la Argentina. Hay bautismos para principiantes, inmersiones en parques submarinos y en barcos hundidos que funcionan como arrecifes artificiales, y salidas de snorkel o buceo con lobos marinos, que suelen ser muy curiosos con las personas. El agua es fría, así que se usan trajes gruesos que provee el prestador.</p>
+
+<h2>Excursiones desde Puerto Madryn</h2>
+<ul>
+<li><strong>Península Valdés:</strong> Puerto Pirámides queda a unos 100 km. Es una excursión de día completo, con avistaje de ballenas en temporada y miradores de lobos y elefantes marinos.</li>
+<li><strong>El Doradillo:</strong> a unos 15 km al norte de la ciudad, es el lugar para ver ballenas desde la costa, aproximadamente entre junio y diciembre.</li>
+<li><strong>Punta Tombo:</strong> la gran colonia de pingüinos de Magallanes queda a unos 180 km. Se visita en el día, aproximadamente de septiembre a abril.</li>
+<li><strong>Trelew y Gaiman:</strong> a menos de una hora y media de ruta, ideales para conocer la herencia galesa, sus capillas y la tradición del té.</li>
+</ul>
+
+<h2>Cuándo ir</h2>
+<p>Cada época tiene su atractivo. Entre junio y diciembre llegan las ballenas francas australes, con el pico de avistajes aproximadamente entre septiembre y noviembre. Desde septiembre vuelven los pingüinos, y en verano la ciudad se vive como un balneario, con días largos y más actividad en las playas. Si querés combinar ballenas y pingüinos, la primavera es la mejor apuesta.</p>
+
+<h2>Consejos prácticos</h2>
+<ul>
+<li><strong>Quedate al menos tres días:</strong> uno para la península, otro para Punta Tombo o el valle galés y otro para la ciudad y Punta Loma.</li>
+<li><strong>Reservá con tiempo en primavera:</strong> la temporada de ballenas es la de mayor demanda.</li>
+<li><strong>Consultá la tarifa vigente:</strong> las áreas protegidas y las excursiones tienen costo; revisá los valores antes de ir.</li>
+<li><strong>Dejá margen por el viento:</strong> las salidas embarcadas y de buceo se suspenden con mal tiempo.</li>
+<li><strong>Cargá combustible antes de salir:</strong> en la península y la estepa hay pocos lugares para hacerlo.</li>
+<li><strong>Abrigate en capas:</strong> incluso en verano, el viento y el mar enfrían rápido.</li>
+</ul>
+
+=== en
+title: Puerto Madryn: your base for Península Valdés
+meta: Puerto Madryn as a base for Península Valdés: how to get there, things to do in town, sea lions at Punta Loma, diving and nearby day trips.
+excerpt: Puerto Madryn is the gateway to Península Valdés and a city with plenty to do on the shores of Golfo Nuevo. Here's how to get there, what to see and how to plan your day trips from town.
+category: Destinations
+read_time: 5
+---
+<h2>Why choose Puerto Madryn as your base</h2>
+<p>Puerto Madryn sits on Golfo Nuevo, on the coast of Chubut, and is the most convenient city for exploring Península Valdés. It has the widest range of places to stay and services in the area, and most tours to the peninsula, Punta Tombo and the Chubut River valley leave from here. It's also a city with a waterfront, beaches and a sea you can dive in, so the days you're not on a tour still have plenty to offer.</p>
+<p>Puerto Pirámides, the only village inside the peninsula, is another place to stay, smaller and quieter. Many travelers combine both: a few nights in Madryn and one or two in Pirámides to be close to the whale-watching boats.</p>
+
+<h2>Getting there</h2>
+<p>National Route 3 links Puerto Madryn with Buenos Aires: it's around 1,400 km, all paved. By air, the most common option is to fly into Trelew, about 65 km to the south, and continue by road in under an hour. Puerto Madryn also has its own airport, though with fewer flights; check which routes operate on your dates.</p>
+<p>To get around the area, a rental car gives you a lot of freedom, especially on the peninsula, where distances are long and many roads are gravel. If you don't drive, there are regular tours to the main sights.</p>
+
+<h2>Things to do in town</h2>
+<h3>The waterfront and beaches</h3>
+<p>The waterfront promenade runs along the bay for several kilometers and is perfect for walking or cycling. In summer the city beaches fill up, and the waters of the gulf, calmer than the open ocean, are inviting, although the water is always cool.</p>
+<h3>Punta Cuevas and Welsh history</h3>
+<p>At the southern end of the waterfront is Punta Cuevas, where Welsh settlers landed in 1865. The remains of the first homes they dug into the cliff are preserved there, along with a small museum about their arrival, which marked the beginning of Welsh settlement in Patagonia.</p>
+<h3>The Ecocentro</h3>
+<p>On the cliffs near Punta Cuevas, the Ecocentro is an interpretation center devoted to the Patagonian sea, with exhibits on marine wildlife and a tower overlooking the gulf. In whale season, you can sometimes see them blowing from the shore in this area.</p>
+
+<h2>Sea lions and diving near Madryn</h2>
+<p>About 14 km southeast of the city, along a gravel road, lies the Punta Loma Nature Reserve. From a lookout on the cliff you can watch a permanent colony of South American sea lions, along with cormorants and other seabirds. Pups are born roughly between December and January, a lovely time to visit.</p>
+<p>Puerto Madryn is also one of Argentina's best-known diving destinations. There are introductory dives for beginners, dives in underwater parks and on sunken ships that serve as artificial reefs, and snorkeling or diving trips with sea lions, which tend to be very curious about people. The water is cold, so thick wetsuits are used, provided by the operator.</p>
+
+<h2>Day trips from Puerto Madryn</h2>
+<ul>
+<li><strong>Península Valdés:</strong> Puerto Pirámides is about 100 km away. It's a full-day trip, with whale watching in season and viewpoints over sea lion and elephant seal colonies.</li>
+<li><strong>El Doradillo:</strong> about 15 km north of the city, this is the place to watch whales from the shore, roughly between June and December.</li>
+<li><strong>Punta Tombo:</strong> the large Magellanic penguin colony is about 180 km away. It's a day trip, roughly from September to April.</li>
+<li><strong>Trelew and Gaiman:</strong> less than an hour and a half by road, ideal for discovering the Welsh heritage, its chapels and the tradition of afternoon tea.</li>
+</ul>
+
+<h2>When to go</h2>
+<p>Every season has its appeal. Southern right whales arrive between June and December, with the peak of sightings roughly between September and November. Penguins return from September, and in summer the city feels like a beach resort, with long days and busy beaches. If you want to combine whales and penguins, spring is your best bet.</p>
+
+<h2>Practical tips</h2>
+<ul>
+<li><strong>Stay at least three days:</strong> one for the peninsula, one for Punta Tombo or the Welsh valley, and one for the city and Punta Loma.</li>
+<li><strong>Book ahead in spring:</strong> whale season is the busiest time of year.</li>
+<li><strong>Check current prices:</strong> protected areas and tours charge fees; check the latest rates before you go.</li>
+<li><strong>Leave room for the wind:</strong> boat trips and dives are canceled in bad weather.</li>
+<li><strong>Fill up before heading out:</strong> there are few places to get fuel on the peninsula and in the steppe.</li>
+<li><strong>Dress in layers:</strong> even in summer, the wind and the sea cool things down quickly.</li>
+</ul>
+
+=== pt
+title: Puerto Madryn: base para a Península Valdés
+meta: Puerto Madryn como base para a Península Valdés: como chegar, o que fazer na cidade, lobos-marinhos em Punta Loma, mergulho e passeios próximos.
+excerpt: Puerto Madryn é a porta de entrada da Península Valdés e uma cidade com muito para fazer de frente para o golfo Nuevo. Contamos como chegar, o que ver e como organizar os passeios a partir de lá.
+category: Destinos
+read_time: 5
+---
+<h2>Por que escolher Puerto Madryn como base</h2>
+<p>Puerto Madryn fica às margens do golfo Nuevo, no litoral de Chubut, e é a cidade mais prática para conhecer a Península Valdés. Tem a maior oferta de hospedagem e serviços da região, e dali saem a maioria dos passeios para a península, Punta Tombo e o vale do rio Chubut. Além disso, é uma cidade com orla, praias e um mar onde dá para mergulhar, então os dias sem passeio também têm programação.</p>
+<p>Puerto Pirámides, o único povoado dentro da península, é outra opção para dormir, menor e mais tranquila. Muitos viajantes combinam as duas: algumas noites em Madryn e uma ou duas em Pirámides para ficar perto dos passeios de barco para ver baleias.</p>
+
+<h2>Como chegar</h2>
+<p>A rodovia nacional 3 liga Puerto Madryn a Buenos Aires: são cerca de 1.400 km, todos asfaltados. De avião, a opção mais comum é voar para Trelew, a uns 65 km ao sul, e seguir pela estrada em menos de uma hora. Puerto Madryn também tem aeroporto próprio, mas com menos voos; vale conferir quais rotas operam nas suas datas.</p>
+<p>Para circular pela região, um carro alugado dá muita liberdade, principalmente na península, onde as distâncias são longas e boa parte das estradas é de cascalho. Se você não dirige, há passeios regulares aos pontos principais.</p>
+
+<h2>O que fazer na cidade</h2>
+<h3>A orla e as praias</h3>
+<p>A orla acompanha a baía por vários quilômetros e é ideal para caminhar ou pedalar. No verão, as praias da cidade lotam, e o mar do golfo, mais calmo que o mar aberto, convida a entrar, embora a água seja sempre fresca.</p>
+<h3>Punta Cuevas e a história galesa</h3>
+<p>No extremo sul da orla fica Punta Cuevas, onde os colonos galeses desembarcaram em 1865. Ali estão preservados restos das primeiras moradias que eles escavaram na encosta, além de um pequeno museu dedicado a essa chegada, que marcou o início da colonização galesa na Patagônia.</p>
+<h3>O Ecocentro</h3>
+<p>No alto da encosta, perto de Punta Cuevas, o Ecocentro é um centro de interpretação dedicado ao mar patagônico, com salas sobre a fauna marinha e uma torre com vista para o golfo. Na temporada de baleias, às vezes dá para vê-las respirando a partir da costa nessa região.</p>
+
+<h2>Lobos-marinhos e mergulho perto de Madryn</h2>
+<p>A uns 14 km a sudeste da cidade, por estrada de cascalho, fica a Reserva Natural Punta Loma. De um mirante no alto da encosta se observa uma colônia permanente de lobos-marinhos, além de cormorões e outras aves. Os filhotes nascem aproximadamente entre dezembro e janeiro, uma época linda para visitar.</p>
+<p>Puerto Madryn também é um dos destinos de mergulho mais conhecidos da Argentina. Há batismos para iniciantes, mergulhos em parques submarinos e em navios afundados que funcionam como recifes artificiais, e saídas de snorkel ou mergulho com lobos-marinhos, que costumam ser muito curiosos com as pessoas. A água é fria, por isso se usam roupas de neoprene grossas, fornecidas pela operadora.</p>
+
+<h2>Passeios a partir de Puerto Madryn</h2>
+<ul>
+<li><strong>Península Valdés:</strong> Puerto Pirámides fica a uns 100 km. É um passeio de dia inteiro, com avistamento de baleias na temporada e mirantes de lobos e elefantes-marinhos.</li>
+<li><strong>El Doradillo:</strong> a uns 15 km ao norte da cidade, é o lugar para ver baleias da costa, aproximadamente entre junho e dezembro.</li>
+<li><strong>Punta Tombo:</strong> a grande colônia de pinguins-de-magalhães fica a uns 180 km. Dá para visitar em um dia, aproximadamente de setembro a abril.</li>
+<li><strong>Trelew e Gaiman:</strong> a menos de uma hora e meia de estrada, ideais para conhecer a herança galesa, suas capelas e a tradição do chá da tarde.</li>
+</ul>
+
+<h2>Quando ir</h2>
+<p>Cada época tem seu encanto. Entre junho e dezembro chegam as baleias-francas-austrais, com o pico de avistamentos aproximadamente entre setembro e novembro. A partir de setembro voltam os pinguins, e no verão a cidade vira um balneário, com dias longos e praias movimentadas. Se você quer combinar baleias e pinguins, a primavera é a melhor aposta.</p>
+
+<h2>Dicas práticas</h2>
+<ul>
+<li><strong>Fique pelo menos três dias:</strong> um para a península, outro para Punta Tombo ou o vale galês e outro para a cidade e Punta Loma.</li>
+<li><strong>Reserve com antecedência na primavera:</strong> a temporada de baleias é a de maior procura.</li>
+<li><strong>Consulte a tarifa vigente:</strong> as áreas protegidas e os passeios são pagos; confira os valores antes de ir.</li>
+<li><strong>Deixe margem para o vento:</strong> as saídas de barco e de mergulho são canceladas com mau tempo.</li>
+<li><strong>Abasteça antes de sair:</strong> na península e na estepe há poucos lugares para abastecer.</li>
+<li><strong>Vista-se em camadas:</strong> mesmo no verão, o vento e o mar esfriam rápido.</li>
+</ul>

@@ -9,7 +9,7 @@ Se pueden agregar temas al final. Prioridad: destinos con guía en el sitio y b�
 - [x] Cómo cruzar de El Calafate a Torres del Paine (Torres del Paine)
 - [x] Canal Beagle: navegaciones y qué se ve (Ushuaia)
 - [x] Parque Nacional Tierra del Fuego: senderos y cómo visitarlo (Ushuaia)
-- [ ] Puerto Madryn: base para Península Valdés (Península Valdés)
+- [x] Puerto Madryn: base para Península Valdés (Península Valdés)
 - [x] Pingüinos en la Patagonia: dónde y cuándo verlos (Península Valdés)
 - [x] Circuito W en Torres del Paine: guía para planificarlo (Torres del Paine)
 - [x] Camino de los Siete Lagos: guía de ruta (Bariloche)
