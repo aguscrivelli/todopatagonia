@@ -1,139 +1,236 @@
 destination: Torres del Paine
+updated: 2026-12-10
 
 === es
-title: Fauna en Torres del Paine: guía para avistar animales
-meta: Guanacos, pumas, cóndores, ñandúes y zorros: qué animales ver en Torres del Paine, dónde encontrarlos y cómo observarlos de forma responsable.
-excerpt: Torres del Paine es uno de los mejores lugares de la Patagonia para ver fauna salvaje, incluido el puma. Te contamos qué especies buscar y cómo aumentar tus chances.
+title: Fauna en Torres del Paine: pumas, guanacos, cóndores y dónde verlos (2026-2027)
+meta: Fauna de Torres del Paine: dónde y cuándo ver pumas, guanacos, cóndores, ñandúes, zorros y huemules, precios de las excursiones de rastreo de pumas y reglas del parque.
+excerpt: Qué animales se ven en Torres del Paine, en qué sectores y épocas, cuánto cuestan las salidas de rastreo de pumas y cómo observar fauna sin ponerte en riesgo.
 category: Fauna
-read_time: 5
+read_time: 9
 ---
-<h2>Un parque lleno de vida</h2>
-<p>Torres del Paine es famoso por sus montañas, pero también es uno de los mejores lugares de la Patagonia para ver fauna. Sus estepas, lagos y bosques reúnen especies que en otras zonas son difíciles de encontrar, y muchas se dejan ver desde los caminos del parque.</p>
+<p class="article-updated"><strong>Datos actualizados en diciembre de 2026.</strong> Entrada al parque según CONAF (tarifas vigentes desde el 1 de mayo de 2026) y precios de excursiones publicados por operadores. Las fuentes están al final.</p>
 
-<h2>Guanacos: los anfitriones del parque</h2>
-<p>Es casi imposible visitar Torres del Paine sin ver guanacos. Viven en grupos familiares en la estepa y se los ve pastando cerca de los caminos, sobre todo en el sector de Laguna Amarga y en los alrededores del lago Sarmiento. En primavera y verano nacen las crías, llamadas chulengos.</p>
+<h2>Uno de los mejores lugares de Sudamérica para ver fauna</h2>
+<p>Además de sus montañas, Torres del Paine es uno de los lugares con mayor densidad de pumas del mundo y tiene grandes manadas de guanacos que se dejan ver desde la ruta. La estepa del este del parque, los lagos y los bosques del oeste suman hábitats para cóndores, ñandúes, zorros, flamencos y el esquivo huemul.</p>
 
-<h2>El puma</h2>
-<p>Torres del Paine es uno de los lugares del mundo donde hay más chances de ver un puma en libertad. Aun así, es un animal esquivo que se mueve sobre todo al amanecer y al atardecer. Hay excursiones especializadas con rastreadores que aumentan mucho las probabilidades. Si te cruzás con uno durante una caminata, mantené la calma, no corras, no le des la espalda y alejate despacio.</p>
+<h2>Qué animales ver y dónde</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Especie</th><th>Dónde</th><th>Probabilidad</th></tr></thead>
+<tbody>
+<tr><td>Guanaco</td><td>Sector Laguna Amarga, camino a Pudeto y a la Sede Administrativa</td><td>Muy alta, todo el año</td></tr>
+<tr><td>Puma</td><td>Sectores Laguna Amarga y Sarmiento, y la estancia vecina Laguna Amarga</td><td>Baja por cuenta propia; alta con rastreadores</td></tr>
+<tr><td>Cóndor andino</td><td>Sobre los cerros y acantilados, en todo el parque</td><td>Alta en días de viento</td></tr>
+<tr><td>Ñandú</td><td>Estepa del este del parque</td><td>Alta</td></tr>
+<tr><td>Zorro culpeo y zorro chilla</td><td>Bordes de caminos y campamentos</td><td>Alta</td></tr>
+<tr><td>Flamenco chileno</td><td>Lagunas bajas del sector este</td><td>Media, en primavera y verano</td></tr>
+<tr><td>Huemul</td><td>Zonas remotas, sector del lago Grey</td><td>Muy baja</td></tr>
+</tbody>
+</table></div>
+
+<h2>Pumas: cómo aumentar las chances</h2>
+<p>Los pumas de la zona de Torres del Paine son los más grandes de la especie en América, y en la estepa abierta del sector Laguna Amarga y la estancia vecina Laguna Amarga, hoy dedicada a su conservación, se los ve con una frecuencia excepcional. Aun así, por cuenta propia es cuestión de suerte: los avistajes se dan al amanecer y al atardecer, cuando cazan guanacos.</p>
+<p>La forma más efectiva es una salida con rastreadores, que trabajan coordinados por radio para ubicar a los animales:</p>
+<ul>
+<li><strong>Rastreo de un día:</strong> salidas de 8 a 12 horas desde Puerto Natales, en vehículo 4x4 y con caminatas cortas, desde unos USD 335 a 475 por persona según el operador y el tamaño del grupo (plataformas de reservas, diciembre de 2026). La entrada al parque no suele estar incluida.</li>
+<li><strong>Programas de varios días:</strong> de cuatro a seis días con sesiones de mañana y tarde en la estancia Laguna Amarga, pensados para fotografía, con precios de varios miles de dólares.</li>
+</ul>
+<p>Los operadores especializados informan tasas de avistaje muy altas en los programas de varios días. En una salida de un día, la probabilidad es menor y depende del clima. Podés comparar opciones en las <a href="https://www.getyourguide.com/torres-del-paine-l177394/">excursiones en Torres del Paine de GetYourGuide</a>.</p>
+
+<h3>Si te cruzás un puma</h3>
+<ul>
+<li>No corras ni le des la espalda.</li>
+<li>Quedate en grupo, hacete ver grande y retrocedé despacio.</li>
+<li>Nunca te acerques, aunque parezca tranquilo, y menos si tiene cachorros o una presa.</li>
+<li>Avisá a los guardaparques de CONAF.</li>
+</ul>
+
+<h2>Guanacos: los protagonistas de la estepa</h2>
+<p>Son imposibles de no ver: grupos familiares con un macho, varias hembras y crías (chulengos) pastan junto a los caminos del sector este. Las crías nacen en primavera y verano, entre noviembre y febrero. Los guanacos son la presa principal del puma, así que donde hay grandes manadas, hay más chances de felinos.</p>
 
 <h2>Aves</h2>
+<p>El cóndor andino planea sobre los acantilados en casi cualquier caminata, sobre todo en la subida a la base de las Torres y en el sector Pudeto. En las lagunas del este se ven flamencos chilenos, cisnes de cuello negro y cauquenes, y en la estepa, ñandúes con sus charitos (crías). El carancho y el águila mora son rapaces frecuentes.</p>
+
+<h2>Cuándo ir</h2>
 <ul>
-<li><strong>Cóndor andino:</strong> se lo ve planeando cerca de los cerros y paredones.</li>
-<li><strong>Ñandú petiso:</strong> el ñandú de la Patagonia austral, frecuente en la estepa.</li>
-<li><strong>Caiquén:</strong> el ganso patagónico, muy común en praderas y orillas de lagos.</li>
-<li><strong>Flamenco chileno:</strong> aparece en lagunas poco profundas.</li>
-<li><strong>Carpintero gigante:</strong> habita los bosques de lenga; su golpeteo se escucha a lo lejos.</li>
-<li><strong>Águila mora y caranchos:</strong> rapaces habituales en los cielos del parque.</li>
+<li><strong>Primavera y verano (octubre a marzo):</strong> más actividad, crías de guanaco y ñandú, y aves acuáticas en las lagunas. Es la temporada alta del parque.</li>
+<li><strong>Otoño e invierno (abril a septiembre):</strong> menos visitantes y vegetación más baja; muchos operadores de rastreo de pumas consideran que es una buena época para verlos, con menos gente y más contraste en el paisaje.</li>
 </ul>
 
-<h2>Otros mamíferos</h2>
+<h2>Entrada y horarios del parque</h2>
+<p>La entrada se compra solo por internet en Pases Parques, la plataforma de CONAF. Para un adulto extranjero cuesta CLP 32.400 el día o CLP 48.500 la entrada de 2 a 10 días; CONAF actualiza los valores para 2027 según el IPC. Las porterías abren de 7 a 21 de octubre a febrero y de 8:30 a 18 de mayo a agosto. Si vas a buscar fauna al amanecer, revisá el horario de ingreso. Más detalles en la <a href="/blog/circuito-w-torres-del-paine.html">guía del Circuito W</a>.</p>
+
+<h2>Reglas para observar fauna</h2>
 <ul>
-<li><strong>Zorro culpeo y zorro chilla:</strong> se los ve con frecuencia, a veces cerca de campamentos. No hay que alimentarlos.</li>
-<li><strong>Zorrillo:</strong> pequeño y nocturno, aparece en la estepa.</li>
-<li><strong>Huemul:</strong> el ciervo andino, en peligro de extinción, habita sectores del parque. Verlo es poco frecuente.</li>
+<li>No alimentes a ningún animal, tampoco a los zorros que se acercan a los campamentos.</li>
+<li>Mantené distancia de los guanacos: en época de crías los machos pueden ser agresivos.</li>
+<li>No salgas de los senderos ni de los caminos habilitados.</li>
+<li>Manejá despacio: los guanacos cruzan la ruta sin aviso.</li>
+<li>No uses drones: están prohibidos dentro del parque sin autorización.</li>
 </ul>
 
-<h2>¿Dónde y cuándo?</h2>
-<p>Los sectores de estepa del este del parque, como Laguna Amarga y el lago Sarmiento, son los mejores para guanacos, ñandúes y pumas. Los bosques de los valles del circuito W son buenos para aves de bosque. Las primeras y las últimas horas del día son las de mayor actividad. La primavera y el verano son las estaciones más activas, aunque los guanacos y muchas aves se ven todo el año.</p>
+<h2>Preguntas frecuentes</h2>
+<h3>¿Se pueden ver pumas en Torres del Paine sin excursión?</h3>
+<p>Es posible, sobre todo en el sector Laguna Amarga al amanecer o al atardecer, pero no es lo habitual. Con rastreadores las chances aumentan mucho.</p>
+<h3>¿Cuánto cuesta una excursión de pumas?</h3>
+<p>Las salidas de un día desde Puerto Natales cuestan desde unos USD 335 a 475 por persona según el operador (diciembre de 2026), sin la entrada al parque.</p>
+<h3>¿Cuál es el animal más fácil de ver?</h3>
+<p>El guanaco. Lo vas a ver en cuanto entres por el sector Laguna Amarga.</p>
 
-<h2>Avistaje responsable</h2>
-<ul>
-<li><strong>Mantené la distancia:</strong> usá binoculares o teleobjetivo en lugar de acercarte.</li>
-<li><strong>No alimentes a ningún animal:</strong> los acostumbra a las personas y los pone en riesgo.</li>
-<li><strong>Manejá despacio:</strong> los animales cruzan los caminos y los atropellos son una amenaza real.</li>
-<li><strong>No salgas de los senderos:</strong> es una norma del parque y protege la fauna.</li>
-<li><strong>Guardá bien la comida:</strong> en los campamentos, para no atraer zorros ni roedores.</li>
-<li><strong>Elegí operadores responsables:</strong> si contratás una excursión de pumas, preguntá cómo trabajan para no perturbar a los animales.</li>
-</ul>
+<h3>Fuentes</h3>
+<p class="article-sources">Entradas y horarios: <a href="https://www.pasesparques.cl/en/torres-del-paine-300/parque-nacional-torres-del-paine-3412" rel="nofollow noopener" target="_blank">Pases Parques (CONAF)</a> y tarifas de CONAF desde el 1/5/2026 publicadas por guías del parque. Rastreo de pumas (precios, duración y estancia Laguna Amarga): operadores especializados y plataformas de reservas (diciembre de 2026). Especies del parque: información de CONAF y operadores de fauna.</p>
 
 === en
-title: Wildlife in Torres del Paine: a spotting guide
-meta: Guanacos, pumas, condors, rheas and foxes: which animals to see in Torres del Paine, where to find them and how to watch them responsibly.
-excerpt: Torres del Paine is one of the best places in Patagonia to see wildlife, including pumas. Here are the species to look for and how to improve your chances.
+title: Torres del Paine wildlife: pumas, guanacos, condors and where to see them (2026-2027)
+meta: Torres del Paine wildlife: where and when to see pumas, guanacos, condors, rheas, foxes and huemul, puma-tracking tour prices and park rules.
+excerpt: Which animals you can see in Torres del Paine, in which sectors and seasons, what puma-tracking outings cost and how to watch wildlife safely.
 category: Wildlife
-read_time: 5
+read_time: 9
 ---
-<h2>A park full of life</h2>
-<p>Torres del Paine is famous for its mountains, but it's also one of the best places in Patagonia to see wildlife. Its steppe, lakes and forests are home to species that are hard to find elsewhere, and many can be seen from the park's roads.</p>
+<p class="article-updated"><strong>Information updated in December 2026.</strong> Park entry per CONAF (rates in force since May 1, 2026) and tour prices published by operators. Sources are listed at the end.</p>
 
-<h2>Guanacos: the park's hosts</h2>
-<p>It's almost impossible to visit Torres del Paine without seeing guanacos. They live in family groups on the steppe and are often seen grazing near the roads, especially around Laguna Amarga and Lake Sarmiento. In spring and summer the young, called chulengos, are born.</p>
+<h2>One of South America's best wildlife spots</h2>
+<p>Beyond its mountains, Torres del Paine has one of the highest puma densities in the world and large guanaco herds visible from the road. The steppe in the east of the park, the lakes and the western forests provide habitat for condors, rheas, foxes, flamingos and the elusive huemul.</p>
 
-<h2>The puma</h2>
-<p>Torres del Paine is one of the places in the world where you have the best chance of seeing a wild puma. Even so, it's an elusive animal that moves mostly at dawn and dusk. Specialized tours with trackers greatly improve the odds. If you meet one on a hike, stay calm, don't run, don't turn your back and slowly move away.</p>
+<h2>What to see and where</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Species</th><th>Where</th><th>Likelihood</th></tr></thead>
+<tbody>
+<tr><td>Guanaco</td><td>Laguna Amarga sector, roads to Pudeto and park headquarters</td><td>Very high, all year</td></tr>
+<tr><td>Puma</td><td>Laguna Amarga and Sarmiento sectors, and the neighboring Laguna Amarga ranch</td><td>Low on your own; high with trackers</td></tr>
+<tr><td>Andean condor</td><td>Over hills and cliffs throughout the park</td><td>High on windy days</td></tr>
+<tr><td>Lesser rhea</td><td>Steppe in the east of the park</td><td>High</td></tr>
+<tr><td>Culpeo and South American grey fox</td><td>Roadsides and campsites</td><td>High</td></tr>
+<tr><td>Chilean flamingo</td><td>Shallow lagoons in the east</td><td>Medium, spring and summer</td></tr>
+<tr><td>Huemul</td><td>Remote areas, Lake Grey sector</td><td>Very low</td></tr>
+</tbody>
+</table></div>
+
+<h2>Pumas: how to improve your chances</h2>
+<p>The pumas around Torres del Paine are the largest of the species in the Americas, and on the open steppe of the Laguna Amarga sector and the neighboring Laguna Amarga ranch, now dedicated to their conservation, they are seen exceptionally often. Even so, on your own it is a matter of luck: sightings happen at dawn and dusk, when they hunt guanacos.</p>
+<p>The most effective way is an outing with trackers, who coordinate by radio to locate the animals:</p>
+<ul>
+<li><strong>One-day tracking:</strong> 8 to 12-hour trips from Puerto Natales by 4x4 with short walks, from about USD 335 to 475 per person depending on the operator and group size (booking platforms, December 2026). Park entry is usually not included.</li>
+<li><strong>Multi-day programs:</strong> four to six days with morning and evening sessions on the Laguna Amarga ranch, aimed at photographers, costing several thousand dollars.</li>
+</ul>
+<p>Specialist operators report very high sighting rates on multi-day programs. On a one-day trip the odds are lower and weather-dependent. Compare options among the <a href="https://www.getyourguide.com/torres-del-paine-l177394/">Torres del Paine tours on GetYourGuide</a>.</p>
+
+<h3>If you meet a puma</h3>
+<ul>
+<li>Do not run or turn your back.</li>
+<li>Stay in a group, make yourself look big and back away slowly.</li>
+<li>Never approach, even if it seems calm, especially if it has cubs or prey.</li>
+<li>Report it to CONAF rangers.</li>
+</ul>
+
+<h2>Guanacos: stars of the steppe</h2>
+<p>Impossible to miss: family groups of one male, several females and young (chulengos) graze along the roads in the east. Young are born in spring and summer, between November and February. Guanacos are the puma's main prey, so where there are big herds, the odds of seeing cats go up.</p>
 
 <h2>Birds</h2>
+<p>Andean condors glide over the cliffs on almost any hike, especially on the climb to the base of the Towers and around Pudeto. The eastern lagoons host Chilean flamingos, black-necked swans and upland geese, and the steppe has rheas with their chicks. Crested caracaras and black-chested buzzard-eagles are common raptors.</p>
+
+<h2>When to go</h2>
 <ul>
-<li><strong>Andean condor:</strong> seen soaring near peaks and cliffs.</li>
-<li><strong>Lesser rhea:</strong> the rhea of southern Patagonia, common on the steppe.</li>
-<li><strong>Upland goose:</strong> very common in meadows and along lakeshores.</li>
-<li><strong>Chilean flamingo:</strong> found in shallow lagoons.</li>
-<li><strong>Magellanic woodpecker:</strong> lives in the lenga forests; its drumming carries far.</li>
-<li><strong>Black-chested buzzard-eagle and caracaras:</strong> frequent raptors in the park's skies.</li>
+<li><strong>Spring and summer (October to March):</strong> more activity, guanaco and rhea young, and waterbirds on the lagoons. This is the park's high season.</li>
+<li><strong>Autumn and winter (April to September):</strong> fewer visitors and lower vegetation; many puma-tracking operators consider it a good time to see them, with fewer people and more contrast in the landscape.</li>
 </ul>
 
-<h2>Other mammals</h2>
+<h2>Park entry and hours</h2>
+<p>Tickets are sold online only on Pases Parques, CONAF's platform. A foreign adult pays CLP 32,400 for a day or CLP 48,500 for a 2 to 10-day ticket; CONAF updates 2027 rates in line with inflation. Gates open 7:00 to 21:00 from October to February and 8:30 to 18:00 from May to August. If you plan dawn wildlife watching, check entry times. More in our <a href="/en/blog/circuito-w-torres-del-paine.html">W Trek guide</a>.</p>
+
+<h2>Wildlife-watching rules</h2>
 <ul>
-<li><strong>Culpeo and South American gray foxes:</strong> often seen, sometimes near campsites. Don't feed them.</li>
-<li><strong>Patagonian hog-nosed skunk:</strong> small and nocturnal, found on the steppe.</li>
-<li><strong>Huemul:</strong> the endangered South Andean deer lives in parts of the park. Sightings are rare.</li>
+<li>Do not feed any animal, including foxes that approach campsites.</li>
+<li>Keep away from guanacos: males can be aggressive in calving season.</li>
+<li>Stay on trails and authorized roads.</li>
+<li>Drive slowly: guanacos cross without warning.</li>
+<li>No drones: they are prohibited in the park without authorization.</li>
 </ul>
 
-<h2>Where and when</h2>
-<p>The steppe areas in the east of the park, such as Laguna Amarga and Lake Sarmiento, are best for guanacos, rheas and pumas. The forested valleys of the W trek are good for forest birds. Early morning and late afternoon are the most active times. Spring and summer are the liveliest seasons, though guanacos and many birds can be seen all year.</p>
+<h2>Frequently asked questions</h2>
+<h3>Can I see pumas in Torres del Paine without a tour?</h3>
+<p>It is possible, especially in the Laguna Amarga sector at dawn or dusk, but it is not the norm. Trackers greatly improve the odds.</p>
+<h3>How much is a puma tour?</h3>
+<p>One-day trips from Puerto Natales cost from about USD 335 to 475 per person depending on the operator (December 2026), excluding park entry.</p>
+<h3>Which animal is easiest to see?</h3>
+<p>The guanaco. You will see them as soon as you enter through the Laguna Amarga sector.</p>
 
-<h2>Responsible wildlife watching</h2>
-<ul>
-<li><strong>Keep your distance:</strong> use binoculars or a telephoto lens instead of getting closer.</li>
-<li><strong>Never feed any animal:</strong> it habituates them to people and puts them at risk.</li>
-<li><strong>Drive slowly:</strong> animals cross the roads and collisions are a real threat.</li>
-<li><strong>Stay on the trails:</strong> it's a park rule and it protects wildlife.</li>
-<li><strong>Store food properly:</strong> at campsites, so you don't attract foxes or rodents.</li>
-<li><strong>Choose responsible operators:</strong> if you book a puma tour, ask how they work to avoid disturbing the animals.</li>
-</ul>
+<h3>Sources</h3>
+<p class="article-sources">Entry and hours: <a href="https://www.pasesparques.cl/en/torres-del-paine-300/parque-nacional-torres-del-paine-3412" rel="nofollow noopener" target="_blank">Pases Parques (CONAF)</a> and CONAF rates from May 1, 2026 as published by park guides. Puma tracking (prices, length and Laguna Amarga ranch): specialist operators and booking platforms (December 2026). Park species: CONAF and wildlife operators.</p>
 
 === pt
-title: Fauna em Torres del Paine: guia para avistar animais
-meta: Guanacos, pumas, condores, emas e raposas: quais animais ver em Torres del Paine, onde encontrá-los e como observá-los de forma responsável.
-excerpt: Torres del Paine é um dos melhores lugares da Patagônia para ver fauna selvagem, incluindo o puma. Contamos quais espécies procurar e como aumentar as suas chances.
+title: Fauna em Torres del Paine: pumas, guanacos, condores e onde vê-los (2026-2027)
+meta: Fauna de Torres del Paine: onde e quando ver pumas, guanacos, condores, emas, raposas e huemuls, preços dos passeios de rastreamento de pumas e regras do parque.
+excerpt: Que animais se veem em Torres del Paine, em que setores e épocas, quanto custam as saídas de rastreamento de pumas e como observar a fauna com segurança.
 category: Fauna
-read_time: 5
+read_time: 9
 ---
-<h2>Um parque cheio de vida</h2>
-<p>Torres del Paine é famoso pelas montanhas, mas também é um dos melhores lugares da Patagônia para ver fauna. Suas estepes, lagos e bosques reúnem espécies difíceis de encontrar em outras regiões, e muitas podem ser vistas das estradas do parque.</p>
+<p class="article-updated"><strong>Informações atualizadas em dezembro de 2026.</strong> Entrada do parque segundo a CONAF (tarifas em vigor desde 1º de maio de 2026) e preços de passeios publicados por operadores. As fontes estão no final.</p>
 
-<h2>Guanacos: os anfitriões do parque</h2>
-<p>É quase impossível visitar Torres del Paine sem ver guanacos. Eles vivem em grupos familiares na estepe e aparecem pastando perto das estradas, principalmente no setor de Laguna Amarga e nos arredores do lago Sarmiento. Na primavera e no verão nascem os filhotes, chamados chulengos.</p>
+<h2>Um dos melhores lugares da América do Sul para ver fauna</h2>
+<p>Além das montanhas, Torres del Paine tem uma das maiores densidades de pumas do mundo e grandes manadas de guanacos que se deixam ver da estrada. A estepe do leste do parque, os lagos e os bosques do oeste somam habitats para condores, emas, raposas, flamingos e o esquivo huemul.</p>
 
-<h2>O puma</h2>
-<p>Torres del Paine é um dos lugares do mundo com mais chances de ver um puma em liberdade. Ainda assim, é um animal arisco, que se movimenta principalmente ao amanhecer e ao entardecer. Há passeios especializados com rastreadores que aumentam muito as probabilidades. Se você cruzar com um durante uma caminhada, mantenha a calma, não corra, não dê as costas e afaste-se devagar.</p>
+<h2>Que animais ver e onde</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Espécie</th><th>Onde</th><th>Probabilidade</th></tr></thead>
+<tbody>
+<tr><td>Guanaco</td><td>Setor Laguna Amarga, caminho a Pudeto e à sede administrativa</td><td>Muito alta, o ano todo</td></tr>
+<tr><td>Puma</td><td>Setores Laguna Amarga e Sarmiento, e a estância vizinha Laguna Amarga</td><td>Baixa por conta própria; alta com rastreadores</td></tr>
+<tr><td>Condor-andino</td><td>Sobre morros e falésias em todo o parque</td><td>Alta em dias de vento</td></tr>
+<tr><td>Ema</td><td>Estepe do leste do parque</td><td>Alta</td></tr>
+<tr><td>Raposa-culpeo e raposa-cinzenta</td><td>Beiras de estradas e acampamentos</td><td>Alta</td></tr>
+<tr><td>Flamingo-chileno</td><td>Lagoas rasas do setor leste</td><td>Média, na primavera e no verão</td></tr>
+<tr><td>Huemul</td><td>Áreas remotas, setor do lago Grey</td><td>Muito baixa</td></tr>
+</tbody>
+</table></div>
+
+<h2>Pumas: como aumentar as chances</h2>
+<p>Os pumas da região de Torres del Paine são os maiores da espécie nas Américas, e na estepe aberta do setor Laguna Amarga e da estância vizinha Laguna Amarga, hoje dedicada à sua conservação, são vistos com frequência excepcional. Mesmo assim, por conta própria é questão de sorte: os avistamentos acontecem ao amanhecer e ao entardecer, quando caçam guanacos.</p>
+<p>A forma mais eficaz é uma saída com rastreadores, que trabalham coordenados por rádio para localizar os animais:</p>
+<ul>
+<li><strong>Rastreamento de um dia:</strong> saídas de 8 a 12 horas desde Puerto Natales, em veículo 4x4 e com caminhadas curtas, de cerca de USD 335 a 475 por pessoa conforme o operador e o tamanho do grupo (plataformas de reserva, dezembro de 2026). A entrada do parque costuma não estar incluída.</li>
+<li><strong>Programas de vários dias:</strong> de quatro a seis dias com sessões de manhã e à tarde na estância Laguna Amarga, pensados para fotografia, com preços de vários milhares de dólares.</li>
+</ul>
+<p>Os operadores especializados informam taxas de avistamento muito altas nos programas de vários dias. Numa saída de um dia, a probabilidade é menor e depende do clima. Compare opções nos <a href="https://www.getyourguide.com/torres-del-paine-l177394/">passeios em Torres del Paine no GetYourGuide</a>.</p>
+
+<h3>Se cruzar com um puma</h3>
+<ul>
+<li>Não corra nem dê as costas.</li>
+<li>Fique em grupo, pareça grande e recue devagar.</li>
+<li>Nunca se aproxime, mesmo que pareça calmo, ainda mais se tiver filhotes ou uma presa.</li>
+<li>Avise os guarda-parques da CONAF.</li>
+</ul>
+
+<h2>Guanacos: os protagonistas da estepe</h2>
+<p>É impossível não vê-los: grupos familiares com um macho, várias fêmeas e filhotes (chulengos) pastam junto às estradas do setor leste. Os filhotes nascem na primavera e no verão, entre novembro e fevereiro. O guanaco é a principal presa do puma, então onde há grandes manadas, há mais chances de ver felinos.</p>
 
 <h2>Aves</h2>
+<p>O condor-andino plana sobre as falésias em quase qualquer caminhada, principalmente na subida à base das Torres e no setor Pudeto. Nas lagoas do leste há flamingos-chilenos, cisnes-de-pescoço-preto e gansos, e na estepe, emas com seus filhotes. O caracará e a águia-chilena são rapinantes frequentes.</p>
+
+<h2>Quando ir</h2>
 <ul>
-<li><strong>Condor-dos-andes:</strong> aparece planando perto dos picos e paredões.</li>
-<li><strong>Ema-de-darwin:</strong> a ema da Patagônia austral, frequente na estepe.</li>
-<li><strong>Cauquém:</strong> o ganso patagônico, muito comum em campos e margens de lagos.</li>
-<li><strong>Flamingo-chileno:</strong> aparece em lagoas rasas.</li>
-<li><strong>Pica-pau-de-magalhães:</strong> vive nos bosques de lenga; suas batidas se ouvem de longe.</li>
-<li><strong>Águia-chilena e carcarás:</strong> aves de rapina comuns no céu do parque.</li>
+<li><strong>Primavera e verão (outubro a março):</strong> mais atividade, filhotes de guanaco e ema, e aves aquáticas nas lagoas. É a alta temporada do parque.</li>
+<li><strong>Outono e inverno (abril a setembro):</strong> menos visitantes e vegetação mais baixa; muitos operadores de rastreamento de pumas consideram uma boa época para vê-los, com menos gente e mais contraste na paisagem.</li>
 </ul>
 
-<h2>Outros mamíferos</h2>
+<h2>Entrada e horários do parque</h2>
+<p>A entrada é vendida só pela internet no Pases Parques, a plataforma da CONAF. Um adulto estrangeiro paga CLP 32.400 pelo dia ou CLP 48.500 pela entrada de 2 a 10 dias; a CONAF reajusta os valores de 2027 pela inflação. As portarias abrem das 7h às 21h de outubro a fevereiro e das 8h30 às 18h de maio a agosto. Se for buscar fauna ao amanhecer, confira o horário de entrada. Mais detalhes no <a href="/pt/blog/circuito-w-torres-del-paine.html">guia do Circuito W</a>.</p>
+
+<h2>Regras para observar a fauna</h2>
 <ul>
-<li><strong>Raposa-colorada e raposa-cinzenta:</strong> aparecem com frequência, às vezes perto dos acampamentos. Não as alimente.</li>
-<li><strong>Zorrilho:</strong> pequeno e noturno, vive na estepe.</li>
-<li><strong>Huemul:</strong> o cervo andino, ameaçado de extinção, habita setores do parque. Vê-lo é raro.</li>
+<li>Não alimente nenhum animal, nem as raposas que se aproximam dos acampamentos.</li>
+<li>Mantenha distância dos guanacos: na época dos filhotes os machos podem ser agressivos.</li>
+<li>Não saia das trilhas nem das estradas permitidas.</li>
+<li>Dirija devagar: os guanacos cruzam a estrada sem aviso.</li>
+<li>Não use drones: são proibidos no parque sem autorização.</li>
 </ul>
 
-<h2>Onde e quando?</h2>
-<p>Os setores de estepe do leste do parque, como Laguna Amarga e o lago Sarmiento, são os melhores para guanacos, emas e pumas. Os bosques dos vales do circuito W são bons para aves de floresta. As primeiras e as últimas horas do dia são as de maior atividade. A primavera e o verão são as estações mais movimentadas, embora guanacos e muitas aves apareçam o ano todo.</p>
+<h2>Perguntas frequentes</h2>
+<h3>Dá para ver pumas em Torres del Paine sem passeio?</h3>
+<p>É possível, sobretudo no setor Laguna Amarga ao amanhecer ou ao entardecer, mas não é o comum. Com rastreadores as chances aumentam muito.</p>
+<h3>Quanto custa um passeio de pumas?</h3>
+<p>As saídas de um dia desde Puerto Natales custam de cerca de USD 335 a 475 por pessoa conforme o operador (dezembro de 2026), sem a entrada do parque.</p>
+<h3>Qual é o animal mais fácil de ver?</h3>
+<p>O guanaco. Você vai vê-lo assim que entrar pelo setor Laguna Amarga.</p>
 
-<h2>Observação responsável</h2>
-<ul>
-<li><strong>Mantenha distância:</strong> use binóculos ou teleobjetiva em vez de se aproximar.</li>
-<li><strong>Não alimente nenhum animal:</strong> isso os acostuma às pessoas e os coloca em risco.</li>
-<li><strong>Dirija devagar:</strong> os animais atravessam as estradas e os atropelamentos são uma ameaça real.</li>
-<li><strong>Não saia das trilhas:</strong> é uma regra do parque e protege a fauna.</li>
-<li><strong>Guarde bem a comida:</strong> nos acampamentos, para não atrair raposas nem roedores.</li>
-<li><strong>Escolha operadores responsáveis:</strong> se contratar um passeio de pumas, pergunte como trabalham para não perturbar os animais.</li>
-</ul>
+<h3>Fontes</h3>
+<p class="article-sources">Entrada e horários: <a href="https://www.pasesparques.cl/en/torres-del-paine-300/parque-nacional-torres-del-paine-3412" rel="nofollow noopener" target="_blank">Pases Parques (CONAF)</a> e tarifas da CONAF desde 1º/5/2026 publicadas por guias do parque. Rastreamento de pumas (preços, duração e estância Laguna Amarga): operadores especializados e plataformas de reserva (dezembro de 2026). Espécies do parque: CONAF e operadores de fauna.</p>
