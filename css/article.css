@@ -144,3 +144,31 @@
 @media (max-width: 600px) {
   .article-hero-image img { height: 220px; }
 }
+
+/* Datos con fecha y tablas de precios */
+.article-body .article-updated {
+  background: var(--blanco-nieve);
+  border-left: 4px solid var(--azul-cielo);
+  padding: 14px 18px;
+  border-radius: 6px;
+  font-size: 0.95rem;
+}
+.article-body .table-wrap { overflow-x: auto; margin: 0 0 24px; }
+.article-body table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+}
+.article-body th,
+.article-body td {
+  border-bottom: 1px solid var(--gris-claro);
+  padding: 10px 12px;
+  text-align: left;
+  vertical-align: top;
+}
+.article-body th {
+  background: var(--blanco-nieve);
+  color: var(--azul-lago);
+  font-weight: 600;
+}
+.article-body .article-sources { font-size: 0.85rem; color: var(--gris-piedra); }

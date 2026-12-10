@@ -4,7 +4,12 @@ Reglas para escribir artículos del blog y posts de Instagram.
 
 ## Sin datos inventados
 - No nombrar hoteles, restaurantes, agencias ni operadores salvo que estén verificados.
-- No poner precios, tarifas ni horarios exactos: cambian y envejecen mal. Decir "consultá la tarifa vigente".
+- Precios, tarifas y horarios exactos, solo si están verificados en una fuente oficial o del operador, y con fecha:
+  la nota abre con un recuadro `<p class="article-updated">Datos actualizados en [mes de año]...</p>`, cierra con
+  una sección "Fuentes" (`<p class="article-sources">`) y lleva `updated:` en la cabecera. Es lo que trae tráfico
+  ("cuánto cuesta…", "horarios…"), pero obliga a revisarlos cada temporada. Sin fuente verificable, decir
+  "consultá la tarifa vigente". Los artículos generados automáticamente siguen sin llevar precios.
+- Tablas de precios o circuitos: `<div class="table-wrap"><table>…</table></div>`.
 - Distancias y tiempos, solo aproximados y conocidos ("unos 80 km", "alrededor de tres horas").
 - Temporadas de fauna, siempre como períodos aproximados.
 - Ante la duda, generalizar o sacar el dato.

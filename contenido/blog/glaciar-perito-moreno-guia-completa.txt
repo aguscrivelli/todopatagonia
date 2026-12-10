@@ -1,170 +1,425 @@
 destination: El Calafate
-updated: 2026-12-09
+updated: 2026-12-10
 
 === es
-title: Glaciar Perito Moreno: guía completa para tu visita
-meta: Cómo llegar al Perito Moreno desde El Calafate, qué ver en las pasarelas, navegaciones, caminatas sobre el hielo y consejos para planificar tu día.
-excerpt: El Perito Moreno es uno de los glaciares más impresionantes y accesibles del mundo. En esta guía te contamos cómo llegar, qué actividades hacer y cómo aprovechar el día.
+title: Glaciar Perito Moreno 2026-2027: precios, cómo llegar y excursiones
+meta: Cuánto cuesta ir al Perito Moreno en 2026-2027: entrada al parque, colectivos desde El Calafate, horarios, pasarelas, navegación, minitrekking y Big Ice.
+excerpt: Entrada al parque, colectivos, horarios y precios de la navegación, el minitrekking y el Big Ice para la temporada 2026-2027. Todo lo que necesitás para armar tu día en el glaciar.
 category: Destinos
-read_time: 8
+read_time: 11
 ---
-<h2>Un glaciar que se puede ver de frente</h2>
-<p>El Glaciar Perito Moreno está dentro del Parque Nacional Los Glaciares, en la provincia de Santa Cruz, declarado Patrimonio de la Humanidad por la UNESCO. Lo que lo hace único es la cercanía: desde las pasarelas lo tenés a pocos cientos de metros, con un frente de hielo de unos cinco kilómetros de ancho que se eleva varias decenas de metros sobre el lago Argentino.</p>
+<p class="article-updated"><strong>Datos actualizados en diciembre de 2026.</strong> Los precios están en pesos argentinos y corresponden a la temporada 2026-2027. Al final de la nota están las fuentes de cada dato. En Argentina las tarifas cambian seguido: confirmalas antes de pagar.</p>
+
+<h2>El Perito Moreno en pocas palabras</h2>
+<p>El Glaciar Perito Moreno está en la zona sur del Parque Nacional Los Glaciares, en Santa Cruz, Patrimonio de la Humanidad de la UNESCO. Tiene unos 250 km² de superficie y un frente de unos cinco kilómetros que se eleva entre 60 y 70 metros sobre el agua. Lo que lo hace distinto de casi cualquier otro glaciar del mundo es la cercanía: desde las pasarelas lo tenés enfrente, y los desprendimientos de hielo se ven y se escuchan.</p>
 <p>Es, además, uno de los pocos glaciares de la región que se mantiene relativamente estable, mientras la mayoría de los glaciares patagónicos retroceden.</p>
 
-<h2>Cómo llegar desde El Calafate</h2>
-<p>El glaciar queda a unos 80 kilómetros de El Calafate, por un camino asfaltado que bordea el lago. Tenés tres opciones:</p>
+<h2>Cuánto cuesta ir al Perito Moreno en 2026-2027</h2>
+<p>El costo de la visita tiene tres partes: la entrada al parque nacional (obligatoria), el traslado desde El Calafate y, si querés, una actividad extra (navegación o caminata sobre el hielo).</p>
+
+<h3>Entrada al Parque Nacional Los Glaciares</h3>
+<p>No hay una entrada aparte para el glaciar: se paga el acceso al parque. Estas son las tarifas del pase diario vigentes desde el 1 de junio de 2026:</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Categoría</th><th>Pase diario</th></tr></thead>
+<tbody>
+<tr><td>General (visitantes extranjeros)</td><td>$50.000</td></tr>
+<tr><td>Nacional (argentinos de otras provincias)</td><td>$25.000</td></tr>
+<tr><td>Residentes de Santa Cruz</td><td>$8.000</td></tr>
+<tr><td>Estudiantes (DNI argentino y constancia de alumno regular)</td><td>$15.000</td></tr>
+</tbody>
+</table></div>
+<p><strong>No pagan:</strong> chicos de hasta 6 años, jubilados y pensionados con DNI argentino (con el último recibo de haberes), personas con Certificado Único de Discapacidad y su acompañante, residentes locales y veteranos de Malvinas.</p>
+<p><strong>Segundo día con descuento:</strong> si volvés dentro de las 72 horas del primer ingreso, el segundo día tiene un 50% de descuento. Si además vas a recorrer la zona norte del parque, en El Chaltén, conviene mirar el Flexipass, que sirve para las dos zonas: el de 3 días cuesta $100.000 (general) o $50.000 (nacional), y el de 7 días, $175.500 o $87.500.</p>
+<p><strong>Cómo se paga:</strong> en la portada de Río Mitre, sobre el camino al glaciar, se acepta efectivo en pesos, tarjeta de crédito Visa o Mastercard y débito. También se puede comprar antes por internet, en el sitio de venta de Parques Nacionales. Llevá el DNI o el pasaporte: te lo piden para aplicar la tarifa.</p>
+
+<h3>Ejemplos de presupuesto por persona</h3>
 <ul>
-<li><strong>Excursión:</strong> la más cómoda. Incluye traslado, tiempo en las pasarelas y, según el paquete, navegación.</li>
-<li><strong>Bus regular:</strong> salen desde la terminal de El Calafate y te dejan varias horas en el glaciar.</li>
-<li><strong>Auto propio o alquilado:</strong> te da libertad de horarios. El trayecto lleva poco más de una hora.</li>
+<li><strong>Por tu cuenta en colectivo, solo pasarelas:</strong> colectivo (unos $65.000 a $80.000 ida y vuelta) más entrada. Para un argentino de otra provincia, alrededor de $90.000 a $105.000; para un extranjero, de $115.000 a $130.000.</li>
+<li><strong>Pasarelas más navegación:</strong> sumá $80.000 del Safari Náutico.</li>
+<li><strong>Minitrekking:</strong> $500.000 más la entrada; el traslado desde El Calafate es opcional y se cobra aparte.</li>
+<li><strong>Big Ice:</strong> $630.000 más la entrada, con el mismo esquema de traslado.</li>
 </ul>
-<p>Al ingresar al parque nacional se paga una entrada. Conviene consultar la tarifa vigente antes de viajar.</p>
 
-<h2>Las pasarelas: el gran mirador</h2>
-<p>El sistema de pasarelas tiene varios kilómetros de recorridos señalizados, con circuitos de distinta duración y dificultad. Algunos tramos tienen escaleras, pero hay sectores accesibles. Desde distintos balcones se ve el frente del glaciar, el brazo Rico y la península de Magallanes.</p>
-<p>El espectáculo principal son los desprendimientos: bloques de hielo que se separan del frente y caen al agua con un estruendo que se escucha a lo lejos. No tienen horario, así que la clave es la paciencia. Elegí un balcón y quedate un buen rato.</p>
+<h2>Cómo llegar desde El Calafate</h2>
+<p>El glaciar queda a unos 80 km de El Calafate por la ruta provincial 11, toda asfaltada. En auto o en colectivo el viaje lleva entre una hora y cuarto y una hora y media. Desde la portada del parque quedan unos 30 km de camino entre bosques y costas del brazo Rico hasta las pasarelas.</p>
 
-<h2>Navegar frente al glaciar</h2>
-<p>Las navegaciones se acercan a la pared de hielo desde el lago y te dan una dimensión real de su altura. Son salidas cortas que se combinan fácilmente con la visita a las pasarelas. Llevá abrigo: en cubierta el viento que baja del hielo es frío incluso en verano.</p>
+<h3>En colectivo regular</h3>
+<p>Es la opción más barata para ir por tu cuenta. Los servicios salen de la Terminal de Ómnibus de El Calafate (Av. Antoine de Saint Exupéry) y los operan, entre otras, <strong>Caltur</strong>, <strong>Always Glaciers</strong> y <strong>Marga Taqsa</strong>.</p>
+<ul>
+<li><strong>Horarios de referencia:</strong> hay salidas a la mañana (entre las 7:15 y las 9:00, según la empresa) y otra tanda cerca del mediodía (12:30 a 13:15). La vuelta desde las pasarelas suele ser a media tarde: por ejemplo, el servicio de las 8:30 regresa a las 14:30. Eso te deja unas cuatro horas en el glaciar.</li>
+<li><strong>Precio:</strong> en diciembre de 2026 el pasaje ida y vuelta se vendía entre unos $65.000 y $80.000, según la empresa y el canal de venta. No incluye la entrada al parque.</li>
+<li><strong>Consejo:</strong> en enero y febrero comprá el pasaje el día anterior.</li>
+</ul>
 
-<h2>Caminar sobre el hielo</h2>
-<p>Una de las experiencias más buscadas es caminar sobre el glaciar con crampones, siempre con guías habilitados. Hay una caminata corta, apta para la mayoría de las personas en buen estado físico, y otra más larga y exigente que se adentra en el hielo. Ambas tienen límites de edad y cupos reducidos.</p>
-<p>En temporada alta se agotan con semanas de anticipación, así que si es algo que querés hacer, reservalo apenas tengas las fechas.</p>
+<h3>En auto propio o alquilado</h3>
+<p>Te da libertad para llegar temprano, cuando hay menos gente, y quedarte hasta el cierre. Hay estacionamiento junto a las pasarelas. En el camino hay miradores sobre el lago; el más conocido es la Curva de los Suspiros, donde aparece el glaciar por primera vez.</p>
 
-<h2>¿Cuándo ir?</h2>
-<p>El parque abre todo el año. La primavera y el verano (de octubre a abril) ofrecen días más largos y todas las excursiones funcionando. En invierno hay menos gente y el paisaje es muy lindo, pero algunas actividades sobre el hielo pueden no operar.</p>
+<h3>Con excursión</h3>
+<p>La opción más cómoda: te buscan por el hotel, tenés guía y, según el paquete, navegación incluida. Es la más cara de las tres, y la entrada al parque se paga aparte igual. Podés comparar opciones en las <a href="https://www.getyourguide.com/perito-moreno-glacier-l95231/">excursiones al Perito Moreno de GetYourGuide</a>.</p>
+
+<h2>Horarios del parque en el sector del glaciar</h2>
+<ul>
+<li><strong>Del 1 de septiembre al 30 de abril:</strong> ingreso de 8 a 18; se puede permanecer hasta las 20.</li>
+<li><strong>Del 1 de mayo al 31 de agosto:</strong> ingreso de 9 a 16; se puede permanecer hasta las 18.</li>
+</ul>
+<p>El horario rige solo para el corredor que va de la portada de Río Mitre al glaciar. Llegar en el primer turno tiene premio: menos gente en los balcones y, muchas veces, menos viento.</p>
+
+<h2>Las pasarelas: circuitos y tiempos</h2>
+<p>El sistema de pasarelas suma más de 4 km de senderos señalizados sobre la península de Magallanes, frente al glaciar. Según el mapa oficial de Parques Nacionales, estos son los circuitos:</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Sendero</th><th>Largo</th><th>Tiempo</th><th>Dificultad</th></tr></thead>
+<tbody>
+<tr><td>Accesible</td><td>565 m</td><td>30 min</td><td>Muy baja</td></tr>
+<tr><td>De los Témpanos</td><td>150 m</td><td>10 min</td><td>Muy baja</td></tr>
+<tr><td>Central</td><td>600 m</td><td>1 h</td><td>Baja</td></tr>
+<tr><td>Del Bosque</td><td>570 m</td><td>1 h</td><td>Media</td></tr>
+<tr><td>De la Costa</td><td>1.117 m</td><td>1 h 30</td><td>Media</td></tr>
+<tr><td>Inferior</td><td>1.100 m</td><td>2 h</td><td>Alta</td></tr>
+</tbody>
+</table></div>
+<p>El sendero Accesible está pensado para sillas de ruedas y cochecitos. El Inferior es el que más baja hacia el agua y tiene muchas escaleras: es el más exigente, pero también el que te deja más cerca del frente. Con cuatro horas podés hacer casi todos sin apuro.</p>
+<p>El espectáculo principal son los desprendimientos: bloques de hielo que se separan del frente y caen al agua con un estruendo. No tienen horario, así que elegí un balcón y quedate un buen rato.</p>
+
+<h2>Navegación frente al glaciar: el Safari Náutico</h2>
+<p>Es la navegación clásica de Hielo &amp; Aventura, la empresa concesionaria del parque: una hora por el brazo Rico que se detiene a unos 500 metros de la pared sur del glaciar. Desde el agua se entiende de verdad la altura del frente.</p>
+<ul>
+<li><strong>Precio 2026-2027:</strong> $80.000 por persona, sin traslado.</li>
+<li><strong>Dónde sale:</strong> Puerto Bajo de las Sombras, a unos 70 km de El Calafate, antes de llegar a las pasarelas.</li>
+<li><strong>Para quién:</strong> todas las edades. Opera todo el año, sujeto al clima.</li>
+</ul>
+<p>Llevá abrigo: en cubierta el viento que baja del hielo es frío incluso en verano.</p>
+
+<h2>Caminar sobre el hielo: Minitrekking o Big Ice</h2>
+<p>Las dos caminatas sobre el glaciar las opera Hielo &amp; Aventura, siempre con guías de montaña, crampones y casco. Salen en barco desde Puerto Bajo de las Sombras hacia la costa del glaciar. Los cupos son chicos y en temporada alta se agotan con semanas de anticipación: si es lo que más te interesa del viaje, reservalo apenas tengas las fechas.</p>
+<div class="table-wrap"><table>
+<thead><tr><th></th><th>Minitrekking</th><th>Big Ice</th></tr></thead>
+<tbody>
+<tr><td>Precio 2026-2027</td><td>$500.000</td><td>$630.000</td></tr>
+<tr><td>Tiempo sobre el hielo</td><td>Alrededor de 1 hora</td><td>Alrededor de 3 horas</td></tr>
+<tr><td>Recorrido</td><td>20 min de navegación y unas 3 horas de caminata entre costa, morrena, bosque y hielo</td><td>2 horas de bosque y morrena y 3 horas en el interior del glaciar, entre grietas, lagunas y sumideros</td></tr>
+<tr><td>Duración con traslado</td><td>Unas 10 horas (incluye 1 hora en las pasarelas)</td><td>Unas 12 horas</td></tr>
+<tr><td>Edades</td><td>De 8 a 65 años</td><td>De 18 a 50 años</td></tr>
+<tr><td>Temporada</td><td>Todo el año</td><td>Del 15 de septiembre al 30 de abril</td></tr>
+</tbody>
+</table></div>
+<p><strong>Descuento:</strong> Hielo &amp; Aventura hace un 20% a jubilados y pensionados argentinos, residentes de Santa Cruz y chicos de 4 a 15 años. No se aplica al traslado ni se suma a otras promociones.</p>
+<p><strong>¿Cuál elegir?</strong> El Minitrekking alcanza para la experiencia de caminar con crampones y es apto para casi cualquier persona en buen estado físico. El Big Ice es para quien busca una caminata larga y exigente, con más tiempo en el hielo, y tiene límites de edad estrictos. En los dos casos la entrada al parque se paga aparte.</p>
+
+<h2>¿Cuándo conviene ir?</h2>
+<p>El parque abre todo el año. La temporada alta va de octubre a abril: días largos, todas las actividades funcionando y más gente, sobre todo en enero, febrero y Semana Santa. En noviembre y marzo suele haber un buen equilibrio entre clima y cantidad de visitantes.</p>
+<p>En invierno (de mayo a agosto) hay menos gente, el horario del parque es más corto y el Big Ice no opera; el Minitrekking y el Safari Náutico siguen funcionando, sujetos al clima.</p>
 
 <h2>El fenómeno de la ruptura</h2>
-<p>Cada cierto tiempo, el avance del glaciar cierra el paso del agua entre el brazo Rico y el resto del lago. El agua acumulada presiona contra el hielo hasta que abre un túnel y el puente termina por derrumbarse. No tiene una fecha fija y puede pasar varios años sin ocurrir, pero cuando sucede atrae visitantes de todo el mundo.</p>
+<p>Cada cierto tiempo, el avance del glaciar cierra el paso del agua entre el brazo Rico y el resto del lago Argentino. El agua acumulada presiona contra el hielo hasta que abre un túnel y el puente termina por derrumbarse. No tiene una fecha fija y pueden pasar varios años sin que ocurra, pero cuando sucede atrae visitantes de todo el mundo.</p>
+
+<h2>Cómo armar el día: dos propuestas</h2>
+<p><strong>Por tu cuenta y con presupuesto ajustado:</strong> colectivo de la mañana, entrada en la portada, Safari Náutico si te da el presupuesto y el resto del tiempo en las pasarelas, empezando por el Central y el de la Costa. Vuelta a media tarde.</p>
+<p><strong>Día completo sobre el hielo:</strong> Minitrekking con traslado, que ya incluye un rato en las pasarelas. Llevá vianda y agua, y reservá con anticipación.</p>
+<p>Para dormir, El Calafate es la base. Mirá el <a href="https://www.booking.com/city/ar/el-calafate.html">alojamiento en El Calafate en Booking</a>: en enero y febrero conviene reservar con tiempo.</p>
 
 <h2>Preguntas frecuentes</h2>
 <h3>¿Cuánto tiempo hace falta en el glaciar?</h3>
-<p>Para recorrer las pasarelas sin apuro, calculá al menos tres o cuatro horas en el lugar. Si sumás una navegación o una caminata sobre el hielo, es un día completo contando el viaje desde El Calafate.</p>
+<p>Para recorrer las pasarelas sin apuro, calculá entre tres y cuatro horas en el lugar. Si sumás la navegación o una caminata sobre el hielo, es un día completo contando el viaje desde El Calafate.</p>
 <h3>¿Se puede ir sin excursión?</h3>
-<p>Sí. Hay buses regulares desde la terminal de El Calafate y también se puede ir en auto. La excursión suma comodidad y guía, pero no es obligatoria para visitar las pasarelas.</p>
+<p>Sí. Con el colectivo regular desde la terminal o en auto, y pagando la entrada en la portada. La excursión suma comodidad y guía, pero no es obligatoria.</p>
+<h3>¿La entrada se puede pagar con tarjeta?</h3>
+<p>Sí. En la portada de Río Mitre se acepta efectivo en pesos, tarjeta de crédito Visa o Mastercard y débito, y también se puede comprar por internet antes de ir.</p>
 <h3>¿Es apto para chicos y personas mayores?</h3>
-<p>Las pasarelas sí: hay circuitos cortos y sectores accesibles, aunque algunos tramos tienen escaleras. Las caminatas sobre el hielo tienen límites de edad y requisitos de estado físico.</p>
+<p>Las pasarelas sí: hay un sendero accesible y circuitos cortos, aunque otros tienen muchas escaleras. El Safari Náutico es para todas las edades. El Minitrekking admite de 8 a 65 años y el Big Ice, de 18 a 50.</p>
 <h3>¿Navegación o caminata sobre el hielo?</h3>
-<p>La navegación es corta, apta para casi todos y te muestra la altura real del frente. La caminata con crampones es una experiencia única, pero más cara, con cupos limitados y requisitos. Si tenés que elegir una sola actividad extra y no te interesa caminar en el hielo, la navegación es la opción más simple.</p>
+<p>La navegación es corta, económica en comparación y te muestra la altura real del frente. La caminata con crampones es una experiencia única, pero cuesta más de seis veces la navegación. Si tenés que elegir una sola actividad extra y no te interesa pisar el hielo, la navegación es la opción más simple.</p>
 
 <h2>Consejos prácticos</h2>
 <ul>
 <li><strong>Vestite en capas:</strong> rompeviento, abrigo y gorro, aunque sea verano.</li>
 <li><strong>Llevá comida y agua:</strong> hay un servicio gastronómico en el lugar, pero tener lo tuyo te da libertad.</li>
-<li><strong>Calculá el día completo:</strong> entre el viaje, las pasarelas y una navegación, se va rápido.</li>
+<li><strong>Tené el documento a mano:</strong> lo piden en la portada para aplicar la tarifa.</li>
+<li><strong>Llegá temprano:</strong> en temporada alta, el primer turno es el más tranquilo.</li>
 <li><strong>Respetá los senderos:</strong> no te acerques a la costa fuera de las zonas habilitadas. Los trozos de hielo que caen generan olas peligrosas.</li>
 <li><strong>Protegete del sol:</strong> el reflejo en el hielo es intenso. Lentes de sol y protector, siempre.</li>
 </ul>
 
+<h3>Fuentes</h3>
+<p class="article-sources">Tarifas, exenciones y medios de pago: <a href="https://www.argentina.gob.ar/parquesnacionales/tarifas" rel="nofollow noopener" target="_blank">Administración de Parques Nacionales</a> (Resolución 132/2026, vigente desde el 1/6/2026). Horarios: <a href="https://www.argentina.gob.ar/parquesnacionales/patagonia-austral/parque-nacional-los-glaciares/horarios-como-llegar-0" rel="nofollow noopener" target="_blank">Parque Nacional Los Glaciares</a>. Circuitos de pasarelas: mapa oficial de Parques Nacionales. Precios y condiciones de Safari Náutico, Minitrekking y Big Ice: tarifas 2026-2027 informadas por Hielo &amp; Aventura (iProfesional, diciembre de 2026). Colectivos: horarios y precios publicados por empresas y agencias de El Calafate, relevados en diciembre de 2026.</p>
+
 === en
-title: Perito Moreno Glacier: the complete visitor's guide
-meta: How to reach Perito Moreno from El Calafate, what to see from the walkways, boat trips, glacier hikes and tips to plan your day.
-excerpt: Perito Moreno is one of the most impressive and accessible glaciers in the world. This guide covers how to get there, what to do and how to make the most of your day.
+title: Perito Moreno Glacier 2026-2027: prices, getting there and tours
+meta: How much a Perito Moreno visit costs in 2026-2027: park entry, buses from El Calafate, opening hours, walkways, boat trip, Minitrekking and Big Ice.
+excerpt: Park entry, buses, opening hours and prices for the boat trip, the Minitrekking and the Big Ice for the 2026-2027 season. Everything you need to plan your day at the glacier.
 category: Destinations
-read_time: 8
+read_time: 11
 ---
-<h2>A glacier you can see face to face</h2>
-<p>Perito Moreno Glacier lies within Los Glaciares National Park, in Santa Cruz province, a UNESCO World Heritage Site. What makes it unique is how close you can get: from the walkways it is just a few hundred meters away, with an ice front about five kilometers wide rising several dozen meters above Lake Argentino.</p>
+<p class="article-updated"><strong>Information updated in December 2026.</strong> Prices are in Argentine pesos (ARS) for the 2026-2027 season. Sources for every figure are listed at the end. Prices in Argentina change often, so check them before you pay.</p>
+
+<h2>Perito Moreno at a glance</h2>
+<p>Perito Moreno Glacier lies in the southern section of Los Glaciares National Park, in Santa Cruz province, a UNESCO World Heritage Site. It covers about 250 km², and its ice front, roughly five kilometers wide, rises 60 to 70 meters above the water. What sets it apart from almost any other glacier in the world is how close you can get: from the walkways it is right in front of you, and you can see and hear the ice breaking off.</p>
 <p>It is also one of the few glaciers in the region that remains relatively stable, while most Patagonian glaciers are retreating.</p>
 
-<h2>Getting there from El Calafate</h2>
-<p>The glacier is about 80 kilometers from El Calafate, along a paved road that follows the lake. You have three options:</p>
+<h2>How much a visit costs in 2026-2027</h2>
+<p>A visit has three costs: the national park entry fee (mandatory), transport from El Calafate and, if you want, an extra activity (a boat trip or a hike on the ice).</p>
+
+<h3>Los Glaciares National Park entry fee</h3>
+<p>There is no separate ticket for the glacier: you pay the park entry. These are the day-pass rates in force since June 1, 2026:</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Category</th><th>Day pass</th></tr></thead>
+<tbody>
+<tr><td>General (foreign visitors)</td><td>ARS 50,000</td></tr>
+<tr><td>National (Argentines from other provinces)</td><td>ARS 25,000</td></tr>
+<tr><td>Santa Cruz residents</td><td>ARS 8,000</td></tr>
+<tr><td>Students (Argentine ID and proof of enrollment)</td><td>ARS 15,000</td></tr>
+</tbody>
+</table></div>
+<p><strong>Free entry:</strong> children up to 6, retirees and pensioners with an Argentine ID, people with an Argentine disability certificate and their companion, local residents and Malvinas veterans. Foreign retirees pay the general rate.</p>
+<p><strong>Discounted second day:</strong> if you come back within 72 hours of your first entry, the second day is 50% off. If you are also visiting the northern section of the park, in El Chaltén, look at the Flexipass, which covers both: the 3-day pass costs ARS 100,000 (general rate) and the 7-day pass, ARS 175,500.</p>
+<p><strong>How to pay:</strong> at the Río Mitre entrance gate, on the road to the glacier, they take cash in Argentine pesos, Visa or Mastercard credit cards and debit cards. You can also buy online in advance on the National Parks sales site. Bring your passport: it is required to apply the rate.</p>
+
+<h3>Sample budgets per person (foreign visitor)</h3>
 <ul>
-<li><strong>Organized tour:</strong> the most convenient. It includes transport, time on the walkways and, depending on the package, a boat trip.</li>
-<li><strong>Scheduled bus:</strong> buses leave from the El Calafate terminal and give you several hours at the glacier.</li>
-<li><strong>Your own or a rental car:</strong> full flexibility. The drive takes a little over an hour.</li>
+<li><strong>On your own by bus, walkways only:</strong> bus (about ARS 65,000 to 80,000 round trip) plus entry: roughly ARS 115,000 to 130,000.</li>
+<li><strong>Walkways plus boat trip:</strong> add ARS 80,000 for the Safari Náutico.</li>
+<li><strong>Minitrekking:</strong> ARS 500,000 plus entry; transport from El Calafate is optional and charged separately.</li>
+<li><strong>Big Ice:</strong> ARS 630,000 plus entry, with the same transport arrangement.</li>
 </ul>
-<p>There is an entrance fee to the national park. Check the current rate before your trip.</p>
 
-<h2>The walkways: the best viewpoint</h2>
-<p>The walkway system has several kilometers of signposted trails, with circuits of different lengths and difficulty. Some sections have stairs, but there are accessible areas. From different balconies you can see the glacier front, the Brazo Rico and the Magallanes Peninsula.</p>
-<p>The main show is calving: blocks of ice break off the front and crash into the water with a roar you can hear from far away. There is no schedule, so patience is key. Pick a balcony and stay a while.</p>
+<h2>Getting there from El Calafate</h2>
+<p>The glacier is about 80 km from El Calafate along provincial route 11, paved all the way. By car or bus the trip takes an hour and a quarter to an hour and a half. From the park entrance it is about 30 km more, through forest and along the shores of Brazo Rico, to the walkways.</p>
 
-<h2>Boat trips in front of the glacier</h2>
-<p>Boat trips approach the ice wall from the lake and give you a real sense of its height. They are short outings that are easy to combine with the walkways. Bring warm clothes: on deck, the wind coming off the ice is cold even in summer.</p>
+<h3>By scheduled bus</h3>
+<p>This is the cheapest way to go on your own. Buses leave from the El Calafate bus terminal (Av. Antoine de Saint Exupéry) and are run by companies including <strong>Caltur</strong>, <strong>Always Glaciers</strong> and <strong>Marga Taqsa</strong>.</p>
+<ul>
+<li><strong>Typical times:</strong> there are morning departures (between 7:15 and 9:00, depending on the company) and another round around midday (12:30 to 13:15). The return from the walkways is usually mid-afternoon: for example, the 8:30 bus heads back at 14:30. That gives you about four hours at the glacier.</li>
+<li><strong>Fare:</strong> in December 2026 a round-trip ticket sold for about ARS 65,000 to 80,000, depending on the company and where you book. Park entry is not included.</li>
+<li><strong>Tip:</strong> in January and February, buy your ticket the day before.</li>
+</ul>
 
-<h2>Walking on the ice</h2>
-<p>One of the most sought-after experiences is hiking on the glacier with crampons, always with licensed guides. There is a short walk suitable for most people in good physical shape, and a longer, more demanding one that goes deeper into the ice. Both have age limits and limited spots.</p>
-<p>In high season they sell out weeks in advance, so if you want to do it, book as soon as you have your dates.</p>
+<h3>By car</h3>
+<p>A car lets you arrive early, when it is quieter, and stay until closing time. There is parking next to the walkways. Along the way there are viewpoints over the lake; the best known is the Curva de los Suspiros, where the glacier first comes into view.</p>
+
+<h3>On a tour</h3>
+<p>The most convenient option: hotel pickup, a guide and, depending on the package, a boat trip. It is the most expensive of the three, and park entry is still paid separately. You can compare options among the <a href="https://www.getyourguide.com/perito-moreno-glacier-l95231/">Perito Moreno tours on GetYourGuide</a>.</p>
+
+<h2>Opening hours at the glacier</h2>
+<ul>
+<li><strong>September 1 to April 30:</strong> entry from 8:00 to 18:00; you can stay until 20:00.</li>
+<li><strong>May 1 to August 31:</strong> entry from 9:00 to 16:00; you can stay until 18:00.</li>
+</ul>
+<p>These hours apply only to the road from the Río Mitre gate to the glacier. Arriving early pays off: fewer people on the balconies and often less wind.</p>
+
+<h2>The walkways: trails and times</h2>
+<p>The walkway system adds up to more than 4 km of signposted trails on the Magallanes Peninsula, facing the glacier. According to the official National Parks map, these are the trails:</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Trail</th><th>Length</th><th>Time</th><th>Difficulty</th></tr></thead>
+<tbody>
+<tr><td>Accessible</td><td>565 m</td><td>30 min</td><td>Very easy</td></tr>
+<tr><td>Icebergs</td><td>150 m</td><td>10 min</td><td>Very easy</td></tr>
+<tr><td>Central</td><td>600 m</td><td>1 h</td><td>Easy</td></tr>
+<tr><td>Forest</td><td>570 m</td><td>1 h</td><td>Moderate</td></tr>
+<tr><td>Coast</td><td>1,117 m</td><td>1 h 30</td><td>Moderate</td></tr>
+<tr><td>Lower</td><td>1,100 m</td><td>2 h</td><td>Challenging</td></tr>
+</tbody>
+</table></div>
+<p>The Accessible trail is designed for wheelchairs and strollers. The Lower trail goes furthest down toward the water and has many stairs: it is the hardest, but it also brings you closest to the ice front. With four hours you can do almost all of them without rushing.</p>
+<p>The main show is calving: blocks of ice break off the front and crash into the water with a roar. There is no schedule, so pick a balcony and stay a while.</p>
+
+<h2>Boat trip in front of the glacier: the Safari Náutico</h2>
+<p>This is the classic boat trip run by Hielo &amp; Aventura, the park's concessionaire: one hour on Brazo Rico, stopping about 500 meters from the glacier's south wall. From the water you really grasp how tall the ice front is.</p>
+<ul>
+<li><strong>2026-2027 price:</strong> ARS 80,000 per person, without transport.</li>
+<li><strong>Departure point:</strong> Puerto Bajo de las Sombras, about 70 km from El Calafate, before you reach the walkways.</li>
+<li><strong>Who can go:</strong> all ages. It runs all year, weather permitting.</li>
+</ul>
+<p>Bring warm clothes: on deck, the wind coming off the ice is cold even in summer.</p>
+
+<h2>Hiking on the ice: Minitrekking or Big Ice</h2>
+<p>Both glacier hikes are run by Hielo &amp; Aventura, always with mountain guides, crampons and helmets. They leave by boat from Puerto Bajo de las Sombras to the shore next to the glacier. Groups are small and in high season they sell out weeks ahead: if this is the highlight of your trip, book as soon as you have your dates.</p>
+<div class="table-wrap"><table>
+<thead><tr><th></th><th>Minitrekking</th><th>Big Ice</th></tr></thead>
+<tbody>
+<tr><td>2026-2027 price</td><td>ARS 500,000</td><td>ARS 630,000</td></tr>
+<tr><td>Time on the ice</td><td>About 1 hour</td><td>About 3 hours</td></tr>
+<tr><td>Route</td><td>20-minute boat ride and about 3 hours of walking along the shore, moraine, forest and ice</td><td>2 hours through forest and moraine and 3 hours deep inside the glacier, among crevasses, lagoons and sinkholes</td></tr>
+<tr><td>Length with transport</td><td>About 10 hours (includes 1 hour at the walkways)</td><td>About 12 hours</td></tr>
+<tr><td>Ages</td><td>8 to 65</td><td>18 to 50</td></tr>
+<tr><td>Season</td><td>All year</td><td>September 15 to April 30</td></tr>
+</tbody>
+</table></div>
+<p><strong>Discount:</strong> Hielo &amp; Aventura gives 20% off to Argentine retirees and pensioners, Santa Cruz residents and children aged 4 to 15. It does not apply to transport and cannot be combined with other offers.</p>
+<p><strong>Which one?</strong> The Minitrekking is enough to experience walking with crampons and suits almost anyone in good shape. The Big Ice is for those who want a long, demanding hike with more time on the ice, and it has strict age limits. In both cases, park entry is paid separately.</p>
 
 <h2>When to go</h2>
-<p>The park is open all year. Spring and summer (October to April) bring longer days and all excursions running. In winter there are fewer visitors and the scenery is beautiful, but some ice activities may not operate.</p>
+<p>The park is open all year. High season runs from October to April: long days, every activity running and more visitors, especially in January, February and Easter week. November and March usually offer a good balance between weather and crowds.</p>
+<p>In winter (May to August) there are fewer visitors, opening hours are shorter and the Big Ice does not run; the Minitrekking and the Safari Náutico continue, weather permitting.</p>
 
 <h2>The ice bridge rupture</h2>
-<p>Every so often, the glacier's advance blocks the flow of water between Brazo Rico and the rest of the lake. The trapped water pushes against the ice until it carves a tunnel and the bridge eventually collapses. There is no fixed date and years can go by without it happening, but when it does, it draws visitors from all over the world.</p>
+<p>Every so often, the glacier's advance blocks the flow of water between Brazo Rico and the rest of Lake Argentino. The trapped water pushes against the ice until it carves a tunnel and the bridge eventually collapses. There is no fixed date and years can go by without it happening, but when it does, it draws visitors from all over the world.</p>
+
+<h2>Planning your day: two options</h2>
+<p><strong>On your own and on a budget:</strong> morning bus, pay entry at the gate, the Safari Náutico if your budget allows, and the rest of the time on the walkways, starting with the Central and Coast trails. Back in the mid-afternoon.</p>
+<p><strong>A full day on the ice:</strong> the Minitrekking with transport, which already includes some time at the walkways. Pack lunch and water, and book ahead.</p>
+<p>El Calafate is the place to stay. Check <a href="https://www.booking.com/city/ar/el-calafate.html">accommodation in El Calafate on Booking</a>: in January and February it is best to book early.</p>
 
 <h2>Frequently asked questions</h2>
-<h3>How much time do you need at the glacier?</h3>
-<p>To walk the boardwalks without rushing, allow at least three or four hours on site. If you add a boat trip or an ice walk, it's a full day including the journey from El Calafate.</p>
-<h3>Can you go without a tour?</h3>
-<p>Yes. Regular buses leave from the El Calafate bus terminal, and you can also drive. A tour adds comfort and a guide, but it isn't required to visit the boardwalks.</p>
-<h3>Is it suitable for children and older travellers?</h3>
-<p>The boardwalks are: there are short circuits and accessible sections, although some stretches have stairs. Ice walks have age limits and fitness requirements.</p>
-<h3>Boat trip or ice walk?</h3>
-<p>The boat trip is short, suits almost everyone and shows you the true height of the ice front. The crampon walk is a unique experience, but it costs more, has limited places and requirements. If you can only pick one extra activity and walking on ice doesn't appeal, the boat trip is the simplest choice.</p>
+<h3>How much time do I need at the glacier?</h3>
+<p>To walk the walkways at a relaxed pace, plan three to four hours on site. With a boat trip or a glacier hike, it is a full day including the drive from El Calafate.</p>
+<h3>Can I go without a tour?</h3>
+<p>Yes. Take the scheduled bus from the terminal or drive, and pay the entry fee at the gate. A tour adds comfort and a guide, but it is not required.</p>
+<h3>Can I pay the entry fee by card?</h3>
+<p>Yes. At the Río Mitre gate they take cash in Argentine pesos, Visa or Mastercard credit cards and debit cards, and you can also buy online before you go.</p>
+<h3>Is it suitable for children and older travelers?</h3>
+<p>The walkways are: there is an accessible trail and short circuits, though others have many stairs. The Safari Náutico is for all ages. The Minitrekking takes ages 8 to 65 and the Big Ice, 18 to 50.</p>
+<h3>Boat trip or glacier hike?</h3>
+<p>The boat trip is short, relatively cheap and shows you the real height of the ice front. The crampon hike is a one-of-a-kind experience, but it costs more than six times as much. If you can only pick one extra activity and walking on ice is not a must, the boat trip is the simpler choice.</p>
 
 <h2>Practical tips</h2>
 <ul>
-<li><strong>Dress in layers:</strong> windbreaker, warm layer and a hat, even in summer.</li>
-<li><strong>Bring food and water:</strong> there is a food service on site, but having your own gives you flexibility.</li>
-<li><strong>Plan a full day:</strong> between the drive, the walkways and a boat trip, time flies.</li>
-<li><strong>Stay on the trails:</strong> don't approach the shore outside authorized areas. Falling ice creates dangerous waves.</li>
-<li><strong>Protect yourself from the sun:</strong> the glare off the ice is intense. Sunglasses and sunscreen, always.</li>
+<li><strong>Dress in layers:</strong> windbreaker, warm layer and hat, even in summer.</li>
+<li><strong>Bring food and water:</strong> there is a café on site, but having your own gives you flexibility.</li>
+<li><strong>Keep your passport handy:</strong> it is checked at the gate to apply the rate.</li>
+<li><strong>Arrive early:</strong> in high season, the first hours are the quietest.</li>
+<li><strong>Stay on the trails:</strong> do not approach the shore outside designated areas. Falling ice creates dangerous waves.</li>
+<li><strong>Protect yourself from the sun:</strong> the glare off the ice is intense. Always wear sunglasses and sunscreen.</li>
 </ul>
+
+<h3>Sources</h3>
+<p class="article-sources">Entry fees, exemptions and payment methods: <a href="https://www.argentina.gob.ar/parquesnacionales/tarifas" rel="nofollow noopener" target="_blank">Argentine National Parks Administration</a> (Resolution 132/2026, in force since June 1, 2026). Opening hours: <a href="https://www.argentina.gob.ar/parquesnacionales/patagonia-austral/parque-nacional-los-glaciares/horarios-como-llegar-0" rel="nofollow noopener" target="_blank">Los Glaciares National Park</a>. Walkway trails: official National Parks map. Safari Náutico, Minitrekking and Big Ice prices and conditions: 2026-2027 rates reported by Hielo &amp; Aventura (iProfesional, December 2026). Buses: schedules and fares published by El Calafate companies and agencies, checked in December 2026.</p>
 
 === pt
-title: Glaciar Perito Moreno: guia completo para a sua visita
-meta: Como chegar ao Perito Moreno saindo de El Calafate, o que ver nas passarelas, navegações, caminhadas no gelo e dicas para planejar o dia.
-excerpt: O Perito Moreno é um dos glaciares mais impressionantes e acessíveis do mundo. Neste guia, contamos como chegar, quais atividades fazer e como aproveitar o dia.
+title: Glaciar Perito Moreno 2026-2027: preços, como chegar e passeios
+meta: Quanto custa visitar o Perito Moreno em 2026-2027: entrada do parque, ônibus de El Calafate, horários, passarelas, navegação, Minitrekking e Big Ice.
+excerpt: Entrada do parque, ônibus, horários e preços da navegação, do Minitrekking e do Big Ice para a temporada 2026-2027. Tudo o que você precisa para planejar seu dia no glaciar.
 category: Destinos
-read_time: 8
+read_time: 11
 ---
-<h2>Um glaciar para ver de frente</h2>
-<p>O Glaciar Perito Moreno fica dentro do Parque Nacional Los Glaciares, na província de Santa Cruz, declarado Patrimônio da Humanidade pela UNESCO. O que o torna único é a proximidade: das passarelas, ele está a poucas centenas de metros, com uma frente de gelo de cerca de cinco quilômetros de largura que se eleva várias dezenas de metros acima do lago Argentino.</p>
-<p>Além disso, é um dos poucos glaciares da região que se mantém relativamente estável, enquanto a maioria dos glaciares patagônicos está recuando.</p>
+<p class="article-updated"><strong>Informações atualizadas em dezembro de 2026.</strong> Os preços estão em pesos argentinos (ARS) e valem para a temporada 2026-2027. As fontes de cada dado estão no final. Na Argentina os preços mudam com frequência: confirme antes de pagar.</p>
 
-<h2>Como chegar saindo de El Calafate</h2>
-<p>O glaciar fica a cerca de 80 quilômetros de El Calafate, por uma estrada asfaltada que margeia o lago. Você tem três opções:</p>
+<h2>O Perito Moreno em poucas palavras</h2>
+<p>O Glaciar Perito Moreno fica na zona sul do Parque Nacional Los Glaciares, na província de Santa Cruz, Patrimônio da Humanidade pela UNESCO. Tem cerca de 250 km² de superfície e uma frente de uns cinco quilômetros que se eleva entre 60 e 70 metros acima da água. O que o torna diferente de quase qualquer outro glaciar do mundo é a proximidade: das passarelas ele fica bem à sua frente, e dá para ver e ouvir os desprendimentos de gelo.</p>
+<p>Além disso, é um dos poucos glaciares da região que se mantém relativamente estável, enquanto a maioria dos glaciares patagônicos recua.</p>
+
+<h2>Quanto custa visitar o Perito Moreno em 2026-2027</h2>
+<p>A visita tem três custos: a entrada do parque nacional (obrigatória), o transporte desde El Calafate e, se você quiser, uma atividade extra (navegação ou caminhada sobre o gelo).</p>
+
+<h3>Entrada do Parque Nacional Los Glaciares</h3>
+<p>Não existe ingresso separado para o glaciar: paga-se o acesso ao parque. Estas são as tarifas do passe diário em vigor desde 1º de junho de 2026:</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Categoria</th><th>Passe diário</th></tr></thead>
+<tbody>
+<tr><td>Geral (visitantes estrangeiros)</td><td>ARS 50.000</td></tr>
+<tr><td>Nacional (argentinos de outras províncias)</td><td>ARS 25.000</td></tr>
+<tr><td>Residentes de Santa Cruz</td><td>ARS 8.000</td></tr>
+<tr><td>Estudantes (documento argentino e comprovante de matrícula)</td><td>ARS 15.000</td></tr>
+</tbody>
+</table></div>
+<p><strong>Não pagam:</strong> crianças de até 6 anos, aposentados e pensionistas com documento argentino, pessoas com certificado argentino de deficiência e seu acompanhante, moradores locais e veteranos das Malvinas. Aposentados estrangeiros pagam a tarifa geral.</p>
+<p><strong>Segundo dia com desconto:</strong> se você voltar dentro de 72 horas após a primeira entrada, o segundo dia tem 50% de desconto. Se também for visitar a zona norte do parque, em El Chaltén, vale olhar o Flexipass, que serve para as duas zonas: o de 3 dias custa ARS 100.000 (tarifa geral) e o de 7 dias, ARS 175.500.</p>
+<p><strong>Como pagar:</strong> na portaria de Río Mitre, no caminho para o glaciar, aceitam dinheiro em pesos argentinos, cartão de crédito Visa ou Mastercard e débito. Também dá para comprar antes pela internet, no site de vendas dos Parques Nacionais. Leve o passaporte: ele é pedido para aplicar a tarifa.</p>
+
+<h3>Exemplos de orçamento por pessoa (visitante estrangeiro)</h3>
 <ul>
-<li><strong>Passeio organizado:</strong> o mais prático. Inclui transporte, tempo nas passarelas e, dependendo do pacote, navegação.</li>
-<li><strong>Ônibus regular:</strong> saem do terminal de El Calafate e deixam você várias horas no glaciar.</li>
-<li><strong>Carro próprio ou alugado:</strong> total liberdade de horários. O trajeto leva pouco mais de uma hora.</li>
+<li><strong>Por conta própria de ônibus, só passarelas:</strong> ônibus (cerca de ARS 65.000 a 80.000 ida e volta) mais entrada: algo entre ARS 115.000 e 130.000.</li>
+<li><strong>Passarelas mais navegação:</strong> some ARS 80.000 do Safari Náutico.</li>
+<li><strong>Minitrekking:</strong> ARS 500.000 mais a entrada; o transporte desde El Calafate é opcional e cobrado à parte.</li>
+<li><strong>Big Ice:</strong> ARS 630.000 mais a entrada, com o mesmo esquema de transporte.</li>
 </ul>
-<p>Para entrar no parque nacional é cobrada uma taxa. Vale consultar o valor atualizado antes de viajar.</p>
 
-<h2>As passarelas: o grande mirante</h2>
-<p>O sistema de passarelas tem vários quilômetros de percursos sinalizados, com circuitos de duração e dificuldade diferentes. Alguns trechos têm escadas, mas há setores acessíveis. De diferentes sacadas é possível ver a frente do glaciar, o Brazo Rico e a península de Magallanes.</p>
-<p>O grande espetáculo são os desprendimentos: blocos de gelo que se soltam da frente e caem na água com um estrondo que se ouve de longe. Não há horário, então a chave é a paciência. Escolha uma sacada e fique um bom tempo.</p>
+<h2>Como chegar desde El Calafate</h2>
+<p>O glaciar fica a cerca de 80 km de El Calafate pela rodovia provincial 11, toda asfaltada. De carro ou de ônibus, a viagem leva entre uma hora e quinze e uma hora e meia. Da portaria do parque até as passarelas são mais uns 30 km, entre bosques e a margem do braço Rico.</p>
 
-<h2>Navegar diante do glaciar</h2>
-<p>As navegações se aproximam da parede de gelo pelo lago e dão uma noção real da sua altura. São saídas curtas, fáceis de combinar com a visita às passarelas. Leve agasalho: no convés, o vento que desce do gelo é frio mesmo no verão.</p>
+<h3>De ônibus regular</h3>
+<p>É a opção mais barata para ir por conta própria. Os ônibus saem do terminal rodoviário de El Calafate (Av. Antoine de Saint Exupéry) e são operados por empresas como <strong>Caltur</strong>, <strong>Always Glaciers</strong> e <strong>Marga Taqsa</strong>.</p>
+<ul>
+<li><strong>Horários de referência:</strong> há saídas de manhã (entre 7h15 e 9h, conforme a empresa) e outra leva perto do meio-dia (12h30 a 13h15). A volta das passarelas costuma ser no meio da tarde: por exemplo, o ônibus das 8h30 retorna às 14h30. Isso dá umas quatro horas no glaciar.</li>
+<li><strong>Preço:</strong> em dezembro de 2026, a passagem de ida e volta custava entre ARS 65.000 e 80.000, conforme a empresa e o canal de venda. Não inclui a entrada do parque.</li>
+<li><strong>Dica:</strong> em janeiro e fevereiro, compre a passagem no dia anterior.</li>
+</ul>
 
-<h2>Caminhar sobre o gelo</h2>
-<p>Uma das experiências mais procuradas é caminhar sobre o glaciar com grampões, sempre com guias habilitados. Há uma caminhada curta, adequada para a maioria das pessoas em boa forma física, e outra mais longa e exigente, que avança pelo gelo. Ambas têm limites de idade e vagas reduzidas.</p>
-<p>Na alta temporada, esgotam com semanas de antecedência. Se é algo que você quer fazer, reserve assim que tiver as datas.</p>
+<h3>De carro</h3>
+<p>O carro permite chegar cedo, quando há menos gente, e ficar até o fechamento. Há estacionamento ao lado das passarelas. No caminho há mirantes sobre o lago; o mais conhecido é a Curva de los Suspiros, onde o glaciar aparece pela primeira vez.</p>
+
+<h3>Com passeio organizado</h3>
+<p>A opção mais cômoda: buscam você no hotel, há guia e, conforme o pacote, navegação incluída. É a mais cara das três, e a entrada do parque é paga à parte do mesmo jeito. Dá para comparar opções nos <a href="https://www.getyourguide.com/perito-moreno-glacier-l95231/">passeios ao Perito Moreno no GetYourGuide</a>.</p>
+
+<h2>Horários do parque no setor do glaciar</h2>
+<ul>
+<li><strong>De 1º de setembro a 30 de abril:</strong> entrada das 8h às 18h; é possível permanecer até as 20h.</li>
+<li><strong>De 1º de maio a 31 de agosto:</strong> entrada das 9h às 16h; é possível permanecer até as 18h.</li>
+</ul>
+<p>Esses horários valem só para a estrada que vai da portaria de Río Mitre ao glaciar. Chegar cedo compensa: menos gente nos balcões e, muitas vezes, menos vento.</p>
+
+<h2>As passarelas: trilhas e tempos</h2>
+<p>O sistema de passarelas soma mais de 4 km de trilhas sinalizadas na península de Magallanes, de frente para o glaciar. Segundo o mapa oficial dos Parques Nacionais, estas são as trilhas:</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Trilha</th><th>Extensão</th><th>Tempo</th><th>Dificuldade</th></tr></thead>
+<tbody>
+<tr><td>Acessível</td><td>565 m</td><td>30 min</td><td>Muito baixa</td></tr>
+<tr><td>Dos Témpanos</td><td>150 m</td><td>10 min</td><td>Muito baixa</td></tr>
+<tr><td>Central</td><td>600 m</td><td>1 h</td><td>Baixa</td></tr>
+<tr><td>Do Bosque</td><td>570 m</td><td>1 h</td><td>Média</td></tr>
+<tr><td>Da Costa</td><td>1.117 m</td><td>1h30</td><td>Média</td></tr>
+<tr><td>Inferior</td><td>1.100 m</td><td>2 h</td><td>Alta</td></tr>
+</tbody>
+</table></div>
+<p>A trilha Acessível foi pensada para cadeiras de rodas e carrinhos de bebê. A Inferior é a que mais desce em direção à água e tem muitas escadas: é a mais exigente, mas também a que deixa você mais perto da frente de gelo. Com quatro horas dá para fazer quase todas sem pressa.</p>
+<p>O grande espetáculo são os desprendimentos: blocos de gelo se soltam da frente e caem na água com um estrondo. Não têm horário, então escolha um balcão e fique um bom tempo.</p>
+
+<h2>Navegação em frente ao glaciar: o Safari Náutico</h2>
+<p>É a navegação clássica da Hielo &amp; Aventura, empresa concessionária do parque: uma hora pelo braço Rico, com parada a uns 500 metros da parede sul do glaciar. Da água dá para entender de verdade a altura da frente de gelo.</p>
+<ul>
+<li><strong>Preço 2026-2027:</strong> ARS 80.000 por pessoa, sem transporte.</li>
+<li><strong>Ponto de saída:</strong> Puerto Bajo de las Sombras, a cerca de 70 km de El Calafate, antes de chegar às passarelas.</li>
+<li><strong>Para quem:</strong> todas as idades. Funciona o ano todo, sujeito ao clima.</li>
+</ul>
+<p>Leve agasalho: no convés, o vento que desce do gelo é frio mesmo no verão.</p>
+
+<h2>Caminhar sobre o gelo: Minitrekking ou Big Ice</h2>
+<p>As duas caminhadas sobre o glaciar são operadas pela Hielo &amp; Aventura, sempre com guias de montanha, grampos e capacete. Saem de barco de Puerto Bajo de las Sombras até a margem junto ao glaciar. As vagas são poucas e na alta temporada esgotam com semanas de antecedência: se é o ponto alto da sua viagem, reserve assim que tiver as datas.</p>
+<div class="table-wrap"><table>
+<thead><tr><th></th><th>Minitrekking</th><th>Big Ice</th></tr></thead>
+<tbody>
+<tr><td>Preço 2026-2027</td><td>ARS 500.000</td><td>ARS 630.000</td></tr>
+<tr><td>Tempo sobre o gelo</td><td>Cerca de 1 hora</td><td>Cerca de 3 horas</td></tr>
+<tr><td>Percurso</td><td>20 min de navegação e cerca de 3 horas de caminhada entre margem, morena, bosque e gelo</td><td>2 horas de bosque e morena e 3 horas no interior do glaciar, entre fendas, lagoas e sumidouros</td></tr>
+<tr><td>Duração com transporte</td><td>Cerca de 10 horas (inclui 1 hora nas passarelas)</td><td>Cerca de 12 horas</td></tr>
+<tr><td>Idades</td><td>De 8 a 65 anos</td><td>De 18 a 50 anos</td></tr>
+<tr><td>Temporada</td><td>O ano todo</td><td>De 15 de setembro a 30 de abril</td></tr>
+</tbody>
+</table></div>
+<p><strong>Desconto:</strong> a Hielo &amp; Aventura dá 20% para aposentados e pensionistas argentinos, moradores de Santa Cruz e crianças de 4 a 15 anos. Não vale para o transporte nem se soma a outras promoções.</p>
+<p><strong>Qual escolher?</strong> O Minitrekking basta para a experiência de caminhar com grampos e serve para quase qualquer pessoa em boa forma. O Big Ice é para quem quer uma caminhada longa e exigente, com mais tempo no gelo, e tem limites de idade rígidos. Nos dois casos, a entrada do parque é paga à parte.</p>
 
 <h2>Quando ir?</h2>
-<p>O parque abre o ano todo. A primavera e o verão (de outubro a abril) oferecem dias mais longos e todos os passeios funcionando. No inverno há menos gente e a paisagem é linda, mas algumas atividades no gelo podem não operar.</p>
+<p>O parque abre o ano todo. A alta temporada vai de outubro a abril: dias longos, todas as atividades funcionando e mais gente, principalmente em janeiro, fevereiro e na Semana Santa. Novembro e março costumam ter um bom equilíbrio entre clima e movimento.</p>
+<p>No inverno (de maio a agosto) há menos gente, o horário do parque é mais curto e o Big Ice não funciona; o Minitrekking e o Safari Náutico continuam, sujeitos ao clima.</p>
 
 <h2>O fenômeno da ruptura</h2>
-<p>De tempos em tempos, o avanço do glaciar bloqueia a passagem da água entre o Brazo Rico e o resto do lago. A água acumulada pressiona o gelo até abrir um túnel, e a ponte acaba desabando. Não há data fixa e podem passar vários anos sem que aconteça, mas quando acontece atrai visitantes do mundo inteiro.</p>
+<p>De tempos em tempos, o avanço do glaciar fecha a passagem da água entre o braço Rico e o restante do lago Argentino. A água acumulada pressiona o gelo até abrir um túnel, e a ponte acaba desabando. Não tem data fixa e podem passar vários anos sem acontecer, mas quando acontece atrai visitantes do mundo inteiro.</p>
+
+<h2>Como montar o dia: duas propostas</h2>
+<p><strong>Por conta própria e com orçamento apertado:</strong> ônibus da manhã, entrada na portaria, Safari Náutico se o orçamento permitir e o resto do tempo nas passarelas, começando pelas trilhas Central e da Costa. Volta no meio da tarde.</p>
+<p><strong>Dia inteiro sobre o gelo:</strong> Minitrekking com transporte, que já inclui um tempo nas passarelas. Leve lanche e água, e reserve com antecedência.</p>
+<p>Para dormir, a base é El Calafate. Veja as <a href="https://www.booking.com/city/ar/el-calafate.html">hospedagens em El Calafate no Booking</a>: em janeiro e fevereiro, convém reservar cedo.</p>
 
 <h2>Perguntas frequentes</h2>
-<h3>Quanto tempo é preciso na geleira?</h3>
-<p>Para percorrer as passarelas sem pressa, calcule pelo menos três ou quatro horas no local. Se incluir uma navegação ou uma caminhada no gelo, é um dia inteiro contando a viagem desde El Calafate.</p>
-<h3>Dá para ir sem passeio?</h3>
-<p>Sim. Há ônibus regulares saindo do terminal de El Calafate, e também é possível ir de carro. O passeio dá conforto e guia, mas não é obrigatório para visitar as passarelas.</p>
+<h3>Quanto tempo é preciso no glaciar?</h3>
+<p>Para percorrer as passarelas sem pressa, calcule de três a quatro horas no local. Somando a navegação ou uma caminhada sobre o gelo, é um dia inteiro contando a viagem desde El Calafate.</p>
+<h3>Dá para ir sem passeio organizado?</h3>
+<p>Sim. Com o ônibus regular do terminal ou de carro, pagando a entrada na portaria. O passeio acrescenta conforto e guia, mas não é obrigatório.</p>
+<h3>Dá para pagar a entrada com cartão?</h3>
+<p>Sim. Na portaria de Río Mitre aceitam dinheiro em pesos argentinos, cartão de crédito Visa ou Mastercard e débito, e também dá para comprar pela internet antes de ir.</p>
 <h3>É indicado para crianças e idosos?</h3>
-<p>As passarelas sim: há circuitos curtos e setores acessíveis, embora alguns trechos tenham escadas. As caminhadas no gelo têm limites de idade e exigências de preparo físico.</p>
-<h3>Navegação ou caminhada no gelo?</h3>
-<p>A navegação é curta, serve para quase todos e mostra a altura real da frente de gelo. A caminhada com crampons é uma experiência única, mas é mais cara, tem vagas limitadas e exigências. Se você só pode escolher uma atividade extra e não tem interesse em caminhar no gelo, a navegação é a opção mais simples.</p>
+<p>As passarelas sim: há uma trilha acessível e circuitos curtos, embora outros tenham muitas escadas. O Safari Náutico é para todas as idades. O Minitrekking aceita de 8 a 65 anos e o Big Ice, de 18 a 50.</p>
+<h3>Navegação ou caminhada sobre o gelo?</h3>
+<p>A navegação é curta, relativamente barata e mostra a altura real da frente de gelo. A caminhada com grampos é uma experiência única, mas custa mais de seis vezes a navegação. Se você só puder escolher uma atividade extra e caminhar no gelo não for prioridade, a navegação é a opção mais simples.</p>
 
 <h2>Dicas práticas</h2>
 <ul>
 <li><strong>Vista-se em camadas:</strong> corta-vento, agasalho e gorro, mesmo no verão.</li>
-<li><strong>Leve comida e água:</strong> há serviço de alimentação no local, mas ter o seu dá mais liberdade.</li>
-<li><strong>Reserve o dia inteiro:</strong> entre a viagem, as passarelas e uma navegação, o tempo passa rápido.</li>
-<li><strong>Respeite as trilhas:</strong> não se aproxime da margem fora das áreas permitidas. Os blocos de gelo que caem geram ondas perigosas.</li>
+<li><strong>Leve comida e água:</strong> há um serviço de alimentação no local, mas ter o seu dá mais liberdade.</li>
+<li><strong>Tenha o passaporte à mão:</strong> é pedido na portaria para aplicar a tarifa.</li>
+<li><strong>Chegue cedo:</strong> na alta temporada, as primeiras horas são as mais tranquilas.</li>
+<li><strong>Respeite as trilhas:</strong> não se aproxime da margem fora das áreas permitidas. Os pedaços de gelo que caem geram ondas perigosas.</li>
 <li><strong>Proteja-se do sol:</strong> o reflexo no gelo é intenso. Óculos de sol e protetor, sempre.</li>
 </ul>
+
+<h3>Fontes</h3>
+<p class="article-sources">Tarifas, isenções e formas de pagamento: <a href="https://www.argentina.gob.ar/parquesnacionales/tarifas" rel="nofollow noopener" target="_blank">Administração de Parques Nacionais da Argentina</a> (Resolução 132/2026, em vigor desde 1º/6/2026). Horários: <a href="https://www.argentina.gob.ar/parquesnacionales/patagonia-austral/parque-nacional-los-glaciares/horarios-como-llegar-0" rel="nofollow noopener" target="_blank">Parque Nacional Los Glaciares</a>. Trilhas das passarelas: mapa oficial dos Parques Nacionais. Preços e condições do Safari Náutico, Minitrekking e Big Ice: tarifas 2026-2027 informadas pela Hielo &amp; Aventura (iProfesional, dezembro de 2026). Ônibus: horários e preços publicados por empresas e agências de El Calafate, levantados em dezembro de 2026.</p>
