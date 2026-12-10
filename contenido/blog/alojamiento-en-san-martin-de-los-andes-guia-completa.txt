@@ -63,6 +63,11 @@ read_time: 9
 </ul>
 <p>Podés comparar opciones y precios para tus fechas en el <a href="https://www.booking.com/city/ar/san-martin-de-los-andes.html">alojamiento en San Martín de los Andes en Booking</a>.</p>
 
+<h2>Cómo llegar</h2>
+<p>San Martín de los Andes tiene el aeropuerto Chapelco, a unos 20 km de la ciudad, con vuelos desde Buenos Aires en temporada. Por tierra, se llega desde Bariloche por el Camino de los Siete Lagos (unos 200 km, todo asfaltado) o desde Neuquén capital. En la ciudad, la terminal de ómnibus está a pocas cuadras del centro.</p>
+<h2>Cuántas noches quedarse</h2>
+<p>Con dos o tres noches alcanza para el centro, el mirador Arrayán, una tarde en Quila Quina y una excursión al volcán Lanín. Si venís por los Siete Lagos, sumá una noche para no hacer el camino de ida y vuelta en el día. En invierno, la mayoría se queda una semana por el esquí.</p>
+
 <h2>Preguntas frecuentes</h2>
 <h3>¿Cuál es la mejor zona para dormir en San Martín de los Andes?</h3>
 <p>El centro, si vas sin auto o por pocos días. Si buscás tranquilidad y tenés auto, las cabañas de los barrios residenciales o la zona del lago Lolog.</p>
@@ -136,6 +141,11 @@ read_time: 9
 </ul>
 <p>Compare options and prices for your dates in <a href="https://www.booking.com/city/ar/san-martin-de-los-andes.html">accommodation in San Martín de los Andes on Booking</a>.</p>
 
+<h2>Getting there</h2>
+<p>San Martín de los Andes is served by Chapelco airport, about 20 km from town, with flights from Buenos Aires in season. By road you can arrive from Bariloche along the Seven Lakes Road (about 200 km, fully paved) or from the city of Neuquén. The bus terminal is a few blocks from downtown.</p>
+<h2>How many nights to stay</h2>
+<p>Two or three nights cover downtown, the Arrayán viewpoint, an afternoon at Quila Quina and a trip to Lanín volcano. If you come via the Seven Lakes, add a night so you do not drive there and back in a day. In winter most people stay a week for skiing.</p>
+
 <h2>Frequently asked questions</h2>
 <h3>Which is the best area to stay in San Martín de los Andes?</h3>
 <p>Downtown, if you have no car or a short stay. For peace and quiet with a car, cabins in residential areas or around Lake Lolog.</p>
@@ -208,6 +218,11 @@ read_time: 9
 <li><strong>Cancelamento:</strong> prefira tarifas flexíveis no inverno, por causa do clima e da neve.</li>
 </ul>
 <p>Compare opções e preços para suas datas nas <a href="https://www.booking.com/city/ar/san-martin-de-los-andes.html">hospedagens em San Martín de los Andes no Booking</a>.</p>
+
+<h2>Como chegar</h2>
+<p>San Martín de los Andes tem o aeroporto Chapelco, a cerca de 20 km da cidade, com voos de Buenos Aires na temporada. Por terra, chega-se de Bariloche pelo Caminho dos Sete Lagos (cerca de 200 km, todo asfaltado) ou a partir da cidade de Neuquén. O terminal rodoviário fica a poucas quadras do centro.</p>
+<h2>Quantas noites ficar</h2>
+<p>Duas ou três noites bastam para o centro, o mirante Arrayán, uma tarde em Quila Quina e um passeio ao vulcão Lanín. Se vier pelos Sete Lagos, some uma noite para não fazer ida e volta no mesmo dia. No inverno, a maioria fica uma semana pelo esqui.</p>
 
 <h2>Perguntas frequentes</h2>
 <h3>Qual é a melhor região para ficar em San Martín de los Andes?</h3>
