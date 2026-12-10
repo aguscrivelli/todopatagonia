@@ -1,130 +1,329 @@
 destination: El Chaltén
+updated: 2026-12-10
 
 === es
-title: Trekking al Fitz Roy: guía de senderos en El Chaltén
-meta: Los mejores senderos de El Chaltén: Laguna de los Tres, Laguna Torre, Mirador de los Cóndores y Loma del Pliegue Tumbado. Distancias, dificultad y consejos.
-excerpt: El Chaltén es la Capital Nacional del Trekking y la puerta de entrada al Fitz Roy. Te contamos qué senderos hacer, cuánto tiempo llevan y cómo prepararte.
-category: Destinos
-read_time: 6
+title: Trekking al Fitz Roy desde El Chaltén: Laguna de los Tres, entrada y consejos 2026-2027
+meta: Cómo hacer el trekking a Laguna de los Tres (Fitz Roy) desde El Chaltén: distancia, tiempos, entrada al parque 2026, alternativas más cortas y qué llevar.
+excerpt: Distancia, desnivel y tiempos del sendero a Laguna de los Tres, la entrada al parque que ahora se compra online, alternativas como Laguna Capri y Piedras Blancas y cómo planificar el día.
+category: Consejos prácticos
+read_time: 10
 ---
-<h2>El pueblo del trekking</h2>
-<p>El Chaltén es un pueblo joven, al pie del cerro Fitz Roy, en el sector norte del Parque Nacional Los Glaciares. Lo que lo hace especial es que la mayoría de los senderos salen caminando desde el mismo pueblo: no necesitás auto ni excursión para llegar a algunos de los paisajes más famosos de la Patagonia.</p>
-<p>El Fitz Roy, al que los tehuelches llamaban Chaltén, supera los 3.400 metros de altura. Junto al Cerro Torre forma uno de los perfiles de montaña más reconocibles del mundo.</p>
+<p class="article-updated"><strong>Datos actualizados en diciembre de 2026.</strong> Tarifas del Parque Nacional Los Glaciares vigentes desde el 1 de junio de 2026, en pesos argentinos. Las fuentes están al final.</p>
 
-<h2>Cómo llegar</h2>
-<p>El Chaltén queda a unos 220 kilómetros de El Calafate, donde está el aeropuerto más cercano. Hay buses diarios entre ambos pueblos y el viaje lleva alrededor de tres horas. También se puede ir en auto por la Ruta 40.</p>
+<h2>El trekking más famoso de la Argentina</h2>
+<p>El sendero a la Laguna de los Tres lleva al pie del Fitz Roy (3.359 m), la montaña que domina El Chaltén y que los tehuelches llamaban Chaltén. Es la caminata más conocida de la Capital Nacional del Trekking: un día largo, con bosques de lenga, lagunas y una subida final muy empinada que termina frente a la pared de granito y el glaciar de los Tres.</p>
 
-<h2>Los senderos imperdibles</h2>
-<h3>Mirador de los Cóndores y de las Águilas</h3>
-<p>Una caminata corta que sale del extremo sur del pueblo. En menos de una hora llegás a un mirador con vista al valle, al pueblo y, en días despejados, al Fitz Roy. Es ideal para el día de llegada o para ver el atardecer.</p>
+<h2>Datos del sendero</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Dato</th><th>Laguna de los Tres</th></tr></thead>
+<tbody>
+<tr><td>Distancia</td><td>Unos 20 km ida y vuelta desde el pueblo</td></tr>
+<tr><td>Tiempo</td><td>Entre 8 y 10 horas ida y vuelta, con paradas</td></tr>
+<tr><td>Dificultad</td><td>Media-alta: fácil hasta el campamento Poincenot; la última hora es una subida muy empinada por piedras sueltas</td></tr>
+<tr><td>Inicio</td><td>Portada Cerro Torre–Base Fitz Roy, en el extremo norte del pueblo</td></tr>
+<tr><td>Entrada</td><td>Obligatoria, se compra online (ver abajo)</td></tr>
+</tbody>
+</table></div>
 
-<h3>Laguna Torre</h3>
-<p>Un recorrido de día completo, sin grandes desniveles, que termina frente a la laguna Torre, con el glaciar y el Cerro Torre de fondo. Es una buena opción para el primer día largo, porque es exigente por la distancia pero no por las subidas. Calculá entre seis y ocho horas ida y vuelta.</p>
+<h2>Cómo es el recorrido</h2>
+<ol>
+<li><strong>Del pueblo al mirador del Fitz Roy:</strong> el sendero sube por el valle del río de las Vueltas y entra en el bosque. A la hora y algo aparece el primer mirador con vista al macizo.</li>
+<li><strong>Laguna Capri (desvío opcional):</strong> una laguna con el Fitz Roy de fondo y un campamento. Está a menos de dos horas del pueblo y es una buena meta por sí sola si el día no acompaña.</li>
+<li><strong>Por el valle hasta Poincenot:</strong> tramo casi plano entre mallines y bosques, pasando el cruce con el sendero que baja a Laguna Madre e Hija y Laguna Torre.</li>
+<li><strong>La subida final:</strong> desde el campamento Poincenot, alrededor de una hora de subida muy empinada por la morena. Es el tramo duro: andá a tu ritmo, con bastones si los tenés.</li>
+<li><strong>Laguna de los Tres:</strong> la laguna glaciar al pie del Fitz Roy. Desde un costado se puede ver, más abajo, la Laguna Sucia.</li>
+</ol>
+<p>La vuelta es por el mismo camino. Si querés variar, podés bajar por el desvío hacia Hostería El Pilar y el río Eléctrico, y volver al pueblo en transfer (consultá horarios antes de salir).</p>
 
-<h3>Laguna de los Tres</h3>
-<p>El gran clásico. El sendero avanza por bosques y valles hasta el campamento Poincenot y después encara el último tramo: una subida muy empinada de alrededor de una hora que termina en la laguna, a los pies del Fitz Roy. Es un día largo, de unas ocho a diez horas en total. Salí temprano y, si el último tramo se complica por el viento o el cansancio, la vista desde la laguna Capri o desde el campamento ya vale la caminata.</p>
+<h2>Entrada al parque: ahora se compra online</h2>
+<p>El Chaltén está dentro de la zona norte del Parque Nacional Los Glaciares. Desde 2024 los senderos principales tienen tres portadas con cobro: Los Cóndores, Cerro Torre–Base Fitz Roy y Río Eléctrico. En esta zona la entrada se compra <strong>solo por internet</strong>, en la web de venta de Parques Nacionales o escaneando el código QR en la portada.</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Categoría</th><th>Pase diario</th></tr></thead>
+<tbody>
+<tr><td>General (extranjeros)</td><td>$50.000</td></tr>
+<tr><td>Nacional (argentinos de otras provincias)</td><td>$25.000</td></tr>
+<tr><td>Residentes de Santa Cruz</td><td>$8.000</td></tr>
+<tr><td>Estudiantes argentinos</td><td>$15.000</td></tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Flexipass:</strong> si vas a caminar varios días, conviene el de 3 días ($100.000 general, $50.000 nacional) o el de 7 días ($175.500 o $87.500). Vale también para la zona del Perito Moreno.</li>
+<li><strong>Segundo día:</strong> 50% de descuento si volvés dentro de las 72 horas.</li>
+<li><strong>No pagan:</strong> chicos de hasta 6 años, jubilados y pensionados con DNI argentino, personas con CUD y su acompañante, residentes locales y veteranos de Malvinas.</li>
+</ul>
+<p>Ojo con la señal: en el pueblo funciona, pero en la portada puede fallar. Comprá la entrada la noche anterior y guardá el comprobante en el teléfono.</p>
 
-<h3>Loma del Pliegue Tumbado</h3>
-<p>Menos concurrida que las anteriores y con una de las vistas más completas de la zona: el Fitz Roy y el Cerro Torre en el mismo horizonte, además del lago Viedma. La subida es constante y el tramo final suele ser muy ventoso.</p>
+<h2>Alternativas si no querés hacer la Laguna de los Tres</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Sendero</th><th>Distancia y tiempo</th><th>Para quién</th></tr></thead>
+<tbody>
+<tr><td>Laguna Capri</td><td>Menos de 2 horas de ida</td><td>Vista al Fitz Roy con mucho menos esfuerzo</td></tr>
+<tr><td>Laguna Torre</td><td>9 km de ida, unas 3 horas</td><td>Día completo de dificultad media, con el Cerro Torre y su glaciar</td></tr>
+<tr><td>Mirador Piedras Blancas (desde Río Eléctrico)</td><td>5,5 km, unas 2 horas de ida, 200 m de desnivel</td><td>La vista más cercana del Fitz Roy; muy empinado, peligroso con viento o lluvia</td></tr>
+<tr><td>Miradores de los Cóndores y las Águilas</td><td>Corto, cerca del pueblo</td><td>Atardeceres y vista al lago Viedma; apto para casi todos</td></tr>
+<tr><td>Chorrillo del Salto</td><td>Unos 10 minutos desde el estacionamiento</td><td>Cascada de unos 20 metros, ideal para un día de mal tiempo</td></tr>
+</tbody>
+</table></div>
 
 <h2>Cuándo ir</h2>
-<p>La temporada de trekking va, en general, de octubre a abril. En verano los días son muy largos y hay más servicios abiertos, pero también más gente. En otoño los bosques de lengas se tiñen de rojo y amarillo. En invierno muchos alojamientos y comercios cierran.</p>
+<p>La temporada de trekking va de octubre a abril. Diciembre a febrero tiene días muy largos y más gente; marzo y abril traen los colores del otoño y menos visitantes. El viento es el gran factor: puede ser muy fuerte, sobre todo en primavera. En invierno los senderos se vuelven más difíciles por la nieve y el barro.</p>
+<p>El Fitz Roy se tapa seguido. Si tenés varios días, dejá la Laguna de los Tres para el día con mejor pronóstico y usá los otros para Laguna Torre o los miradores.</p>
 
-<h2>El clima manda</h2>
-<p>En El Chaltén el tiempo cambia rápido y el viento puede ser muy fuerte. El Fitz Roy pasa muchos días cubierto de nubes. Por eso conviene dejar días de margen en tu itinerario y elegir cada mañana el sendero según el pronóstico. Si el día está despejado, ese es el día de la Laguna de los Tres.</p>
-
-<h2>Consejos prácticos</h2>
+<h2>Cómo planificar el día</h2>
 <ul>
-<li><strong>Pasá por el centro de visitantes:</strong> a la entrada del pueblo te informan sobre el estado de los senderos y las normas del parque.</li>
-<li><strong>Usá calzado ya probado:</strong> son caminatas largas y las ampollas arruinan un viaje.</li>
-<li><strong>Vestite en capas:</strong> en un mismo día podés pasar del sol al viento helado.</li>
-<li><strong>Llevá comida suficiente:</strong> no hay servicios en los senderos.</li>
-<li><strong>No dejes rastro:</strong> traé de vuelta todos tus residuos y no salgas de las sendas marcadas.</li>
-<li><strong>Respetá los horarios:</strong> calculá el regreso con luz de día, sobre todo en otoño.</li>
+<li><strong>Salí temprano:</strong> entre las 6 y las 8 de la mañana, para tener margen y evitar la cola en la subida final.</li>
+<li><strong>Calculá volver con luz:</strong> Parques Nacionales pide calcular el tiempo de caminata para regresar antes de la noche.</li>
+<li><strong>Agua:</strong> los arroyos del parque suelen ser aptos, pero consultá en el Centro de Visitantes.</li>
+<li><strong>Registro:</strong> es obligatorio solo para escalada y trekking en zonas remotas, con un formulario online. Para la Laguna de los Tres no hace falta.</li>
 </ul>
+
+<h2>Qué llevar</h2>
+<ul>
+<li>Calzado de trekking ya usado y bastones para la bajada.</li>
+<li>Rompeviento impermeable, abrigo y gorro: arriba hace mucho más frío que en el pueblo.</li>
+<li>Protector solar y anteojos.</li>
+<li>Comida para todo el día: no hay servicios en el sendero.</li>
+<li>Una bolsa para traer toda tu basura, incluidas cáscaras y yerba.</li>
+</ul>
+
+<h2>Reglas del parque</h2>
+<ul>
+<li>No hacer fuego en ningún lugar del parque; solo se permiten calentadores a gas en los campamentos.</li>
+<li>Acampar solo en los campamentos habilitados (Poincenot, Capri, De Agostini, entre otros).</li>
+<li>No se permiten mascotas, bicicletas en los senderos ni drones.</li>
+<li>Caminar solo por los senderos marcados y no alimentar a los animales.</li>
+</ul>
+
+<h2>Dónde dormir y cómo llegar</h2>
+<p>El Chaltén está a unos 215 km de El Calafate. Te explicamos horarios y precios del colectivo en <a href="/blog/como-ir-de-el-calafate-a-el-chalten.html">cómo ir de El Calafate a El Chaltén</a>. Para dormir, buscá <a href="https://www.booking.com/city/ar/el-chalten.html">alojamiento en El Chaltén en Booking</a>; en enero y febrero conviene reservar con tiempo. Si preferís caminar con guía, podés ver las <a href="https://www.getyourguide.com/el-chalten-l2367/">excursiones de trekking en El Chaltén en GetYourGuide</a>.</p>
+
+<h2>Preguntas frecuentes</h2>
+<h3>¿Cuánto se tarda en llegar a la Laguna de los Tres?</h3>
+<p>Entre cuatro y cinco horas de ida desde el pueblo, según el ritmo. Ida y vuelta, entre 8 y 10 horas con paradas.</p>
+<h3>¿Hay que pagar para hacer el trekking?</h3>
+<p>Sí. Se paga la entrada al Parque Nacional Los Glaciares, solo por internet: $50.000 para extranjeros y $25.000 para argentinos de otras provincias.</p>
+<h3>¿Se necesita guía?</h3>
+<p>No. El sendero está bien marcado. El guía suma seguridad si no tenés experiencia o viajás fuera de temporada.</p>
+<h3>¿Es muy difícil?</h3>
+<p>La mayor parte es accesible para alguien con buen estado físico. La última hora es la exigente: si no te sentís seguro, Laguna Capri y el mirador del Fitz Roy ya valen el día.</p>
+
+<h3>Fuentes</h3>
+<p class="article-sources">Entradas, portadas y compra online: <a href="https://www.argentina.gob.ar/parquesnacionales/losglaciares/tarifas" rel="nofollow noopener" target="_blank">Parque Nacional Los Glaciares</a> y <a href="https://www.argentina.gob.ar/parquesnacionales/tarifas" rel="nofollow noopener" target="_blank">tarifas de Parques Nacionales</a> (desde el 1/6/2026). Senderos, Piedras Blancas, Chorrillo del Salto y reglas del parque: folleto oficial de senderos de la zona norte del Parque Nacional Los Glaciares. Distancias de Laguna de los Tres y Laguna Torre: guías y operadores de El Chaltén (2026).</p>
 
 === en
-title: Fitz Roy trekking: a trail guide to El Chaltén
-meta: The best trails in El Chaltén: Laguna de los Tres, Laguna Torre, Mirador de los Cóndores and Loma del Pliegue Tumbado. Distances, difficulty and tips.
-excerpt: El Chaltén is Argentina's National Trekking Capital and the gateway to Mount Fitz Roy. Here are the trails to hike, how long they take and how to prepare.
-category: Destinations
-read_time: 6
+title: Fitz Roy trek from El Chaltén: Laguna de los Tres, entry fee and tips 2026-2027
+meta: How to hike to Laguna de los Tres (Fitz Roy) from El Chaltén: distance, times, 2026 park entry fee, shorter alternatives and what to pack.
+excerpt: Distance, climb and times on the trail to Laguna de los Tres, the park ticket now sold online, alternatives such as Laguna Capri and Piedras Blancas, and how to plan the day.
+category: Practical tips
+read_time: 10
 ---
-<h2>The hiking town</h2>
-<p>El Chaltén is a young town at the foot of Mount Fitz Roy, in the northern sector of Los Glaciares National Park. What makes it special is that most trails start right from town: you don't need a car or a tour to reach some of the most famous landscapes in Patagonia.</p>
-<p>Fitz Roy, which the Tehuelche people called Chaltén, rises above 3,400 meters. Together with Cerro Torre, it forms one of the most recognizable mountain skylines in the world.</p>
+<p class="article-updated"><strong>Information updated in December 2026.</strong> Los Glaciares National Park fees in force since June 1, 2026, in Argentine pesos (ARS). Sources are listed at the end.</p>
 
-<h2>Getting there</h2>
-<p>El Chaltén is about 220 kilometers from El Calafate, home to the nearest airport. There are daily buses between the two towns and the trip takes around three hours. You can also drive along Route 40.</p>
+<h2>Argentina's most famous hike</h2>
+<p>The trail to Laguna de los Tres leads to the foot of Fitz Roy (3,359 m), the mountain that towers over El Chaltén and which the Tehuelche people called Chaltén. It is the best-known hike in Argentina's trekking capital: a long day through lenga forest and past lakes, with a very steep final climb that ends facing the granite wall and the Los Tres glacier.</p>
 
-<h2>The must-do trails</h2>
-<h3>Mirador de los Cóndores and Mirador de las Águilas</h3>
-<p>A short hike that starts at the southern end of town. In less than an hour you reach a viewpoint over the valley, the town and, on clear days, Fitz Roy. Perfect for your arrival day or for sunset.</p>
+<h2>Trail facts</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Fact</th><th>Laguna de los Tres</th></tr></thead>
+<tbody>
+<tr><td>Distance</td><td>About 20 km round trip from town</td></tr>
+<tr><td>Time</td><td>8 to 10 hours round trip, with breaks</td></tr>
+<tr><td>Difficulty</td><td>Moderate to hard: easy to Poincenot camp; the last hour is a very steep climb on loose rock</td></tr>
+<tr><td>Start</td><td>Cerro Torre–Base Fitz Roy entrance, at the north end of town</td></tr>
+<tr><td>Entry</td><td>Mandatory, bought online (see below)</td></tr>
+</tbody>
+</table></div>
 
-<h3>Laguna Torre</h3>
-<p>A full-day hike without major climbs that ends at Laguna Torre, with the glacier and Cerro Torre in the background. It's a good choice for your first long day: demanding because of the distance, not the elevation. Plan for six to eight hours round trip.</p>
+<h2>The route</h2>
+<ol>
+<li><strong>Town to the Fitz Roy viewpoint:</strong> the trail climbs above the De las Vueltas valley and enters the forest. After an hour or so the first viewpoint over the massif appears.</li>
+<li><strong>Laguna Capri (optional detour):</strong> a lake with Fitz Roy behind it and a campsite. It is under two hours from town and a fine goal on its own if the weather is poor.</li>
+<li><strong>Across the valley to Poincenot:</strong> an almost flat stretch through wetlands and forest, past the junction with the trail to Laguna Madre e Hija and Laguna Torre.</li>
+<li><strong>The final climb:</strong> from Poincenot camp, about an hour of very steep climbing up the moraine. This is the hard part: go at your own pace, with poles if you have them.</li>
+<li><strong>Laguna de los Tres:</strong> the glacial lake at the foot of Fitz Roy. From one side you can look down on Laguna Sucia.</li>
+</ol>
+<p>You return the same way. For variety, you can descend toward Hostería El Pilar and the Eléctrico river and ride a shuttle back to town (check times before you set off).</p>
 
-<h3>Laguna de los Tres</h3>
-<p>The great classic. The trail crosses forests and valleys to Poincenot camp and then tackles the final section: a very steep climb of about an hour that ends at the lake, right at the foot of Fitz Roy. It's a long day, around eight to ten hours in total. Start early, and if the last stretch gets too hard because of wind or fatigue, the view from Laguna Capri or the camp is already worth the hike.</p>
+<h2>Park entry: now sold online</h2>
+<p>El Chaltén lies in the northern section of Los Glaciares National Park. Since 2024 the main trails have three paid entrances: Los Cóndores, Cerro Torre–Base Fitz Roy and Río Eléctrico. In this section tickets are sold <strong>online only</strong>, on the National Parks sales site or by scanning the QR code at the entrance.</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Category</th><th>Day pass</th></tr></thead>
+<tbody>
+<tr><td>General (foreign visitors)</td><td>ARS 50,000</td></tr>
+<tr><td>National (Argentines from other provinces)</td><td>ARS 25,000</td></tr>
+<tr><td>Santa Cruz residents</td><td>ARS 8,000</td></tr>
+<tr><td>Argentine students</td><td>ARS 15,000</td></tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Flexipass:</strong> for several days of hiking, the 3-day pass (ARS 100,000 general) or the 7-day pass (ARS 175,500) is better value. It is also valid at Perito Moreno.</li>
+<li><strong>Second day:</strong> 50% off if you return within 72 hours.</li>
+<li><strong>Free entry:</strong> children up to 6, retirees with an Argentine ID, people with an Argentine disability certificate and their companion, local residents and Malvinas veterans.</li>
+</ul>
+<p>Mind the signal: it works in town but can fail at the entrance. Buy your ticket the night before and keep it on your phone.</p>
 
-<h3>Loma del Pliegue Tumbado</h3>
-<p>Less crowded than the others and with one of the most complete views in the area: Fitz Roy and Cerro Torre on the same horizon, plus Lake Viedma. The climb is steady and the final stretch is usually very windy.</p>
+<h2>Alternatives to Laguna de los Tres</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Trail</th><th>Distance and time</th><th>Best for</th></tr></thead>
+<tbody>
+<tr><td>Laguna Capri</td><td>Under 2 hours one way</td><td>Fitz Roy views with much less effort</td></tr>
+<tr><td>Laguna Torre</td><td>9 km one way, about 3 hours</td><td>A full, moderate day with Cerro Torre and its glacier</td></tr>
+<tr><td>Piedras Blancas viewpoint (from Río Eléctrico)</td><td>5.5 km, about 2 hours one way, 200 m climb</td><td>The closest view of Fitz Roy; very steep, dangerous in wind or rain</td></tr>
+<tr><td>Los Cóndores and Las Águilas viewpoints</td><td>Short, close to town</td><td>Sunsets and views of Lake Viedma; suitable for almost everyone</td></tr>
+<tr><td>Chorrillo del Salto</td><td>About 10 minutes from the parking lot</td><td>A waterfall of about 20 meters, ideal on a bad-weather day</td></tr>
+</tbody>
+</table></div>
 
 <h2>When to go</h2>
-<p>The hiking season generally runs from October to April. Summer brings very long days and more services open, but also more people. In autumn, the lenga forests turn red and yellow. In winter, many hotels and shops close.</p>
+<p>The hiking season runs from October to April. December to February has very long days and more people; March and April bring autumn colors and fewer visitors. Wind is the big factor and can be very strong, especially in spring. In winter, snow and mud make the trails harder.</p>
+<p>Fitz Roy is often hidden by cloud. If you have several days, save Laguna de los Tres for the best forecast and use the others for Laguna Torre or the viewpoints.</p>
 
-<h2>The weather is in charge</h2>
-<p>In El Chaltén the weather changes fast and the wind can be very strong. Fitz Roy spends many days hidden in clouds. That's why it pays to leave spare days in your itinerary and choose each morning's trail based on the forecast. If the day is clear, that's your Laguna de los Tres day.</p>
-
-<h2>Practical tips</h2>
+<h2>Planning the day</h2>
 <ul>
-<li><strong>Stop at the visitor center:</strong> at the entrance to town they give updates on trail conditions and park rules.</li>
-<li><strong>Wear broken-in footwear:</strong> these are long hikes, and blisters can ruin a trip.</li>
-<li><strong>Dress in layers:</strong> in a single day you can go from sunshine to icy wind.</li>
-<li><strong>Carry enough food:</strong> there are no services on the trails.</li>
-<li><strong>Leave no trace:</strong> pack out all your waste and stay on marked trails.</li>
-<li><strong>Watch the clock:</strong> plan to return in daylight, especially in autumn.</li>
+<li><strong>Start early:</strong> between 6 and 8 a.m., to have a margin and avoid queues on the final climb.</li>
+<li><strong>Be back in daylight:</strong> National Parks asks hikers to plan their time so they return before dark.</li>
+<li><strong>Water:</strong> park streams are usually drinkable, but ask at the Visitor Center.</li>
+<li><strong>Registration:</strong> mandatory only for climbing and trekking in remote areas, via an online form. Not needed for Laguna de los Tres.</li>
 </ul>
+
+<h2>What to pack</h2>
+<ul>
+<li>Broken-in hiking boots and poles for the descent.</li>
+<li>Waterproof windbreaker, warm layer and hat: it is much colder up top than in town.</li>
+<li>Sunscreen and sunglasses.</li>
+<li>Food for the whole day: there are no services on the trail.</li>
+<li>A bag to carry all your trash out, including peels and yerba mate.</li>
+</ul>
+
+<h2>Park rules</h2>
+<ul>
+<li>No fires anywhere in the park; only gas stoves at campsites.</li>
+<li>Camp only at designated sites (Poincenot, Capri, De Agostini and others).</li>
+<li>No pets, no bikes on trails and no drones.</li>
+<li>Stay on marked trails and do not feed wildlife.</li>
+</ul>
+
+<h2>Where to stay and how to get there</h2>
+<p>El Chaltén is about 215 km from El Calafate. Bus times and fares are in our <a href="/en/blog/como-ir-de-el-calafate-a-el-chalten.html">El Calafate to El Chaltén guide</a>. For lodging, look at <a href="https://www.booking.com/city/ar/el-chalten.html">accommodation in El Chaltén on Booking</a>; in January and February, book early. If you prefer a guide, see the <a href="https://www.getyourguide.com/el-chalten-l2367/">El Chaltén hiking tours on GetYourGuide</a>.</p>
+
+<h2>Frequently asked questions</h2>
+<h3>How long does it take to reach Laguna de los Tres?</h3>
+<p>Four to five hours one way from town, depending on pace. Round trip, 8 to 10 hours with breaks.</p>
+<h3>Do I need to pay to hike?</h3>
+<p>Yes. You pay Los Glaciares National Park entry, online only: ARS 50,000 for foreign visitors.</p>
+<h3>Do I need a guide?</h3>
+<p>No. The trail is well marked. A guide adds safety if you lack experience or travel off-season.</p>
+<h3>Is it very hard?</h3>
+<p>Most of it is fine for anyone in good shape. The last hour is the demanding part: if you are not comfortable, Laguna Capri and the Fitz Roy viewpoint already make the day worthwhile.</p>
+
+<h3>Sources</h3>
+<p class="article-sources">Entry fees, entrances and online sales: <a href="https://www.argentina.gob.ar/parquesnacionales/losglaciares/tarifas" rel="nofollow noopener" target="_blank">Los Glaciares National Park</a> and <a href="https://www.argentina.gob.ar/parquesnacionales/tarifas" rel="nofollow noopener" target="_blank">National Parks fees</a> (from June 1, 2026). Trails, Piedras Blancas, Chorrillo del Salto and park rules: official northern-section trail leaflet of Los Glaciares National Park. Laguna de los Tres and Laguna Torre distances: El Chaltén guides and operators (2026).</p>
 
 === pt
-title: Trekking ao Fitz Roy: guia de trilhas em El Chaltén
-meta: As melhores trilhas de El Chaltén: Laguna de los Tres, Laguna Torre, Mirador de los Cóndores e Loma del Pliegue Tumbado. Distâncias, dificuldade e dicas.
-excerpt: El Chaltén é a Capital Nacional do Trekking da Argentina e a porta de entrada para o Fitz Roy. Contamos quais trilhas fazer, quanto tempo levam e como se preparar.
-category: Destinos
-read_time: 6
+title: Trekking ao Fitz Roy saindo de El Chaltén: Laguna de los Tres, entrada e dicas 2026-2027
+meta: Como fazer a trilha até a Laguna de los Tres (Fitz Roy) saindo de El Chaltén: distância, tempos, entrada do parque 2026, alternativas mais curtas e o que levar.
+excerpt: Distância, subida e tempos da trilha até a Laguna de los Tres, a entrada do parque agora vendida online, alternativas como Laguna Capri e Piedras Blancas e como planejar o dia.
+category: Dicas práticas
+read_time: 10
 ---
-<h2>A cidade do trekking</h2>
-<p>El Chaltén é um povoado jovem, ao pé do monte Fitz Roy, no setor norte do Parque Nacional Los Glaciares. O que o torna especial é que a maioria das trilhas sai a pé do próprio povoado: você não precisa de carro nem de passeio para chegar a algumas das paisagens mais famosas da Patagônia.</p>
-<p>O Fitz Roy, que os tehuelches chamavam de Chaltén, passa dos 3.400 metros de altura. Junto com o Cerro Torre, forma um dos perfis de montanha mais reconhecíveis do mundo.</p>
+<p class="article-updated"><strong>Informações atualizadas em dezembro de 2026.</strong> Tarifas do Parque Nacional Los Glaciares em vigor desde 1º de junho de 2026, em pesos argentinos (ARS). As fontes estão no final.</p>
 
-<h2>Como chegar</h2>
-<p>El Chaltén fica a cerca de 220 quilômetros de El Calafate, onde está o aeroporto mais próximo. Há ônibus diários entre as duas cidades e a viagem leva cerca de três horas. Também é possível ir de carro pela Ruta 40.</p>
+<h2>A trilha mais famosa da Argentina</h2>
+<p>A trilha até a Laguna de los Tres leva ao pé do Fitz Roy (3.359 m), a montanha que domina El Chaltén e que os tehuelches chamavam de Chaltén. É a caminhada mais conhecida da Capital Nacional do Trekking: um dia longo, com bosques de lenga, lagoas e uma subida final muito íngreme que termina diante da parede de granito e do glaciar de los Tres.</p>
 
-<h2>As trilhas imperdíveis</h2>
-<h3>Mirador de los Cóndores e Mirador de las Águilas</h3>
-<p>Uma caminhada curta que sai do extremo sul do povoado. Em menos de uma hora você chega a um mirante com vista para o vale, para o povoado e, em dias limpos, para o Fitz Roy. Ideal para o dia de chegada ou para ver o pôr do sol.</p>
+<h2>Dados da trilha</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Dado</th><th>Laguna de los Tres</th></tr></thead>
+<tbody>
+<tr><td>Distância</td><td>Cerca de 20 km ida e volta desde a cidade</td></tr>
+<tr><td>Tempo</td><td>De 8 a 10 horas ida e volta, com paradas</td></tr>
+<tr><td>Dificuldade</td><td>Média-alta: fácil até o acampamento Poincenot; a última hora é uma subida muito íngreme por pedras soltas</td></tr>
+<tr><td>Início</td><td>Portaria Cerro Torre–Base Fitz Roy, no extremo norte da cidade</td></tr>
+<tr><td>Entrada</td><td>Obrigatória, comprada online (veja abaixo)</td></tr>
+</tbody>
+</table></div>
 
-<h3>Laguna Torre</h3>
-<p>Um percurso de dia inteiro, sem grandes desníveis, que termina diante da Laguna Torre, com o glaciar e o Cerro Torre ao fundo. É uma boa opção para o primeiro dia longo: exigente pela distância, não pelas subidas. Calcule entre seis e oito horas ida e volta.</p>
+<h2>Como é o percurso</h2>
+<ol>
+<li><strong>Da cidade ao mirante do Fitz Roy:</strong> a trilha sobe pelo vale do rio de las Vueltas e entra no bosque. Depois de uma hora e pouco aparece o primeiro mirante com vista para o maciço.</li>
+<li><strong>Laguna Capri (desvio opcional):</strong> uma lagoa com o Fitz Roy ao fundo e um acampamento. Fica a menos de duas horas da cidade e é uma boa meta por si só se o tempo não ajudar.</li>
+<li><strong>Pelo vale até Poincenot:</strong> trecho quase plano entre banhados e bosques, passando pelo cruzamento com a trilha para Laguna Madre e Hija e Laguna Torre.</li>
+<li><strong>A subida final:</strong> do acampamento Poincenot, cerca de uma hora de subida muito íngreme pela morena. É o trecho duro: vá no seu ritmo, com bastões se tiver.</li>
+<li><strong>Laguna de los Tres:</strong> a lagoa glacial ao pé do Fitz Roy. De um dos lados dá para ver, mais abaixo, a Laguna Sucia.</li>
+</ol>
+<p>A volta é pelo mesmo caminho. Para variar, dá para descer pelo desvio até a Hostería El Pilar e o rio Eléctrico e voltar à cidade de transfer (confira os horários antes de sair).</p>
 
-<h3>Laguna de los Tres</h3>
-<p>O grande clássico. A trilha atravessa bosques e vales até o acampamento Poincenot e depois encara o último trecho: uma subida muito íngreme de cerca de uma hora que termina na lagoa, ao pé do Fitz Roy. É um dia longo, de oito a dez horas no total. Saia cedo e, se o último trecho complicar por causa do vento ou do cansaço, a vista da Laguna Capri ou do acampamento já vale a caminhada.</p>
+<h2>Entrada do parque: agora só online</h2>
+<p>El Chaltén fica na zona norte do Parque Nacional Los Glaciares. Desde 2024 as trilhas principais têm três portarias com cobrança: Los Cóndores, Cerro Torre–Base Fitz Roy e Río Eléctrico. Nesta zona a entrada é vendida <strong>somente pela internet</strong>, no site de vendas dos Parques Nacionais ou escaneando o QR code na portaria.</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Categoria</th><th>Passe diário</th></tr></thead>
+<tbody>
+<tr><td>Geral (estrangeiros)</td><td>ARS 50.000</td></tr>
+<tr><td>Nacional (argentinos de outras províncias)</td><td>ARS 25.000</td></tr>
+<tr><td>Residentes de Santa Cruz</td><td>ARS 8.000</td></tr>
+<tr><td>Estudantes argentinos</td><td>ARS 15.000</td></tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Flexipass:</strong> para vários dias de trilha, compensa o de 3 dias (ARS 100.000 na tarifa geral) ou o de 7 dias (ARS 175.500). Vale também para o Perito Moreno.</li>
+<li><strong>Segundo dia:</strong> 50% de desconto se você voltar dentro de 72 horas.</li>
+<li><strong>Não pagam:</strong> crianças de até 6 anos, aposentados com documento argentino, pessoas com certificado argentino de deficiência e seu acompanhante, moradores locais e veteranos das Malvinas.</li>
+</ul>
+<p>Atenção ao sinal: na cidade funciona, mas na portaria pode falhar. Compre a entrada na noite anterior e guarde o comprovante no celular.</p>
 
-<h3>Loma del Pliegue Tumbado</h3>
-<p>Menos movimentada que as anteriores e com uma das vistas mais completas da região: o Fitz Roy e o Cerro Torre no mesmo horizonte, além do lago Viedma. A subida é constante e o trecho final costuma ter muito vento.</p>
+<h2>Alternativas à Laguna de los Tres</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Trilha</th><th>Distância e tempo</th><th>Para quem</th></tr></thead>
+<tbody>
+<tr><td>Laguna Capri</td><td>Menos de 2 horas de ida</td><td>Vista do Fitz Roy com muito menos esforço</td></tr>
+<tr><td>Laguna Torre</td><td>9 km de ida, cerca de 3 horas</td><td>Dia inteiro de dificuldade média, com o Cerro Torre e seu glaciar</td></tr>
+<tr><td>Mirante Piedras Blancas (desde Río Eléctrico)</td><td>5,5 km, cerca de 2 horas de ida, 200 m de desnível</td><td>A vista mais próxima do Fitz Roy; muito íngreme, perigoso com vento ou chuva</td></tr>
+<tr><td>Mirantes de los Cóndores e de las Águilas</td><td>Curto, perto da cidade</td><td>Pores do sol e vista do lago Viedma; para quase todos</td></tr>
+<tr><td>Chorrillo del Salto</td><td>Cerca de 10 minutos do estacionamento</td><td>Cachoeira de uns 20 metros, ideal para um dia de tempo ruim</td></tr>
+</tbody>
+</table></div>
 
 <h2>Quando ir</h2>
-<p>A temporada de trekking vai, em geral, de outubro a abril. No verão os dias são muito longos e há mais serviços abertos, mas também mais gente. No outono, os bosques de lenga ficam vermelhos e amarelos. No inverno, muitas hospedagens e lojas fecham.</p>
+<p>A temporada de trekking vai de outubro a abril. De dezembro a fevereiro os dias são muito longos e há mais gente; março e abril trazem as cores do outono e menos visitantes. O vento é o grande fator e pode ser muito forte, sobretudo na primavera. No inverno, neve e lama deixam as trilhas mais difíceis.</p>
+<p>O Fitz Roy fica encoberto com frequência. Se tiver vários dias, deixe a Laguna de los Tres para o dia com a melhor previsão e use os outros para a Laguna Torre ou os mirantes.</p>
 
-<h2>Quem manda é o clima</h2>
-<p>Em El Chaltén o tempo muda rápido e o vento pode ser muito forte. O Fitz Roy passa muitos dias coberto de nuvens. Por isso, vale deixar dias de folga no roteiro e escolher a trilha de cada manhã conforme a previsão. Se o dia amanhecer limpo, esse é o dia da Laguna de los Tres.</p>
-
-<h2>Dicas práticas</h2>
+<h2>Como planejar o dia</h2>
 <ul>
-<li><strong>Passe no centro de visitantes:</strong> na entrada do povoado informam sobre as condições das trilhas e as regras do parque.</li>
-<li><strong>Use calçado já amaciado:</strong> são caminhadas longas, e bolhas estragam uma viagem.</li>
-<li><strong>Vista-se em camadas:</strong> num mesmo dia você pode passar do sol ao vento gelado.</li>
-<li><strong>Leve comida suficiente:</strong> não há serviços nas trilhas.</li>
-<li><strong>Não deixe rastros:</strong> traga de volta todo o seu lixo e não saia das trilhas marcadas.</li>
-<li><strong>Fique de olho no horário:</strong> planeje voltar com luz do dia, principalmente no outono.</li>
+<li><strong>Saia cedo:</strong> entre 6h e 8h, para ter margem e evitar fila na subida final.</li>
+<li><strong>Volte com luz:</strong> os Parques Nacionais pedem para calcular o tempo de caminhada e voltar antes da noite.</li>
+<li><strong>Água:</strong> os riachos do parque costumam ser próprios, mas pergunte no Centro de Visitantes.</li>
+<li><strong>Registro:</strong> obrigatório só para escalada e trekking em áreas remotas, por formulário online. Para a Laguna de los Tres não é preciso.</li>
 </ul>
+
+<h2>O que levar</h2>
+<ul>
+<li>Botas de trekking já amaciadas e bastões para a descida.</li>
+<li>Corta-vento impermeável, agasalho e gorro: lá em cima faz muito mais frio que na cidade.</li>
+<li>Protetor solar e óculos de sol.</li>
+<li>Comida para o dia todo: não há serviços na trilha.</li>
+<li>Um saco para trazer todo o seu lixo, incluindo cascas e erva-mate.</li>
+</ul>
+
+<h2>Regras do parque</h2>
+<ul>
+<li>Proibido fazer fogo em qualquer lugar do parque; só fogareiros a gás nos acampamentos.</li>
+<li>Acampar só nos acampamentos habilitados (Poincenot, Capri, De Agostini, entre outros).</li>
+<li>Não são permitidos animais de estimação, bicicletas nas trilhas nem drones.</li>
+<li>Caminhar só pelas trilhas marcadas e não alimentar os animais.</li>
+</ul>
+
+<h2>Onde dormir e como chegar</h2>
+<p>El Chaltén fica a cerca de 215 km de El Calafate. Horários e preços do ônibus estão no guia <a href="/pt/blog/como-ir-de-el-calafate-a-el-chalten.html">como ir de El Calafate a El Chaltén</a>. Para dormir, procure <a href="https://www.booking.com/city/ar/el-chalten.html">hospedagem em El Chaltén no Booking</a>; em janeiro e fevereiro, reserve cedo. Se preferir caminhar com guia, veja os <a href="https://www.getyourguide.com/el-chalten-l2367/">passeios de trekking em El Chaltén no GetYourGuide</a>.</p>
+
+<h2>Perguntas frequentes</h2>
+<h3>Quanto tempo leva para chegar à Laguna de los Tres?</h3>
+<p>De quatro a cinco horas de ida desde a cidade, conforme o ritmo. Ida e volta, de 8 a 10 horas com paradas.</p>
+<h3>É preciso pagar para fazer a trilha?</h3>
+<p>Sim. Paga-se a entrada do Parque Nacional Los Glaciares, só pela internet: ARS 50.000 para estrangeiros.</p>
+<h3>Precisa de guia?</h3>
+<p>Não. A trilha é bem sinalizada. O guia acrescenta segurança se você não tem experiência ou viaja fora da temporada.</p>
+<h3>É muito difícil?</h3>
+<p>A maior parte é tranquila para quem está em boa forma. A última hora é a parte exigente: se não se sentir seguro, a Laguna Capri e o mirante do Fitz Roy já valem o dia.</p>
+
+<h3>Fontes</h3>
+<p class="article-sources">Entradas, portarias e venda online: <a href="https://www.argentina.gob.ar/parquesnacionales/losglaciares/tarifas" rel="nofollow noopener" target="_blank">Parque Nacional Los Glaciares</a> e <a href="https://www.argentina.gob.ar/parquesnacionales/tarifas" rel="nofollow noopener" target="_blank">tarifas dos Parques Nacionais</a> (desde 1º/6/2026). Trilhas, Piedras Blancas, Chorrillo del Salto e regras do parque: folheto oficial de trilhas da zona norte do Parque Nacional Los Glaciares. Distâncias da Laguna de los Tres e da Laguna Torre: guias e operadores de El Chaltén (2026).</p>
