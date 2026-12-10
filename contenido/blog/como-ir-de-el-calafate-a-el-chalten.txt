@@ -1,138 +1,367 @@
 destination: El Chaltén
 emoji: 🚌
 date: 2026-12-02
+updated: 2026-12-10
 
 === es
-title: Cómo ir de El Calafate a El Chaltén
-meta: Cómo ir de El Calafate a El Chaltén en bus, traslado o auto: distancia, tiempo de viaje, la parada a mitad de camino y consejos para el trayecto.
-excerpt: El Chaltén queda a unos 215 kilómetros de El Calafate y se llega en alrededor de tres horas por un camino asfaltado. Te contamos las opciones para hacer el trayecto y qué tener en cuenta.
+title: Cómo ir de El Calafate a El Chaltén en colectivo: horarios y precios 2026-2027
+meta: Colectivos de El Calafate a El Chaltén: horarios, empresas, precio del pasaje 2026-2027, tasas, parada en el aeropuerto, ir en auto y entrada al parque.
+excerpt: Horarios de las tres empresas, precio del pasaje, tasas de terminal y todo lo que conviene saber para hacer los 215 km entre El Calafate y El Chaltén, en colectivo o en auto.
 category: Consejos prácticos
-read_time: 5
+read_time: 9
 ---
-<h2>Un viaje corto con paisaje de sobra</h2>
-<p>Casi todos los viajes a El Chaltén empiezan en El Calafate. Ahí está el aeropuerto más cercano y desde ahí salen los buses hacia la Capital Nacional del Trekking. Los dos pueblos están separados por unos 215 kilómetros de estepa, lagos y montañas, y el camino es asfaltado de punta a punta. En condiciones normales, el viaje lleva alrededor de tres horas.</p>
-<p>Más que un simple traslado, el trayecto es parte del paseo: bordeás el lago Argentino, cruzás la estepa santacruceña y, si el día está despejado, ves aparecer el perfil del Fitz Roy desde muy lejos.</p>
+<p class="article-updated"><strong>Datos actualizados en diciembre de 2026.</strong> Horarios de la temporada alta 2026-2027 y precios en pesos argentinos. Las fuentes están al final de la nota. En temporada baja hay menos salidas y los precios cambian seguido: confirmalos antes de viajar.</p>
+
+<h2>Lo esencial en un vistazo</h2>
+<ul>
+<li><strong>Distancia:</strong> unos 215 km, todo asfaltado.</li>
+<li><strong>Tiempo de viaje:</strong> alrededor de 3 horas en colectivo.</li>
+<li><strong>Empresas:</strong> Cal Tur, Chaltén Travel y TAQSA, desde la Terminal de Ómnibus de El Calafate.</li>
+<li><strong>Precio:</strong> $70.000 por persona y por tramo (octubre de 2026), más las tasas de terminal.</li>
+<li><strong>Salidas en temporada alta:</strong> siete por día desde El Calafate, entre las 8:00 y las 18:00, todas con parada en el aeropuerto.</li>
+</ul>
+
+<h2>Horarios de los colectivos de El Calafate a El Chaltén</h2>
+<p>Esta es la grilla de la temporada alta 2026-2027 publicada por el portal de turismo de El Chaltén. Todos los servicios pasan por el aeropuerto internacional de El Calafate unos 20 minutos después de salir de la terminal, así que podés tomar el colectivo directo al bajar del avión.</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Sale de la terminal</th><th>Pasa por el aeropuerto</th><th>Empresas</th></tr></thead>
+<tbody>
+<tr><td>8:00</td><td>8:20</td><td>Cal Tur, Chaltén Travel, TAQSA</td></tr>
+<tr><td>10:00</td><td>10:20</td><td>TAQSA</td></tr>
+<tr><td>11:00</td><td>11:20</td><td>Chaltén Travel</td></tr>
+<tr><td>12:30</td><td>12:50</td><td>TAQSA</td></tr>
+<tr><td>15:00</td><td>15:20</td><td>Chaltén Travel</td></tr>
+<tr><td>16:30</td><td>16:50</td><td>TAQSA</td></tr>
+<tr><td>18:00</td><td>18:20</td><td>Cal Tur, Chaltén Travel</td></tr>
+</tbody>
+</table></div>
+
+<h2>Horarios de El Chaltén a El Calafate</h2>
+<p>A la vuelta, el viaje hasta el aeropuerto de El Calafate lleva unas dos horas y media. Si tenés que tomar un avión, calculá ese tiempo más un margen para el viento o la nieve.</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Sale de El Chaltén</th><th>Llega al aeropuerto</th><th>Empresas</th></tr></thead>
+<tbody>
+<tr><td>3:00</td><td>5:30</td><td>TAQSA</td></tr>
+<tr><td>8:00</td><td>10:30</td><td>Cal Tur, Chaltén Travel</td></tr>
+<tr><td>10:00</td><td>12:30</td><td>TAQSA</td></tr>
+<tr><td>11:30</td><td>14:00</td><td>Chaltén Travel</td></tr>
+<tr><td>12:30</td><td>15:00</td><td>TAQSA</td></tr>
+<tr><td>18:00</td><td>20:30</td><td>Cal Tur, Chaltén Travel</td></tr>
+<tr><td>19:00</td><td>21:30</td><td>TAQSA</td></tr>
+</tbody>
+</table></div>
+<p>El servicio de las 3:00 existe para los vuelos de primera hora de la mañana. En invierno la grilla se reduce a pocas salidas diarias en cada sentido.</p>
+
+<h2>Cuánto cuesta el pasaje</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Concepto</th><th>Precio por persona</th><th>Dónde se paga</th></tr></thead>
+<tbody>
+<tr><td>Pasaje, un tramo</td><td>$70.000</td><td>En la empresa, por internet o en su boletería de la terminal</td></tr>
+<tr><td>Tasa de terminal de El Calafate</td><td>$4.000</td><td>Oficina de la terminal (Av. Saint Exupéry 87)</td></tr>
+<tr><td>Tasa de terminal de El Chaltén</td><td>$2.000</td><td>Boletería de la terminal</td></tr>
+</tbody>
+</table></div>
+<p>Ida y vuelta, el pasaje suma $140.000 más las dos tasas. Las tres empresas cobraban la misma tarifa en octubre de 2026. Los estudiantes argentinos (con DNI y certificado de alumno regular o libreta) y los jubilados tienen un 20% de descuento.</p>
+<p><strong>Cuándo comprar:</strong> entre diciembre y febrero los colectivos de la mañana se llenan. Conviene sacar el pasaje con algunos días de anticipación, sobre todo si combinás con un vuelo.</p>
 
 <h2>El recorrido</h2>
-<p>Desde El Calafate se toma la Ruta Nacional 40 hacia el norte. El camino atraviesa la estepa, cruza el río La Leona y sigue hasta un desvío hacia el oeste, por una ruta provincial que bordea la costa norte del lago Viedma. Los últimos kilómetros acompañan al río de las Vueltas hasta la entrada del pueblo, con el Fitz Roy de fondo.</p>
-<p>Más o menos a mitad de camino hay un parador histórico junto al río La Leona, donde los buses y muchos viajeros hacen una pausa para estirar las piernas, ir al baño y tomar algo caliente. Es una de las pocas construcciones que vas a ver en todo el trayecto.</p>
-
-<h2>En bus</h2>
-<p>Es la forma más común y la más simple. Varias empresas cubren el trayecto desde la terminal de El Calafate y el viaje dura entre dos horas y media y tres horas. En temporada alta, más o menos de octubre a abril, hay varias salidas por día; en invierno la frecuencia baja bastante y puede haber solo un par de servicios diarios en cada sentido.</p>
-<p>Muchos buses pasan por el aeropuerto de El Calafate, así que si tu vuelo llega a una hora razonable podés ir directo a El Chaltén sin dormir en El Calafate. Eso sí: confirmá con la empresa el punto exacto de encuentro y no des por hecho que el bus va a esperar un vuelo demorado.</p>
-<p>Entre diciembre y febrero los pasajes se agotan con facilidad, sobre todo en los horarios de la mañana. Conviene comprarlos con anticipación.</p>
-
-<h2>En traslado privado o compartido</h2>
-<p>Hay servicios de traslado puerta a puerta que te buscan por tu alojamiento o por el aeropuerto. Son una buena opción si viajás en grupo, si llegás en un horario sin buses o si querés parar a sacar fotos con más libertad. Consultá la tarifa vigente y qué incluye antes de reservar.</p>
+<p>Desde El Calafate se toma la Ruta Nacional 40 hacia el norte. El camino atraviesa la estepa, cruza el río La Leona y, en un desvío hacia el oeste, sigue por la ruta provincial 23 bordeando la costa norte del lago Viedma. Los últimos kilómetros acompañan al río de las Vueltas, con el Fitz Roy de frente si el día está despejado. Sentate del lado izquierdo a la ida para ver el lago.</p>
+<p>A mitad de camino está el parador histórico de La Leona, junto al río del mismo nombre, donde muchos colectivos y viajeros hacen una pausa para estirar las piernas y tomar algo caliente. Es una de las pocas construcciones de todo el trayecto.</p>
 
 <h2>En auto</h2>
-<p>Manejar te da la libertad de frenar en los miradores y en la costa del lago Viedma cuando quieras. La ruta está asfaltada y en buen estado, pero hay que tener en cuenta algunas cosas:</p>
+<p>Manejar te da libertad para frenar en los miradores y en la costa del lago Viedma. La ruta está asfaltada y en buen estado, pero hay que tener en cuenta algunas cosas:</p>
 <ul>
-<li><strong>Combustible:</strong> no hay estaciones de servicio en el camino. Cargá el tanque lleno en El Calafate antes de salir.</li>
-<li><strong>Viento:</strong> las ráfagas laterales pueden ser muy fuertes en la estepa. Manejá con las dos manos en el volante y bajá la velocidad.</li>
-<li><strong>Fauna en la ruta:</strong> es habitual cruzarse guanacos y ñandúes cerca del asfalto o sobre él.</li>
-<li><strong>Invierno:</strong> puede haber nieve y hielo; informate sobre el estado de la ruta antes de salir.</li>
+<li><strong>Combustible:</strong> cargá el tanque lleno en El Calafate; en el camino no hay estaciones de servicio.</li>
+<li><strong>Viento:</strong> las ráfagas laterales pueden ser muy fuertes en la estepa. Bajá la velocidad y manejá con las dos manos en el volante.</li>
+<li><strong>Fauna:</strong> es habitual cruzarse guanacos y ñandúes cerca del asfalto.</li>
+<li><strong>Invierno:</strong> puede haber nieve y hielo; consultá el estado de la ruta antes de salir.</li>
+<li><strong>Tasa para quien no duerme en el pueblo:</strong> desde el 3 de marzo de 2026, El Chaltén cobra una tasa de uso urbano de unos $3.000 por persona a quienes llegan en auto, traslado o excursión y no pasan la noche. Se paga con un código QR en el acceso. Quienes llegan en colectivo regular ya la tienen incluida en la tasa de terminal.</li>
+</ul>
+
+<h2>Traslados privados o compartidos</h2>
+<p>Hay servicios puerta a puerta que te buscan por el alojamiento o el aeropuerto. Sirven si viajás en grupo, si llegás en un horario sin colectivos o si querés parar a sacar fotos. Las tarifas varían mucho según la cantidad de pasajeros: pedí cotización y confirmá qué incluye.</p>
+
+<h2>Al llegar: la entrada a los senderos</h2>
+<p>El Chaltén está dentro de la zona norte del Parque Nacional Los Glaciares, y los senderos principales tienen acceso con cobro en tres portadas: Los Cóndores, Cerro Torre–Base Fitz Roy y Río Eléctrico. En esta zona la entrada se compra <strong>solo por internet</strong>, en la web de Parques Nacionales o escaneando el código QR en la portada.</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Categoría</th><th>Pase diario</th></tr></thead>
+<tbody>
+<tr><td>General (extranjeros)</td><td>$50.000</td></tr>
+<tr><td>Nacional (argentinos de otras provincias)</td><td>$25.000</td></tr>
+<tr><td>Residentes de Santa Cruz</td><td>$8.000</td></tr>
+<tr><td>Estudiantes argentinos</td><td>$15.000</td></tr>
+</tbody>
+</table></div>
+<p>Si vas a caminar varios días o también visitás el Perito Moreno, mirá el Flexipass, que vale para las dos zonas del parque: el de 3 días cuesta $100.000 (general) o $50.000 (nacional). El segundo día de visita tiene un 50% de descuento si volvés dentro de las 72 horas. Más detalles en la <a href="/blog/trekking-fitz-roy-el-chalten.html">guía de trekking al Fitz Roy</a>.</p>
+
+<h2>Ejemplo de presupuesto de transporte por persona</h2>
+<ul>
+<li><strong>Ida y vuelta en colectivo:</strong> $140.000 de pasajes más las tasas de terminal ($4.000 en El Calafate y $2.000 en El Chaltén): unos $146.000.</li>
+<li><strong>Más tres días de senderos para un extranjero:</strong> sumá el Flexipass de 3 días, $100.000.</li>
 </ul>
 
 <h2>¿Se puede ir y volver en el día?</h2>
-<p>Hay excursiones de día completo desde El Calafate, pero entre ida y vuelta pasás unas seis horas arriba de un vehículo y te queda poco tiempo para caminar. Si te interesa el trekking, lo ideal es quedarte al menos dos o tres noches en El Chaltén, y mejor más: el clima cambia rápido y los días despejados para ver el Fitz Roy no se pueden garantizar.</p>
+<p>Se puede, con el colectivo de las 8:00 y la vuelta de las 18:00, o con una excursión de día completo. Pero entre ida y vuelta pasás unas seis horas arriba del vehículo y te quedan unas cinco horas en el pueblo: alcanza para Laguna Capri o los miradores, no para Laguna de los Tres. Si te interesa el trekking, quedate al menos dos o tres noches; el clima cambia rápido y los días despejados para ver el Fitz Roy no se pueden garantizar. Podés buscar <a href="https://www.booking.com/city/ar/el-chalten.html">alojamiento en El Chaltén en Booking</a>; en enero y febrero conviene reservar con tiempo.</p>
+
+<h2>Preguntas frecuentes</h2>
+<h3>¿Cuánto tarda el colectivo de El Calafate a El Chaltén?</h3>
+<p>Alrededor de tres horas desde la terminal, y unas dos horas y media desde el aeropuerto.</p>
+<h3>¿Puedo ir directo desde el aeropuerto?</h3>
+<p>Sí. Todos los servicios de la grilla de temporada alta paran en el aeropuerto unos 20 minutos después de salir de la terminal. Al comprar, indicá que subís ahí, y no des por hecho que el colectivo va a esperar un vuelo demorado.</p>
+<h3>¿Hay que pagar entrada para entrar al pueblo?</h3>
+<p>No, si dormís en El Chaltén o llegás en colectivo regular. Sí hay que pagar la entrada al parque nacional para usar los senderos, y quienes van por el día en auto o excursión pagan la tasa de uso urbano.</p>
+<h3>¿Cuál es la mejor empresa?</h3>
+<p>Las tres cobran lo mismo y hacen el mismo recorrido. Elegí por horario: TAQSA tiene más salidas y Chaltén Travel cubre los horarios de media mañana y media tarde.</p>
 
 <h2>Consejos prácticos</h2>
 <ul>
-<li><strong>Sentate del lado de la ventana:</strong> la estepa, los lagos y la llegada al Fitz Roy merecen la vista.</li>
-<li><strong>Llevá agua y algo para comer:</strong> las paradas son cortas y no hay servicios entre el parador y el pueblo.</li>
-<li><strong>Tené a mano el pasaje:</strong> guardá una captura con el horario, el punto de salida y el contacto de la empresa.</li>
-<li><strong>Averiguá la tasa de terminal:</strong> las terminales suelen cobrar un uso de andén aparte del pasaje; consultá el valor y cómo se paga.</li>
-<li><strong>Dejá margen:</strong> el viento o la nieve pueden demorar el viaje, así que no ajustes la llegada con un vuelo o una excursión.</li>
-<li><strong>Llegá con efectivo y datos útiles:</strong> en El Chaltén la señal y los servicios son más limitados que en El Calafate.</li>
+<li><strong>Guardá el pasaje en el teléfono:</strong> con el horario, el punto de subida y el contacto de la empresa.</li>
+<li><strong>Llevá efectivo:</strong> las tasas de terminal suelen pagarse aparte, y en El Chaltén la señal y los cajeros son más limitados que en El Calafate.</li>
+<li><strong>Agua y algo para comer:</strong> las paradas son cortas.</li>
+<li><strong>Dejá margen:</strong> no ajustes la llegada con un vuelo o una excursión; el viento o la nieve pueden demorar el viaje.</li>
 </ul>
 
+<h3>Fuentes</h3>
+<p class="article-sources">Horarios y precio del pasaje: <a href="https://elchalten.com/v4/es/transporte-buses-en-el-chalten.php" rel="nofollow noopener" target="_blank">portal de turismo de El Chaltén</a> (precio al 14 de octubre de 2026) y listado de la oficina de turismo de El Chaltén (3 de octubre de 2026). Tasas de terminal: información publicada por operadores de El Chaltén (noviembre de 2026). Tasa de uso urbano: Municipio de El Chaltén, según Infobae (marzo de 2026). Entradas al parque: <a href="https://www.argentina.gob.ar/parquesnacionales/losglaciares/tarifas" rel="nofollow noopener" target="_blank">Parque Nacional Los Glaciares</a> (vigentes desde el 1 de junio de 2026).</p>
+
 === en
-title: How to get from El Calafate to El Chaltén
-meta: How to get from El Calafate to El Chaltén by bus, transfer or car: distance, travel time, the halfway stop and tips for the journey.
-excerpt: El Chaltén is about 215 kilometers from El Calafate and the paved road takes around three hours. Here are your options for the trip and what to keep in mind.
+title: El Calafate to El Chaltén by bus: 2026-2027 timetable and fares
+meta: Buses from El Calafate to El Chaltén: timetable, companies, 2026-2027 fare, terminal fees, airport pickup, driving tips and national park entry.
+excerpt: Departure times for the three bus companies, ticket prices, terminal fees and everything you need to know to cover the 215 km between El Calafate and El Chaltén by bus or car.
 category: Practical tips
-read_time: 5
+read_time: 9
 ---
-<h2>A short trip with plenty of scenery</h2>
-<p>Almost every trip to El Chaltén starts in El Calafate. That's where the nearest airport is, and it's where buses leave for Argentina's National Trekking Capital. The two towns are about 215 kilometers apart, separated by steppe, lakes and mountains, and the road is paved all the way. In normal conditions the trip takes around three hours.</p>
-<p>It's more than just a transfer: the journey is part of the experience. You skirt Lake Argentino, cross the Santa Cruz steppe and, on a clear day, watch the outline of Fitz Roy appear from very far away.</p>
+<p class="article-updated"><strong>Information updated in December 2026.</strong> High-season 2026-2027 timetable and prices in Argentine pesos (ARS). Sources are listed at the end. In low season there are fewer departures, and prices change often: check them before you travel.</p>
+
+<h2>Key facts at a glance</h2>
+<ul>
+<li><strong>Distance:</strong> about 215 km, paved all the way.</li>
+<li><strong>Travel time:</strong> around 3 hours by bus.</li>
+<li><strong>Companies:</strong> Cal Tur, Chaltén Travel and TAQSA, from the El Calafate bus terminal.</li>
+<li><strong>Fare:</strong> ARS 70,000 per person each way (October 2026), plus terminal fees.</li>
+<li><strong>High-season departures:</strong> seven a day from El Calafate, between 8:00 and 18:00, all stopping at the airport.</li>
+</ul>
+
+<h2>Bus timetable from El Calafate to El Chaltén</h2>
+<p>This is the 2026-2027 high-season timetable published by El Chaltén's tourism portal. Every bus stops at El Calafate international airport about 20 minutes after leaving the terminal, so you can board straight off your flight.</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Leaves terminal</th><th>Airport stop</th><th>Companies</th></tr></thead>
+<tbody>
+<tr><td>8:00</td><td>8:20</td><td>Cal Tur, Chaltén Travel, TAQSA</td></tr>
+<tr><td>10:00</td><td>10:20</td><td>TAQSA</td></tr>
+<tr><td>11:00</td><td>11:20</td><td>Chaltén Travel</td></tr>
+<tr><td>12:30</td><td>12:50</td><td>TAQSA</td></tr>
+<tr><td>15:00</td><td>15:20</td><td>Chaltén Travel</td></tr>
+<tr><td>16:30</td><td>16:50</td><td>TAQSA</td></tr>
+<tr><td>18:00</td><td>18:20</td><td>Cal Tur, Chaltén Travel</td></tr>
+</tbody>
+</table></div>
+
+<h2>Bus timetable from El Chaltén to El Calafate</h2>
+<p>On the way back, the ride to El Calafate airport takes about two and a half hours. If you have a flight, allow that time plus a margin for wind or snow.</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Leaves El Chaltén</th><th>Reaches airport</th><th>Companies</th></tr></thead>
+<tbody>
+<tr><td>3:00</td><td>5:30</td><td>TAQSA</td></tr>
+<tr><td>8:00</td><td>10:30</td><td>Cal Tur, Chaltén Travel</td></tr>
+<tr><td>10:00</td><td>12:30</td><td>TAQSA</td></tr>
+<tr><td>11:30</td><td>14:00</td><td>Chaltén Travel</td></tr>
+<tr><td>12:30</td><td>15:00</td><td>TAQSA</td></tr>
+<tr><td>18:00</td><td>20:30</td><td>Cal Tur, Chaltén Travel</td></tr>
+<tr><td>19:00</td><td>21:30</td><td>TAQSA</td></tr>
+</tbody>
+</table></div>
+<p>The 3:00 bus serves early-morning flights. In winter the timetable shrinks to a few departures a day in each direction.</p>
+
+<h2>How much the ticket costs</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Item</th><th>Price per person</th><th>Where to pay</th></tr></thead>
+<tbody>
+<tr><td>Ticket, one way</td><td>ARS 70,000</td><td>With the company, online or at its terminal desk</td></tr>
+<tr><td>El Calafate terminal fee</td><td>ARS 4,000</td><td>Terminal office (Av. Saint Exupéry 87)</td></tr>
+<tr><td>El Chaltén terminal fee</td><td>ARS 2,000</td><td>Terminal ticket window</td></tr>
+</tbody>
+</table></div>
+<p>A round trip comes to ARS 140,000 plus both terminal fees. All three companies charged the same fare in October 2026. Argentine students and retirees get 20% off.</p>
+<p><strong>When to buy:</strong> from December to February the morning buses fill up. Buy a few days ahead, especially if you are connecting with a flight.</p>
 
 <h2>The route</h2>
-<p>From El Calafate you head north on National Route 40. The road crosses the steppe and the La Leona River, then continues to a turnoff west onto a provincial road that runs along the northern shore of Lake Viedma. The last stretch follows the Río de las Vueltas to the entrance of town, with Fitz Roy in the background.</p>
-<p>Roughly halfway there is a historic roadhouse by the La Leona River, where buses and many travelers stop to stretch their legs, use the restroom and grab something hot to drink. It's one of the few buildings you'll see along the whole way.</p>
-
-<h2>By bus</h2>
-<p>This is the most common and simplest option. Several companies run the route from the El Calafate bus terminal, and the trip takes between two and a half and three hours. In high season, roughly October to April, there are several departures a day; in winter the schedule thins out and there may be only a couple of services a day in each direction.</p>
-<p>Many buses stop at El Calafate airport, so if your flight lands at a reasonable time you can go straight to El Chaltén without spending a night in El Calafate. Just confirm the exact meeting point with the company, and don't assume the bus will wait for a delayed flight.</p>
-<p>Between December and February tickets sell out easily, especially for morning departures. It pays to buy them in advance.</p>
-
-<h2>By private or shared transfer</h2>
-<p>Door-to-door transfer services can pick you up at your lodging or at the airport. They're a good choice if you're traveling as a group, arriving at a time with no buses, or want more freedom to stop for photos. Check the current rate and what's included before booking.</p>
+<p>From El Calafate the bus heads north on National Route 40. The road crosses the steppe and the La Leona river, then turns west onto provincial route 23 along the north shore of Lake Viedma. The last stretch follows the De las Vueltas river, with Fitz Roy straight ahead on a clear day. Sit on the left on the way there for lake views.</p>
+<p>Halfway is the historic La Leona roadhouse, next to the river of the same name, where many buses and travelers stop to stretch their legs and grab a hot drink. It is one of the few buildings along the whole route.</p>
 
 <h2>By car</h2>
-<p>Driving gives you the freedom to stop at viewpoints and on the shore of Lake Viedma whenever you like. The road is paved and in good condition, but keep a few things in mind:</p>
+<p>Driving lets you stop at viewpoints and along Lake Viedma whenever you like. The road is paved and in good condition, but keep these points in mind:</p>
 <ul>
-<li><strong>Fuel:</strong> there are no gas stations along the way. Fill up in El Calafate before you leave.</li>
-<li><strong>Wind:</strong> crosswinds on the steppe can be very strong. Keep both hands on the wheel and slow down.</li>
-<li><strong>Wildlife on the road:</strong> guanacos and rheas are often seen near the asphalt or crossing it.</li>
-<li><strong>Winter:</strong> there may be snow and ice; check road conditions before setting off.</li>
+<li><strong>Fuel:</strong> fill up in El Calafate; there are no gas stations along the way.</li>
+<li><strong>Wind:</strong> crosswinds on the steppe can be very strong. Slow down and keep both hands on the wheel.</li>
+<li><strong>Wildlife:</strong> guanacos and rheas often stand near the road.</li>
+<li><strong>Winter:</strong> there may be snow and ice; check road conditions before you leave.</li>
+<li><strong>Day-visitor fee:</strong> since March 3, 2026, El Chaltén charges an urban-use fee of about ARS 3,000 per person to visitors who arrive by car, transfer or tour and do not stay overnight. It is paid with a QR code at the town entrance. Scheduled-bus passengers already pay it through the terminal fee.</li>
+</ul>
+
+<h2>Private or shared transfers</h2>
+<p>Door-to-door services pick you up at your lodging or the airport. They are useful for groups, for arrivals with no bus, or if you want photo stops. Rates vary a lot with group size: ask for a quote and check what is included.</p>
+
+<h2>On arrival: trail entry fees</h2>
+<p>El Chaltén sits in the northern section of Los Glaciares National Park, and the main trails are accessed through three paid entrance points: Los Cóndores, Cerro Torre–Base Fitz Roy and Río Eléctrico. In this section tickets are sold <strong>online only</strong>, on the National Parks website or by scanning the QR code at the entrance.</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Category</th><th>Day pass</th></tr></thead>
+<tbody>
+<tr><td>General (foreign visitors)</td><td>ARS 50,000</td></tr>
+<tr><td>National (Argentines from other provinces)</td><td>ARS 25,000</td></tr>
+<tr><td>Santa Cruz residents</td><td>ARS 8,000</td></tr>
+<tr><td>Argentine students</td><td>ARS 15,000</td></tr>
+</tbody>
+</table></div>
+<p>If you will hike several days or also visit Perito Moreno, look at the Flexipass, valid in both sections of the park: the 3-day pass costs ARS 100,000 at the general rate. A second day of visit is 50% off if you return within 72 hours.</p>
+
+<h2>Sample transport budget per person</h2>
+<ul>
+<li><strong>Round trip by bus:</strong> ARS 140,000 in tickets plus terminal fees (ARS 4,000 in El Calafate and ARS 2,000 in El Chaltén): about ARS 146,000.</li>
+<li><strong>Plus three days of trails for a foreign visitor:</strong> add the 3-day Flexipass, ARS 100,000.</li>
 </ul>
 
 <h2>Can you do it as a day trip?</h2>
-<p>There are full-day tours from El Calafate, but the round trip means about six hours in a vehicle, leaving little time to hike. If you're interested in trekking, ideally stay at least two or three nights in El Chaltén, and longer is better: the weather changes fast and clear days to see Fitz Roy are never guaranteed.</p>
+<p>You can, with the 8:00 bus and the 18:00 return, or on a full-day tour. But you spend about six hours on the road and get roughly five hours in town: enough for Laguna Capri or the viewpoints, not for Laguna de los Tres. If hiking is the goal, stay at least two or three nights; the weather changes fast and clear days to see Fitz Roy are never guaranteed. Look for <a href="https://www.booking.com/city/ar/el-chalten.html">accommodation in El Chaltén on Booking</a>; in January and February, book early.</p>
+
+<h2>Frequently asked questions</h2>
+<h3>How long is the bus from El Calafate to El Chaltén?</h3>
+<p>About three hours from the terminal and about two and a half hours from the airport.</p>
+<h3>Can I go straight from the airport?</h3>
+<p>Yes. Every high-season bus stops at the airport about 20 minutes after leaving the terminal. Say you are boarding there when you buy, and do not assume the bus will wait for a delayed flight.</p>
+<h3>Do I have to pay to enter the town?</h3>
+<p>Not if you stay overnight in El Chaltén or arrive by scheduled bus. You do need a national park ticket for the trails, and day visitors arriving by car or tour pay the urban-use fee.</p>
+<h3>Which company is best?</h3>
+<p>All three charge the same and follow the same route. Choose by schedule: TAQSA has the most departures and Chaltén Travel covers mid-morning and mid-afternoon.</p>
 
 <h2>Practical tips</h2>
 <ul>
-<li><strong>Grab a window seat:</strong> the steppe, the lakes and the approach to Fitz Roy deserve the view.</li>
-<li><strong>Bring water and snacks:</strong> stops are short and there are no services between the roadhouse and town.</li>
-<li><strong>Keep your ticket handy:</strong> save a screenshot with the departure time, pickup point and company contact.</li>
-<li><strong>Ask about the terminal fee:</strong> bus terminals usually charge a platform fee on top of the ticket; check the amount and how to pay it.</li>
-<li><strong>Leave some slack:</strong> wind or snow can delay the trip, so don't schedule it too tightly around a flight or a tour.</li>
-<li><strong>Arrive with cash and the essentials:</strong> in El Chaltén, phone signal and services are more limited than in El Calafate.</li>
+<li><strong>Save your ticket on your phone:</strong> with the time, pickup point and company contact.</li>
+<li><strong>Carry cash:</strong> terminal fees are often paid separately, and El Chaltén has weaker signal and fewer ATMs than El Calafate.</li>
+<li><strong>Water and snacks:</strong> stops are short.</li>
+<li><strong>Leave a margin:</strong> do not cut it close with a flight or a tour; wind or snow can delay the trip.</li>
 </ul>
 
+<h3>Sources</h3>
+<p class="article-sources">Timetable and fare: <a href="https://elchalten.com/v4/es/transporte-buses-en-el-chalten.php" rel="nofollow noopener" target="_blank">El Chaltén tourism portal</a> (fare as of October 14, 2026) and the El Chaltén tourism office list (October 3, 2026). Terminal fees: information published by El Chaltén operators (November 2026). Urban-use fee: El Chaltén municipality, as reported by Infobae (March 2026). Park entry: <a href="https://www.argentina.gob.ar/parquesnacionales/losglaciares/tarifas" rel="nofollow noopener" target="_blank">Los Glaciares National Park</a> (in force since June 1, 2026).</p>
+
 === pt
-title: Como ir de El Calafate a El Chaltén
-meta: Como ir de El Calafate a El Chaltén de ônibus, transfer ou carro: distância, tempo de viagem, a parada no meio do caminho e dicas para o trajeto.
-excerpt: El Chaltén fica a cerca de 215 quilômetros de El Calafate e a estrada asfaltada leva umas três horas. Contamos as opções para fazer o trajeto e o que levar em conta.
+title: Como ir de El Calafate a El Chaltén de ônibus: horários e preços 2026-2027
+meta: Ônibus de El Calafate a El Chaltén: horários, empresas, preço da passagem 2026-2027, taxas, parada no aeroporto, ir de carro e entrada do parque.
+excerpt: Horários das três empresas, preço da passagem, taxas de terminal e tudo o que você precisa saber para fazer os 215 km entre El Calafate e El Chaltén de ônibus ou de carro.
 category: Dicas práticas
-read_time: 5
+read_time: 9
 ---
-<h2>Uma viagem curta com paisagem de sobra</h2>
-<p>Quase todas as viagens a El Chaltén começam em El Calafate. Lá fica o aeroporto mais próximo e de lá saem os ônibus para a Capital Nacional do Trekking da Argentina. As duas cidades estão separadas por cerca de 215 quilômetros de estepe, lagos e montanhas, e a estrada é asfaltada de ponta a ponta. Em condições normais, a viagem leva umas três horas.</p>
-<p>Mais do que um simples traslado, o trajeto faz parte do passeio: você margeia o lago Argentino, atravessa a estepe de Santa Cruz e, se o dia estiver limpo, vê surgir o perfil do Fitz Roy de muito longe.</p>
+<p class="article-updated"><strong>Informações atualizadas em dezembro de 2026.</strong> Horários da alta temporada 2026-2027 e preços em pesos argentinos (ARS). As fontes estão no final. Na baixa temporada há menos saídas e os preços mudam com frequência: confirme antes de viajar.</p>
 
-<h2>O percurso</h2>
-<p>De El Calafate, pega-se a Ruta Nacional 40 rumo ao norte. A estrada atravessa a estepe, cruza o rio La Leona e segue até um desvio para o oeste, por uma estrada provincial que margeia a costa norte do lago Viedma. Os últimos quilômetros acompanham o rio de las Vueltas até a entrada do povoado, com o Fitz Roy ao fundo.</p>
-<p>Mais ou menos no meio do caminho há uma parada histórica junto ao rio La Leona, onde os ônibus e muitos viajantes fazem uma pausa para esticar as pernas, ir ao banheiro e tomar algo quente. É uma das poucas construções que você vai ver em todo o trajeto.</p>
+<h2>O essencial em resumo</h2>
+<ul>
+<li><strong>Distância:</strong> cerca de 215 km, todo asfaltado.</li>
+<li><strong>Tempo de viagem:</strong> cerca de 3 horas de ônibus.</li>
+<li><strong>Empresas:</strong> Cal Tur, Chaltén Travel e TAQSA, saindo do terminal rodoviário de El Calafate.</li>
+<li><strong>Preço:</strong> ARS 70.000 por pessoa e por trecho (outubro de 2026), mais as taxas de terminal.</li>
+<li><strong>Saídas na alta temporada:</strong> sete por dia de El Calafate, entre 8h e 18h, todas com parada no aeroporto.</li>
+</ul>
 
-<h2>De ônibus</h2>
-<p>É a forma mais comum e a mais simples. Várias empresas fazem o trajeto a partir da rodoviária de El Calafate, e a viagem dura entre duas horas e meia e três horas. Na alta temporada, mais ou menos de outubro a abril, há várias saídas por dia; no inverno a frequência cai bastante e pode haver só um par de serviços diários em cada sentido.</p>
-<p>Muitos ônibus passam pelo aeroporto de El Calafate, então, se o seu voo chegar num horário razoável, dá para ir direto a El Chaltén sem dormir em El Calafate. Só confirme com a empresa o ponto exato de encontro e não conte que o ônibus vai esperar um voo atrasado.</p>
-<p>Entre dezembro e fevereiro as passagens esgotam com facilidade, principalmente nos horários da manhã. Vale comprar com antecedência.</p>
+<h2>Horários dos ônibus de El Calafate a El Chaltén</h2>
+<p>Esta é a grade da alta temporada 2026-2027 publicada pelo portal de turismo de El Chaltén. Todos os ônibus param no aeroporto internacional de El Calafate cerca de 20 minutos depois de sair do terminal, então dá para embarcar direto ao descer do avião.</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Sai do terminal</th><th>Passa no aeroporto</th><th>Empresas</th></tr></thead>
+<tbody>
+<tr><td>8h00</td><td>8h20</td><td>Cal Tur, Chaltén Travel, TAQSA</td></tr>
+<tr><td>10h00</td><td>10h20</td><td>TAQSA</td></tr>
+<tr><td>11h00</td><td>11h20</td><td>Chaltén Travel</td></tr>
+<tr><td>12h30</td><td>12h50</td><td>TAQSA</td></tr>
+<tr><td>15h00</td><td>15h20</td><td>Chaltén Travel</td></tr>
+<tr><td>16h30</td><td>16h50</td><td>TAQSA</td></tr>
+<tr><td>18h00</td><td>18h20</td><td>Cal Tur, Chaltén Travel</td></tr>
+</tbody>
+</table></div>
 
-<h2>De transfer privado ou compartilhado</h2>
-<p>Há serviços de transfer porta a porta que buscam você na hospedagem ou no aeroporto. São uma boa opção se você viaja em grupo, chega num horário sem ônibus ou quer mais liberdade para parar e tirar fotos. Consulte a tarifa vigente e o que está incluído antes de reservar.</p>
+<h2>Horários de El Chaltén a El Calafate</h2>
+<p>Na volta, a viagem até o aeroporto de El Calafate leva cerca de duas horas e meia. Se tiver voo, calcule esse tempo mais uma margem para vento ou neve.</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Sai de El Chaltén</th><th>Chega ao aeroporto</th><th>Empresas</th></tr></thead>
+<tbody>
+<tr><td>3h00</td><td>5h30</td><td>TAQSA</td></tr>
+<tr><td>8h00</td><td>10h30</td><td>Cal Tur, Chaltén Travel</td></tr>
+<tr><td>10h00</td><td>12h30</td><td>TAQSA</td></tr>
+<tr><td>11h30</td><td>14h00</td><td>Chaltén Travel</td></tr>
+<tr><td>12h30</td><td>15h00</td><td>TAQSA</td></tr>
+<tr><td>18h00</td><td>20h30</td><td>Cal Tur, Chaltén Travel</td></tr>
+<tr><td>19h00</td><td>21h30</td><td>TAQSA</td></tr>
+</tbody>
+</table></div>
+<p>O ônibus das 3h atende os voos do começo da manhã. No inverno a grade se reduz a poucas saídas por dia em cada sentido.</p>
+
+<h2>Quanto custa a passagem</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Item</th><th>Preço por pessoa</th><th>Onde pagar</th></tr></thead>
+<tbody>
+<tr><td>Passagem, um trecho</td><td>ARS 70.000</td><td>Na empresa, pela internet ou no guichê do terminal</td></tr>
+<tr><td>Taxa do terminal de El Calafate</td><td>ARS 4.000</td><td>Escritório do terminal (Av. Saint Exupéry 87)</td></tr>
+<tr><td>Taxa do terminal de El Chaltén</td><td>ARS 2.000</td><td>Guichê do terminal</td></tr>
+</tbody>
+</table></div>
+<p>Ida e volta, a passagem soma ARS 140.000 mais as duas taxas. As três empresas cobravam a mesma tarifa em outubro de 2026. Estudantes argentinos e aposentados têm 20% de desconto.</p>
+<p><strong>Quando comprar:</strong> de dezembro a fevereiro os ônibus da manhã lotam. Compre com alguns dias de antecedência, principalmente se for conectar com um voo.</p>
+
+<h2>O trajeto</h2>
+<p>De El Calafate o ônibus segue para o norte pela Rota Nacional 40. A estrada cruza a estepe e o rio La Leona e, num desvio para o oeste, segue pela rodovia provincial 23 pela margem norte do lago Viedma. O último trecho acompanha o rio de las Vueltas, com o Fitz Roy à frente se o dia estiver limpo. Na ida, sente-se do lado esquerdo para ver o lago.</p>
+<p>No meio do caminho fica a histórica pousada de beira de estrada La Leona, junto ao rio de mesmo nome, onde muitos ônibus e viajantes param para esticar as pernas e tomar algo quente. É uma das poucas construções de todo o percurso.</p>
 
 <h2>De carro</h2>
-<p>Dirigir dá a liberdade de parar nos mirantes e na margem do lago Viedma quando quiser. A estrada é asfaltada e está em bom estado, mas vale prestar atenção em algumas coisas:</p>
+<p>Dirigir permite parar nos mirantes e na margem do lago Viedma quando quiser. A estrada é asfaltada e está em bom estado, mas tenha em mente:</p>
 <ul>
-<li><strong>Combustível:</strong> não há postos de gasolina no caminho. Encha o tanque em El Calafate antes de sair.</li>
-<li><strong>Vento:</strong> as rajadas laterais podem ser muito fortes na estepe. Dirija com as duas mãos no volante e reduza a velocidade.</li>
-<li><strong>Fauna na estrada:</strong> é comum cruzar com guanacos e emas perto do asfalto ou em cima dele.</li>
-<li><strong>Inverno:</strong> pode haver neve e gelo; informe-se sobre as condições da estrada antes de sair.</li>
+<li><strong>Combustível:</strong> abasteça em El Calafate; não há postos no caminho.</li>
+<li><strong>Vento:</strong> as rajadas laterais na estepe podem ser muito fortes. Reduza a velocidade e mantenha as duas mãos no volante.</li>
+<li><strong>Fauna:</strong> é comum cruzar com guanacos e emas perto da estrada.</li>
+<li><strong>Inverno:</strong> pode haver neve e gelo; consulte as condições da estrada antes de sair.</li>
+<li><strong>Taxa para quem não dorme na cidade:</strong> desde 3 de março de 2026, El Chaltén cobra uma taxa de uso urbano de cerca de ARS 3.000 por pessoa de quem chega de carro, transfer ou passeio e não pernoita. O pagamento é por QR code na entrada da cidade. Quem chega de ônibus regular já paga pela taxa de terminal.</li>
+</ul>
+
+<h2>Transfers privados ou compartilhados</h2>
+<p>Há serviços porta a porta que buscam você na hospedagem ou no aeroporto. Valem a pena para grupos, para chegadas sem ônibus ou se quiser parar para fotos. Os preços variam muito conforme o número de passageiros: peça orçamento e confirme o que está incluído.</p>
+
+<h2>Ao chegar: a entrada das trilhas</h2>
+<p>El Chaltén fica na zona norte do Parque Nacional Los Glaciares, e as trilhas principais têm acesso pago em três portarias: Los Cóndores, Cerro Torre–Base Fitz Roy e Río Eléctrico. Nesta zona a entrada é vendida <strong>somente pela internet</strong>, no site dos Parques Nacionais ou escaneando o QR code na portaria.</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Categoria</th><th>Passe diário</th></tr></thead>
+<tbody>
+<tr><td>Geral (estrangeiros)</td><td>ARS 50.000</td></tr>
+<tr><td>Nacional (argentinos de outras províncias)</td><td>ARS 25.000</td></tr>
+<tr><td>Residentes de Santa Cruz</td><td>ARS 8.000</td></tr>
+<tr><td>Estudantes argentinos</td><td>ARS 15.000</td></tr>
+</tbody>
+</table></div>
+<p>Se for fazer trilhas por vários dias ou também visitar o Perito Moreno, veja o Flexipass, que vale para as duas zonas do parque: o de 3 dias custa ARS 100.000 na tarifa geral. O segundo dia de visita tem 50% de desconto se você voltar dentro de 72 horas.</p>
+
+<h2>Exemplo de orçamento de transporte por pessoa</h2>
+<ul>
+<li><strong>Ida e volta de ônibus:</strong> ARS 140.000 de passagens mais as taxas de terminal (ARS 4.000 em El Calafate e ARS 2.000 em El Chaltén): cerca de ARS 146.000.</li>
+<li><strong>Mais três dias de trilhas para um estrangeiro:</strong> some o Flexipass de 3 dias, ARS 100.000.</li>
 </ul>
 
 <h2>Dá para ir e voltar no mesmo dia?</h2>
-<p>Existem passeios de dia inteiro saindo de El Calafate, mas entre ida e volta são umas seis horas dentro de um veículo e sobra pouco tempo para caminhar. Se o seu interesse é o trekking, o ideal é ficar pelo menos duas ou três noites em El Chaltén, e melhor ainda se forem mais: o tempo muda rápido e os dias limpos para ver o Fitz Roy nunca são garantidos.</p>
+<p>Dá, com o ônibus das 8h e a volta das 18h, ou com um passeio de dia inteiro. Mas são cerca de seis horas na estrada e umas cinco horas na cidade: o suficiente para a Laguna Capri ou os mirantes, não para a Laguna de los Tres. Se o objetivo são as trilhas, fique pelo menos duas ou três noites; o tempo muda rápido e os dias limpos para ver o Fitz Roy nunca são garantidos. Procure <a href="https://www.booking.com/city/ar/el-chalten.html">hospedagem em El Chaltén no Booking</a>; em janeiro e fevereiro, reserve cedo.</p>
+
+<h2>Perguntas frequentes</h2>
+<h3>Quanto tempo leva o ônibus de El Calafate a El Chaltén?</h3>
+<p>Cerca de três horas a partir do terminal e duas horas e meia a partir do aeroporto.</p>
+<h3>Dá para ir direto do aeroporto?</h3>
+<p>Sim. Todos os ônibus da alta temporada param no aeroporto cerca de 20 minutos depois de sair do terminal. Avise que vai embarcar ali ao comprar, e não conte com o ônibus esperando um voo atrasado.</p>
+<h3>É preciso pagar para entrar na cidade?</h3>
+<p>Não, se você dormir em El Chaltén ou chegar de ônibus regular. É preciso pagar a entrada do parque nacional para usar as trilhas, e quem vai só por um dia de carro ou passeio paga a taxa de uso urbano.</p>
+<h3>Qual é a melhor empresa?</h3>
+<p>As três cobram o mesmo e fazem o mesmo trajeto. Escolha pelo horário: a TAQSA tem mais saídas e a Chaltén Travel cobre o meio da manhã e o meio da tarde.</p>
 
 <h2>Dicas práticas</h2>
 <ul>
-<li><strong>Sente na janela:</strong> a estepe, os lagos e a chegada ao Fitz Roy merecem a vista.</li>
-<li><strong>Leve água e algo para comer:</strong> as paradas são curtas e não há serviços entre a parada e o povoado.</li>
-<li><strong>Tenha a passagem à mão:</strong> salve uma captura de tela com o horário, o ponto de saída e o contato da empresa.</li>
-<li><strong>Pergunte pela taxa da rodoviária:</strong> as rodoviárias costumam cobrar uma taxa de embarque à parte da passagem; consulte o valor e a forma de pagamento.</li>
-<li><strong>Deixe uma folga:</strong> o vento ou a neve podem atrasar a viagem, então não aperte o horário com um voo ou um passeio.</li>
-<li><strong>Chegue com dinheiro em espécie e o essencial:</strong> em El Chaltén, o sinal de celular e os serviços são mais limitados que em El Calafate.</li>
+<li><strong>Guarde a passagem no celular:</strong> com horário, ponto de embarque e contato da empresa.</li>
+<li><strong>Leve dinheiro em espécie:</strong> as taxas de terminal costumam ser pagas à parte, e El Chaltén tem menos sinal e caixas eletrônicos que El Calafate.</li>
+<li><strong>Água e lanche:</strong> as paradas são curtas.</li>
+<li><strong>Deixe margem:</strong> não marque um voo ou passeio em cima da hora; vento ou neve podem atrasar a viagem.</li>
 </ul>
+
+<h3>Fontes</h3>
+<p class="article-sources">Horários e preço da passagem: <a href="https://elchalten.com/v4/es/transporte-buses-en-el-chalten.php" rel="nofollow noopener" target="_blank">portal de turismo de El Chaltén</a> (preço de 14 de outubro de 2026) e lista da secretaria de turismo de El Chaltén (3 de outubro de 2026). Taxas de terminal: informações publicadas por operadores de El Chaltén (novembro de 2026). Taxa de uso urbano: Município de El Chaltén, segundo a Infobae (março de 2026). Entrada do parque: <a href="https://www.argentina.gob.ar/parquesnacionales/losglaciares/tarifas" rel="nofollow noopener" target="_blank">Parque Nacional Los Glaciares</a> (em vigor desde 1º de junho de 2026).</p>
