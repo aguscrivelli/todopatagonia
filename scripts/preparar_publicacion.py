@@ -1,4 +1,6 @@
 """Build the public checkout and add affiliate tracking to each HTML page."""
+import hashlib
+import re
 import shutil
 from pathlib import Path
 
@@ -51,6 +53,23 @@ GYG_ANALYTICS = (
 )
 
 
+# Versión de CSS y JS según su contenido: cuando un archivo cambia, cambia el ?v= y el navegador
+# lo baja de nuevo (el servidor permite guardarlos 7 días en caché).
+RECURSO = re.compile(r'((?:href|src)="(?:\.\./|/)*(?:(?:en|pt)/)?)((css|js)/[\w.-]+\.(?:css|js))(?:\?v=[\w.-]*)?"')
+
+
+def versionar_recursos(html, output, versiones):
+    def poner(m):
+        ruta = m.group(2)
+        if ruta not in versiones:
+            archivo = output / ruta
+            versiones[ruta] = hashlib.md5(archivo.read_bytes()).hexdigest()[:10] if archivo.exists() else None
+        if not versiones[ruta]:
+            return m.group(0)
+        return f'{m.group(1)}{ruta}?v={versiones[ruta]}"'
+    return RECURSO.sub(poner, html)
+
+
 def main():
     output = Path("_public")
     shutil.copytree(
@@ -60,6 +79,7 @@ def main():
     # Fotos de las guías para el listado de destinos, en /data/ (carpeta pública ya probada)
     shutil.copyfile("contenido/destinos/fotos.json", output / "data" / "destinos-fotos.json")
     d_enlaces, d_estaticos = datos_enlaces(), datos_estaticos()
+    versiones = {}
     for page in output.rglob("*.html"):
         if page.name.startswith("google") and page.parent == output:
             continue  # archivo de verificación de Search Console: va tal cual
@@ -80,9 +100,9 @@ def main():
             html = html.replace("</head>", "  " + GYG_ANALYTICS + "</head>", 1)
         if 'rel="icon"' not in html and "</head>" in html:
             html = html.replace("</head>", "  " + FAVICON + "</head>", 1)
-        html = html.encode()
-        script = b'<script src="/js/affiliate-clicks.js?v=2" defer></script>'
-        page.write_bytes(html.replace(b"</body>", script + b"\n</body>", 1))
+        html = html.replace("</body>", '<script src="/js/affiliate-clicks.js" defer></script>\n</body>', 1)
+        html = versionar_recursos(html, output, versiones)
+        page.write_bytes(html.encode())
     aplicar_seo(output)
     redirecciones(output)
 
