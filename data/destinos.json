@@ -162,6 +162,18 @@
       "lat": -40.1572,
       "lng": -71.3533,
       "foto_buscar": "Lago Lácar San Martín de los Andes"
+    },
+    {
+      "nombre": "Trevelin",
+      "slug": "trevelin",
+      "emoji": "🌷",
+      "descripcion_es": "Pueblo de raíz galesa cerca de Esquel, con casas de té, campos de tulipanes y las cascadas de Nant y Fall.",
+      "descripcion_en": "A town of Welsh roots near Esquel, with tea houses, tulip fields and the Nant y Fall waterfalls.",
+      "descripcion_pt": "Cidadezinha de raízes galesas perto de Esquel, com casas de chá, campos de tulipas e as cachoeiras de Nant y Fall.",
+      "fecha_agregado": "2026-12-10",
+      "lat": -43.0792,
+      "lng": -71.4641,
+      "foto_buscar": "Trevelin"
     }
   ],
   "pendientes": [

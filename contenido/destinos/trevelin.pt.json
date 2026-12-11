@@ -1,0 +1,78 @@
+{
+  "title": "Trevelin: a cidade do moinho na cordilheira de Chubut",
+  "meta_description": "Guia de Trevelin: herança galesa, casas de chá, as tulipas na primavera, as cachoeiras de Nant y Fall e como combinar com Esquel e Los Alerces.",
+  "hero_subtitle": "Uma cidadezinha de raízes galesas no vale 16 de Octubre, ao pé da cordilheira.",
+  "photo_alt": "Vale de Trevelin com campos verdes e a cordilheira ao fundo",
+  "why_visit": [
+    {
+      "emoji": "🌾",
+      "title": "Herança galesa viva",
+      "text": "Trevelin quer dizer \"cidade do moinho\" em galês: os colonos que chegaram ao vale no fim do século XIX deixaram moinhos, capelas e o costume do chá."
+    },
+    {
+      "emoji": "🌷",
+      "title": "Tulipas e cachoeiras",
+      "text": "Na primavera, um campo de tulipas floresce ao pé dos morros, e bem perto da cidade há uma reserva com várias cachoeiras no meio da mata."
+    },
+    {
+      "emoji": "🏞️",
+      "title": "Porta sul de Los Alerces",
+      "text": "Fica a cerca de 25 km de Esquel e é ponto de partida para o sul do Parque Nacional Los Alerces e para a fronteira com o Chile."
+    }
+  ],
+  "activities": [
+    {
+      "title": "Museus da colônia galesa",
+      "text": "O Museu Regional funciona num antigo moinho de farinha e guarda ferramentas e objetos da colônia. Nos arredores, um moinho d'água reconstruído mostra como o trigo era moído."
+    },
+    {
+      "title": "A história do Malacara",
+      "text": "Na cidade dá para visitar o túmulo do Malacara, o cavalo que em 1883 salvou John Daniel Evans com um salto, uma das histórias mais contadas da colônia."
+    },
+    {
+      "title": "Chá galês",
+      "text": "Várias casas de chá servem o lanche galês com bolos caseiros, entre eles a torta negra, um bolo escuro de frutas típico da região."
+    },
+    {
+      "title": "Cachoeiras de Nant y Fall",
+      "text": "Uma área natural protegida a menos de 20 km da cidade, com trilhas curtas pela mata e mirantes sobre várias quedas d'água."
+    },
+    {
+      "title": "Campo de tulipas",
+      "text": "Na primavera, por volta de outubro, um campo de tulipas floresce na beira da rodovia 259, com as montanhas ao fundo."
+    },
+    {
+      "title": "Los Alerces e Futaleufú",
+      "text": "De Trevelin se chega ao sul do parque nacional e à represa de Futaleufú, e dá para atravessar para o Chile pela passagem de Futaleufú."
+    }
+  ],
+  "how_to_get_there": "<p><strong>De avião:</strong> o aeroporto mais próximo é o de Esquel (EQS), a menos de uma hora de estrada. Outra opção é voar até Bariloche e seguir pela rodovia 40, cerca de quatro horas e meia.</p><p><strong>De ônibus:</strong> primeiro se chega a Esquel, com serviços de Bariloche, El Bolsón e do litoral de Chubut; de lá há transporte até Trevelin pela rodovia 259.</p><p><strong>Para se locomover:</strong> o carro é muito útil para as cachoeiras, as tulipas, Los Alerces e a travessia para o Chile.</p>",
+  "where_to_stay": {
+    "budget": "Hostels e campings, principalmente na temporada de verão. São a opção mais econômica e muitos têm cozinha para hóspedes.",
+    "midrange": "Chalés, pousadas e casas de aluguel, muitos com vista para o vale. Os chalés com cozinha são ótimos para famílias e grupos.",
+    "luxury": "Lodges e hospedagens de campo mais exclusivos nos arredores, alguns voltados à pesca com mosca. Vale reservar com bastante antecedência."
+  },
+  "practical_tips": [
+    {
+      "emoji": "🌷",
+      "title": "Quando ir",
+      "text": "A primavera traz as tulipas, o verão é ideal para o parque e os lagos, e no inverno o vale costuma ter neve."
+    },
+    {
+      "emoji": "🛂",
+      "title": "Travessia para o Chile",
+      "text": "Se for atravessar pela passagem de Futaleufú, leve os documentos em dia e confira a situação e o horário da passagem antes de sair."
+    },
+    {
+      "emoji": "🧥",
+      "title": "Clima instável",
+      "text": "Os verões são agradáveis, mas as noites são frescas, e os invernos são frios e úmidos. Vista-se em camadas."
+    },
+    {
+      "emoji": "💵",
+      "title": "Preços e pagamentos",
+      "text": "As entradas das áreas protegidas e dos museus mudam com frequência: confira as tarifas atuais e leve algum dinheiro em espécie além do cartão."
+    }
+  ],
+  "closing": "Trevelin pede calma: um chá galês, um museu e as cachoeiras em um dia, e com mais dois ou três você inclui Los Alerces ou a travessia para o Chile."
+}

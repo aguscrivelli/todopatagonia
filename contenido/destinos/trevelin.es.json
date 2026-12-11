@@ -1,0 +1,78 @@
+{
+  "title": "Trevelin: el pueblo del molino en la cordillera de Chubut",
+  "meta_description": "Guía de Trevelin: tradición galesa, casas de té, los tulipanes en primavera, las cascadas de Nant y Fall y cómo combinarlo con Esquel y Los Alerces.",
+  "hero_subtitle": "Un pueblo de raíz galesa en el valle 16 de Octubre, al pie de la cordillera.",
+  "photo_alt": "Valle de Trevelin con campos verdes y la cordillera de fondo",
+  "why_visit": [
+    {
+      "emoji": "🌾",
+      "title": "Herencia galesa viva",
+      "text": "Trevelin significa \"pueblo del molino\" en galés: los colonos que llegaron al valle a fines del siglo XIX dejaron molinos, capillas y la costumbre del té."
+    },
+    {
+      "emoji": "🌷",
+      "title": "Tulipanes y cascadas",
+      "text": "En primavera florece un campo de tulipanes al pie de los cerros, y muy cerca del pueblo hay una reserva con varias cascadas entre el bosque."
+    },
+    {
+      "emoji": "🏞️",
+      "title": "Puerta sur de Los Alerces",
+      "text": "Está a unos 25 km de Esquel y es punto de partida hacia el sur del Parque Nacional Los Alerces y hacia la frontera con Chile."
+    }
+  ],
+  "activities": [
+    {
+      "title": "Museos de la colonia galesa",
+      "text": "El Museo Regional funciona en un antiguo molino harinero y guarda herramientas y objetos de la colonia. A las afueras, un molino de agua reconstruido muestra cómo se molía el trigo."
+    },
+    {
+      "title": "La historia del Malacara",
+      "text": "En el pueblo se visita la tumba del Malacara, el caballo que en 1883 salvó a John Daniel Evans con un salto, una de las historias más contadas de la colonia."
+    },
+    {
+      "title": "Té galés",
+      "text": "Varias casas de té sirven la merienda galesa con tortas caseras, entre ellas la torta negra, un clásico de la región."
+    },
+    {
+      "title": "Cascadas de Nant y Fall",
+      "text": "Un área natural protegida a menos de 20 km del pueblo, con senderos cortos entre el bosque y miradores sobre varios saltos de agua."
+    },
+    {
+      "title": "Campo de tulipanes",
+      "text": "En primavera, alrededor de octubre, se visita un campo de tulipanes en flor sobre la ruta 259, con la cordillera de fondo."
+    },
+    {
+      "title": "Los Alerces y Futaleufú",
+      "text": "Desde Trevelin se llega al sur del parque nacional y a la presa Futaleufú, y se puede cruzar a Chile por el paso Futaleufú."
+    }
+  ],
+  "how_to_get_there": "<p><strong>En avión:</strong> el aeropuerto más cercano es el de Esquel (EQS), a menos de una hora por ruta. Otra opción es volar a Bariloche y seguir por la ruta 40, unas cuatro horas y media.</p><p><strong>En bus:</strong> se llega primero a Esquel, con servicios desde Bariloche, El Bolsón y la costa de Chubut, y de ahí hay transporte hasta Trevelin por la ruta 259.</p><p><strong>Para moverte:</strong> el auto es muy útil para las cascadas, los tulipanes, Los Alerces y el paso a Chile.</p>",
+  "where_to_stay": {
+    "budget": "Hostels y campings, sobre todo en temporada de verano. Son la opción más económica y muchos tienen cocina para huéspedes.",
+    "midrange": "Cabañas, hosterías y casas de alquiler, muchas con vista al valle. Las cabañas con cocina convienen a familias y grupos.",
+    "luxury": "Lodges y alojamientos de campo más exclusivos en los alrededores, algunos orientados a la pesca con mosca. Conviene reservarlos con anticipación."
+  },
+  "practical_tips": [
+    {
+      "emoji": "🌷",
+      "title": "Cuándo ir",
+      "text": "La primavera trae los tulipanes, el verano es ideal para el parque y los lagos, y en invierno el valle suele nevarse."
+    },
+    {
+      "emoji": "🛂",
+      "title": "Cruce a Chile",
+      "text": "Si vas a cruzar por el paso Futaleufú, llevá la documentación al día y confirmá el estado y el horario del paso antes de salir."
+    },
+    {
+      "emoji": "🧥",
+      "title": "Clima cambiante",
+      "text": "Los veranos son agradables pero las noches son frescas, y los inviernos son fríos y húmedos. Vestite en capas."
+    },
+    {
+      "emoji": "💵",
+      "title": "Precios y pagos",
+      "text": "Las entradas a las áreas protegidas y a los museos cambian seguido: consultá las tarifas vigentes y llevá algo de efectivo además de tarjeta."
+    }
+  ],
+  "closing": "Trevelin se recorre sin apuro: un té galés, un museo y las cascadas en un día, y con dos o tres más sumás Los Alerces o el cruce a Chile."
+}
