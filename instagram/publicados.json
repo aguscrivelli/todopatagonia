@@ -141,5 +141,9 @@
   "21-errores-comunes": {
     "media_id": "18010866194791453",
     "fecha": "2026-12-12T11:51:46+00:00"
+  },
+  "33-puerto-natales": {
+    "intentos": 1,
+    "ultimo_error": "API de Meta: An unexpected error has occurred. Please retry your request later. (código 2)"
   }
 }
