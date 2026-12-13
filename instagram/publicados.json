@@ -147,5 +147,10 @@
     "ultimo_error": "API de Meta: An unexpected error has occurred. Please retry your request later. (código 2)",
     "media_id": "17963550984014131",
     "fecha": "2026-12-13T12:16:42+00:00"
+  },
+  "f05-lengas-otono": {
+    "media_id": "18131930686868728",
+    "fecha": "2026-12-13T22:16:14+00:00",
+    "historia_id": "18124858706000109"
   }
 }
