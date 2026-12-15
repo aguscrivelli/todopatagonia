@@ -1,0 +1,241 @@
+destination: Ushuaia
+emoji: 💚
+date: 2026-12-14
+updated: 2026-12-14
+
+=== es
+title: Laguna Esmeralda en Ushuaia: cómo llegar y hacer el trekking por tu cuenta
+meta: Laguna Esmeralda en Ushuaia: cómo llegar al inicio del sendero, distancia, duración, dificultad, horarios límite para salir, qué llevar y cuándo ir con guía.
+excerpt: Cómo llegar al sendero de la Laguna Esmeralda desde Ushuaia, cuánto dura la caminata y qué tan difícil es. Todo lo que necesitás para hacerla por tu cuenta, y cuándo conviene ir con guía.
+category: Consejos prácticos
+read_time: 7
+---
+<p class="article-updated"><strong>Datos actualizados en diciembre de 2026.</strong> Distancias, duración y normas del sendero según la Secretaría de Turismo de Ushuaia y el Instituto Fueguino de Turismo. Las fuentes están al final.</p>
+
+<h2>Qué es la Laguna Esmeralda</h2>
+<p>Es una laguna de origen glaciar, de un verde intenso que cambia con la luz, rodeada de montañas en el valle de Tierra Mayor, al noreste de Ushuaia. Al fondo se ve el glaciar Ojo del Albino, que alimenta la laguna con agua de deshielo. Es el trekking más popular de la ciudad porque combina tres paisajes en pocas horas: bosque de lenga, turbales y alta montaña.</p>
+<p>El sendero está dentro de la Reserva Natural y Paisajística Valle de Tierra Mayor, un área protegida provincial. No está en el Parque Nacional Tierra del Fuego, así que no se paga la entrada del parque.</p>
+
+<h2>Lo esencial del sendero</h2>
+<ul>
+<li><strong>Distancia desde Ushuaia:</strong> el inicio está a unos 18 km del centro, sobre la Ruta Nacional 3, en dirección a Tolhuin.</li>
+<li><strong>Largo:</strong> unos 9 km ida y vuelta.</li>
+<li><strong>Duración:</strong> entre 4 y 5 horas en total, con tiempo para descansar en la laguna.</li>
+<li><strong>Desnivel:</strong> alrededor de 220 metros.</li>
+<li><strong>Dificultad:</strong> media a fácil. Lo que más cansa no es la subida sino el barro.</li>
+<li><strong>Señalización:</strong> el sendero está marcado y es fácil de seguir con buen tiempo.</li>
+<li><strong>Señal de celular:</strong> parcial. No cuentes con tener conexión en todo el recorrido.</li>
+</ul>
+
+<h2>Cómo llegar a la Laguna Esmeralda desde Ushuaia</h2>
+<p>No hay colectivo urbano que llegue hasta el inicio del sendero. Estas son las opciones:</p>
+<ul>
+<li><strong>En auto:</strong> por la Ruta 3 hacia el norte, son unos 20 minutos. El acceso es fácil de ver porque hay un estacionamiento grande al costado de la ruta, del lado izquierdo si venís desde Ushuaia.</li>
+<li><strong>En combis o traslados turísticos:</strong> salen del centro, cerca del puerto, con horarios fijos de ida por la mañana y vuelta por la tarde. Confirmá horarios y tarifas en la oficina de turismo antes de ir.</li>
+<li><strong>En taxi, remís o aplicación:</strong> sirve para la ida. Para la vuelta, acordá el horario de retiro antes de bajarte, porque en el estacionamiento puede no haber señal para pedir otro.</li>
+<li><strong>En excursión guiada:</strong> incluye traslado y guía. Es la opción recomendada por las autoridades de turismo, sobre todo en invierno.</li>
+</ul>
+
+<h2>Cómo es el recorrido, paso a paso</h2>
+<h3>1. Bosque de lenga</h3>
+<p>El sendero arranca entre lengas y sube suave. Ya acá aparecen los primeros tramos con barro, que se pasan pisando piedras y troncos.</p>
+<h3>2. El valle y el turbal</h3>
+<p>El bosque se abre a un valle amplio con vista a las montañas. Es zona de turba: un suelo esponjoso y empapado. Sobre los peores tramos hay pasarelas de madera, pero igual vas a pisar barro. Por el valle corre el río Esmeralda, con diques de castores. El castor fue introducido en Tierra del Fuego desde Canadá a mediados del siglo XX y hoy es una especie invasora que inunda y seca bosques enteros: lo que ves es parte de ese daño.</p>
+<h3>3. Bosque nativo y subida final</h3>
+<p>El camino se aleja del río y se vuelve un poco más empinado y embarrado. Después vienen más turbales con pasarelas, un tramo de piedras junto al río y una última loma rocosa que esconde la laguna hasta que llegás arriba.</p>
+<h3>4. La laguna</h3>
+<p>Arriba, la laguna aparece de golpe con el glaciar al fondo. Si hay viento, buscá reparo entre los árboles o caminá hasta la otra orilla, que suele estar más tranquila. No hay ningún servicio: llevá agua, comida y una bolsa para bajar tu basura.</p>
+
+<h2>Horarios límite para empezar</h2>
+<p>El Instituto Fueguino de Turismo recomienda no iniciar la caminata después de cierta hora para no quedarte sin luz ni con frío:</p>
+<ul>
+<li><strong>En primavera y verano:</strong> no empezar después de las 15.</li>
+<li><strong>En otoño e invierno:</strong> no empezar después de las 12. Los días son cortos, hay temperaturas bajo cero y el sendero puede tener hielo o nieve.</li>
+</ul>
+<p>Lo ideal es salir temprano a la mañana: el clima cambia rápido en el sur y a media mañana el sendero se llena de grupos.</p>
+
+<h2>¿Se puede ir sin guía?</h2>
+<p>Sí. En temporada cálida, con buen tiempo y calzado adecuado, es un trekking que mucha gente hace por su cuenta. Las autoridades de turismo igual recomiendan contratar un guía, y en invierno conviene hacerlo: la nieve tapa las marcas, el hielo vuelve resbaladizos los tramos de piedra y los días son muy cortos. Si querés ir acompañado, podés comparar opciones en las <a href="https://www.getyourguide.com/ushuaia-department-l137178/">excursiones en Ushuaia de GetYourGuide</a>.</p>
+<p>Lo que no tenés que hacer sin guía es seguir hasta el glaciar Ojo del Albino. Esa subida es de riesgo alto, con hielo y caída de piedras: solo con experiencia, equipo técnico y un guía de montaña habilitado.</p>
+
+<h2>Cuándo ir</h2>
+<p>La mejor época es de octubre a marzo, con días largos y el sendero más seco, aunque en octubre todavía puede haber nieve. En invierno el paisaje es blanco y muy lindo, pero la caminata se vuelve más exigente y lenta. En cualquier época, mirá el pronóstico antes de salir y suspendé si anuncian viento fuerte o nevadas.</p>
+
+<h2>Normas del sendero</h2>
+<ul>
+<li>No se permiten mascotas ni música.</li>
+<li>No dañes ni te lleves la cartelería: es lo que te guía a la vuelta.</li>
+<li>Bajá toda tu basura, incluidos los pañuelos de papel.</li>
+<li>Una ley provincial prevé exigir un seguro para actividades recreativas en ambientes naturales. Consultá en la oficina de turismo si ya rige antes de salir.</li>
+</ul>
+
+<h2>Consejos prácticos</h2>
+<ul>
+<li><strong>Calzado impermeable:</strong> es lo más importante. Con zapatillas comunes vas a terminar con los pies mojados en la primera hora.</li>
+<li><strong>Ropa en capas:</strong> abrigo y campera de lluvia y viento todo el año.</li>
+<li><strong>Bastones:</strong> ayudan mucho en el barro y en la bajada.</li>
+<li><strong>Agua y comida:</strong> no hay nada para comprar en la laguna.</li>
+<li><strong>Avisá a alguien:</strong> contá qué sendero hacés y a qué hora pensás volver. En una emergencia, llamá al 103.</li>
+<li><strong>Combinalo:</strong> la Laguna Esmeralda ocupa medio día. La otra mitad podés dedicarla al <a href="/blog/parque-nacional-tierra-del-fuego.html">Parque Nacional Tierra del Fuego</a> o a una <a href="/blog/canal-beagle-navegaciones-y-que-se-ve.html">navegación por el Canal Beagle</a>.</li>
+</ul>
+
+<h3>Fuentes</h3>
+<p class="article-sources">Distancia, largo, duración, desnivel y dificultad: <a href="https://turismoushuaia.com/actividad/laguna-esmeralda/" rel="nofollow noopener" target="_blank">Secretaría de Turismo de Ushuaia</a>. Reserva, horarios límite, normas, señal y teléfono de emergencias: ficha del sendero del <a href="https://findelmundo.tur.ar/en/senderos/2262" rel="nofollow noopener" target="_blank">Instituto Fueguino de Turismo</a>. Recorrido y paisajes: <a href="https://argentina.travel/actividades/laguna-esmeralda" rel="nofollow noopener" target="_blank">Argentina.travel</a>. Ley de buenas prácticas y seguro: <a href="https://revista-airelibre.com/?p=40441" rel="nofollow noopener" target="_blank">Revista Aire Libre</a> (diciembre de 2023). Consultado en diciembre de 2026.</p>
+
+=== en
+title: Laguna Esmeralda in Ushuaia: how to get there and do the hike on your own
+meta: Laguna Esmeralda in Ushuaia: how to reach the trailhead, distance, hiking time, difficulty, latest start times, what to bring and when to hire a guide.
+excerpt: How to get to the Laguna Esmeralda trail from Ushuaia, how long the hike takes and how hard it is. Everything you need to do it on your own, and when it is better to go with a guide.
+category: Practical tips
+read_time: 7
+---
+<p class="article-updated"><strong>Information updated in December 2026.</strong> Distances, hiking time and trail rules from the Ushuaia Tourism Office and the Tierra del Fuego Tourism Institute. Sources are listed at the end.</p>
+
+<h2>What is Laguna Esmeralda?</h2>
+<p>It is a glacial lake with an intense green color that shifts with the light, surrounded by mountains in the Tierra Mayor valley, northeast of Ushuaia. At the back you can see the Ojo del Albino glacier, whose meltwater feeds the lake. It is the most popular hike around the city because it packs three landscapes into a few hours: lenga beech forest, peat bogs and high mountains.</p>
+<p>The trail lies within the Tierra Mayor Valley Nature and Landscape Reserve, a provincial protected area. It is not part of Tierra del Fuego National Park, so you do not pay the park entry fee.</p>
+
+<h2>The trail at a glance</h2>
+<ul>
+<li><strong>Distance from Ushuaia:</strong> the trailhead is about 18 km from downtown, on National Route 3, heading toward Tolhuin.</li>
+<li><strong>Length:</strong> about 9 km round trip.</li>
+<li><strong>Hiking time:</strong> 4 to 5 hours in total, including a rest at the lake.</li>
+<li><strong>Elevation gain:</strong> around 220 meters.</li>
+<li><strong>Difficulty:</strong> easy to moderate. The climb is not the tiring part; the mud is.</li>
+<li><strong>Trail markings:</strong> the path is marked and easy to follow in good weather.</li>
+<li><strong>Phone signal:</strong> partial. Do not count on coverage along the whole route.</li>
+</ul>
+
+<h2>How to get to Laguna Esmeralda from Ushuaia</h2>
+<p>No city bus goes to the trailhead. These are your options:</p>
+<ul>
+<li><strong>By car:</strong> north on Route 3, about 20 minutes. The turnoff is easy to spot thanks to a large parking lot by the road, on the left as you come from Ushuaia.</li>
+<li><strong>By tourist shuttle:</strong> minibuses leave from downtown, near the port, on fixed schedules, heading out in the morning and returning in the afternoon. Check times and fares at the tourist office before you go.</li>
+<li><strong>By taxi or ride-hailing app:</strong> fine for the way there. For the way back, agree on a pickup time before you get out, because there may be no signal at the parking lot to call another one.</li>
+<li><strong>On a guided tour:</strong> transport and guide included. This is the option tourism authorities recommend, especially in winter.</li>
+</ul>
+
+<h2>The hike, step by step</h2>
+<h3>1. Lenga forest</h3>
+<p>The trail starts among lenga beeches with a gentle climb. The first muddy stretches already show up here; you cross them stepping on rocks and logs.</p>
+<h3>2. The valley and the peat bog</h3>
+<p>The forest opens onto a wide valley with mountain views. This is peat land: spongy, soaked ground. Wooden boardwalks cover the worst sections, but you will still step in mud. The Esmeralda River runs through the valley, with beaver dams along it. Beavers were brought to Tierra del Fuego from Canada in the mid-20th century and are now an invasive species that floods and kills entire forests: what you see is part of that damage.</p>
+<h3>3. Native forest and final climb</h3>
+<p>The path moves away from the river and gets a bit steeper and muddier. Then come more peat bogs with boardwalks, a rocky stretch by the river and a last rocky rise that hides the lake until you reach the top.</p>
+<h3>4. The lake</h3>
+<p>At the top, the lake appears all at once with the glacier behind it. If it is windy, look for shelter among the trees or walk to the far shore, which is usually calmer. There are no services at all: bring water, food and a bag to carry your trash back down.</p>
+
+<h2>Latest start times</h2>
+<p>The Tierra del Fuego Tourism Institute advises against starting the hike after a certain time, so you are not caught by darkness or cold:</p>
+<ul>
+<li><strong>In spring and summer:</strong> do not start after 3 p.m.</li>
+<li><strong>In fall and winter:</strong> do not start after noon. Days are short, temperatures drop below freezing and the trail may be icy or snowy.</li>
+</ul>
+<p>The best plan is to leave early in the morning: the weather in the far south changes fast, and by mid-morning the trail fills with groups.</p>
+
+<h2>Can you do it without a guide?</h2>
+<p>Yes. In the warmer months, with good weather and proper footwear, many people hike it on their own. Tourism authorities still recommend hiring a guide, and in winter you should: snow hides the trail markers, ice makes the rocky stretches slippery and the days are very short. If you would like company, you can compare options among the <a href="https://www.getyourguide.com/ushuaia-department-l137178/">Ushuaia tours on GetYourGuide</a>.</p>
+<p>What you should never do without a guide is continue up to the Ojo del Albino glacier. That ascent is high risk, with ice and rockfall: only with experience, technical gear and a licensed mountain guide.</p>
+
+<h2>When to go</h2>
+<p>The best season is October to March, with long days and a drier trail, although there can still be snow in October. In winter the landscape turns white and beautiful, but the hike becomes slower and more demanding. In any season, check the forecast before leaving and call it off if strong wind or snowfall is expected.</p>
+
+<h2>Trail rules</h2>
+<ul>
+<li>No pets and no music.</li>
+<li>Do not damage or remove the signs: they guide you on the way back.</li>
+<li>Carry out all your trash, tissues included.</li>
+<li>A provincial law plans to require insurance for recreational activities in natural areas. Ask at the tourist office whether it is already in force before you go.</li>
+</ul>
+
+<h2>Practical tips</h2>
+<ul>
+<li><strong>Waterproof boots:</strong> the most important item. In regular sneakers your feet will be wet within the first hour.</li>
+<li><strong>Layers:</strong> warm clothing plus a wind and rain jacket all year round.</li>
+<li><strong>Trekking poles:</strong> a big help in the mud and on the way down.</li>
+<li><strong>Water and food:</strong> there is nothing to buy at the lake.</li>
+<li><strong>Tell someone:</strong> let them know which trail you are on and when you plan to be back. In an emergency, call 103.</li>
+<li><strong>Combine it:</strong> Laguna Esmeralda takes half a day. You can spend the other half in <a href="/en/blog/parque-nacional-tierra-del-fuego.html">Tierra del Fuego National Park</a> or on a <a href="/en/blog/canal-beagle-navegaciones-y-que-se-ve.html">Beagle Channel boat trip</a>.</li>
+</ul>
+
+<h3>Sources</h3>
+<p class="article-sources">Distance, length, hiking time, elevation gain and difficulty: <a href="https://turismoushuaia.com/actividad/laguna-esmeralda/" rel="nofollow noopener" target="_blank">Ushuaia Tourism Office</a>. Reserve, latest start times, rules, phone signal and emergency number: trail sheet from the <a href="https://findelmundo.tur.ar/en/senderos/2262" rel="nofollow noopener" target="_blank">Tierra del Fuego Tourism Institute</a>. Route and landscapes: <a href="https://argentina.travel/actividades/laguna-esmeralda" rel="nofollow noopener" target="_blank">Argentina.travel</a>. Good practices law and insurance: <a href="https://revista-airelibre.com/?p=40441" rel="nofollow noopener" target="_blank">Revista Aire Libre</a> (December 2023). Checked in December 2026.</p>
+
+=== pt
+title: Laguna Esmeralda em Ushuaia: como chegar e fazer a trilha por conta própria
+meta: Laguna Esmeralda em Ushuaia: como chegar ao início da trilha, distância, duração, dificuldade, horário limite para sair, o que levar e quando ir com guia.
+excerpt: Como chegar à trilha da Laguna Esmeralda saindo de Ushuaia, quanto tempo leva a caminhada e qual é a dificuldade. Tudo o que você precisa para fazer por conta própria, e quando vale a pena ir com guia.
+category: Dicas práticas
+read_time: 7
+---
+<p class="article-updated"><strong>Informações atualizadas em dezembro de 2026.</strong> Distâncias, duração e regras da trilha segundo a Secretaria de Turismo de Ushuaia e o Instituto Fueguino de Turismo. As fontes estão no final.</p>
+
+<h2>O que é a Laguna Esmeralda</h2>
+<p>É uma lagoa de origem glacial, de um verde intenso que muda com a luz, cercada de montanhas no vale de Tierra Mayor, a nordeste de Ushuaia. Ao fundo aparece a geleira Ojo del Albino, que alimenta a lagoa com água de degelo. É a trilha mais popular da cidade porque reúne três paisagens em poucas horas: bosque de lenga, turfeiras e alta montanha.</p>
+<p>A trilha fica dentro da Reserva Natural e Paisagística Valle de Tierra Mayor, uma área protegida da província. Não faz parte do Parque Nacional Terra do Fogo, então você não paga a entrada do parque.</p>
+
+<h2>O essencial da trilha</h2>
+<ul>
+<li><strong>Distância de Ushuaia:</strong> o início fica a uns 18 km do centro, na Ruta Nacional 3, sentido Tolhuin.</li>
+<li><strong>Extensão:</strong> uns 9 km ida e volta.</li>
+<li><strong>Duração:</strong> de 4 a 5 horas no total, com tempo para descansar na lagoa.</li>
+<li><strong>Desnível:</strong> cerca de 220 metros.</li>
+<li><strong>Dificuldade:</strong> fácil a média. O que cansa não é a subida, e sim a lama.</li>
+<li><strong>Sinalização:</strong> a trilha é marcada e fácil de seguir com tempo bom.</li>
+<li><strong>Sinal de celular:</strong> parcial. Não conte com conexão no percurso inteiro.</li>
+</ul>
+
+<h2>Como chegar à Laguna Esmeralda saindo de Ushuaia</h2>
+<p>Nenhum ônibus urbano chega ao início da trilha. Estas são as opções:</p>
+<ul>
+<li><strong>De carro:</strong> pela Ruta 3 rumo ao norte, cerca de 20 minutos. O acesso é fácil de ver porque há um estacionamento grande na beira da estrada, do lado esquerdo para quem vem de Ushuaia.</li>
+<li><strong>De van ou transfer turístico:</strong> saem do centro, perto do porto, com horários fixos de ida pela manhã e volta à tarde. Confirme horários e valores no centro de informações turísticas antes de ir.</li>
+<li><strong>De táxi, remís ou aplicativo:</strong> serve para a ida. Para a volta, combine o horário de busca antes de descer, porque no estacionamento pode não haver sinal para chamar outro.</li>
+<li><strong>Em passeio guiado:</strong> inclui transporte e guia. É a opção recomendada pelas autoridades de turismo, principalmente no inverno.</li>
+</ul>
+
+<h2>Como é o percurso, passo a passo</h2>
+<h3>1. Bosque de lenga</h3>
+<p>A trilha começa entre árvores de lenga, com subida suave. Já aqui aparecem os primeiros trechos de lama, que você atravessa pisando em pedras e troncos.</p>
+<h3>2. O vale e a turfeira</h3>
+<p>O bosque se abre para um vale amplo com vista para as montanhas. É área de turfa: um solo esponjoso e encharcado. Nos piores trechos há passarelas de madeira, mas você vai pisar na lama do mesmo jeito. Pelo vale corre o rio Esmeralda, com represas de castores. O castor foi levado do Canadá para a Terra do Fogo em meados do século 20 e hoje é uma espécie invasora que inunda e mata bosques inteiros: o que você vê é parte desse estrago.</p>
+<h3>3. Mata nativa e subida final</h3>
+<p>O caminho se afasta do rio e fica um pouco mais íngreme e enlameado. Depois vêm mais turfeiras com passarelas, um trecho de pedras junto ao rio e uma última elevação rochosa que esconde a lagoa até você chegar ao alto.</p>
+<h3>4. A lagoa</h3>
+<p>Lá em cima, a lagoa aparece de repente, com a geleira ao fundo. Se estiver ventando, procure abrigo entre as árvores ou caminhe até a outra margem, que costuma ser mais tranquila. Não há nenhum serviço: leve água, comida e um saco para trazer seu lixo de volta.</p>
+
+<h2>Horário limite para começar</h2>
+<p>O Instituto Fueguino de Turismo recomenda não iniciar a caminhada depois de certo horário, para não ficar sem luz nem passar frio:</p>
+<ul>
+<li><strong>Na primavera e no verão:</strong> não começar depois das 15h.</li>
+<li><strong>No outono e no inverno:</strong> não começar depois do meio-dia. Os dias são curtos, faz temperaturas abaixo de zero e a trilha pode ter gelo ou neve.</li>
+</ul>
+<p>O ideal é sair cedo: o tempo muda rápido no extremo sul, e no meio da manhã a trilha enche de grupos.</p>
+
+<h2>Dá para ir sem guia?</h2>
+<p>Dá. Na temporada mais quente, com tempo bom e calçado adequado, muita gente faz a trilha por conta própria. As autoridades de turismo mesmo assim recomendam contratar um guia, e no inverno vale a pena: a neve cobre as marcações, o gelo deixa os trechos de pedra escorregadios e os dias são muito curtos. Se quiser ir acompanhado, você pode comparar opções nos <a href="https://www.getyourguide.com/ushuaia-department-l137178/">passeios em Ushuaia do GetYourGuide</a>.</p>
+<p>O que você não deve fazer sem guia é seguir até a geleira Ojo del Albino. Essa subida é de alto risco, com gelo e queda de pedras: só com experiência, equipamento técnico e um guia de montanha habilitado.</p>
+
+<h2>Quando ir</h2>
+<p>A melhor época é de outubro a março, com dias longos e a trilha mais seca, embora em outubro ainda possa ter neve. No inverno a paisagem fica branca e muito bonita, mas a caminhada se torna mais lenta e exigente. Em qualquer época, confira a previsão do tempo antes de sair e desista se houver alerta de vento forte ou nevasca.</p>
+
+<h2>Regras da trilha</h2>
+<ul>
+<li>Não são permitidos animais de estimação nem música.</li>
+<li>Não danifique nem leve as placas: são elas que guiam você na volta.</li>
+<li>Traga todo o seu lixo de volta, inclusive lenços de papel.</li>
+<li>Uma lei da província prevê exigir seguro para atividades recreativas em ambientes naturais. Pergunte no centro de informações turísticas se ela já está em vigor antes de sair.</li>
+</ul>
+
+<h2>Dicas práticas</h2>
+<ul>
+<li><strong>Bota impermeável:</strong> é o item mais importante. Com tênis comum você vai estar com os pés molhados na primeira hora.</li>
+<li><strong>Roupas em camadas:</strong> agasalho e jaqueta corta-vento e impermeável o ano todo.</li>
+<li><strong>Bastões:</strong> ajudam muito na lama e na descida.</li>
+<li><strong>Água e comida:</strong> não há nada para comprar na lagoa.</li>
+<li><strong>Avise alguém:</strong> conte qual trilha você vai fazer e a que horas pretende voltar. Em uma emergência, ligue para o 103.</li>
+<li><strong>Combine com outros passeios:</strong> a Laguna Esmeralda ocupa meio dia. A outra metade você pode dedicar ao <a href="/pt/blog/parque-nacional-tierra-del-fuego.html">Parque Nacional Terra do Fogo</a> ou a uma <a href="/pt/blog/canal-beagle-navegaciones-y-que-se-ve.html">navegação pelo Canal de Beagle</a>.</li>
+</ul>
+
+<h3>Fontes</h3>
+<p class="article-sources">Distância, extensão, duração, desnível e dificuldade: <a href="https://turismoushuaia.com/actividad/laguna-esmeralda/" rel="nofollow noopener" target="_blank">Secretaria de Turismo de Ushuaia</a>. Reserva, horários limite, regras, sinal de celular e telefone de emergência: ficha da trilha do <a href="https://findelmundo.tur.ar/en/senderos/2262" rel="nofollow noopener" target="_blank">Instituto Fueguino de Turismo</a>. Percurso e paisagens: <a href="https://argentina.travel/actividades/laguna-esmeralda" rel="nofollow noopener" target="_blank">Argentina.travel</a>. Lei de boas práticas e seguro: <a href="https://revista-airelibre.com/?p=40441" rel="nofollow noopener" target="_blank">Revista Aire Libre</a> (dezembro de 2023). Consultado em dezembro de 2026.</p>
