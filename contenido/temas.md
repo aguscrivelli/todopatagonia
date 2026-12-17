@@ -25,7 +25,7 @@ y lo marca con [x]. Prioridad: búsquedas concretas de viajeros sobre destinos q
 - [x] Tren del Fin del Mundo: precios, horarios y si vale la pena (Ushuaia) — búsqueda: "tren del fin del mundo precio"
 - [x] Laguna Esmeralda: cómo llegar y trekking por cuenta propia (Ushuaia) — búsqueda: "laguna esmeralda ushuaia cómo llegar"
 - [x] Bariloche con chicos: actividades y consejos (Bariloche) — búsqueda: "Bariloche con chicos"
-- [ ] Qué llevar a Torres del Paine en invierno (Torres del Paine) — búsqueda: "Torres del Paine invierno qué llevar"
+- [x] Qué llevar a Torres del Paine en invierno (Torres del Paine) — búsqueda: "Torres del Paine invierno qué llevar"
 - [ ] Punta Tombo: entradas, horarios y cómo llegar (Península Valdés) — búsqueda: "Punta Tombo entrada"
 - [ ] Cerro Catedral: pases y precios de la temporada de esquí (Bariloche) — búsqueda: "Cerro Catedral pase precio"
 - [ ] Ruta 40 en la Patagonia: cómo planificar el viaje (El Calafate)

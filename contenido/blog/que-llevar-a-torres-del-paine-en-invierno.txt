@@ -1,0 +1,469 @@
+destination: Torres del Paine
+emoji: ❄️
+date: 2026-12-17
+updated: 2026-12-17
+
+=== es
+title: Qué llevar a Torres del Paine en invierno: lista de equipo, ropa y reglas de CONAF
+meta: Qué llevar a Torres del Paine en invierno: equipo obligatorio (microcrampones, bastones, frontal), ropa por capas, guía obligatorio, horarios y senderos abiertos.
+excerpt: La lista de ropa y equipo para visitar Torres del Paine de mayo a septiembre, con el equipo que CONAF exige para entrar a los senderos. También qué senderos abren, dónde hace falta guía y cuánto cuesta.
+category: Consejos prácticos
+read_time: 10
+---
+<p class="article-updated"><strong>Datos actualizados en diciembre de 2026.</strong> Las reglas de invierno son las del reglamento de CONAF para la temporada invernal 2026 (junio de 2026), el último publicado. CONAF dicta uno nuevo cada otoño: confirmá el de 2027 antes de viajar. Tarifas en pesos chilenos (CLP). Las fuentes están al final.</p>
+
+<h2>Cómo es el invierno en Torres del Paine</h2>
+<p>Para CONAF, la temporada invernal del parque va de mayo a septiembre, y el reglamento de invierno se aplica, como referencia, del 1 de mayo al 30 de agosto (en 2026 arrancó antes, el 27 de abril, por el clima). Es otro parque: menos gente, montañas nevadas, lagos quietos y una luz baja muy linda para fotos. También es más exigente: hay nieve y hielo en los senderos, menos horas de luz y menos servicios.</p>
+<ul>
+<li><strong>Temperatura:</strong> mínimas de unos -3 a 0 °C y máximas de 5 a 8 °C en junio, julio y agosto. Puede bajar a -7 °C.</li>
+<li><strong>Luz:</strong> entre 8 y 12 horas de luz por día, según el mes. En junio y julio está el mínimo.</li>
+<li><strong>Viento:</strong> suele ser más suave que en primavera y verano, pero hay tormentas de nieve con poca visibilidad.</li>
+<li><strong>Servicios:</strong> muchos alojamientos y servicios cierran; por ejemplo, el Hotel Las Torres abre de octubre a abril.</li>
+</ul>
+
+<h2>Lo esencial en un vistazo</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Dato</th><th>Detalle (invierno 2026)</th></tr></thead>
+<tbody>
+<tr><td>Horario de las porterías</td><td>8:00 a 18:30 (mayo a septiembre)</td></tr>
+<tr><td>Guía acreditado obligatorio</td><td>Sendero W, Base Torres, Mirador Ferrier y Portería Sarmiento – Laguna Amarga</td></tr>
+<tr><td>Cerrados todo el invierno</td><td>Circuito O (Macizo Paine) y tramo Campamento Torres – Campamento Japonés</td></tr>
+<tr><td>Circuito W</td><td>Cerrado en junio y julio de 2026</td></tr>
+<tr><td>Equipo obligatorio</td><td>Microcrampones o crampones, bastones, frontal, anteojos, guantes, botas de caña alta, polainas y ropa abrigada e impermeable</td></tr>
+<tr><td>Entrada (extranjero adulto)</td><td>CLP 32.400 por día; CLP 48.500 de 2 a 10 días</td></tr>
+<tr><td>Dónde se compra</td><td>Solo por internet, en Pases Parques (CONAF)</td></tr>
+</tbody>
+</table></div>
+
+<h2>El equipo que CONAF exige para entrar</h2>
+<p>El reglamento de invierno pide un equipo mínimo para recorrer los senderos. Si no lo llevás, te pueden negar el ingreso:</p>
+<ol>
+<li><strong>Microcrampones o crampones:</strong> se ajustan sobre la bota y agarran en la nieve dura y el hielo. Es lo que más se olvida.</li>
+<li><strong>Bastones de trekking:</strong> dan equilibrio en las bajadas con nieve.</li>
+<li><strong>Linterna frontal:</strong> con pocas horas de luz, cualquier demora te deja caminando de noche.</li>
+<li><strong>Anteojos de sol:</strong> la nieve refleja mucho la luz.</li>
+<li><strong>Guantes.</strong></li>
+<li><strong>Botas de trekking de caña alta:</strong> que cubran el tobillo, impermeables y ya usadas.</li>
+<li><strong>Polainas:</strong> evitan que la nieve entre en la bota.</li>
+<li><strong>Ropa abrigada e impermeable.</strong></li>
+</ol>
+<p>Si vas en una excursión guiada, preguntá qué equipo incluye: algunos programas de invierno proveen los bastones, los crampones y las polainas, y el guía los revisa antes de salir.</p>
+
+<h2>Lista de ropa por capas</h2>
+<p>La regla es la misma de toda la Patagonia, pero en invierno cada capa tiene que abrigar más. Evitá el algodón, que tarda en secarse y enfría.</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Prenda</th><th>Cuánto llevar</th><th>Para qué</th></tr></thead>
+<tbody>
+<tr><td>Remera térmica de manga larga (sintética o merino)</td><td>3 o 4</td><td>Primera capa, saca la transpiración</td></tr>
+<tr><td>Calza o pantalón térmico</td><td>2</td><td>Debajo del pantalón de trekking</td></tr>
+<tr><td>Polar</td><td>1 o 2</td><td>Capa intermedia</td></tr>
+<tr><td>Campera de pluma o sintética gruesa</td><td>1</td><td>Para las paradas y los miradores</td></tr>
+<tr><td>Campera impermeable y rompeviento con capucha</td><td>1</td><td>Capa exterior, contra nieve y viento</td></tr>
+<tr><td>Pantalón impermeable</td><td>1</td><td>Obligatorio en la práctica: la nieve moja</td></tr>
+<tr><td>Pantalón de trekking</td><td>2</td><td>Para caminar</td></tr>
+<tr><td>Gorro, cuello y guantes</td><td>Guantes finos + guantes impermeables</td><td>Los finos para sacar fotos sin congelarte</td></tr>
+<tr><td>Medias de trekking gruesas</td><td>4 pares</td><td>Siempre un par seco en la mochila</td></tr>
+</tbody>
+</table></div>
+
+<h2>Qué llevar en la mochila de día</h2>
+<ul>
+<li>Mochila de 25 a 30 litros con funda para lluvia.</li>
+<li>Termo con bebida caliente y agua: con frío se toma poco y se deshidrata igual.</li>
+<li>Comida para todo el día: en invierno no cuentes con comprar en el camino.</li>
+<li>Batería externa: el frío descarga rápido el celular. Guardalo cerca del cuerpo.</li>
+<li>Protector solar, protector labial y anteojos.</li>
+<li>Botiquín básico y curitas para ampollas.</li>
+<li>Una capa extra seca dentro de una bolsa.</li>
+<li>Una bolsa para traer toda tu basura de vuelta.</li>
+</ul>
+
+<h2>Qué senderos se pueden hacer en invierno</h2>
+<p>CONAF fija para cada sendero una hora máxima de ingreso y una hora de cierre del mirador. Si llegás tarde al punto de control, te hacen volver. Estos son los horarios del reglamento de invierno 2026:</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Sendero</th><th>Último ingreso</th><th>Cierre</th><th>¿Guía?</th></tr></thead>
+<tbody>
+<tr><td>Laguna Amarga – Base Torres</td><td>9:00</td><td>14:00 en el mirador</td><td>Obligatorio</td></tr>
+<tr><td>Guardería Pingo – Mirador Ferrier</td><td>11:00</td><td>14:00 en el mirador</td><td>Obligatorio</td></tr>
+<tr><td>W: Administración – Paine Grande</td><td>10:00</td><td>—</td><td>Obligatorio</td></tr>
+<tr><td>W: Paine Grande – Refugio Grey</td><td>13:00</td><td>—</td><td>Obligatorio</td></tr>
+<tr><td>W: Paine Grande – Campamento Italiano</td><td>10:00</td><td>—</td><td>Obligatorio</td></tr>
+<tr><td>Puente Weber – Laguna Verde</td><td>10:00</td><td>13:00</td><td>—</td></tr>
+<tr><td>Playa Grey</td><td>14:00</td><td>17:00</td><td>—</td></tr>
+<tr><td>Mirador Cuernos</td><td>14:00</td><td>16:00</td><td>—</td></tr>
+<tr><td>Mirador Cóndor</td><td>13:00</td><td>16:00</td><td>—</td></tr>
+<tr><td>Salto Grande</td><td>15:00</td><td>17:00</td><td>—</td></tr>
+</tbody>
+</table></div>
+<p>Antes de salir hay que registrarse: para Base Torres, en la Portería Laguna Amarga; para Ferrier, en la Guardería Pingo; para la W, en la Sede Administrativa, la Guardería Pingo, el centro de información de Villa Monzino o las porterías. Los senderos cortos de miradores (Salto Grande, Mirador Cuernos, Mirador Cóndor, Playa Grey) son la mejor opción para recorrer el parque en auto o en una excursión de día completo.</p>
+
+<h3>Cuándo cierran los senderos por nieve</h3>
+<p>El reglamento cierra la W si hay más de 25 cm de nieve en el Campamento Italiano o más de 30 cm en el Mirador Francés, y Base Torres si hay 50 cm o más en Laguna Amarga o 60 cm o más en el cruce del Campamento Torres. También se cierran ante un frente de mal tiempo de más de dos días con alerta de SENAPRED. Por eso conviene dejar uno o dos días de margen.</p>
+
+<h3>Navegaciones en invierno</h3>
+<p>Durante el invierno 2026, el catamarán del lago Pehoé salió solo dos veces por mes (los días 15 y 30), y el Grey III, los lunes, miércoles y sábados, con servicio limitado mientras la W estuvo cerrada. Si tu plan depende de un barco, confirmá el calendario antes de reservar lo demás.</p>
+
+<h2>¿Por qué hace falta guía?</h2>
+<p>Desde 2024, CONAF exige en invierno ir con guía acreditado en los senderos más largos. En 2026 la medida empezó el 27 de abril, y en junio y julio la W quedó cerrada: CONAF lo explicó por la dificultad de garantizar la seguridad de los visitantes con nieve, bajas temperaturas y servicios reducidos. Cada guía puede llevar hasta 4 personas en trekking. En la práctica, la forma más simple de conocer las Torres en invierno es con una excursión de día completo o un programa de varios días desde Puerto Natales. Podés comparar opciones en las <a href="https://www.getyourguide.com/torres-del-paine-l177394/">excursiones a Torres del Paine en GetYourGuide</a>.</p>
+
+<h2>Entrada al parque</h2>
+<p>Se compra solo por internet, en Pases Parques, la plataforma oficial de CONAF. No se vende en las porterías y no tiene cambios ni devoluciones. Estos son los valores del sistema vigente desde el 1 de mayo de 2026:</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Categoría</th><th>Entrada diaria</th><th>2 a 10 días</th></tr></thead>
+<tbody>
+<tr><td>Extranjeros de 18 a 59 años</td><td>CLP 32.400</td><td>CLP 48.500</td></tr>
+<tr><td>Extranjeros de 60 años o más</td><td>CLP 32.400</td><td>CLP 48.500</td></tr>
+<tr><td>Extranjeros de 13 a 17 años</td><td>CLP 16.600</td><td>CLP 48.500</td></tr>
+<tr><td>Chilenos y residentes de 18 a 59 años</td><td>CLP 9.400</td><td>CLP 14.200</td></tr>
+<tr><td>Menores de 12 años</td><td>Sin cargo</td><td>Sin cargo</td></tr>
+</tbody>
+</table></div>
+<p>CONAF ajusta la entrada cada año según el IPC y en diciembre de 2026 abre la venta de las entradas 2027 con los valores nuevos: confirmalos al comprar. Si contratás una excursión, preguntá si la entrada está incluida.</p>
+
+<h2>Ejemplo de presupuesto por persona</h2>
+<p>Precios publicados por un operador de Puerto Natales para la temporada de invierno 2026, para extranjeros. Sirven de referencia; compará antes de reservar.</p>
+<ul>
+<li><strong>Día completo por los miradores:</strong> desde USD 69, con guía y traslado.</li>
+<li><strong>Día completo con trekking a Base Torres:</strong> desde USD 166, con guía y traslado.</li>
+<li><strong>Programa de invierno de 4 días y 3 noches desde Puerto Natales:</strong> desde USD 840 en habitación doble. Incluye alojamiento, un día de miradores, el trekking a Base Torres con guía bilingüe, la entrada al parque y a la Cueva del Milodón, y los bastones y crampones.</li>
+<li><strong>Si la excursión no incluye la entrada:</strong> sumá CLP 32.400 por día.</li>
+</ul>
+<p>Para dormir antes y después, mirá el <a href="https://www.booking.com/city/cl/puerto-natales.html">alojamiento en Puerto Natales en Booking</a>. Y si querés comparar con el resto del año, en la <a href="/blog/alojamiento-en-torres-del-paine-guia-completa.html">guía de alojamiento en Torres del Paine</a> están las zonas para dormir.</p>
+
+<h2>Si cruzás desde Argentina</h2>
+<p>Chile controla con mucho rigor los productos de origen animal y vegetal: no lleves frutas, verduras, carnes, fiambres, lácteos, miel ni semillas, y declará todo en el formulario del SAG. Llevá snacks envasados para los días de trekking. El paso a paso del cruce está en la <a href="/blog/como-cruzar-de-el-calafate-a-torres-del-paine.html">guía para ir de El Calafate a Torres del Paine</a>.</p>
+
+<h2>Consejos prácticos</h2>
+<ul>
+<li><strong>Probá los microcrampones antes:</strong> ponételos en casa con tus botas para ver que ajusten bien.</li>
+<li><strong>Arrancá temprano:</strong> con el último ingreso a Base Torres a las 9:00 y el mirador cerrando a las 14:00, no hay margen.</li>
+<li><strong>Dejá días de margen:</strong> una nevada puede cerrar un sendero varios días.</li>
+<li><strong>Revisá el reglamento del año:</strong> CONAF lo publica en otoño en el sitio del parque, y cambia de un invierno a otro.</li>
+<li><strong>Contratá un seguro de viaje</strong> que cubra trekking.</li>
+<li><strong>Mirá la lista general:</strong> para el resto del viaje, la <a href="/blog/que-llevar-a-la-patagonia.html">lista de qué llevar a la Patagonia</a>; y si dudás entre estaciones, <a href="/blog/cuando-viajar-a-la-patagonia.html">cuándo viajar a la Patagonia</a>.</li>
+</ul>
+
+<h2>Preguntas frecuentes</h2>
+<h3>¿Torres del Paine está abierto en invierno?</h3>
+<p>Sí. Las porterías abren de 8:00 a 18:30 de mayo a septiembre, pero el Circuito O cierra todo el invierno y en 2026 la W cerró en junio y julio.</p>
+<h3>¿Se puede ir a la base de las Torres en invierno sin guía?</h3>
+<p>No mientras rija el reglamento de invierno: Base Torres, la W y el Mirador Ferrier solo se recorren con guía acreditado.</p>
+<h3>¿Son obligatorios los microcrampones?</h3>
+<p>Sí. El reglamento exige microcrampones o crampones, además de bastones, linterna frontal, polainas y botas de caña alta.</p>
+<h3>¿Cuánto frío hace?</h3>
+<p>En pleno invierno, mínimas de unos -3 a 0 °C y máximas de 5 a 8 °C, con días de hasta -7 °C.</p>
+<h3>¿Puedo hacer la W en invierno?</h3>
+<p>Solo con guía y cuando está abierta. Hay programas guiados de invierno de 6 días; si querés hacerla por tu cuenta, el momento es de octubre a abril (mirá la <a href="/blog/circuito-w-torres-del-paine.html">guía del Circuito W</a>).</p>
+
+<h3>Fuentes</h3>
+<p class="article-sources">Reglas de invierno, senderos, horarios, equipo obligatorio, registro, cierres por nieve y navegaciones: <a href="https://parquetorresdelpaine.cl/wp-content/uploads/2026/06/Reglamento-para-actividades-turaisticas-en-condiciones-invernales-PNTP_Junio-2026.pdf" rel="nofollow noopener" target="_blank">Reglamento invernal del Parque Nacional Torres del Paine (CONAF, junio de 2026)</a>. Horario de porterías, venta de entradas y entradas 2027: <a href="https://www.pasesparques.cl/en/torres-del-paine-300/parque-nacional-torres-del-paine-3412" rel="nofollow noopener" target="_blank">Pases Parques (CONAF)</a>. Valores de entrada: <a href="https://chile.travel/blog/torres-del-paine-como-llegar-y-donde-alojar-para-disfrutar-sus-paisajes-2/" rel="nofollow noopener" target="_blank">Chile.travel</a> (actualizado en mayo de 2026). Cierre de la W en junio y julio de 2026: <a href="https://www.theclinic.cl/2026/05/25/conaf-anuncia-cierre-temporal-del-circuito-w-en-torres-del-paine-y-las-navegaciones-en-lagos-pehoe-y-grey-por-temporada-de-invierno/" rel="nofollow noopener" target="_blank">The Clinic</a>. Clima: <a href="https://www.ecocamp.travel/en/weather-in-torres-del-paine" rel="nofollow noopener" target="_blank">EcoCamp Patagonia</a>. Programas y precios de invierno: <a href="https://torresdelpaine.com/en/programs/winter-programs" rel="nofollow noopener" target="_blank">torresdelpaine.com</a>. Temporada del Hotel Las Torres: <a href="https://helpcenter.lastorres.com/en/help-center-las-torres-patagonia/best-times-of-year-to-visit" rel="nofollow noopener" target="_blank">Las Torres Patagonia</a>. Consultado en diciembre de 2026.</p>
+
+=== en
+title: What to pack for Torres del Paine in winter: gear list, clothing and CONAF rules
+meta: What to pack for Torres del Paine in winter: required gear (microspikes, poles, headlamp), layers, mandatory guides, trail hours and which trails are open.
+excerpt: The clothing and gear list for visiting Torres del Paine from May to September, including the equipment CONAF requires on the trails. Plus which trails open, where you need a guide and what it costs.
+category: Practical tips
+read_time: 10
+---
+<p class="article-updated"><strong>Information updated in December 2026.</strong> The winter rules are those of CONAF's regulation for the 2026 winter season (June 2026), the latest published. CONAF issues a new one every autumn: check the 2027 rules before you travel. Prices in Chilean pesos (CLP). Sources are listed at the end.</p>
+
+<h2>What winter is like in Torres del Paine</h2>
+<p>For CONAF, the park's winter season runs from May to September, and the winter regulation applies, as a reference, from May 1 to August 30 (in 2026 it started early, on April 27, because of the weather). It is a different park: fewer people, snowy mountains, still lakes and low light that is great for photos. It is also more demanding: snow and ice on the trails, fewer daylight hours and fewer services.</p>
+<ul>
+<li><strong>Temperature:</strong> lows of about -3 to 0 °C (27-32 °F) and highs of 5 to 8 °C (41-46 °F) in June, July and August. It can drop to -7 °C (19 °F).</li>
+<li><strong>Daylight:</strong> between 8 and 12 hours a day depending on the month, with the minimum in June and July.</li>
+<li><strong>Wind:</strong> usually milder than in spring and summer, but snowstorms with poor visibility happen.</li>
+<li><strong>Services:</strong> many lodges and services close; Hotel Las Torres, for example, opens from October to April.</li>
+</ul>
+
+<h2>Key facts at a glance</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Item</th><th>Details (winter 2026)</th></tr></thead>
+<tbody>
+<tr><td>Park gate hours</td><td>8:00 to 18:30 (May to September)</td></tr>
+<tr><td>Accredited guide required</td><td>W Trek, Base Torres, Mirador Ferrier and Portería Sarmiento – Laguna Amarga</td></tr>
+<tr><td>Closed all winter</td><td>O Circuit (Paine Massif) and the Campamento Torres – Campamento Japonés section</td></tr>
+<tr><td>W Trek</td><td>Closed in June and July 2026</td></tr>
+<tr><td>Required gear</td><td>Microspikes or crampons, poles, headlamp, sunglasses, gloves, high-ankle boots, gaiters and warm, waterproof clothing</td></tr>
+<tr><td>Entry (foreign adult)</td><td>CLP 32,400 per day; CLP 48,500 for 2 to 10 days</td></tr>
+<tr><td>Where to buy</td><td>Online only, on Pases Parques (CONAF)</td></tr>
+</tbody>
+</table></div>
+
+<h2>The gear CONAF requires on the trails</h2>
+<p>The winter regulation sets minimum equipment for hiking the trails. Without it, you can be turned away:</p>
+<ol>
+<li><strong>Microspikes or crampons:</strong> they fit over your boots and grip hard snow and ice. This is the item people forget most.</li>
+<li><strong>Trekking poles:</strong> for balance on snowy descents.</li>
+<li><strong>Headlamp:</strong> with so few daylight hours, any delay means hiking in the dark.</li>
+<li><strong>Sunglasses:</strong> snow reflects a lot of light.</li>
+<li><strong>Gloves.</strong></li>
+<li><strong>High-ankle hiking boots:</strong> waterproof and already broken in.</li>
+<li><strong>Gaiters:</strong> they keep snow out of your boots.</li>
+<li><strong>Warm, waterproof clothing.</strong></li>
+</ol>
+<p>If you join a guided tour, ask what gear is included: some winter programs provide poles, crampons and gaiters, and the guide checks everything before setting off.</p>
+
+<h2>Clothing list by layers</h2>
+<p>The rule is the same as anywhere in Patagonia, but in winter each layer needs to be warmer. Avoid cotton, which dries slowly and chills you.</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Item</th><th>How many</th><th>What for</th></tr></thead>
+<tbody>
+<tr><td>Long-sleeve base layer (synthetic or merino)</td><td>3 or 4</td><td>First layer, wicks sweat</td></tr>
+<tr><td>Thermal leggings</td><td>2</td><td>Under your hiking pants</td></tr>
+<tr><td>Fleece</td><td>1 or 2</td><td>Mid layer</td></tr>
+<tr><td>Thick down or synthetic jacket</td><td>1</td><td>For stops and viewpoints</td></tr>
+<tr><td>Waterproof, windproof jacket with hood</td><td>1</td><td>Outer layer against snow and wind</td></tr>
+<tr><td>Waterproof pants</td><td>1</td><td>Essential in practice: snow gets you wet</td></tr>
+<tr><td>Hiking pants</td><td>2</td><td>For walking</td></tr>
+<tr><td>Hat, neck gaiter and gloves</td><td>Liner gloves + waterproof gloves</td><td>Liners let you take photos without freezing</td></tr>
+<tr><td>Thick hiking socks</td><td>4 pairs</td><td>Always keep a dry pair in your pack</td></tr>
+</tbody>
+</table></div>
+
+<h2>What to carry in your daypack</h2>
+<ul>
+<li>A 25 to 30 liter pack with a rain cover.</li>
+<li>A thermos with a hot drink, plus water: you drink less in the cold but still dehydrate.</li>
+<li>Food for the whole day: in winter, don't count on buying anything along the way.</li>
+<li>A power bank: the cold drains phones fast. Keep yours close to your body.</li>
+<li>Sunscreen, lip balm and sunglasses.</li>
+<li>A basic first-aid kit and blister plasters.</li>
+<li>A spare dry layer in a bag.</li>
+<li>A bag to carry all your trash back out.</li>
+</ul>
+
+<h2>Which trails you can hike in winter</h2>
+<p>CONAF sets a latest entry time for each trail and a closing time for each viewpoint. If you reach the checkpoint late, you will be sent back. These are the hours in the 2026 winter regulation:</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Trail</th><th>Latest entry</th><th>Closes</th><th>Guide?</th></tr></thead>
+<tbody>
+<tr><td>Laguna Amarga – Base Torres</td><td>9:00</td><td>14:00 at the viewpoint</td><td>Required</td></tr>
+<tr><td>Guardería Pingo – Mirador Ferrier</td><td>11:00</td><td>14:00 at the viewpoint</td><td>Required</td></tr>
+<tr><td>W: Administración – Paine Grande</td><td>10:00</td><td>—</td><td>Required</td></tr>
+<tr><td>W: Paine Grande – Refugio Grey</td><td>13:00</td><td>—</td><td>Required</td></tr>
+<tr><td>W: Paine Grande – Campamento Italiano</td><td>10:00</td><td>—</td><td>Required</td></tr>
+<tr><td>Puente Weber – Laguna Verde</td><td>10:00</td><td>13:00</td><td>—</td></tr>
+<tr><td>Playa Grey</td><td>14:00</td><td>17:00</td><td>—</td></tr>
+<tr><td>Mirador Cuernos</td><td>14:00</td><td>16:00</td><td>—</td></tr>
+<tr><td>Mirador Cóndor</td><td>13:00</td><td>16:00</td><td>—</td></tr>
+<tr><td>Salto Grande</td><td>15:00</td><td>17:00</td><td>—</td></tr>
+</tbody>
+</table></div>
+<p>You must register before setting off: for Base Torres, at Portería Laguna Amarga; for Ferrier, at Guardería Pingo; for the W, at the Administration Center, Guardería Pingo, the Villa Monzino information center or the park gates. The short viewpoint trails (Salto Grande, Mirador Cuernos, Mirador Cóndor, Playa Grey) are the best way to see the park by car or on a full-day tour.</p>
+
+<h3>When trails close because of snow</h3>
+<p>The regulation closes the W when there is more than 25 cm of snow at Campamento Italiano or more than 30 cm at Mirador Francés, and Base Torres when there is 50 cm or more at Laguna Amarga or 60 cm or more at the Campamento Torres crossing. Trails also close during a weather front lasting more than two days with a SENAPRED alert. That is why it pays to keep one or two spare days.</p>
+
+<h3>Boat trips in winter</h3>
+<p>During winter 2026, the Lake Pehoé catamaran ran only twice a month (on the 15th and 30th), and the Grey III ran on Mondays, Wednesdays and Saturdays, with limited service while the W was closed. If your plan depends on a boat, check the schedule before booking anything else.</p>
+
+<h2>Why you need a guide</h2>
+<p>Since 2024, CONAF has required an accredited guide on the longer trails in winter. In 2026 the rule started on April 27, and in June and July the W was closed: CONAF cited the difficulty of keeping visitors safe with snow, low temperatures and reduced services. Each guide can take up to 4 people on a trek. In practice, the easiest way to see the Towers in winter is a full-day tour or a multi-day program from Puerto Natales. You can compare options among the <a href="https://www.getyourguide.com/torres-del-paine-l177394/">Torres del Paine tours on GetYourGuide</a>.</p>
+
+<h2>Park entry fees</h2>
+<p>Tickets are sold online only, on Pases Parques, CONAF's official platform. They are not sold at the gates and cannot be changed or refunded. These are the fees under the system in force since May 1, 2026:</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Category</th><th>Daily ticket</th><th>2 to 10 days</th></tr></thead>
+<tbody>
+<tr><td>Foreigners aged 18 to 59</td><td>CLP 32,400</td><td>CLP 48,500</td></tr>
+<tr><td>Foreigners aged 60+</td><td>CLP 32,400</td><td>CLP 48,500</td></tr>
+<tr><td>Foreigners aged 13 to 17</td><td>CLP 16,600</td><td>CLP 48,500</td></tr>
+<tr><td>Chileans and residents aged 18 to 59</td><td>CLP 9,400</td><td>CLP 14,200</td></tr>
+<tr><td>Children under 12</td><td>Free</td><td>Free</td></tr>
+</tbody>
+</table></div>
+<p>CONAF adjusts fees every year in line with inflation (CPI) and opens 2027 ticket sales in December 2026 with the new prices: check them when you buy. If you book a tour, ask whether park entry is included.</p>
+
+<h2>Sample budget per person</h2>
+<p>Prices published by a Puerto Natales operator for the 2026 winter season, for foreign visitors. Use them as a reference and compare before booking.</p>
+<ul>
+<li><strong>Full-day viewpoint tour:</strong> from USD 69, with guide and transport.</li>
+<li><strong>Full day with the Base Torres trek:</strong> from USD 166, with guide and transport.</li>
+<li><strong>4-day, 3-night winter program from Puerto Natales:</strong> from USD 840 in a double room. Includes lodging, a viewpoint day, the Base Torres trek with a bilingual guide, park and Milodón Cave entry, and poles and crampons.</li>
+<li><strong>If your tour doesn't include park entry:</strong> add CLP 32,400 per day.</li>
+</ul>
+<p>For the nights before and after, see <a href="https://www.booking.com/city/cl/puerto-natales.html">accommodation in Puerto Natales on Booking</a>. To compare with the rest of the year, our <a href="/en/blog/alojamiento-en-torres-del-paine-guia-completa.html">Torres del Paine accommodation guide</a> covers where to stay.</p>
+
+<h2>If you are crossing from Argentina</h2>
+<p>Chile is very strict about animal and plant products: don't bring fruit, vegetables, meat, cold cuts, dairy, honey or seeds, and declare everything on the SAG form. Pack sealed snacks for your hiking days. The step-by-step crossing is in our <a href="/en/blog/como-cruzar-de-el-calafate-a-torres-del-paine.html">guide to getting from El Calafate to Torres del Paine</a>.</p>
+
+<h2>Practical tips</h2>
+<ul>
+<li><strong>Test your microspikes first:</strong> try them on at home with your boots to make sure they fit.</li>
+<li><strong>Start early:</strong> with the last Base Torres entry at 9:00 and the viewpoint closing at 14:00, there is no slack.</li>
+<li><strong>Keep spare days:</strong> one snowfall can close a trail for several days.</li>
+<li><strong>Check the year's regulation:</strong> CONAF publishes it in autumn on the park's website, and it changes from one winter to the next.</li>
+<li><strong>Get travel insurance</strong> that covers hiking.</li>
+<li><strong>See the general list:</strong> for the rest of your trip, our <a href="/en/blog/que-llevar-a-la-patagonia.html">Patagonia packing list</a>; and if you are torn between seasons, <a href="/en/blog/cuando-viajar-a-la-patagonia.html">when to visit Patagonia</a>.</li>
+</ul>
+
+<h2>FAQ</h2>
+<h3>Is Torres del Paine open in winter?</h3>
+<p>Yes. The gates open from 8:00 to 18:30 from May to September, but the O Circuit closes all winter and in 2026 the W closed in June and July.</p>
+<h3>Can I hike to the base of the Towers in winter without a guide?</h3>
+<p>Not while the winter regulation applies: Base Torres, the W and Mirador Ferrier can only be hiked with an accredited guide.</p>
+<h3>Are microspikes mandatory?</h3>
+<p>Yes. The regulation requires microspikes or crampons, plus poles, a headlamp, gaiters and high-ankle boots.</p>
+<h3>How cold does it get?</h3>
+<p>In midwinter, lows of about -3 to 0 °C and highs of 5 to 8 °C, with days down to -7 °C.</p>
+<h3>Can I do the W in winter?</h3>
+<p>Only with a guide and when it is open. There are 6-day guided winter programs; to do it independently, go from October to April (see our <a href="/en/blog/circuito-w-torres-del-paine.html">W Trek guide</a>).</p>
+
+<h3>Sources</h3>
+<p class="article-sources">Winter rules, trails, hours, required gear, registration, snow closures and boat trips: <a href="https://parquetorresdelpaine.cl/wp-content/uploads/2026/06/Reglamento-para-actividades-turaisticas-en-condiciones-invernales-PNTP_Junio-2026.pdf" rel="nofollow noopener" target="_blank">Torres del Paine National Park winter regulation (CONAF, June 2026)</a>. Gate hours, ticket sales and 2027 tickets: <a href="https://www.pasesparques.cl/en/torres-del-paine-300/parque-nacional-torres-del-paine-3412" rel="nofollow noopener" target="_blank">Pases Parques (CONAF)</a>. Entry fees: <a href="https://chile.travel/blog/torres-del-paine-como-llegar-y-donde-alojar-para-disfrutar-sus-paisajes-2/" rel="nofollow noopener" target="_blank">Chile.travel</a> (updated May 2026). W closure in June and July 2026: <a href="https://www.theclinic.cl/2026/05/25/conaf-anuncia-cierre-temporal-del-circuito-w-en-torres-del-paine-y-las-navegaciones-en-lagos-pehoe-y-grey-por-temporada-de-invierno/" rel="nofollow noopener" target="_blank">The Clinic</a>. Weather: <a href="https://www.ecocamp.travel/en/weather-in-torres-del-paine" rel="nofollow noopener" target="_blank">EcoCamp Patagonia</a>. Winter programs and prices: <a href="https://torresdelpaine.com/en/programs/winter-programs" rel="nofollow noopener" target="_blank">torresdelpaine.com</a>. Hotel Las Torres season: <a href="https://helpcenter.lastorres.com/en/help-center-las-torres-patagonia/best-times-of-year-to-visit" rel="nofollow noopener" target="_blank">Las Torres Patagonia</a>. Checked in December 2026.</p>
+
+=== pt
+title: O que levar para Torres del Paine no inverno: lista de equipamento, roupas e regras da CONAF
+meta: O que levar para Torres del Paine no inverno: equipamento obrigatório (microcrampons, bastões, lanterna), roupas em camadas, guia obrigatório e trilhas abertas.
+excerpt: A lista de roupas e equipamento para visitar Torres del Paine de maio a setembro, com o que a CONAF exige para entrar nas trilhas. E também quais trilhas abrem, onde é preciso guia e quanto custa.
+category: Dicas práticas
+read_time: 10
+---
+<p class="article-updated"><strong>Informações atualizadas em dezembro de 2026.</strong> As regras de inverno são as do regulamento da CONAF para a temporada de inverno de 2026 (junho de 2026), o último publicado. A CONAF publica um novo a cada outono: confira o de 2027 antes de viajar. Preços em pesos chilenos (CLP). As fontes estão no final.</p>
+
+<h2>Como é o inverno em Torres del Paine</h2>
+<p>Para a CONAF, a temporada de inverno do parque vai de maio a setembro, e o regulamento de inverno vale, como referência, de 1º de maio a 30 de agosto (em 2026 começou antes, em 27 de abril, por causa do clima). É outro parque: menos gente, montanhas nevadas, lagos calmos e uma luz baixa ótima para fotos. Também é mais exigente: há neve e gelo nas trilhas, menos horas de luz e menos serviços.</p>
+<ul>
+<li><strong>Temperatura:</strong> mínimas de cerca de -3 a 0 °C e máximas de 5 a 8 °C em junho, julho e agosto. Pode chegar a -7 °C.</li>
+<li><strong>Luz:</strong> entre 8 e 12 horas de luz por dia, conforme o mês. Junho e julho têm o mínimo.</li>
+<li><strong>Vento:</strong> costuma ser mais fraco que na primavera e no verão, mas há tempestades de neve com pouca visibilidade.</li>
+<li><strong>Serviços:</strong> muitas hospedagens e serviços fecham; o Hotel Las Torres, por exemplo, funciona de outubro a abril.</li>
+</ul>
+
+<h2>O essencial num relance</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Item</th><th>Detalhe (inverno de 2026)</th></tr></thead>
+<tbody>
+<tr><td>Horário das portarias</td><td>8h às 18h30 (maio a setembro)</td></tr>
+<tr><td>Guia credenciado obrigatório</td><td>Trilha W, Base Torres, Mirador Ferrier e Portería Sarmiento – Laguna Amarga</td></tr>
+<tr><td>Fechados o inverno todo</td><td>Circuito O (Maciço Paine) e trecho Campamento Torres – Campamento Japonés</td></tr>
+<tr><td>Circuito W</td><td>Fechado em junho e julho de 2026</td></tr>
+<tr><td>Equipamento obrigatório</td><td>Microcrampons ou crampons, bastões, lanterna de cabeça, óculos, luvas, botas de cano alto, polainas e roupa quente e impermeável</td></tr>
+<tr><td>Entrada (adulto estrangeiro)</td><td>CLP 32.400 por dia; CLP 48.500 de 2 a 10 dias</td></tr>
+<tr><td>Onde comprar</td><td>Somente pela internet, no Pases Parques (CONAF)</td></tr>
+</tbody>
+</table></div>
+
+<h2>O equipamento que a CONAF exige para entrar</h2>
+<p>O regulamento de inverno define um equipamento mínimo para percorrer as trilhas. Sem ele, a entrada pode ser negada:</p>
+<ol>
+<li><strong>Microcrampons ou crampons:</strong> são presos sobre a bota e dão aderência na neve dura e no gelo. É o item mais esquecido.</li>
+<li><strong>Bastões de caminhada:</strong> dão equilíbrio nas descidas com neve.</li>
+<li><strong>Lanterna de cabeça:</strong> com poucas horas de luz, qualquer atraso deixa você caminhando no escuro.</li>
+<li><strong>Óculos de sol:</strong> a neve reflete muita luz.</li>
+<li><strong>Luvas.</strong></li>
+<li><strong>Botas de trekking de cano alto:</strong> impermeáveis e já amaciadas.</li>
+<li><strong>Polainas:</strong> evitam que a neve entre na bota.</li>
+<li><strong>Roupa quente e impermeável.</strong></li>
+</ol>
+<p>Se você for com um passeio guiado, pergunte que equipamento está incluído: alguns programas de inverno fornecem bastões, crampons e polainas, e o guia confere tudo antes de sair.</p>
+
+<h2>Lista de roupas em camadas</h2>
+<p>A regra é a mesma de toda a Patagônia, mas no inverno cada camada precisa esquentar mais. Evite algodão, que demora para secar e esfria.</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Peça</th><th>Quantidade</th><th>Para quê</th></tr></thead>
+<tbody>
+<tr><td>Camiseta térmica de manga longa (sintética ou merino)</td><td>3 ou 4</td><td>Primeira camada, tira o suor da pele</td></tr>
+<tr><td>Legging ou calça térmica</td><td>2</td><td>Por baixo da calça de trekking</td></tr>
+<tr><td>Fleece</td><td>1 ou 2</td><td>Camada intermediária</td></tr>
+<tr><td>Jaqueta de pluma ou sintética grossa</td><td>1</td><td>Para as paradas e os mirantes</td></tr>
+<tr><td>Jaqueta impermeável e corta-vento com capuz</td><td>1</td><td>Camada externa, contra neve e vento</td></tr>
+<tr><td>Calça impermeável</td><td>1</td><td>Indispensável na prática: a neve molha</td></tr>
+<tr><td>Calça de trekking</td><td>2</td><td>Para caminhar</td></tr>
+<tr><td>Gorro, gola e luvas</td><td>Luvas finas + luvas impermeáveis</td><td>As finas para fotografar sem congelar</td></tr>
+<tr><td>Meias grossas de trekking</td><td>4 pares</td><td>Sempre um par seco na mochila</td></tr>
+</tbody>
+</table></div>
+
+<h2>O que levar na mochila de ataque</h2>
+<ul>
+<li>Mochila de 25 a 30 litros com capa de chuva.</li>
+<li>Garrafa térmica com bebida quente e água: no frio se bebe pouco, mas a desidratação acontece igual.</li>
+<li>Comida para o dia todo: no inverno, não conte com comprar nada no caminho.</li>
+<li>Carregador portátil: o frio descarrega o celular rápido. Guarde-o perto do corpo.</li>
+<li>Protetor solar, protetor labial e óculos.</li>
+<li>Kit básico de primeiros socorros e curativos para bolhas.</li>
+<li>Uma camada extra seca dentro de um saco.</li>
+<li>Um saco para trazer todo o seu lixo de volta.</li>
+</ul>
+
+<h2>Quais trilhas dá para fazer no inverno</h2>
+<p>A CONAF define para cada trilha um horário máximo de entrada e um horário de fechamento do mirante. Se você chegar atrasado ao posto de controle, terá de voltar. Estes são os horários do regulamento de inverno de 2026:</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Trilha</th><th>Última entrada</th><th>Fechamento</th><th>Guia?</th></tr></thead>
+<tbody>
+<tr><td>Laguna Amarga – Base Torres</td><td>9h</td><td>14h no mirante</td><td>Obrigatório</td></tr>
+<tr><td>Guardería Pingo – Mirador Ferrier</td><td>11h</td><td>14h no mirante</td><td>Obrigatório</td></tr>
+<tr><td>W: Administración – Paine Grande</td><td>10h</td><td>—</td><td>Obrigatório</td></tr>
+<tr><td>W: Paine Grande – Refugio Grey</td><td>13h</td><td>—</td><td>Obrigatório</td></tr>
+<tr><td>W: Paine Grande – Campamento Italiano</td><td>10h</td><td>—</td><td>Obrigatório</td></tr>
+<tr><td>Puente Weber – Laguna Verde</td><td>10h</td><td>13h</td><td>—</td></tr>
+<tr><td>Playa Grey</td><td>14h</td><td>17h</td><td>—</td></tr>
+<tr><td>Mirador Cuernos</td><td>14h</td><td>16h</td><td>—</td></tr>
+<tr><td>Mirador Cóndor</td><td>13h</td><td>16h</td><td>—</td></tr>
+<tr><td>Salto Grande</td><td>15h</td><td>17h</td><td>—</td></tr>
+</tbody>
+</table></div>
+<p>Antes de sair é preciso se registrar: para Base Torres, na Portería Laguna Amarga; para Ferrier, na Guardería Pingo; para o W, na Sede Administrativa, na Guardería Pingo, no centro de informações de Villa Monzino ou nas portarias. As trilhas curtas de mirantes (Salto Grande, Mirador Cuernos, Mirador Cóndor, Playa Grey) são a melhor opção para conhecer o parque de carro ou num passeio de dia inteiro.</p>
+
+<h3>Quando as trilhas fecham por neve</h3>
+<p>O regulamento fecha o W com mais de 25 cm de neve no Campamento Italiano ou mais de 30 cm no Mirador Francés, e a Base Torres com 50 cm ou mais em Laguna Amarga ou 60 cm ou mais na travessia do Campamento Torres. As trilhas também fecham diante de uma frente de mau tempo de mais de dois dias com alerta do SENAPRED. Por isso vale deixar um ou dois dias de folga.</p>
+
+<h3>Navegações no inverno</h3>
+<p>No inverno de 2026, o catamarã do lago Pehoé saiu só duas vezes por mês (nos dias 15 e 30), e o Grey III, às segundas, quartas e sábados, com serviço limitado enquanto o W esteve fechado. Se o seu plano depende de um barco, confirme o calendário antes de reservar o resto.</p>
+
+<h2>Por que é preciso guia</h2>
+<p>Desde 2024, a CONAF exige no inverno guia credenciado nas trilhas mais longas. Em 2026 a regra começou em 27 de abril, e em junho e julho o W ficou fechado: a CONAF citou a dificuldade de garantir a segurança dos visitantes com neve, baixas temperaturas e serviços reduzidos. Cada guia pode levar até 4 pessoas num trekking. Na prática, o jeito mais simples de conhecer as Torres no inverno é um passeio de dia inteiro ou um programa de vários dias saindo de Puerto Natales. Compare opções entre os <a href="https://www.getyourguide.com/torres-del-paine-l177394/">passeios em Torres del Paine no GetYourGuide</a>.</p>
+
+<h2>Entrada do parque</h2>
+<p>É vendida somente pela internet, no Pases Parques, a plataforma oficial da CONAF. Não é vendida nas portarias e não tem trocas nem reembolsos. Estes são os valores do sistema em vigor desde 1º de maio de 2026:</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Categoria</th><th>Entrada diária</th><th>2 a 10 dias</th></tr></thead>
+<tbody>
+<tr><td>Estrangeiros de 18 a 59 anos</td><td>CLP 32.400</td><td>CLP 48.500</td></tr>
+<tr><td>Estrangeiros com 60 anos ou mais</td><td>CLP 32.400</td><td>CLP 48.500</td></tr>
+<tr><td>Estrangeiros de 13 a 17 anos</td><td>CLP 16.600</td><td>CLP 48.500</td></tr>
+<tr><td>Chilenos e residentes de 18 a 59 anos</td><td>CLP 9.400</td><td>CLP 14.200</td></tr>
+<tr><td>Menores de 12 anos</td><td>Grátis</td><td>Grátis</td></tr>
+</tbody>
+</table></div>
+<p>A CONAF reajusta a entrada todo ano pela inflação (IPC) e abre em dezembro de 2026 a venda das entradas 2027 com os valores novos: confira ao comprar. Se contratar um passeio, pergunte se a entrada está incluída.</p>
+
+<h2>Exemplo de orçamento por pessoa</h2>
+<p>Preços publicados por uma operadora de Puerto Natales para a temporada de inverno de 2026, para estrangeiros. Servem de referência; compare antes de reservar.</p>
+<ul>
+<li><strong>Dia inteiro pelos mirantes:</strong> a partir de USD 69, com guia e transporte.</li>
+<li><strong>Dia inteiro com trekking à Base Torres:</strong> a partir de USD 166, com guia e transporte.</li>
+<li><strong>Programa de inverno de 4 dias e 3 noites saindo de Puerto Natales:</strong> a partir de USD 840 em quarto duplo. Inclui hospedagem, um dia de mirantes, o trekking à Base Torres com guia bilíngue, a entrada do parque e da Cueva del Milodón, e os bastões e crampons.</li>
+<li><strong>Se o passeio não incluir a entrada:</strong> some CLP 32.400 por dia.</li>
+</ul>
+<p>Para as noites antes e depois, veja a <a href="https://www.booking.com/city/cl/puerto-natales.html">hospedagem em Puerto Natales no Booking</a>. Para comparar com o resto do ano, o <a href="/pt/blog/alojamiento-en-torres-del-paine-guia-completa.html">guia de hospedagem em Torres del Paine</a> mostra onde ficar.</p>
+
+<h2>Se você vem da Argentina</h2>
+<p>O Chile controla com muito rigor os produtos de origem animal e vegetal: não leve frutas, verduras, carnes, frios, laticínios, mel nem sementes, e declare tudo no formulário do SAG. Leve lanches embalados para os dias de trilha. O passo a passo da travessia está no <a href="/pt/blog/como-cruzar-de-el-calafate-a-torres-del-paine.html">guia para ir de El Calafate a Torres del Paine</a>.</p>
+
+<h2>Dicas práticas</h2>
+<ul>
+<li><strong>Teste os microcrampons antes:</strong> coloque-os em casa com as suas botas para ver se encaixam bem.</li>
+<li><strong>Saia cedo:</strong> com a última entrada na Base Torres às 9h e o mirante fechando às 14h, não há folga.</li>
+<li><strong>Deixe dias de folga:</strong> uma nevasca pode fechar uma trilha por vários dias.</li>
+<li><strong>Confira o regulamento do ano:</strong> a CONAF o publica no outono no site do parque, e ele muda de um inverno para outro.</li>
+<li><strong>Faça um seguro viagem</strong> que cubra trekking.</li>
+<li><strong>Veja a lista geral:</strong> para o resto da viagem, a <a href="/pt/blog/que-llevar-a-la-patagonia.html">lista do que levar para a Patagônia</a>; e se estiver em dúvida entre estações, <a href="/pt/blog/cuando-viajar-a-la-patagonia.html">quando viajar para a Patagônia</a>.</li>
+</ul>
+
+<h2>Perguntas frequentes</h2>
+<h3>Torres del Paine abre no inverno?</h3>
+<p>Sim. As portarias abrem das 8h às 18h30 de maio a setembro, mas o Circuito O fecha o inverno todo e em 2026 o W fechou em junho e julho.</p>
+<h3>Dá para ir à base das Torres no inverno sem guia?</h3>
+<p>Não enquanto vigorar o regulamento de inverno: Base Torres, o W e o Mirador Ferrier só podem ser percorridos com guia credenciado.</p>
+<h3>Os microcrampons são obrigatórios?</h3>
+<p>Sim. O regulamento exige microcrampons ou crampons, além de bastões, lanterna de cabeça, polainas e botas de cano alto.</p>
+<h3>Quanto frio faz?</h3>
+<p>No auge do inverno, mínimas de cerca de -3 a 0 °C e máximas de 5 a 8 °C, com dias de até -7 °C.</p>
+<h3>Dá para fazer o W no inverno?</h3>
+<p>Só com guia e quando está aberto. Há programas guiados de inverno de 6 dias; para fazer por conta própria, a época é de outubro a abril (veja o <a href="/pt/blog/circuito-w-torres-del-paine.html">guia do Circuito W</a>).</p>
+
+<h3>Fontes</h3>
+<p class="article-sources">Regras de inverno, trilhas, horários, equipamento obrigatório, registro, fechamentos por neve e navegações: <a href="https://parquetorresdelpaine.cl/wp-content/uploads/2026/06/Reglamento-para-actividades-turaisticas-en-condiciones-invernales-PNTP_Junio-2026.pdf" rel="nofollow noopener" target="_blank">Regulamento de inverno do Parque Nacional Torres del Paine (CONAF, junho de 2026)</a>. Horário das portarias, venda de entradas e entradas 2027: <a href="https://www.pasesparques.cl/en/torres-del-paine-300/parque-nacional-torres-del-paine-3412" rel="nofollow noopener" target="_blank">Pases Parques (CONAF)</a>. Valores da entrada: <a href="https://chile.travel/blog/torres-del-paine-como-llegar-y-donde-alojar-para-disfrutar-sus-paisajes-2/" rel="nofollow noopener" target="_blank">Chile.travel</a> (atualizado em maio de 2026). Fechamento do W em junho e julho de 2026: <a href="https://www.theclinic.cl/2026/05/25/conaf-anuncia-cierre-temporal-del-circuito-w-en-torres-del-paine-y-las-navegaciones-en-lagos-pehoe-y-grey-por-temporada-de-invierno/" rel="nofollow noopener" target="_blank">The Clinic</a>. Clima: <a href="https://www.ecocamp.travel/en/weather-in-torres-del-paine" rel="nofollow noopener" target="_blank">EcoCamp Patagonia</a>. Programas e preços de inverno: <a href="https://torresdelpaine.com/en/programs/winter-programs" rel="nofollow noopener" target="_blank">torresdelpaine.com</a>. Temporada do Hotel Las Torres: <a href="https://helpcenter.lastorres.com/en/help-center-las-torres-patagonia/best-times-of-year-to-visit" rel="nofollow noopener" target="_blank">Las Torres Patagonia</a>. Consultado em dezembro de 2026.</p>
