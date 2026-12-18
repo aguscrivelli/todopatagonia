@@ -1,0 +1,78 @@
+{
+  "title": "Punta Arenas: the city on the Strait of Magellan",
+  "meta_description": "Punta Arenas guide: penguins on Magdalena Island and at Seno Otway, Fuerte Bulnes, museums, how to get there and how to use it as a base.",
+  "hero_subtitle": "A port city on the Strait of Magellan, gateway to penguin colonies, fjords and Tierra del Fuego.",
+  "photo_alt": "View of Punta Arenas on the Strait of Magellan",
+  "why_visit": [
+    {
+      "emoji": "🐧",
+      "title": "Magellanic penguins",
+      "text": "In season, boat trips to Magdalena Island and tours to the Seno Otway penguin colony leave from the city."
+    },
+    {
+      "emoji": "⚓",
+      "title": "History of the strait",
+      "text": "Founded in 1848, the city keeps mansions, museums and a historic cemetery that tell the story of its maritime and sheep-farming boom."
+    },
+    {
+      "emoji": "🧭",
+      "title": "A base for Magallanes",
+      "text": "It is the main air gateway to Chile's far south, close to Puerto Natales, Torres del Paine and Tierra del Fuego."
+    }
+  ],
+  "activities": [
+    {
+      "title": "Plaza Muñoz Gamero and downtown",
+      "text": "Downtown is easy to explore on foot: the main square, early twentieth-century mansions and the waterfront along the strait."
+    },
+    {
+      "title": "Magdalena Island",
+      "text": "A boat ride of about two hours each way takes you to the Los Pingüinos Natural Monument, where the visit on the island lasts around an hour along a marked trail."
+    },
+    {
+      "title": "Seno Otway penguin colony",
+      "text": "About 65 km from the city, with boardwalks to watch the Magellanic penguin colony in season."
+    },
+    {
+      "title": "Fuerte Bulnes and Puerto del Hambre",
+      "text": "About 55 km south along the coast, you'll find the reconstruction of the fort founded in 1843 and the ruins of the old Puerto del Hambre settlement."
+    },
+    {
+      "title": "Museums and cemetery",
+      "text": "The Magallanes Regional Museum in the Braun Menéndez Palace, the Nao Victoria Museum with replicas of historic ships, and the municipal cemetery with its cypress-lined avenues."
+    },
+    {
+      "title": "Magallanes National Reserve",
+      "text": "A few kilometers from downtown, with lenga forests, trails of different lengths and viewpoints over the city and the strait."
+    }
+  ],
+  "how_to_get_there": "<p><strong>By air:</strong> Punta Arenas airport (PUQ) has direct flights from Santiago and lies about 20 km from downtown, with buses, taxis and transfers.</p><p><strong>By bus:</strong> from Puerto Natales it's about 250 km on Route 9, roughly three hours; there are also cross-border buses from Río Gallegos, in Argentina.</p><p><strong>By boat:</strong> a ferry crosses the strait to Porvenir, on Tierra del Fuego.</p><p><strong>Getting around:</strong> downtown is walkable; for Seno Otway, Fuerte Bulnes or Magdalena Island, a tour or a rental car works best.</p>",
+  "where_to_stay": {
+    "budget": "Hostels and guesthouses with dorms and guest kitchens, mostly near downtown. They're the cheapest option and a good place to team up with other travelers for tours.",
+    "midrange": "Small hotels, guesthouses and apartments, often with breakfast included. Those with a kitchen suit families and groups.",
+    "luxury": "Upscale hotels downtown or with views of the strait, with better amenities and larger rooms. In high season, book well in advance."
+  },
+  "practical_tips": [
+    {
+      "emoji": "🐧",
+      "title": "When to go",
+      "text": "Penguins are around roughly from October to March. In winter the city gets fewer visitors and the days are very short."
+    },
+    {
+      "emoji": "🌬️",
+      "title": "Wind and cold",
+      "text": "It's cold year-round and the wind blows hard. Dress in layers and bring a windbreaker, a rain jacket and closed shoes."
+    },
+    {
+      "emoji": "🚫",
+      "title": "Penguin colony rules",
+      "text": "Stay on the trail, keep your distance from the animals, don't use flash and leave no waste behind."
+    },
+    {
+      "emoji": "💵",
+      "title": "Prices and payments",
+      "text": "Chile uses the Chilean peso. Prices change often, so check current rates before you travel."
+    }
+  ],
+  "closing": "Punta Arenas blends history, wildlife and end-of-the-world scenery. Two or three days are enough to see penguins, explore the strait and continue on to Natales or Tierra del Fuego."
+}

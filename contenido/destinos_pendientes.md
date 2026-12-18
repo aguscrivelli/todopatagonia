@@ -11,7 +11,7 @@ Formato: nombre (slug) — región.
 - [x] El Bolsón (el-bolson) — Comarca Andina, Río Negro
 - [x] Esquel (esquel) — Cordillera, Chubut
 - [x] Trevelin (trevelin) — Cordillera, Chubut
-- [ ] Punta Arenas (punta-arenas) — Magallanes, Chile
+- [x] Punta Arenas (punta-arenas) — Magallanes, Chile
 - [x] Puerto Río Tranquilo y Capillas de Mármol (puerto-rio-tranquilo) — Aysén, Chile
 - [ ] Trelew y Gaiman (trelew-gaiman) — Valle del Chubut
 - [ ] Las Grutas (las-grutas) — Costa atlántica, Río Negro
