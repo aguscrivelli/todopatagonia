@@ -121,5 +121,14 @@
     "fuente_nombre": "Wikimedia Commons",
     "fuente_url": "https://commons.wikimedia.org/wiki/File:Campo_de_Tulipanes.jpg",
     "titulo": "File:Campo de Tulipanes.jpg"
+  },
+  "punta-arenas": {
+    "url": "/img/destinos/punta-arenas.jpg",
+    "url_small": "/img/destinos/punta-arenas.jpg",
+    "author_name": "W. Bulach (CC BY-SA 4.0)",
+    "author_url": "https://commons.wikimedia.org/wiki/File:00_2521_Punta_Arenas_-_Chile.jpg",
+    "fuente_nombre": "Wikimedia Commons",
+    "fuente_url": "https://commons.wikimedia.org/wiki/File:00_2521_Punta_Arenas_-_Chile.jpg",
+    "titulo": "File:00 2521 Punta Arenas - Chile.jpg"
   }
 }
