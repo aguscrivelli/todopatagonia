@@ -185,7 +185,8 @@
       "fecha_agregado": "2026-12-17",
       "lat": -53.1627,
       "lng": -70.9081,
-      "foto_buscar": "Punta Arenas Strait of Magellan"
+      "foto_archivo": "00 2521 Punta Arenas - Chile.jpg",
+      "foto_rehacer": true
     }
   ],
   "pendientes": [
