@@ -1,0 +1,361 @@
+destination: Península Valdés
+emoji: 🐧
+date: 2026-12-18
+updated: 2026-12-18
+
+=== es
+title: Punta Tombo 2026-2027: entradas, horarios y cómo llegar a la pingüinera
+meta: Punta Tombo 2026-2027: precio de la entrada por categoría, cómo comprarla, horarios, fechas de temporada, cómo llegar desde Trelew o Puerto Madryn y qué ver.
+excerpt: Cuánto cuesta la entrada a Punta Tombo en la temporada 2026-2027, dónde se compra, a qué hora abre y cómo llegar desde Trelew o Puerto Madryn. También qué vas a ver según el mes y cómo armar el día.
+category: Destinos
+read_time: 8
+---
+<p class="article-updated"><strong>Datos actualizados en diciembre de 2026.</strong> Precios en pesos argentinos de la temporada 2026-2027 publicados en el sitio oficial de la reserva. Pueden cambiar sin aviso: confirmalos al comprar. Las fuentes están al final.</p>
+
+<h2>Qué es Punta Tombo</h2>
+<p>Punta Tombo es un área natural protegida de la provincia de Chubut, sobre la costa atlántica, donde cada primavera llega a reproducirse la colonia continental de pingüinos de Magallanes más grande de Sudamérica. Lo que la hace única es la cercanía: los pingüinos anidan a los costados del sendero y cruzan las pasarelas delante tuyo. Es una visita autoguiada, a tu ritmo, y una de las salidas clásicas desde Puerto Madryn y Trelew.</p>
+
+<h2>Lo esencial en un vistazo</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Dato</th><th>Detalle (temporada 2026-2027)</th></tr></thead>
+<tbody>
+<tr><td>Temporada</td><td>Del 14 de septiembre de 2026 al 30 de marzo de 2027</td></tr>
+<tr><td>Horario</td><td>Todos los días de 8 a 20, último ingreso a las 18</td></tr>
+<tr><td>Entrada extranjeros (desde 12 años)</td><td>$35.000</td></tr>
+<tr><td>Entrada argentinos (desde 12 años)</td><td>$20.000</td></tr>
+<tr><td>Efectivo</td><td>No se acepta</td></tr>
+<tr><td>Distancia</td><td>Unos 110 km de Trelew y 180 km de Puerto Madryn</td></tr>
+<tr><td>Duración de la visita</td><td>De 2 a 4 horas en la reserva; de 6 a 8 horas con el viaje</td></tr>
+</tbody>
+</table></div>
+
+<h2>Cuánto cuesta la entrada a Punta Tombo</h2>
+<p>La tarifa depende de tu residencia, y al ingresar tenés que mostrar el documento que corresponde a la categoría que compraste. Si no coincide, la entrada pierde validez y no se cobra la diferencia.</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Categoría</th><th>Desde 12 años</th><th>De 6 a 11 años</th><th>Jubilados</th></tr></thead>
+<tbody>
+<tr><td>Turista extranjero (pasaporte)</td><td>$35.000</td><td>$20.000</td><td>—</td></tr>
+<tr><td>Residente argentino (DNI o licencia de conducir)</td><td>$20.000</td><td>$10.000</td><td>$10.000</td></tr>
+<tr><td>Residente de Chubut (DNI con domicilio en la provincia)</td><td>$10.000</td><td>$8.000</td><td>$8.000</td></tr>
+</tbody>
+</table></div>
+<p><strong>No pagan:</strong> los menores de 6 años, las personas con Certificado Único de Discapacidad vigente (y su acompañante, si figura en el certificado) y los excombatientes de Malvinas con su credencial. Igual hay que registrarlos como entrada sin cargo y mostrar la documentación en la boletería.</p>
+<p>La entrada incluye el sendero de la pingüinera, el Centro de Interpretación y el mirador costero.</p>
+
+<h2>Dónde y cómo comprar la entrada</h2>
+<ul>
+<li><strong>En el sitio oficial de la reserva:</strong> pagás con débito, crédito, Mercado Pago o billetera digital, sin crear cuenta. Te llega un código por correo que presentás con tu documento.</li>
+<li><strong>En Trelew, por anticipado:</strong> en el Museo Paleontológico Egidio Feruglio y en el Centro de Visitantes Patagotitan.</li>
+<li><strong>En el acceso a la reserva:</strong> solo con medios electrónicos.</li>
+</ul>
+<p>Comprar antes no es obligatorio, pero se recomienda en octubre y noviembre, los meses de más movimiento. Si cancelás con al menos 48 horas de anticipación te devuelven el total; con menos, no hay reintegro, salvo que la reserva suspenda la visita por mal tiempo.</p>
+
+<h2>Horarios y fechas de la temporada</h2>
+<p>La reserva abre todos los días de 8 a 20, con último ingreso a las 18. Cierra fuera de temporada, cuando los pingüinos ya migraron. Con lluvia leve o viento moderado sigue abierta; solo cierra con condiciones extremas. Las primeras horas de la mañana suelen ser las más tranquilas.</p>
+
+<h2>Qué vas a ver según el mes</h2>
+<ul>
+<li><strong>Septiembre:</strong> llegan los primeros pingüinos y reacondicionan los nidos.</li>
+<li><strong>Octubre:</strong> apareamiento y puesta de huevos, en general dos por nido.</li>
+<li><strong>Noviembre:</strong> nacen los pichones, después de unos 40 días de incubación.</li>
+<li><strong>Diciembre y enero:</strong> los pichones crecen y empiezan a dejar el nido. Es la época con más actividad para ver.</li>
+<li><strong>Febrero y marzo:</strong> los juveniles cambian el plumaje y los adultos mudan antes de migrar.</li>
+</ul>
+<p>En el camino y en la reserva también es común cruzarse con guanacos, maras y aves marinas. Para comparar con otras colonias, mirá dónde ver <a href="/blog/pinguinos-en-la-patagonia.html">pingüinos en la Patagonia</a>.</p>
+
+<h2>Cómo llegar a Punta Tombo</h2>
+<p>No hay transporte público hasta la reserva: se llega en auto propio o alquilado, en remís o en excursión.</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Desde</th><th>Distancia</th><th>Tiempo aproximado</th></tr></thead>
+<tbody>
+<tr><td>Trelew</td><td>Unos 110 km</td><td>Alrededor de una hora y media</td></tr>
+<tr><td>Puerto Madryn</td><td>Unos 180 km</td><td>Unas 2 horas</td></tr>
+<tr><td>Camarones</td><td>Unos 165 km</td><td>Algo más de 2 horas</td></tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>En auto:</strong> la mayor parte del camino es asfaltado. Los últimos 22 km son de ripio compacto y señalizado, transitable con un auto común a velocidad moderada. Después de lluvias fuertes conviene consultar el estado del camino.</li>
+<li><strong>Combustible:</strong> no hay estaciones de servicio en la reserva ni en el tramo final. Cargá el tanque en Trelew o en Puerto Madryn.</li>
+<li><strong>En excursión:</strong> es la opción más simple si no manejás. Salen de Puerto Madryn y Trelew y suelen ocupar el día entero; en general la entrada se paga aparte. Podés comparar opciones en las <a href="https://www.getyourguide.com/puerto-madryn-l1143/">excursiones desde Puerto Madryn de GetYourGuide</a>.</li>
+</ul>
+
+<h2>Cómo es la visita</h2>
+<p>El recorrido principal es un sendero de unos 3.500 metros, en buena parte sobre pasarelas de madera, que atraviesa la colonia hasta el mirador sobre el mar. Hay una opción más corta y un circuito adaptado, transitable en silla de ruedas con acompañante. El Centro de Interpretación tiene ingreso a nivel y salas sobre la fauna marina.</p>
+<p>En la reserva hay estacionamiento gratuito, baños accesibles, confitería, guardafaunas y servicio de enfermería en temporada. No hay alojamiento, cajeros, supermercado ni cargadores para autos eléctricos.</p>
+
+<h2>Reglas de la reserva</h2>
+<ul>
+<li>Quedate en los senderos marcados: los pingüinos tienen prioridad de paso.</li>
+<li>No los toques ni les des de comer, y mantené la distancia.</li>
+<li>No se permiten mascotas, drones, bicicletas ni música fuerte.</li>
+<li>No se puede acampar ni pernoctar, tampoco en casas rodantes.</li>
+<li>No hay recolección de residuos: llevate tu basura.</li>
+</ul>
+
+<h2>Ejemplos de presupuesto de entradas</h2>
+<ul>
+<li><strong>Pareja de turistas extranjeros:</strong> $35.000 × 2 = $70.000.</li>
+<li><strong>Familia argentina con chicos de 4 y 9 años:</strong> $20.000 × 2 + $10.000 (el de 9) = $50.000; el de 4 no paga.</li>
+<li><strong>Jubilado argentino:</strong> $10.000.</li>
+</ul>
+<p>A eso sumale el combustible o la excursión. Para ver el gasto completo del viaje, mirá <a href="/blog/cuanto-cuesta-viajar-a-la-patagonia.html">cuánto cuesta viajar a la Patagonia</a>.</p>
+
+<h2>Consejos prácticos</h2>
+<ul>
+<li><strong>Salí temprano:</strong> llegando a la apertura evitás los grupos grandes y el calor del mediodía.</li>
+<li><strong>Llevá abrigo y protector solar:</strong> en la costa el viento es constante y el sol pega fuerte.</li>
+<li><strong>Agua y algo para comer:</strong> hay confitería, pero en el camino no hay nada.</li>
+<li><strong>Combiná con Península Valdés:</strong> en septiembre y octubre coinciden los pingüinos con la temporada de ballenas. Mirá la <a href="/blog/peninsula-valdes-guia-para-ver-ballenas.html">guía para ver ballenas</a>.</li>
+</ul>
+<p>Para dormir cerca, mirá el <a href="https://www.booking.com/city/ar/puerto-madryn.html">alojamiento en Puerto Madryn en Booking</a> y la guía de <a href="/blog/puerto-madryn-base-para-peninsula-valdes.html">Puerto Madryn como base</a>.</p>
+
+<h2>Preguntas frecuentes</h2>
+<h3>¿Cuánto cuesta la entrada a Punta Tombo?</h3>
+<p>En la temporada 2026-2027, $35.000 para extranjeros y $20.000 para argentinos mayores de 12 años. Los residentes de Chubut pagan $10.000.</p>
+<h3>¿Se puede pagar en efectivo?</h3>
+<p>No. Se paga por internet o con medios electrónicos en el acceso y en los puntos de venta de Trelew.</p>
+<h3>¿Cuándo abre Punta Tombo?</h3>
+<p>Del 14 de septiembre de 2026 al 30 de marzo de 2027, todos los días de 8 a 20, con último ingreso a las 18.</p>
+<h3>¿Se puede ir sin excursión?</h3>
+<p>Sí, en auto. Los últimos 22 km son de ripio, pero se hacen con un auto común. Cargá combustible antes de salir.</p>
+
+<h3>Fuentes</h3>
+<p class="article-sources">Tarifas, categorías, medios de pago y cancelación: <a href="https://puntatombo.org/entradas/" rel="nofollow noopener" target="_blank">entradas en el sitio oficial de Punta Tombo</a>. Horarios, accesos, distancias, servicios y reglas: <a href="https://puntatombo.org/planifica-tu-visita/" rel="nofollow noopener" target="_blank">Planificá tu visita, sitio oficial de Punta Tombo</a>. Fecha de apertura de la temporada 2026-2027: <a href="https://puntatombo.org/punta-tombo-confirma-la-apertura-de-temporada-para-el-14-de-septiembre-nuevo-acceso-accesible-y-museo-renovado/" rel="nofollow noopener" target="_blank">comunicado de la reserva</a> (agosto de 2026). Calendario de la colonia, puntos de venta y fin de temporada: <a href="https://argentina.viajando.travel/tips/chubut-punta-tombo-abre-la-temporada-pinguinos-2026-y-esto-es-lo-que-tenes-que-saber-n105744" rel="nofollow noopener" target="_blank">Viajando</a> (septiembre de 2026).</p>
+
+=== en
+title: Punta Tombo 2026-2027: tickets, opening hours and how to get to the penguin colony
+meta: Punta Tombo 2026-2027: ticket prices by category, how to buy them, opening hours, season dates, getting there from Trelew or Puerto Madryn and what you'll see.
+excerpt: How much Punta Tombo tickets cost in the 2026-2027 season, where to buy them, opening hours and how to get there from Trelew or Puerto Madryn. Plus what you'll see each month and how to plan the day.
+category: Destinations
+read_time: 8
+---
+<p class="article-updated"><strong>Information updated in December 2026.</strong> Prices in Argentine pesos (ARS) for the 2026-2027 season, as published on the reserve's official website. They may change without notice, so check them when you buy. Sources are listed at the end.</p>
+
+<h2>What is Punta Tombo?</h2>
+<p>Punta Tombo is a protected natural area in Chubut province, on the Atlantic coast, where the largest mainland Magellanic penguin colony in South America arrives to breed every spring. What makes it unique is how close you get: penguins nest right beside the trail and waddle across the boardwalks in front of you. It's a self-guided visit at your own pace and one of the classic day trips from Puerto Madryn and Trelew.</p>
+
+<h2>Key facts at a glance</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Item</th><th>Details (2026-2027 season)</th></tr></thead>
+<tbody>
+<tr><td>Season</td><td>September 14, 2026 to March 30, 2027</td></tr>
+<tr><td>Opening hours</td><td>Daily 8 am to 8 pm, last entry at 6 pm</td></tr>
+<tr><td>Foreign visitors (12 and over)</td><td>ARS 35,000</td></tr>
+<tr><td>Argentine residents (12 and over)</td><td>ARS 20,000</td></tr>
+<tr><td>Cash</td><td>Not accepted</td></tr>
+<tr><td>Distance</td><td>About 110 km from Trelew and 180 km from Puerto Madryn</td></tr>
+<tr><td>Length of visit</td><td>2 to 4 hours at the reserve; 6 to 8 hours including the drive</td></tr>
+</tbody>
+</table></div>
+
+<h2>How much is the Punta Tombo entrance fee?</h2>
+<p>The fee depends on where you live, and at the entrance you must show the ID that matches the category you bought. If it doesn't match, the ticket is void and you can't pay the difference.</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Category</th><th>12 and over</th><th>Ages 6 to 11</th><th>Retirees</th></tr></thead>
+<tbody>
+<tr><td>Foreign visitor (passport)</td><td>ARS 35,000</td><td>ARS 20,000</td><td>—</td></tr>
+<tr><td>Argentine resident (national ID or driver's license)</td><td>ARS 20,000</td><td>ARS 10,000</td><td>ARS 10,000</td></tr>
+<tr><td>Chubut resident (ID with an address in the province)</td><td>ARS 10,000</td><td>ARS 8,000</td><td>ARS 8,000</td></tr>
+</tbody>
+</table></div>
+<p><strong>Free entry:</strong> children under 6, people with a valid Argentine disability certificate (and their companion, if named on it) and Falklands/Malvinas war veterans with their credential. They still need to be registered as free tickets and show their documents at the ticket office.</p>
+<p>The ticket covers the penguin colony trail, the Interpretation Center and the coastal viewpoint.</p>
+
+<h2>Where and how to buy tickets</h2>
+<ul>
+<li><strong>On the reserve's official website:</strong> pay by debit or credit card, Mercado Pago or digital wallet, with no account needed. You'll get a code by email to show along with your ID.</li>
+<li><strong>In Trelew, in advance:</strong> at the Egidio Feruglio Paleontological Museum and the Patagotitan Visitor Center.</li>
+<li><strong>At the reserve entrance:</strong> electronic payment only.</li>
+</ul>
+<p>Buying ahead isn't mandatory, but it's recommended in October and November, the busiest months. If you cancel at least 48 hours in advance you get a full refund; with less notice there's no refund, unless the reserve closes because of bad weather.</p>
+
+<h2>Opening hours and season dates</h2>
+<p>The reserve is open daily from 8 am to 8 pm, with last entry at 6 pm. It closes out of season, once the penguins have migrated. It stays open in light rain or moderate wind and only closes in extreme conditions. Early morning is usually the quietest time.</p>
+
+<h2>What you'll see each month</h2>
+<ul>
+<li><strong>September:</strong> the first penguins arrive and fix up their nests.</li>
+<li><strong>October:</strong> mating and egg-laying, usually two eggs per nest.</li>
+<li><strong>November:</strong> chicks hatch after about 40 days of incubation.</li>
+<li><strong>December and January:</strong> chicks grow and start leaving the nest. This is the liveliest time to visit.</li>
+<li><strong>February and March:</strong> juveniles change their plumage and adults molt before migrating.</li>
+</ul>
+<p>On the way and inside the reserve you'll often spot guanacos, maras and seabirds too. To compare with other colonies, see where to find <a href="/en/blog/pinguinos-en-la-patagonia.html">penguins in Patagonia</a>.</p>
+
+<h2>How to get to Punta Tombo</h2>
+<p>There's no public transport to the reserve: you get there by your own or a rental car, by private car service or on a tour.</p>
+<div class="table-wrap"><table>
+<thead><tr><th>From</th><th>Distance</th><th>Approximate time</th></tr></thead>
+<tbody>
+<tr><td>Trelew</td><td>About 110 km</td><td>Around an hour and a half</td></tr>
+<tr><td>Puerto Madryn</td><td>About 180 km</td><td>About 2 hours</td></tr>
+<tr><td>Camarones</td><td>About 165 km</td><td>Just over 2 hours</td></tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>By car:</strong> most of the road is paved. The last 22 km are compacted, signposted gravel, fine for a regular car at moderate speed. After heavy rain, check road conditions before setting off.</li>
+<li><strong>Fuel:</strong> there are no gas stations at the reserve or along the final stretch. Fill up in Trelew or Puerto Madryn.</li>
+<li><strong>On a tour:</strong> the easiest option if you don't drive. Tours leave from Puerto Madryn and Trelew and usually take the whole day; the entrance fee is generally paid separately. Compare options among the <a href="https://www.getyourguide.com/puerto-madryn-l1143/">Puerto Madryn tours on GetYourGuide</a>.</li>
+</ul>
+
+<h2>What the visit is like</h2>
+<p>The main route is a trail of about 3,500 meters, largely on wooden boardwalks, that crosses the colony to a viewpoint over the sea. There's a shorter option and an adapted circuit that can be done in a wheelchair with a companion. The Interpretation Center has step-free access and exhibits on marine wildlife.</p>
+<p>The reserve has free parking, accessible restrooms, a café, wildlife rangers and a first-aid service during the season. There's no lodging, no ATM, no supermarket and no electric car chargers.</p>
+
+<h2>Reserve rules</h2>
+<ul>
+<li>Stay on the marked trails: penguins have right of way.</li>
+<li>Don't touch or feed them, and keep your distance.</li>
+<li>No pets, drones, bicycles or loud music.</li>
+<li>No camping or overnight stays, including in motorhomes.</li>
+<li>There's no waste collection: take your trash with you.</li>
+</ul>
+
+<h2>Sample ticket budgets</h2>
+<ul>
+<li><strong>Couple of foreign visitors:</strong> ARS 35,000 × 2 = ARS 70,000.</li>
+<li><strong>Argentine family with children aged 4 and 9:</strong> ARS 20,000 × 2 + ARS 10,000 (the 9-year-old) = ARS 50,000; the 4-year-old is free.</li>
+<li><strong>Argentine retiree:</strong> ARS 10,000.</li>
+</ul>
+<p>Add fuel or the cost of a tour on top. For the full trip budget, see <a href="/en/blog/cuanto-cuesta-viajar-a-la-patagonia.html">how much a trip to Patagonia costs</a>.</p>
+
+<h2>Practical tips</h2>
+<ul>
+<li><strong>Leave early:</strong> arriving at opening time helps you avoid large groups and the midday heat.</li>
+<li><strong>Bring a warm layer and sunscreen:</strong> the coastal wind never stops and the sun is strong.</li>
+<li><strong>Water and snacks:</strong> there's a café, but nothing along the road.</li>
+<li><strong>Combine it with Península Valdés:</strong> in September and October the penguins overlap with whale season. See the <a href="/en/blog/peninsula-valdes-guia-para-ver-ballenas.html">whale watching guide</a>.</li>
+</ul>
+<p>To stay nearby, browse <a href="https://www.booking.com/city/ar/puerto-madryn.html">accommodation in Puerto Madryn on Booking</a> and our guide to <a href="/en/blog/puerto-madryn-base-para-peninsula-valdes.html">Puerto Madryn as a base</a>.</p>
+
+<h2>Frequently asked questions</h2>
+<h3>How much is the Punta Tombo entrance fee?</h3>
+<p>In the 2026-2027 season, ARS 35,000 for foreign visitors and ARS 20,000 for Argentine residents aged 12 and over. Chubut residents pay ARS 10,000.</p>
+<h3>Can I pay in cash?</h3>
+<p>No. You pay online, or electronically at the entrance and at the sales points in Trelew.</p>
+<h3>When is Punta Tombo open?</h3>
+<p>From September 14, 2026 to March 30, 2027, daily from 8 am to 8 pm, with last entry at 6 pm.</p>
+<h3>Can I go without a tour?</h3>
+<p>Yes, by car. The last 22 km are gravel, but a regular car handles them fine. Fill up before you leave.</p>
+
+<h3>Sources</h3>
+<p class="article-sources">Fees, categories, payment methods and cancellation: <a href="https://puntatombo.org/entradas/" rel="nofollow noopener" target="_blank">tickets page on the official Punta Tombo website</a>. Opening hours, access, distances, facilities and rules: <a href="https://puntatombo.org/planifica-tu-visita/" rel="nofollow noopener" target="_blank">Plan your visit, official Punta Tombo website</a>. 2026-2027 season opening date: <a href="https://puntatombo.org/punta-tombo-confirma-la-apertura-de-temporada-para-el-14-de-septiembre-nuevo-acceso-accesible-y-museo-renovado/" rel="nofollow noopener" target="_blank">reserve announcement</a> (August 2026). Colony calendar, sales points and end of season: <a href="https://argentina.viajando.travel/tips/chubut-punta-tombo-abre-la-temporada-pinguinos-2026-y-esto-es-lo-que-tenes-que-saber-n105744" rel="nofollow noopener" target="_blank">Viajando</a> (September 2026).</p>
+
+=== pt
+title: Punta Tombo 2026-2027: ingressos, horários e como chegar à pinguineira
+meta: Punta Tombo 2026-2027: preço do ingresso por categoria, como comprar, horários, datas da temporada, como chegar de Trelew ou Puerto Madryn e o que ver.
+excerpt: Quanto custa o ingresso de Punta Tombo na temporada 2026-2027, onde comprar, que horas abre e como chegar de Trelew ou Puerto Madryn. E também o que você vai ver em cada mês e como organizar o dia.
+category: Destinos
+read_time: 8
+---
+<p class="article-updated"><strong>Informações atualizadas em dezembro de 2026.</strong> Preços em pesos argentinos (ARS) da temporada 2026-2027, publicados no site oficial da reserva. Podem mudar sem aviso: confirme na hora de comprar. As fontes estão no final.</p>
+
+<h2>O que é Punta Tombo</h2>
+<p>Punta Tombo é uma área natural protegida da província de Chubut, no litoral atlântico, onde toda primavera chega para se reproduzir a maior colônia continental de pinguins-de-magalhães da América do Sul. O que a torna única é a proximidade: os pinguins fazem ninhos ao lado da trilha e atravessam as passarelas bem na sua frente. A visita é autoguiada, no seu ritmo, e é um dos passeios clássicos a partir de Puerto Madryn e Trelew.</p>
+
+<h2>O essencial em um olhar</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Item</th><th>Detalhe (temporada 2026-2027)</th></tr></thead>
+<tbody>
+<tr><td>Temporada</td><td>De 14 de setembro de 2026 a 30 de março de 2027</td></tr>
+<tr><td>Horário</td><td>Todos os dias das 8h às 20h, última entrada às 18h</td></tr>
+<tr><td>Ingresso para estrangeiros (a partir de 12 anos)</td><td>ARS 35.000</td></tr>
+<tr><td>Ingresso para residentes na Argentina (a partir de 12 anos)</td><td>ARS 20.000</td></tr>
+<tr><td>Dinheiro em espécie</td><td>Não é aceito</td></tr>
+<tr><td>Distância</td><td>Cerca de 110 km de Trelew e 180 km de Puerto Madryn</td></tr>
+<tr><td>Duração da visita</td><td>De 2 a 4 horas na reserva; de 6 a 8 horas com a viagem</td></tr>
+</tbody>
+</table></div>
+
+<h2>Quanto custa o ingresso de Punta Tombo</h2>
+<p>O valor depende de onde você mora, e na entrada é preciso mostrar o documento que corresponde à categoria comprada. Se não corresponder, o ingresso perde a validade e não dá para pagar a diferença.</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Categoria</th><th>A partir de 12 anos</th><th>De 6 a 11 anos</th><th>Aposentados</th></tr></thead>
+<tbody>
+<tr><td>Turista estrangeiro (passaporte)</td><td>ARS 35.000</td><td>ARS 20.000</td><td>—</td></tr>
+<tr><td>Residente na Argentina (documento argentino ou carteira de motorista)</td><td>ARS 20.000</td><td>ARS 10.000</td><td>ARS 10.000</td></tr>
+<tr><td>Residente de Chubut (documento com endereço na província)</td><td>ARS 10.000</td><td>ARS 8.000</td><td>ARS 8.000</td></tr>
+</tbody>
+</table></div>
+<p><strong>Não pagam:</strong> menores de 6 anos, pessoas com certificado argentino de deficiência válido (e o acompanhante, se constar no certificado) e ex-combatentes das Malvinas com a credencial. Mesmo assim, é preciso registrá-los como ingresso gratuito e mostrar os documentos na bilheteria.</p>
+<p>O ingresso inclui a trilha da pinguineira, o Centro de Interpretação e o mirante no litoral.</p>
+
+<h2>Onde e como comprar o ingresso</h2>
+<ul>
+<li><strong>No site oficial da reserva:</strong> pagamento com cartão de débito ou crédito, Mercado Pago ou carteira digital, sem precisar criar conta. Você recebe um código por e-mail para apresentar com o documento.</li>
+<li><strong>Em Trelew, com antecedência:</strong> no Museu Paleontológico Egidio Feruglio e no Centro de Visitantes Patagotitan.</li>
+<li><strong>Na entrada da reserva:</strong> apenas com pagamento eletrônico.</li>
+</ul>
+<p>Comprar antes não é obrigatório, mas é recomendado em outubro e novembro, os meses de maior movimento. Se cancelar com pelo menos 48 horas de antecedência, o reembolso é total; com menos, não há reembolso, a não ser que a reserva suspenda a visita por mau tempo.</p>
+
+<h2>Horários e datas da temporada</h2>
+<p>A reserva abre todos os dias das 8h às 20h, com última entrada às 18h. Fecha fora da temporada, quando os pinguins já migraram. Com chuva fraca ou vento moderado continua aberta; só fecha em condições extremas. As primeiras horas da manhã costumam ser as mais tranquilas.</p>
+
+<h2>O que você vai ver em cada mês</h2>
+<ul>
+<li><strong>Setembro:</strong> chegam os primeiros pinguins e arrumam os ninhos.</li>
+<li><strong>Outubro:</strong> acasalamento e postura dos ovos, em geral dois por ninho.</li>
+<li><strong>Novembro:</strong> nascem os filhotes, depois de cerca de 40 dias de incubação.</li>
+<li><strong>Dezembro e janeiro:</strong> os filhotes crescem e começam a sair do ninho. É a época com mais movimento para ver.</li>
+<li><strong>Fevereiro e março:</strong> os jovens trocam a plumagem e os adultos fazem a muda antes de migrar.</li>
+</ul>
+<p>No caminho e na reserva também é comum ver guanacos, maras e aves marinhas. Para comparar com outras colônias, veja onde ver <a href="/pt/blog/pinguinos-en-la-patagonia.html">pinguins na Patagônia</a>.</p>
+
+<h2>Como chegar a Punta Tombo</h2>
+<p>Não há transporte público até a reserva: dá para ir de carro próprio ou alugado, de táxi ou em excursão.</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Saindo de</th><th>Distância</th><th>Tempo aproximado</th></tr></thead>
+<tbody>
+<tr><td>Trelew</td><td>Cerca de 110 km</td><td>Mais ou menos uma hora e meia</td></tr>
+<tr><td>Puerto Madryn</td><td>Cerca de 180 km</td><td>Umas 2 horas</td></tr>
+<tr><td>Camarones</td><td>Cerca de 165 km</td><td>Um pouco mais de 2 horas</td></tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>De carro:</strong> a maior parte do caminho é asfaltada. Os últimos 22 km são de cascalho compactado e sinalizado, tranquilos para um carro comum em velocidade moderada. Depois de chuvas fortes, vale consultar as condições da estrada.</li>
+<li><strong>Combustível:</strong> não há postos na reserva nem no trecho final. Abasteça em Trelew ou em Puerto Madryn.</li>
+<li><strong>Em excursão:</strong> a opção mais simples se você não dirige. Saem de Puerto Madryn e Trelew e costumam ocupar o dia inteiro; em geral o ingresso é pago à parte. Compare opções nos <a href="https://www.getyourguide.com/puerto-madryn-l1143/">passeios a partir de Puerto Madryn no GetYourGuide</a>.</li>
+</ul>
+
+<h2>Como é a visita</h2>
+<p>O percurso principal é uma trilha de cerca de 3.500 metros, boa parte sobre passarelas de madeira, que atravessa a colônia até o mirante sobre o mar. Há uma opção mais curta e um circuito adaptado, que pode ser feito em cadeira de rodas com acompanhante. O Centro de Interpretação tem acesso sem degraus e salas sobre a fauna marinha.</p>
+<p>A reserva tem estacionamento gratuito, banheiros acessíveis, lanchonete, guarda-faunas e serviço de enfermagem na temporada. Não há hospedagem, caixas eletrônicos, supermercado nem carregadores para carros elétricos.</p>
+
+<h2>Regras da reserva</h2>
+<ul>
+<li>Fique nas trilhas marcadas: os pinguins têm prioridade de passagem.</li>
+<li>Não toque nem alimente os animais, e mantenha distância.</li>
+<li>Não são permitidos animais de estimação, drones, bicicletas nem música alta.</li>
+<li>Não é permitido acampar nem pernoitar, nem mesmo em motorhomes.</li>
+<li>Não há coleta de lixo: leve o seu de volta.</li>
+</ul>
+
+<h2>Exemplos de gasto com ingressos</h2>
+<ul>
+<li><strong>Casal de turistas estrangeiros:</strong> ARS 35.000 × 2 = ARS 70.000.</li>
+<li><strong>Família residente na Argentina com filhos de 4 e 9 anos:</strong> ARS 20.000 × 2 + ARS 10.000 (o de 9) = ARS 50.000; o de 4 não paga.</li>
+<li><strong>Aposentado residente na Argentina:</strong> ARS 10.000.</li>
+</ul>
+<p>Some o combustível ou o valor da excursão. Para ver o gasto total da viagem, confira <a href="/pt/blog/cuanto-cuesta-viajar-a-la-patagonia.html">quanto custa viajar para a Patagônia</a>.</p>
+
+<h2>Dicas práticas</h2>
+<ul>
+<li><strong>Saia cedo:</strong> chegando na abertura você evita os grupos grandes e o calor do meio-dia.</li>
+<li><strong>Leve agasalho e protetor solar:</strong> no litoral o vento é constante e o sol é forte.</li>
+<li><strong>Água e lanche:</strong> há lanchonete, mas no caminho não há nada.</li>
+<li><strong>Combine com a Península Valdés:</strong> em setembro e outubro os pinguins coincidem com a temporada de baleias. Veja o <a href="/pt/blog/peninsula-valdes-guia-para-ver-ballenas.html">guia para ver baleias</a>.</li>
+</ul>
+<p>Para se hospedar perto, veja a <a href="https://www.booking.com/city/ar/puerto-madryn.html">hospedagem em Puerto Madryn no Booking</a> e o nosso guia de <a href="/pt/blog/puerto-madryn-base-para-peninsula-valdes.html">Puerto Madryn como base</a>.</p>
+
+<h2>Perguntas frequentes</h2>
+<h3>Quanto custa o ingresso de Punta Tombo?</h3>
+<p>Na temporada 2026-2027, ARS 35.000 para estrangeiros e ARS 20.000 para residentes na Argentina a partir de 12 anos. Os residentes de Chubut pagam ARS 10.000.</p>
+<h3>Dá para pagar em dinheiro?</h3>
+<p>Não. O pagamento é pela internet ou eletrônico na entrada e nos pontos de venda de Trelew.</p>
+<h3>Quando Punta Tombo abre?</h3>
+<p>De 14 de setembro de 2026 a 30 de março de 2027, todos os dias das 8h às 20h, com última entrada às 18h.</p>
+<h3>Dá para ir sem excursão?</h3>
+<p>Sim, de carro. Os últimos 22 km são de cascalho, mas um carro comum vai bem. Abasteça antes de sair.</p>
+
+<h3>Fontes</h3>
+<p class="article-sources">Valores, categorias, formas de pagamento e cancelamento: <a href="https://puntatombo.org/entradas/" rel="nofollow noopener" target="_blank">página de ingressos do site oficial de Punta Tombo</a>. Horários, acessos, distâncias, serviços e regras: <a href="https://puntatombo.org/planifica-tu-visita/" rel="nofollow noopener" target="_blank">Planeje sua visita, site oficial de Punta Tombo</a>. Data de abertura da temporada 2026-2027: <a href="https://puntatombo.org/punta-tombo-confirma-la-apertura-de-temporada-para-el-14-de-septiembre-nuevo-acceso-accesible-y-museo-renovado/" rel="nofollow noopener" target="_blank">comunicado da reserva</a> (agosto de 2026). Calendário da colônia, pontos de venda e fim da temporada: <a href="https://argentina.viajando.travel/tips/chubut-punta-tombo-abre-la-temporada-pinguinos-2026-y-esto-es-lo-que-tenes-que-saber-n105744" rel="nofollow noopener" target="_blank">Viajando</a> (setembro de 2026).</p>
