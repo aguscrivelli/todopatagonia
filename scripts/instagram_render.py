@@ -1,8 +1,16 @@
 """Genera las imágenes de Instagram a partir de instagram/cola.json.
 
 - Busca fotos libres en Wikimedia Commons (por nombre de archivo o por búsqueda).
-- Arma carruseles de 1080x1350 con una foto distinta y visible en cada filmina
-  (texto sobre un degradado oscuro), o fotos sueltas con marca.
+- Arma carruseles de 1080x1350 con una foto visible en cada filmina (texto sobre
+  un degradado oscuro), o fotos sueltas con marca.
+- Reglas de fotos (para que lo que se ve coincida con lo que se dice):
+  * En un carrusel, cada filmina interior y el cierre llevan su "foto" elegida a
+    mano en la cola: {"archivo": "<nombre exacto en Commons>"} que muestre lo que
+    dice esa filmina, o "portada" para repetir la foto de tapa cuando la filmina
+    es un consejo general (ropa, reservas, clima). Nunca se completa con una
+    búsqueda automática: si falta una, el post no se genera y no se publica.
+  * Ninguna foto puede mostrar caras de personas en primer plano (se detectan
+    con el modelo YuNet de OpenCV, en scripts/modelos/).
 - Guarda las imágenes en ig/<id>/N.jpg (se publican en el sitio con el deploy).
 - Registra créditos y rutas en instagram/medios.json.
 - Regenera ig.html, la página del link de la bio.
@@ -42,7 +50,24 @@ BLANCO = (255, 255, 255)
 OSCURO = (8, 18, 28)
 # Versión del diseño de los carruseles. Si cambia, los carruseles que todavía
 # no se publicaron se vuelven a generar con el diseño nuevo.
-ESTILO_CARRUSEL = 4
+ESTILO_CARRUSEL = 5
+MODELO_CARAS = RAIZ / "scripts" / "modelos" / "face_detection_yunet_2023mar.onnx"
+_detector = None
+
+
+def cara_visible(img):
+    """True si la foto muestra una cara de persona en primer plano (más del 4 % del ancho)."""
+    global _detector
+    import cv2
+    import numpy as np
+    if _detector is None:
+        _detector = cv2.FaceDetectorYN.create(str(MODELO_CARAS), "", (320, 320), 0.8)
+    chica = img.copy()
+    chica.thumbnail((1280, 1280))
+    a = cv2.cvtColor(np.array(chica), cv2.COLOR_RGB2BGR)
+    _detector.setInputSize((a.shape[1], a.shape[0]))
+    _, caras = _detector.detect(a)
+    return caras is not None and any(c[2] > a.shape[1] * 0.04 for c in caras)
 # Fotos que no sirven de fondo (mapas, satelitales, logos, etc.).
 DESCARTAR = re.compile(r"satellite|satelital|seen by|terra|landsat|sentinel|\bmap\b|mapa|karte|"
                        r"logo|diagram|plano|escudo|flag|bandera|svg|banner|drawing|dibujo|"
@@ -77,10 +102,9 @@ def limpiar_html(texto):
 def info_commons(params):
     base = {
         "action": "query", "format": "json", "prop": "imageinfo",
-        "iiprop": "url|size|mime|extmetadata", "iiurlwidth": 1600,
+        "iiprop": "url|size|mime|extmetadata", "iiurlwidth": 1920,
     }
-    r = requests.get(API, params={**base, **params}, headers=UA, timeout=30)
-    r.raise_for_status()
+    r = pedir(API, params={**base, **params})
     paginas = r.json().get("query", {}).get("pages", {})
     return sorted(paginas.values(), key=lambda p: p.get("index", 0))
 
@@ -98,7 +122,7 @@ def candidatos(foto, usadas, exige=None):
         })
     for p in paginas:
         ii = (p.get("imageinfo") or [{}])[0]
-        if not ii or p["title"] in usadas:
+        if not ii or (p["title"] in usadas and not foto.get("archivo")):
             continue
         if not foto.get("archivo"):
             if DESCARTAR.search(p["title"]):
@@ -122,85 +146,57 @@ def candidatos(foto, usadas, exige=None):
 
 
 def elegir_foto(foto, usadas):
-    """Devuelve dict con url, credito, fuente y titulo de una foto de Commons."""
+    """Devuelve dict con url, credito, fuente, titulo e imagen de una foto de Commons
+    sin caras en primer plano."""
     for c in candidatos(foto, usadas):
-        return c
+        img = bajar(c["url"])
+        if cara_visible(img):
+            print(f"   (descartada por mostrar una cara: {c['titulo']})")
+            if foto.get("archivo"):
+                raise RuntimeError(f"{c['titulo']} muestra una cara: elegí otra foto")
+            continue
+        return {**c, "img": img}
     raise RuntimeError(f"No encontré foto apta para {foto}")
-
-
-def busquedas_extra(post):
-    """Búsquedas para las fotos de las filminas interiores de un carrusel.
-
-    Se puede fijar en la cola con "buscar_extra" (texto o lista). Si no, se usa
-    la búsqueda de la portada y el antetítulo (el destino)."""
-    extra = post.get("buscar_extra") or []
-    if isinstance(extra, str):
-        extra = [extra]
-    base = [post["foto"].get("buscar")]
-    if post["foto"].get("archivo"):
-        nombre = re.sub(r"\.[a-z]+$", "", post["foto"]["archivo"], flags=re.I)
-        nombre = re.sub(r"[_\-()]+|\d+", " ", nombre)
-        utiles = [w for w in nombre.split() if len(w) >= 4 and normalizar(w) not in VACIAS]
-        base.append(" ".join(utiles[:4]))
-    # El antetítulo (el destino) va último: es lo más genérico.
-    ante = post["slides"][0].get("antetitulo")
-    if ante:
-        base.append(ante if "patagonia" in normalizar(ante) else f"{ante} Patagonia")
-    return list(dict.fromkeys(q.strip() for q in [*extra, *base] if q and q.strip()))
-
-
-def serie(titulo):
-    """Raíz del título, para no llenar un carrusel con fotos casi iguales."""
-    return re.sub(r"[^a-z]", "", normalizar(titulo))[:22]
 
 
 def fotos_carrusel(post, libres):
     """Una foto por filmina: portada, interiores y cierre.
 
-    Cada filmina puede traer su propia "foto" (spec) en la cola; "cierre" también.
-    Las demás salen de busquedas_extra(). Si no alcanzan, se repiten las que haya."""
+    Cada filmina interior y el cierre tienen que traer su "foto" en la cola:
+    un archivo de Commons elegido a mano o "portada". No hay búsquedas de relleno."""
     specs = [post["foto"]] + [s.get("foto") for s in post["slides"][1:]]
     specs.append(post.get("cierre", {}).get("foto"))
-    elegidas = [None] * len(specs)
-    for i, spec in enumerate(specs):
-        if spec:
-            try:
-                elegidas[i] = elegir_foto(spec, libres)
-                libres.add(elegidas[i]["titulo"])
-            except RuntimeError:
-                if i == 0:
-                    raise
-    faltan = [i for i, e in enumerate(elegidas) if e is None]
-    series = {}
-    for e in elegidas:
-        if e:
-            series[serie(e["titulo"])] = series.get(serie(e["titulo"]), 0) + 1
-    for q in busquedas_extra(post):
-        if not faltan:
-            break
-        try:
-            for c in candidatos({"buscar": q}, libres, palabras(q)):
-                if series.get(serie(c["titulo"]), 0) >= 2:
-                    continue
-                series[serie(c["titulo"])] = series.get(serie(c["titulo"]), 0) + 1
-                elegidas[faltan.pop(0)] = c
-                libres.add(c["titulo"])
-                if not faltan:
-                    break
-        except requests.RequestException as e:
-            print(f"   (búsqueda '{q}' falló: {e})")
-    # Sin fotos suficientes: se reciclan las encontradas, empezando por la segunda
-    # para que la filmina 2 no repita la portada.
-    propias = [e for e in elegidas if e]
-    orden = propias[1:] + propias[:1]
-    for n, i in enumerate(faltan):
-        elegidas[i] = orden[n % len(orden)]
+    faltan = [i for i, spec in enumerate(specs) if not spec]
+    if faltan:
+        raise RuntimeError(f"faltan fotos elegidas para las filminas {[i + 1 for i in faltan]} "
+                           "(poné un archivo de Commons que muestre lo que dice cada una, o \"portada\")")
+    portada_foto = elegir_foto(specs[0], libres)
+    libres.add(portada_foto["titulo"])
+    elegidas = [portada_foto]
+    for spec in specs[1:]:
+        if spec == "portada":
+            elegidas.append(portada_foto)
+            continue
+        e = elegir_foto(spec, libres)
+        libres.add(e["titulo"])
+        elegidas.append(e)
     return elegidas
 
 
-def bajar(url):
-    r = requests.get(url, headers=UA, timeout=60)
+def pedir(url, params=None):
+    """GET con reintentos: Wikimedia responde 429 cuando se le piden muchas cosas seguidas."""
+    import time
+    for intento in range(5):
+        r = requests.get(url, params=params, headers=UA, timeout=60)
+        if r.status_code != 429:
+            break
+        time.sleep(15 * (intento + 1))
     r.raise_for_status()
+    return r
+
+
+def bajar(url):
+    r = pedir(url)
     return Image.open(io.BytesIO(r.content)).convert("RGB")
 
 
@@ -415,21 +411,17 @@ def main():
                 creditos = list(dict.fromkeys(e["credito"] for e in elegidas))
                 elegida = {**elegidas[0], "credito": " · ".join(creditos),
                            "titulos": [e["titulo"] for e in elegidas]}
-                imgs = renderizar(post, [bajar(e["url"]) for e in elegidas])
+                imgs = renderizar(post, [e["img"] for e in elegidas])
             elif post["tipo"] == "carrusel":
                 elegidas = fotos_carrusel(post, usadas - previas)
-                cache = {}
-                for e in elegidas:
-                    if e["url"] not in cache:
-                        cache[e["url"]] = bajar(e["url"])
                 creditos = list(dict.fromkeys(e["credito"] for e in elegidas))
                 titulos = list(dict.fromkeys(e["titulo"] for e in elegidas))
                 elegida = {**elegidas[0], "credito": " · ".join(creditos), "titulos": titulos,
                            "estilo": ESTILO_CARRUSEL}
-                imgs = renderizar(post, [cache[e["url"]] for e in elegidas])
+                imgs = renderizar(post, [e["img"] for e in elegidas])
             else:
                 elegida = elegir_foto(post["foto"], usadas - previas)
-                imgs = renderizar(post, bajar(elegida["url"]))
+                imgs = renderizar(post, elegida["img"])
         except Exception as e:  # sigue con los demás posts
             print(f"⚠️  {pid}: {e}")
             errores += 1
@@ -441,7 +433,10 @@ def main():
             ruta = carpeta / f"{i}.jpg"
             img.save(ruta, "JPEG", quality=86, optimize=True, progressive=True)
             rutas.append(ruta.relative_to(RAIZ).as_posix())
-        medios[pid] = {**elegida, "imagenes": rutas}
+        # La historia se rehace con las fotos nuevas (instagram_historias.py la genera si falta).
+        (carpeta / "historia.jpg").unlink(missing_ok=True)
+        elegida = {k: v for k, v in elegida.items() if k != "img"}
+        medios[pid] = {**elegida, "imagenes": rutas, "curado": True}
         usadas.update(elegida.get("titulos", [elegida["titulo"]]))
         n_fotos = len(elegida.get("titulos", [1]))
         print(f"✅ {pid}: {len(rutas)} imagen(es), {n_fotos} foto(s) · {elegida['titulo']}")

@@ -116,6 +116,8 @@ def main():
         if not estado.get(p["id"], {}).get("media_id")
         and estado.get(p["id"], {}).get("intentos", 0) < MAX_INTENTOS
         and p["id"] in medios
+        # Solo posts con fotos elegidas a mano y revisadas (sin caras, una por filmina).
+        and medios[p["id"]].get("curado")
     ]
     # Un post por turno (mañana y tarde, hora de Buenos Aires). Los turnos de respaldo
     # no publican si ya salió el post de ese turno. La historia va con el post de la tarde.

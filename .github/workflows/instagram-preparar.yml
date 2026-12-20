@@ -29,7 +29,7 @@ jobs:
 
       - name: Instalar dependencias y tipografías
         run: |
-          pip install pillow requests
+          pip install pillow requests numpy opencv-python-headless
           sudo apt-get install -y -qq fonts-dejavu-core > /dev/null || true
           mkdir -p /tmp/fuentes
           for peso in Bold Regular; do

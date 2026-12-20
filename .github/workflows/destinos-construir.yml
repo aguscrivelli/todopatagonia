@@ -27,7 +27,7 @@ jobs:
           python-version: '3.11'
 
       - name: Instalar dependencias
-        run: pip install requests pillow python-slugify
+        run: pip install requests pillow python-slugify numpy opencv-python-headless
 
       - name: Fotos de destinos nuevos
         run: PYTHONPATH=scripts python scripts/destinos_fotos.py
