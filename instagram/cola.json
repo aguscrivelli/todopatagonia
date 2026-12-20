@@ -1902,7 +1902,7 @@
     "tipo": "carrusel",
     "link": "/blog/alojamiento-en-torres-del-paine-guia-completa.html",
     "foto": {
-      "buscar": "Puerto Natales"
+      "archivo": "Cuernos_Del_Paine_-_panoramio.jpg"
     },
     "slides": [
       {
@@ -1913,22 +1913,32 @@
       {
         "numero": 1,
         "titulo": "Hoteles dentro del parque",
-        "texto": "Despertarte frente al macizo no tiene precio. Bueno, sí tiene: son la opción más cara."
+        "texto": "Despertarte frente al macizo no tiene precio. Bueno, sí tiene: son la opción más cara.",
+        "foto": {
+          "archivo": "Hosteria_Pehoe_on_Largo_Toro_(5464244222).jpg"
+        }
       },
       {
         "numero": 2,
         "titulo": "Refugios y campings",
-        "texto": "La opción de quien hace el W o el O. Se reservan con anticipación y son obligatorios para pernoctar."
+        "texto": "La opción de quien hace el W o el O. Se reservan con anticipación y son obligatorios para pernoctar.",
+        "foto": {
+          "archivo": "Paine_Grande_camp.JPG"
+        }
       },
       {
         "numero": 3,
         "titulo": "Base en Puerto Natales",
-        "texto": "Más opciones y precios. Desde acá salen excursiones de día al parque."
+        "texto": "Más opciones y precios. Desde acá salen excursiones de día al parque.",
+        "foto": {
+          "archivo": "Boats_of_Puerto_Natales_(26355581088).jpg"
+        }
       }
     ],
     "cierre": {
       "titulo": "Guía de alojamiento",
-      "texto": "Opciones y consejos para reservar en Torres del Paine."
+      "texto": "Opciones y consejos para reservar en Torres del Paine.",
+      "foto": "portada"
     },
     "texto": "🏕️ ¿Dónde dormir para visitar Torres del Paine? Hotel, refugio, camping o base en Puerto Natales.\n\nLa clave es reservar temprano: en temporada alta los lugares dentro del parque se agotan meses antes.\n\n👉 Guía de alojamiento en todopatagonia.com (link en la bio).\n\n💾 Guardalo.",
     "hashtags": [
@@ -1946,7 +1956,7 @@
     "tipo": "foto",
     "link": "/blog/circuito-w-torres-del-paine.html",
     "foto": {
-      "buscar": "Cuernos del Paine"
+      "archivo": "Cuernos_del_Paine_in_Torres_del_Paine_National_Park.jpg"
     },
     "lugar": "Cuernos del Paine",
     "texto": "Los Cuernos del Paine, una de las vistas que acompañan buena parte del Circuito W 🏔️",
@@ -1962,7 +1972,7 @@
     "tipo": "carrusel",
     "link": "/destinos/puerto-madryn.html",
     "foto": {
-      "buscar": "Punta Tombo pingüinos"
+      "archivo": "Punta_Tombo_Argentina_pinguino_ni.jpg"
     },
     "slides": [
       {
@@ -1973,27 +1983,42 @@
       {
         "numero": 1,
         "titulo": "Pingüinos a pocos metros",
-        "texto": "Senderos y pasarelas atraviesan la colonia."
+        "texto": "Senderos y pasarelas atraviesan la colonia.",
+        "foto": {
+          "archivo": "Pingüinera_Punta_Tombo.jpg"
+        }
       },
       {
         "numero": 2,
         "titulo": "Solo en temporada",
-        "texto": "Los pingüinos llegan en primavera y se van hacia el otoño. Fuera de esa época, la colonia está vacía."
+        "texto": "Los pingüinos llegan en primavera y se van hacia el otoño. Fuera de esa época, la colonia está vacía.",
+        "foto": {
+          "archivo": "Pingüino_en_Punta_Tombo_-_panoramio.jpg"
+        }
       },
       {
         "numero": 3,
         "titulo": "Respetá los senderos",
-        "texto": "Los nidos están al costado del camino: no hay que salir de las sendas."
+        "texto": "Los nidos están al costado del camino: no hay que salir de las sendas.",
+        "foto": {
+          "archivo": "Pingüino_en_Punta_Tombo_Chubut_Argentina.jpg"
+        }
       },
       {
         "numero": 4,
         "titulo": "Excursión desde Madryn o Trelew",
-        "texto": "Se visita en el día, en excursión o con auto."
+        "texto": "Se visita en el día, en excursión o con auto.",
+        "foto": {
+          "archivo": "Punta_Tombo.JPG"
+        }
       }
     ],
     "cierre": {
       "titulo": "La guía de Puerto Madryn",
-      "texto": "Excursiones y dónde dormir."
+      "texto": "Excursiones y dónde dormir.",
+      "foto": {
+        "archivo": "Pinguinos.jpg"
+      }
     },
     "texto": "🐧 Punta Tombo, en Chubut, es una de las colonias de pingüinos de Magallanes más grandes del continente.\n\nSe recorre por senderos entre los nidos, en excursión de día desde Puerto Madryn o Trelew.\n\n👉 Guía de Puerto Madryn en todopatagonia.com (link en la bio).\n\n💾 Guardalo para tu viaje.",
     "hashtags": [
@@ -2011,7 +2036,7 @@
     "tipo": "carrusel",
     "link": "/blog/cuando-viajar-a-la-patagonia.html",
     "foto": {
-      "buscar": "Laguna de los Tres"
+      "archivo": "Laguna_de_Los_Tres_Panorama.jpg"
     },
     "slides": [
       {
@@ -2022,27 +2047,40 @@
       {
         "numero": 1,
         "titulo": "Verano: días larguísimos",
-        "texto": "De diciembre a febrero todo funciona y hay luz hasta tarde. También es lo más concurrido."
+        "texto": "De diciembre a febrero todo funciona y hay luz hasta tarde. También es lo más concurrido.",
+        "foto": {
+          "archivo": "Playa_san_martin_de_los_andes_lago_lacar.jpg"
+        }
       },
       {
         "numero": 2,
         "titulo": "Otoño: bosques de colores",
-        "texto": "En abril las lengas se ponen rojas y hay mucha menos gente."
+        "texto": "En abril las lengas se ponen rojas y hay mucha menos gente.",
+        "foto": {
+          "archivo": "Cerro_Piltriquitron_en_otoño.jpg"
+        }
       },
       {
         "numero": 3,
         "titulo": "Invierno: nieve y ballenas",
-        "texto": "Esquí en la cordillera y, desde junio aproximadamente, ballenas en Península Valdés."
+        "texto": "Esquí en la cordillera y, desde junio aproximadamente, ballenas en Península Valdés.",
+        "foto": {
+          "archivo": "Tail_of_a_whale_near_Valdes_Peninsula.jpg"
+        }
       },
       {
         "numero": 4,
         "titulo": "Primavera: el despertar",
-        "texto": "Ballenas, pingüinos que llegan a sus colonias y senderos que se van abriendo."
+        "texto": "Ballenas, pingüinos que llegan a sus colonias y senderos que se van abriendo.",
+        "foto": {
+          "archivo": "Magellanic_Penguin_Colony_,Punta_Tombo_-_Flickr_-_gailhampshire.jpg"
+        }
       }
     ],
     "cierre": {
       "titulo": "La guía completa por estación",
-      "texto": "Qué época conviene en el sur, en los lagos y en la costa."
+      "texto": "Qué época conviene en el sur, en los lagos y en la costa.",
+      "foto": "portada"
     },
     "texto": "🗓️ ¿Cuál es la mejor época para la Patagonia? La respuesta corta: depende de qué quieras ver.\n\nGlaciares y trekking, ballenas, nieve o colores de otoño: cada estación tiene lo suyo, y no es igual en el sur que en los lagos o en la costa.\n\n👉 La guía completa en todopatagonia.com (link en la bio).\n\n¿Vos en qué época fuiste o pensás ir? 👇",
     "hashtags": [
@@ -2061,13 +2099,13 @@
     "link": "/blog/camino-de-los-siete-lagos.html",
     "fotos": [
       {
-        "buscar": "Lago Correntoso"
+        "archivo": "Lago_Correntoso_Playa.JPG"
       },
       {
-        "buscar": "Lago Villarino"
+        "archivo": "Lago_Villarino.jpg"
       },
       {
-        "buscar": "Lago Espejo Neuquén"
+        "archivo": "Lago_Espejo_Chico,_Neuquen,_Argentina.jpg"
       }
     ],
     "lugar": "Camino de los Siete Lagos",
@@ -2084,7 +2122,7 @@
     "tipo": "carrusel",
     "link": "/blog/que-llevar-a-la-patagonia.html",
     "foto": {
-      "buscar": "Cerro Torre"
+      "archivo": "Cerro_Torre_Sunset.jpg"
     },
     "slides": [
       {
@@ -2095,32 +2133,38 @@
       {
         "numero": 1,
         "titulo": "Primera capa térmica",
-        "texto": "Que saque la humedad del cuerpo. El algodón tarda en secarse y da frío."
+        "texto": "Que saque la humedad del cuerpo. El algodón tarda en secarse y da frío.",
+        "foto": "portada"
       },
       {
         "numero": 2,
         "titulo": "Abrigo intermedio",
-        "texto": "Un polar o una campera liviana: es la capa que retiene el calor."
+        "texto": "Un polar o una campera liviana: es la capa que retiene el calor.",
+        "foto": "portada"
       },
       {
         "numero": 3,
         "titulo": "Rompevientos impermeable",
-        "texto": "Indispensable incluso en verano. El viento pesa tanto como la lluvia."
+        "texto": "Indispensable incluso en verano. El viento pesa tanto como la lluvia.",
+        "foto": "portada"
       },
       {
         "numero": 4,
         "titulo": "Calzado ya usado",
-        "texto": "Zapatillas o botas de trekking con buena suela. Nunca las estrenes en el viaje."
+        "texto": "Zapatillas o botas de trekking con buena suela. Nunca las estrenes en el viaje.",
+        "foto": "portada"
       },
       {
         "numero": 5,
         "titulo": "Sol, aunque haga frío",
-        "texto": "Anteojos, protector solar y protector labial. El reflejo en el hielo es intenso."
+        "texto": "Anteojos, protector solar y protector labial. El reflejo en el hielo es intenso.",
+        "foto": "portada"
       }
     ],
     "cierre": {
       "titulo": "La lista completa",
-      "texto": "Ropa, equipo, botiquín y documentos, estación por estación."
+      "texto": "Ropa, equipo, botiquín y documentos, estación por estación.",
+      "foto": "portada"
     },
     "texto": "🎒 En la Patagonia podés tener sol, viento, lluvia y frío en un mismo día. Por eso la clave no es llevar mucha ropa, sino la correcta.\n\nTe dejamos lo básico para armar la valija sin llevar de más ni quedarte corto.\n\n👉 La lista completa en todopatagonia.com (link en la bio).\n\n💾 Guardalo para cuando armes la valija.",
     "hashtags": [
@@ -2137,7 +2181,7 @@
     "tipo": "carrusel",
     "link": "/blog/circuito-w-torres-del-paine.html",
     "foto": {
-      "buscar": "Torres del Paine"
+      "archivo": "Torres_del_Paine_-_Janvier_2010.jpg"
     },
     "slides": [
       {
@@ -2148,32 +2192,46 @@
       {
         "numero": 1,
         "titulo": "Primero, el alojamiento",
-        "texto": "Para dormir en el circuito hay que reservar cada noche antes. En temporada alta se agota con meses."
+        "texto": "Para dormir en el circuito hay que reservar cada noche antes. En temporada alta se agota con meses.",
+        "foto": {
+          "archivo": "Refugio_Grey_(2051948813).jpg"
+        }
       },
       {
         "numero": 2,
         "titulo": "Elegí el sentido",
-        "texto": "De este a oeste empezás por las Torres; de oeste a este las dejás para el final."
+        "texto": "De este a oeste empezás por las Torres; de oeste a este las dejás para el final.",
+        "foto": {
+          "archivo": "Towers_of_Paine_-_Torres_del_Paine_National_Park_13.jpg"
+        }
       },
       {
         "numero": 3,
         "titulo": "La base es Puerto Natales",
-        "texto": "Desde ahí salen los buses al parque, a unas dos horas."
+        "texto": "Desde ahí salen los buses al parque, a unas dos horas.",
+        "foto": {
+          "archivo": "Boats_of_Puerto_Natales_(28448855289).jpg"
+        }
       },
       {
         "numero": 4,
         "titulo": "Dejá un día de margen",
-        "texto": "El viento y la lluvia pueden obligarte a cambiar planes."
+        "texto": "El viento y la lluvia pueden obligarte a cambiar planes.",
+        "foto": "portada"
       },
       {
         "numero": 5,
         "titulo": "Fuego, prohibido",
-        "texto": "Solo se cocina en las zonas habilitadas de los campings."
+        "texto": "Solo se cocina en las zonas habilitadas de los campings.",
+        "foto": {
+          "archivo": "Campsite_near_Lake_Pehoe_(5501682280).jpg"
+        }
       }
     ],
     "cierre": {
       "titulo": "La guía completa del Circuito W",
-      "texto": "Tramos, temporada, reservas y qué llevar."
+      "texto": "Tramos, temporada, reservas y qué llevar.",
+      "foto": "portada"
     },
     "texto": "🥾 El Circuito W es el trekking más famoso de la Patagonia chilena. Y como casi todo en Torres del Paine, se organiza con tiempo.\n\nTe contamos los pasos clave para planificarlo sin sorpresas.\n\n👉 La guía completa en todopatagonia.com (link en la bio).\n\n¿Lo hiciste o lo tenés pendiente? 👇",
     "hashtags": [
@@ -2191,7 +2249,7 @@
     "tipo": "foto",
     "link": "/destinos/bariloche.html",
     "foto": {
-      "buscar": "Lago Nahuel Huapi"
+      "archivo": "VistadelLagoNahuelHuapi.jpg"
     },
     "lugar": "Lago Nahuel Huapi",
     "texto": "El Nahuel Huapi, el gran lago de Bariloche, con la cordillera de fondo 🏔️",
@@ -2206,7 +2264,7 @@
     "tipo": "carrusel",
     "link": "/blog/patagonia-en-10-dias.html",
     "foto": {
-      "buscar": "Fitz Roy"
+      "archivo": "Fitz_Roy_framed_trees_(colour_balans).jpg"
     },
     "slides": [
       {
@@ -2217,27 +2275,40 @@
       {
         "numero": 1,
         "titulo": "Días 1 y 2: El Calafate",
-        "texto": "Llegada y un día entero para el Perito Moreno."
+        "texto": "Llegada y un día entero para el Perito Moreno.",
+        "foto": {
+          "archivo": "A_quick_visit_to_Perito_Moreno_Glacier_-_(24560255053).jpg"
+        }
       },
       {
         "numero": 2,
         "titulo": "Días 3 a 5: El Chaltén",
-        "texto": "Laguna de los Tres y Laguna Torre, con un día de margen por el clima."
+        "texto": "Laguna de los Tres y Laguna Torre, con un día de margen por el clima.",
+        "foto": {
+          "archivo": "Mount_Fitz_Roy_at_Sunset.jpg"
+        }
       },
       {
         "numero": 3,
         "titulo": "Días 6 y 7: Torres del Paine",
-        "texto": "Cruce a Puerto Natales y un día completo en el parque."
+        "texto": "Cruce a Puerto Natales y un día completo en el parque.",
+        "foto": {
+          "archivo": "Towers_of_Paine_-_Torres_del_Paine_National_Park_13.jpg"
+        }
       },
       {
         "numero": 4,
         "titulo": "Días 8 a 10: Ushuaia",
-        "texto": "Canal Beagle y Parque Nacional Tierra del Fuego."
+        "texto": "Canal Beagle y Parque Nacional Tierra del Fuego.",
+        "foto": {
+          "archivo": "Les_Eclaireurs_Lighthouse_Ushuaia.jpg"
+        }
       }
     ],
     "cierre": {
       "titulo": "El itinerario completo",
-      "texto": "Con alternativas si preferís menos traslados o más trekking."
+      "texto": "Con alternativas si preferís menos traslados o más trekking.",
+      "foto": "portada"
     },
     "texto": "🗺️ ¿Diez días para la Patagonia? Así los usaríamos para ver lo esencial del sur: El Calafate, El Chaltén, Torres del Paine y Ushuaia.\n\nTambién te dejamos alternativas si querés menos traslados o más trekking.\n\n👉 El itinerario completo en todopatagonia.com (link en la bio).\n\n💾 Guardalo para planificar tu viaje.",
     "hashtags": [
@@ -2255,7 +2326,7 @@
     "tipo": "carrusel",
     "link": "/blog/pinguinos-en-la-patagonia.html",
     "foto": {
-      "buscar": "Spheniscus magellanicus Punta Tombo"
+      "archivo": "4_Spheniscus_magellanicus.jpg"
     },
     "slides": [
       {
@@ -2266,27 +2337,40 @@
       {
         "numero": 1,
         "titulo": "Punta Tombo",
-        "texto": "La gran colonia de pingüinos de Magallanes, al sur de Trelew. Se camina entre los nidos."
+        "texto": "La gran colonia de pingüinos de Magallanes, al sur de Trelew. Se camina entre los nidos.",
+        "foto": {
+          "archivo": "Punta_tombo_chubut.JPG"
+        }
       },
       {
         "numero": 2,
         "titulo": "Isla Martillo",
-        "texto": "Desde Ushuaia, por el canal Beagle: pingüinos de Magallanes y papúa."
+        "texto": "Desde Ushuaia, por el canal Beagle: pingüinos de Magallanes y papúa.",
+        "foto": {
+          "archivo": "Gentoo_Penguins_(and_a_few_Magellanic_Penguins)_(5541420886).jpg"
+        }
       },
       {
         "numero": 3,
         "titulo": "Puerto Deseado",
-        "texto": "El lugar para ver el pingüino de penacho amarillo."
+        "texto": "El lugar para ver el pingüino de penacho amarillo.",
+        "foto": {
+          "archivo": "2024_Eudyptes_chrysocome_-_Felsenpinguin_-_by_2eight_-_9SC3885.jpg"
+        }
       },
       {
         "numero": 4,
         "titulo": "Siempre a distancia",
-        "texto": "Quedate en los senderos y dejales el paso libre."
+        "texto": "Quedate en los senderos y dejales el paso libre.",
+        "foto": {
+          "archivo": "Punta_Tombo,_Argentinien_(10303741384).jpg"
+        }
       }
     ],
     "cierre": {
       "titulo": "La guía completa",
-      "texto": "Colonias, especies y el calendario aproximado."
+      "texto": "Colonias, especies y el calendario aproximado.",
+      "foto": "portada"
     },
     "texto": "🐧 De la costa de Chubut al canal Beagle, la Patagonia tiene algunas de las colonias de pingüinos más accesibles del mundo.\n\nTe contamos dónde verlos y en qué época ir.\n\n👉 La guía completa en todopatagonia.com (link en la bio).\n\n¿Ya viste pingüinos en la Patagonia? 👇",
     "hashtags": [
@@ -2303,7 +2387,7 @@
     "tipo": "foto",
     "link": "/blog/parque-nacional-tierra-del-fuego.html",
     "foto": {
-      "buscar": "Bahía Lapataia"
+      "archivo": "BaieLapataia.JPG"
     },
     "lugar": "Bahía Lapataia",
     "texto": "Bahía Lapataia, en el Parque Nacional Tierra del Fuego: acá termina la Ruta 3 🌊",

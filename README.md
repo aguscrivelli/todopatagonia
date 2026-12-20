@@ -66,3 +66,19 @@ Hostinger guarda el registro en `todo-patagonia-metrics/`, junto a
 CSV de cada día UTC. Las columnas son fecha, socio, idioma, página y ubicación
 del enlace. El registro no guarda cookies, IP ni identificadores de visitantes.
 Los paneles de afiliados informan las reservas y comisiones.
+
+## Instagram: reglas de fotos
+
+Los posts se cargan en `instagram/cola.json`, los genera `scripts/instagram_render.py` y los publica
+`scripts/instagram_publicar.py` (dos por día). Para que lo que se ve coincida con lo que se dice:
+
+- **Cada filmina lleva su foto elegida a mano.** En los carruseles, cada filmina interior y el cierre
+  tienen `"foto": {"archivo": "<nombre exacto en Wikimedia Commons>"}` con una foto que muestre lo que
+  dice esa filmina (el glaciar si habla del glaciar, un refugio si habla de refugios). Si la filmina es
+  un consejo general (ropa, reservas, clima), va `"foto": "portada"` y repite la foto de tapa.
+- **Nada de búsquedas de relleno.** Si a una filmina le falta la foto, el post no se genera y no se publica.
+- **Sin caras de personas.** Cada foto pasa por un detector de caras (YuNet, `scripts/modelos/`); si
+  muestra una cara en primer plano, se descarta.
+- **Mirar antes de cargar.** Las fotos se eligen viéndolas, no por el nombre del archivo.
+- El publicador solo publica posts marcados `"curado": true` en `instagram/medios.json`, que es lo que
+  deja el render cuando se cumplieron estas reglas.
