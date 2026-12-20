@@ -791,5 +791,221 @@
       "ig/f07-lago-lacar/1.jpg"
     ],
     "historia": "ig/f07-lago-lacar/historia.jpg"
+  },
+  "23-dormir-paine": {
+    "titulo": "File:Cuernos Del Paine - panoramio.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Cuernos_Del_Paine_-_panoramio.jpg/1920px-Cuernos_Del_Paine_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Cuernos_Del_Paine_-_panoramio.jpg",
+    "credito": "Pavel Špindler / Wikimedia Commons (CC BY 3.0) · Alex Proimos from Sydney, Australia / Wikimedia Commons (CC BY 2.0) · Fredlyfish4 / Wikimedia Commons (CC BY-SA 4.0) · Deensel / Wikimedia Commons (CC BY 2.0)",
+    "titulos": [
+      "File:Cuernos Del Paine - panoramio.jpg",
+      "File:Hosteria Pehoe on Largo Toro (5464244222).jpg",
+      "File:Paine Grande camp.JPG",
+      "File:Boats of Puerto Natales (26355581088).jpg"
+    ],
+    "estilo": 5,
+    "imagenes": [
+      "ig/23-dormir-paine/1.jpg",
+      "ig/23-dormir-paine/2.jpg",
+      "ig/23-dormir-paine/3.jpg",
+      "ig/23-dormir-paine/4.jpg",
+      "ig/23-dormir-paine/5.jpg"
+    ],
+    "curado": true,
+    "historia": "ig/23-dormir-paine/historia.jpg"
+  },
+  "f09-cuernos-del-paine": {
+    "titulo": "File:Cuernos del Paine in Torres del Paine National Park.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Cuernos_del_Paine_in_Torres_del_Paine_National_Park.jpg/1920px-Cuernos_del_Paine_in_Torres_del_Paine_National_Park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Cuernos_del_Paine_in_Torres_del_Paine_National_Park.jpg",
+    "credito": "Pedro Szekely from Los Angeles, USA / Wikimedia Commons (CC BY-SA 2.0)",
+    "imagenes": [
+      "ig/f09-cuernos-del-paine/1.jpg"
+    ],
+    "curado": true,
+    "historia": "ig/f09-cuernos-del-paine/historia.jpg"
+  },
+  "37-punta-tombo": {
+    "titulo": "File:Punta Tombo Argentina pinguino ni.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Punta_Tombo_Argentina_pinguino_ni.jpg/1920px-Punta_Tombo_Argentina_pinguino_ni.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Punta_Tombo_Argentina_pinguino_ni.jpg",
+    "credito": "Nicolás Pérez / Wikimedia Commons (CC BY-SA 3.0) · Gabriel Miranda / Wikimedia Commons (CC BY-SA 3.0) · isol / Wikimedia Commons (CC BY-SA 3.0) · Ana Calviño / Wikimedia Commons (CC BY-SA 4.0) · Ana Tortorella / Wikimedia Commons (CC BY-SA 4.0) · ZalazarF / Wikimedia Commons (CC BY-SA 4.0)",
+    "titulos": [
+      "File:Punta Tombo Argentina pinguino ni.jpg",
+      "File:Pingüinera Punta Tombo.jpg",
+      "File:Pingüino en Punta Tombo - panoramio.jpg",
+      "File:Pingüino en Punta Tombo Chubut Argentina.jpg",
+      "File:Punta Tombo.JPG",
+      "File:Pinguinos.jpg"
+    ],
+    "estilo": 5,
+    "imagenes": [
+      "ig/37-punta-tombo/1.jpg",
+      "ig/37-punta-tombo/2.jpg",
+      "ig/37-punta-tombo/3.jpg",
+      "ig/37-punta-tombo/4.jpg",
+      "ig/37-punta-tombo/5.jpg",
+      "ig/37-punta-tombo/6.jpg"
+    ],
+    "curado": true,
+    "historia": "ig/37-punta-tombo/historia.jpg"
+  },
+  "38-cuando-viajar": {
+    "titulo": "File:Laguna de Los Tres Panorama.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Laguna_de_Los_Tres_Panorama.jpg/1920px-Laguna_de_Los_Tres_Panorama.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Laguna_de_Los_Tres_Panorama.jpg",
+    "credito": "Rodrigo Menezes (Ironman br) / Wikimedia Commons (CC BY-SA 4.0) · Nsimean / Wikimedia Commons (CC0) · Lunadeabril27 / Wikimedia Commons (CC BY-SA 4.0) · Edith Schreurs / Wikimedia Commons (CC BY-SA 2.0) · gailhampshire from Cradley, Malvern, U.K / Wikimedia Commons (CC BY 2.0)",
+    "titulos": [
+      "File:Laguna de Los Tres Panorama.jpg",
+      "File:Playa san martin de los andes lago lacar.jpg",
+      "File:Cerro Piltriquitron en otoño.jpg",
+      "File:Tail of a whale near Valdes Peninsula.jpg",
+      "File:Magellanic Penguin Colony ,Punta Tombo - Flickr - gailhampshire.jpg"
+    ],
+    "estilo": 5,
+    "imagenes": [
+      "ig/38-cuando-viajar/1.jpg",
+      "ig/38-cuando-viajar/2.jpg",
+      "ig/38-cuando-viajar/3.jpg",
+      "ig/38-cuando-viajar/4.jpg",
+      "ig/38-cuando-viajar/5.jpg",
+      "ig/38-cuando-viajar/6.jpg"
+    ],
+    "curado": true,
+    "historia": "ig/38-cuando-viajar/historia.jpg"
+  },
+  "g05-siete-lagos": {
+    "titulo": "File:Lago Correntoso Playa.JPG",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Lago_Correntoso_Playa.JPG/1920px-Lago_Correntoso_Playa.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Lago_Correntoso_Playa.JPG",
+    "credito": "Azahel / Wikimedia Commons (CC BY-SA 3.0) · Claudio Elias / Wikimedia Commons (CC BY-SA 4.0) · Melani Leis / Wikimedia Commons (CC BY-SA 4.0)",
+    "titulos": [
+      "File:Lago Correntoso Playa.JPG",
+      "File:Lago Villarino.jpg",
+      "File:Lago Espejo Chico, Neuquen, Argentina.jpg"
+    ],
+    "imagenes": [
+      "ig/g05-siete-lagos/1.jpg",
+      "ig/g05-siete-lagos/2.jpg",
+      "ig/g05-siete-lagos/3.jpg"
+    ],
+    "curado": true,
+    "historia": "ig/g05-siete-lagos/historia.jpg"
+  },
+  "39-que-llevar": {
+    "titulo": "File:Cerro Torre Sunset.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Cerro_Torre_Sunset.jpg/1920px-Cerro_Torre_Sunset.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Cerro_Torre_Sunset.jpg",
+    "credito": "Masa Sakano / Wikimedia Commons (CC BY-SA 2.0)",
+    "titulos": [
+      "File:Cerro Torre Sunset.jpg"
+    ],
+    "estilo": 5,
+    "imagenes": [
+      "ig/39-que-llevar/1.jpg",
+      "ig/39-que-llevar/2.jpg",
+      "ig/39-que-llevar/3.jpg",
+      "ig/39-que-llevar/4.jpg",
+      "ig/39-que-llevar/5.jpg",
+      "ig/39-que-llevar/6.jpg",
+      "ig/39-que-llevar/7.jpg"
+    ],
+    "curado": true,
+    "historia": "ig/39-que-llevar/historia.jpg"
+  },
+  "40-circuito-w-pasos": {
+    "titulo": "File:Torres del Paine - Janvier 2010.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Torres_del_Paine_-_Janvier_2010.jpg/1920px-Torres_del_Paine_-_Janvier_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Torres_del_Paine_-_Janvier_2010.jpg",
+    "credito": "Martin St-Amant (S23678) / Wikimedia Commons (CC BY-SA 3.0) · Phil Whitehouse from London, United Kingdom / Wikimedia Commons (CC BY 2.0) · Thomas Fuhrmann / Wikimedia Commons (CC BY-SA 4.0) · Deensel / Wikimedia Commons (CC BY 2.0) · Liam Quinn from Canada / Wikimedia Commons (CC BY-SA 2.0)",
+    "titulos": [
+      "File:Torres del Paine - Janvier 2010.jpg",
+      "File:Refugio Grey (2051948813).jpg",
+      "File:Towers of Paine - Torres del Paine National Park 13.jpg",
+      "File:Boats of Puerto Natales (28448855289).jpg",
+      "File:Campsite near Lake Pehoe (5501682280).jpg"
+    ],
+    "estilo": 5,
+    "imagenes": [
+      "ig/40-circuito-w-pasos/1.jpg",
+      "ig/40-circuito-w-pasos/2.jpg",
+      "ig/40-circuito-w-pasos/3.jpg",
+      "ig/40-circuito-w-pasos/4.jpg",
+      "ig/40-circuito-w-pasos/5.jpg",
+      "ig/40-circuito-w-pasos/6.jpg",
+      "ig/40-circuito-w-pasos/7.jpg"
+    ],
+    "curado": true,
+    "historia": "ig/40-circuito-w-pasos/historia.jpg"
+  },
+  "f10-lago-nahuel-huapi": {
+    "titulo": "File:VistadelLagoNahuelHuapi.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/VistadelLagoNahuelHuapi.jpg/1920px-VistadelLagoNahuelHuapi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "fuente": "https://commons.wikimedia.org/wiki/File:VistadelLagoNahuelHuapi.jpg",
+    "credito": "Ezarate / Wikimedia Commons (CC BY-SA 3.0)",
+    "imagenes": [
+      "ig/f10-lago-nahuel-huapi/1.jpg"
+    ],
+    "curado": true,
+    "historia": "ig/f10-lago-nahuel-huapi/historia.jpg"
+  },
+  "41-patagonia-10-dias": {
+    "titulo": "File:Fitz Roy framed trees (colour balans).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Fitz_Roy_framed_trees_%28colour_balans%29.jpg/1920px-Fitz_Roy_framed_trees_%28colour_balans%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Fitz_Roy_framed_trees_(colour_balans).jpg",
+    "credito": "Jenny Mealing (colour balans adjusted by Lycaon) / Wikimedia Commons (CC BY 2.0) · Murray Foubister / Wikimedia Commons (CC BY-SA 2.0) · Masa Sakano / Wikimedia Commons (CC BY-SA 2.0) · Thomas Fuhrmann / Wikimedia Commons (CC BY-SA 4.0) · Justraveling.com / Wikimedia Commons (CC BY-SA 4.0)",
+    "titulos": [
+      "File:Fitz Roy framed trees (colour balans).jpg",
+      "File:A quick visit to Perito Moreno Glacier - (24560255053).jpg",
+      "File:Mount Fitz Roy at Sunset.jpg",
+      "File:Towers of Paine - Torres del Paine National Park 13.jpg",
+      "File:Les Eclaireurs Lighthouse Ushuaia.jpg"
+    ],
+    "estilo": 5,
+    "imagenes": [
+      "ig/41-patagonia-10-dias/1.jpg",
+      "ig/41-patagonia-10-dias/2.jpg",
+      "ig/41-patagonia-10-dias/3.jpg",
+      "ig/41-patagonia-10-dias/4.jpg",
+      "ig/41-patagonia-10-dias/5.jpg",
+      "ig/41-patagonia-10-dias/6.jpg"
+    ],
+    "curado": true,
+    "historia": "ig/41-patagonia-10-dias/historia.jpg"
+  },
+  "42-pinguinos-donde-cuando": {
+    "titulo": "File:4 Spheniscus magellanicus.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/4_Spheniscus_magellanicus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "fuente": "https://commons.wikimedia.org/wiki/File:4_Spheniscus_magellanicus.jpg",
+    "credito": "Dsp82 / Wikimedia Commons (CC BY-SA 4.0) · Mdmcapilla / Wikimedia Commons (CC BY-SA 4.0) · Liam Quinn from Canada / Wikimedia Commons (CC BY-SA 2.0) · Stefan Brending (2eight) / Wikimedia Commons (CC BY-SA 3.0 de) · M M from Switzerland / Wikimedia Commons (CC BY-SA 2.0)",
+    "titulos": [
+      "File:4 Spheniscus magellanicus.jpg",
+      "File:Punta tombo chubut.JPG",
+      "File:Gentoo Penguins (and a few Magellanic Penguins) (5541420886).jpg",
+      "File:2024 Eudyptes chrysocome - Felsenpinguin - by 2eight - 9SC3885.jpg",
+      "File:Punta Tombo, Argentinien (10303741384).jpg"
+    ],
+    "estilo": 5,
+    "imagenes": [
+      "ig/42-pinguinos-donde-cuando/1.jpg",
+      "ig/42-pinguinos-donde-cuando/2.jpg",
+      "ig/42-pinguinos-donde-cuando/3.jpg",
+      "ig/42-pinguinos-donde-cuando/4.jpg",
+      "ig/42-pinguinos-donde-cuando/5.jpg",
+      "ig/42-pinguinos-donde-cuando/6.jpg"
+    ],
+    "curado": true,
+    "historia": "ig/42-pinguinos-donde-cuando/historia.jpg"
+  },
+  "f11-bahia-lapataia": {
+    "titulo": "File:BaieLapataia.JPG",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/BaieLapataia.JPG/1920px-BaieLapataia.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "fuente": "https://commons.wikimedia.org/wiki/File:BaieLapataia.JPG",
+    "credito": "Butterfly voyages / Wikimedia Commons (CC BY-SA 3.0)",
+    "imagenes": [
+      "ig/f11-bahia-lapataia/1.jpg"
+    ],
+    "curado": true,
+    "historia": "ig/f11-bahia-lapataia/historia.jpg"
   }
 }
