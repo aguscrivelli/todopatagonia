@@ -27,7 +27,7 @@ y lo marca con [x]. Prioridad: búsquedas concretas de viajeros sobre destinos q
 - [x] Bariloche con chicos: actividades y consejos (Bariloche) — búsqueda: "Bariloche con chicos"
 - [x] Qué llevar a Torres del Paine en invierno (Torres del Paine) — búsqueda: "Torres del Paine invierno qué llevar"
 - [x] Punta Tombo: entradas, horarios y cómo llegar (Península Valdés) — búsqueda: "Punta Tombo entrada"
-- [ ] Cerro Catedral: pases y precios de la temporada de esquí (Bariloche) — búsqueda: "Cerro Catedral pase precio"
+- [x] Cerro Catedral: pases y precios de la temporada de esquí (Bariloche) — búsqueda: "Cerro Catedral pase precio"
 - [ ] Ruta 40 en la Patagonia: cómo planificar el viaje (El Calafate)
 - [ ] El Calafate: qué hacer además del Perito Moreno (El Calafate)
 - [ ] Villa La Angostura: qué hacer (Bariloche)

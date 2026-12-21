@@ -1,0 +1,406 @@
+destination: Bariloche
+image: https://todopatagonia.com/img/actividades/bariloche-ski.jpg
+image_author: Fernandopascullo (CC BY 3.0)
+image_source: https://commons.wikimedia.org/wiki/File:Cerro_Catedral1.jpg
+emoji: ⛷️
+date: 2026-12-21
+updated: 2026-12-21
+
+=== es
+title: Cerro Catedral: precio del pase de esquí 2026 y qué se sabe de la temporada 2027
+meta: Cuánto cuesta el pase de Cerro Catedral: valores 2026 de esquiador y peatón, estacionamiento, alquiler y clases, y lo confirmado para 2027.
+excerpt: Cuánto costó esquiar en Cerro Catedral en 2026 y qué está confirmado para 2027: pase diario, peatón, residentes, ChipCard, estacionamiento, alquiler de equipo y clases. Con presupuestos de ejemplo para armar el viaje.
+category: Consejos prácticos
+read_time: 9
+---
+<p class="article-updated"><strong>Datos actualizados en diciembre de 2026.</strong> Los precios están en pesos argentinos y son los de la temporada de invierno 2026, salvo donde se indica 2027. A esta fecha no encontramos publicada la tarifa del pase diario 2027 para turistas: usá estos valores como referencia y confirmá antes de comprar. Las fuentes están al final.</p>
+
+<h2>Cuánto cuesta el pase de Cerro Catedral</h2>
+<p>En el invierno de 2026, el pase diario de esquiador costó <strong>$160.000</strong> y el pase diario de peatón, para subir sin esquiar, <strong>$90.000</strong>. Los chicos de 0 a 5 años no pagan. El centro anunció el pase de esquí como un valor promocional "desde $160.000" pagando en efectivo, así que preguntá cuánto sale con tarjeta antes de decidir cómo pagar.</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Concepto</th><th>Precio</th><th>Temporada</th></tr></thead>
+<tbody>
+<tr><td>Pase diario esquiador</td><td>$160.000</td><td>2026</td></tr>
+<tr><td>Pase diario peatón (Tour Catedral)</td><td>$90.000</td><td>2026</td></tr>
+<tr><td>Pase de temporada Exclusive</td><td>$10.000.000</td><td>2026</td></tr>
+<tr><td>Chicos de 0 a 5 años</td><td>Sin cargo, con DNI en boletería</td><td>2026</td></tr>
+<tr><td>ChipCard (tarjeta para los molinetes)</td><td>$7.000</td><td>2026</td></tr>
+<tr><td>Pase Residente</td><td>$640.000</td><td>2027</td></tr>
+<tr><td>ChipCard del Pase Residente</td><td>$10.000</td><td>2027</td></tr>
+</tbody>
+</table></div>
+<p>La ChipCard no viene incluida en el pase. Guardala bien: si la perdés, la reemisión cuesta un 14% del pase diario de adulto.</p>
+
+<h2>¿Hay temporada alta y baja?</h2>
+<p>En 2026 el pase diario tuvo tarifa única: costó lo mismo en las vacaciones de julio que en septiembre. Otros centros de la Patagonia sí bajan el precio fuera de los picos. Por eso, en Catedral lo que se ahorra al ir en agosto o septiembre está en el alojamiento y en las filas, no en el pase.</p>
+
+<h2>Qué se sabe de los precios 2027</h2>
+<ul>
+<li><strong>Pase diario:</strong> sin tarifa publicada para turistas a fines de diciembre de 2026.</li>
+<li><strong>Una pista:</strong> el Pase Residente 2027 cuesta $640.000 y el centro lo define como el equivalente a cuatro pases diarios de adulto de temporada alta. La cuenta da $160.000 por día, igual que en 2026, pero es la referencia usada para ese abono y no una promesa de precio.</li>
+<li><strong>Antecedente:</strong> el pase diario costó $115.000 en 2024 y 2025 y pasó a $160.000 en 2026, casi un 40% más.</li>
+<li><strong>Preventa:</strong> para 2026, el valor de $160.000 se ofreció en preventa desde enero. Conviene mirar el sitio oficial durante el verano por si se repite.</li>
+</ul>
+
+<h2>Cuándo abre: fechas de la temporada</h2>
+<p>El centro informa que la temporada 2027 empieza en julio y termina a fines de septiembre, según el clima. Tomalo como una guía: en 2026 abrió el 6 de julio, más tarde de lo previsto y al principio solo con el sector de aprendizaje, y se extendió hasta el 12 de octubre. El horario de pistas fue de 9 a 16, todos los días.</p>
+<p>Si viajás solo para esquiar, evitá la primera semana de la temporada: la apertura es por etapas y depende de la nieve. También tené en cuenta las vacaciones de invierno de 2027: del 12 al 23 de julio en Río Negro, Neuquén, Córdoba y Santa Fe, entre otras provincias, y del 19 al 30 de julio en la ciudad y la provincia de Buenos Aires. Son las semanas de más gente.</p>
+
+<h2>Dónde y cómo comprar el pase</h2>
+<ul>
+<li><strong>Online:</strong> en la tienda oficial de Catedral. Recibís un código QR para retirar la ChipCard sin tanta espera. A fines de diciembre de 2026 la tienda figura cerrada, con reapertura "próximamente".</li>
+<li><strong>En la base del cerro:</strong> en las boleterías.</li>
+<li><strong>En el aeropuerto de Bariloche:</strong> en 2026 atendió todos los días de 8 a 19. Es práctico si llegás a la tarde y querés esquiar a la mañana siguiente.</li>
+<li><strong>En Buenos Aires:</strong> Reconquista 602, y en 2026 también en el shopping DOT.</li>
+</ul>
+<p>Se puede pagar en pesos o en dólares, a la cotización del día. Dos reglas importantes antes de comprar muchos días juntos: <strong>no hay devoluciones por mal clima ni por días sin usar</strong>, y el pase es personal, no se puede prestar.</p>
+
+<h2>Descuentos y pase para residentes</h2>
+<h3>Certificado de discapacidad</h3>
+<p>Los argentinos con Certificado Único de Discapacidad (CUD) vigente pagan la mitad en el pase diario y en el Tour Catedral. Si el certificado indica acompañante permanente, esa persona tiene un 30% de descuento. Tienen que comprar y subir juntos.</p>
+<h3>Pase Residente 2027</h3>
+<p>Es para quienes viven en Bariloche, Dina Huapi o el resto de Río Negro, con al menos seis meses de residencia. Cuesta $640.000 y <strong>se vende hasta el 31 de diciembre de 2026</strong>, con cuotas sin interés de algunos bancos. Sirve toda la temporada, menos 16 días seguidos durante las vacaciones de invierno de Buenos Aires, con fechas que se anuncian antes de abrir. Los vecinos de Bariloche y Dina Huapi mayores de 70 años y los chicos de hasta 5 años no pagan.</p>
+<h3>¿Y los chicos de 6 a 11?</h3>
+<p>No encontramos publicada una tarifa reducida vigente para ellos en el pase de esquí. Si viajás en familia, consultalo en boletería antes de armar el presupuesto.</p>
+
+<h2>Alquiler de equipo y clases: cuánto sumar</h2>
+<p>El pase no incluye equipo ni clases. Estos son valores publicados para la temporada 2026:</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Servicio</th><th>Precio 2026</th></tr></thead>
+<tbody>
+<tr><td>Equipo estándar de adulto, por día</td><td>Alrededor de $55.000</td></tr>
+<tr><td>Equipo de gama alta o snowboard, por día</td><td>$69.000 a $82.300</td></tr>
+<tr><td>Primera clase con equipo incluido (escuela Ski Total)</td><td>$159.000</td></tr>
+<tr><td>Clase grupal reducida de 2 horas con equipo (Ski Total)</td><td>$216.000</td></tr>
+<tr><td>Clase particular de 3 horas, hasta 3 personas (Ski Total)</td><td>$541.000</td></tr>
+<tr><td>Kids Club, 4 a 11 años, día completo / medio día</td><td>$140.000 / $115.000</td></tr>
+<tr><td>Kids Club, 45 días a 3 años, día completo / medio día</td><td>$160.000 / $125.000</td></tr>
+</tbody>
+</table></div>
+<p>En los locales del centro de Bariloche el equipo suele salir menos que en la base, pero hay que cargarlo hasta el cerro. Si nunca esquiaste, preguntá en la escuela si para la primera clase necesitás el pase completo.</p>
+
+<h2>Cómo llegar y cuánto cuesta estacionar</h2>
+<h3>En colectivo</h3>
+<p>La línea 55 une la terminal y el centro con la base del cerro en unos 35 minutos desde el centro. El boleto cuesta <strong>$8.049,37</strong> por tramo desde julio de 2026; los residentes con SUBE registrada pagan una tarifa reducida. Según el horario de referencia publicado en junio de 2026, pasa por el centro cada dos horas, de 7:15 a 19:15, y vuelve desde Catedral de 8:10 a 20:10. Para estar a la apertura, el de las 7:15 es el que sirve: el siguiente llega cerca de las 9:50.</p>
+<h3>En auto</h3>
+<p>El cerro queda a unos 20 km del centro. En 2026 las tarifas de estacionamiento fueron de $70.000 por día en la playa Sur, asfaltada, y de $35.000 en el sector pago de la playa del Valle, a unos 600 metros de la base. La otra mitad de esa playa, unos 800 lugares, quedó sin cargo.</p>
+
+<h2>Presupuestos de ejemplo por persona</h2>
+<p>Con precios de 2026, yendo en colectivo desde el centro y sin contar comida ni alojamiento:</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Plan</th><th>Qué incluye</th><th>Total aproximado</th></tr></thead>
+<tbody>
+<tr><td>Un día de esquí</td><td>Pase $160.000 + ChipCard $7.000 + equipo $55.000 + colectivo $16.100</td><td>$238.100</td></tr>
+<tr><td>Primera vez en la nieve</td><td>Pase $160.000 + ChipCard $7.000 + clase con equipo $159.000 + colectivo $16.100</td><td>$342.100</td></tr>
+<tr><td>Subir sin esquiar</td><td>Pase peatón $90.000 + ChipCard $7.000 + colectivo $16.100</td><td>$113.100</td></tr>
+<tr><td>Cinco días de esquí</td><td>5 pases $800.000 + ChipCard $7.000 + equipo $275.000 + colectivo $80.500</td><td>$1.162.500</td></tr>
+</tbody>
+</table></div>
+<p>El pase Exclusive de $10.000.000 equivale a más de 62 pases diarios: para un viaje de vacaciones no tiene sentido.</p>
+
+<h2>Catedral o un centro más barato</h2>
+<p>Catedral es el más grande de la zona: según la oficina de turismo de Bariloche, tiene unos 120 km de pistas en 600 hectáreas, con la base a unos 1.000 metros de altura y medios que llegan a unos 2.000. Si estás aprendiendo, quizás no aproveches todo eso. Así quedaron los pases diarios de adulto en 2026:</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Centro</th><th>Temporada alta</th><th>Temporada baja</th></tr></thead>
+<tbody>
+<tr><td>Cerro Catedral (Bariloche)</td><td>$160.000</td><td>Tarifa única</td></tr>
+<tr><td>Chapelco (San Martín de los Andes)</td><td>$160.000</td><td>Tarifa única</td></tr>
+<tr><td>Cerro Castor (Ushuaia)</td><td>$155.000</td><td>$110.000</td></tr>
+<tr><td>Cerro Bayo (Villa La Angostura)</td><td>$136.500</td><td>$111.400</td></tr>
+<tr><td>La Hoya (Esquel)</td><td>$100.000</td><td>Sin dato</td></tr>
+<tr><td>Laderas del Perito Moreno (El Bolsón)</td><td>$98.800</td><td>$76.570</td></tr>
+</tbody>
+</table></div>
+<p>Una buena combinación para una semana es esquiar tres o cuatro días en Catedral y dejar uno para Cerro Bayo, en Villa La Angostura.</p>
+
+<h2>¿Se puede subir en verano?</h2>
+<p>Sí. Desde el 14 de diciembre de 2026 hay ascensos para peatones de lunes a viernes de 9:15 a 16, y desde el 2 de enero de 2027 el centro anunció que abre todos los días. Funcionan las telesillas Séxtuple Express y Lynch, que llegan a sectores de hasta 2.000 metros. Consultá la tarifa vigente de verano en boletería. Tenés más ideas en <a href="/blog/bariloche-en-verano-que-hacer.html">qué hacer en Bariloche en verano</a>.</p>
+
+<h2>Consejos prácticos</h2>
+<ul>
+<li><strong>Comprá los días de a poco:</strong> como no hay devoluciones por clima, mirá el pronóstico antes de pagar toda la semana.</li>
+<li><strong>Preguntá por el Flexi Pass:</strong> el centro ofrece un pase para usar en días corridos o salteados. No encontramos publicado su precio.</li>
+<li><strong>Alterná:</strong> con chicos, un día de esquí y otro de trineo o paseo rinde más. Mirá la guía de <a href="/blog/bariloche-con-chicos.html">Bariloche con chicos</a>.</li>
+<li><strong>Dónde dormir:</strong> la base del cerro te ahorra el traslado; el centro tiene más restaurantes y opciones. Compará el <a href="https://www.booking.com/city/ar/san-carlos-de-bariloche.html">alojamiento en Bariloche en Booking</a> y reservá temprano para julio.</li>
+<li><strong>Si no esquiás:</strong> además del pase peatón, hay <a href="https://www.getyourguide.com/san-carlos-de-bariloche-l531/">excursiones en Bariloche en GetYourGuide</a> para los días sin nieve.</li>
+<li><strong>Sumá el resto del viaje:</strong> en <a href="/blog/cuanto-cuesta-viajar-a-la-patagonia.html">cuánto cuesta viajar a la Patagonia</a> tenés presupuestos por destino.</li>
+</ul>
+
+<h2>Preguntas frecuentes</h2>
+<h3>¿Cuánto sale un día de esquí en Cerro Catedral?</h3>
+<p>Con precios de 2026, unos $238.000 por persona entre pase, ChipCard, alquiler de equipo estándar y colectivo.</p>
+<h3>¿Cuánto cuesta subir sin esquiar?</h3>
+<p>El pase diario de peatón costó $90.000 en el invierno de 2026. Los chicos de hasta 5 años no pagan.</p>
+<h3>¿Devuelven la plata si hay viento o mal tiempo?</h3>
+<p>No. El centro no hace reembolsos por razones climáticas ni por servicios sin usar.</p>
+<h3>¿Hasta cuándo se puede comprar el Pase Residente 2027?</h3>
+<p>Hasta el 31 de diciembre de 2026.</p>
+
+<h3>Fuentes</h3>
+<p class="article-sources">Pase peatón, Kids Club, descuentos y boleterías: <a href="https://catedralaltapatagonia.com/tarifas/" rel="nofollow noopener" target="_blank">Tarifas de Catedral Alta Patagonia</a>. Temporada 2027, reembolsos, ChipCard y tipos de pase: <a href="https://catedralaltapatagonia.com/preguntas-frecuentes/" rel="nofollow noopener" target="_blank">Preguntas frecuentes de Catedral</a>. Pase diario: <a href="https://catedralaltapatagonia.com/novedades/catedral-lanza-la-venta-de-pases-2026/" rel="nofollow noopener" target="_blank">Catedral, venta de pases 2026</a>. Apertura, puntos de venta y estacionamiento: <a href="https://www.rionegro.com.ar/voy-turismo/bariloche-abre-la-temporada-de-esqui-con-la-puesta-en-marcha-de-cerro-catedral-4637867/" rel="nofollow noopener" target="_blank">Diario Río Negro</a>, <a href="https://www.noticiasnqn.com.ar/noticias/2026/06/27/341407-habra-que-pagar-para-estacionar-en-el-cerro-catedral" rel="nofollow noopener" target="_blank">Noticias NQN</a> y <a href="https://www.economicasbariloche.com.ar/noticias/2026/06/23/25609-fin-del-estacionamiento-gratuito-en-cerro-catedral-cuanto-va-a-costar-dejar-el-auto-en-la-playa-de-ripio" rel="nofollow noopener" target="_blank">Económicas Bariloche</a>. Cierre 2026: <a href="https://catedralaltapatagonia.com/novedades/cerro-catedral-cierra-una-temporada-que-volvio-a-poner-en-el-centro-su-vinculo-con-bariloche/" rel="nofollow noopener" target="_blank">Catedral</a>. Pase Residente 2027: <a href="https://www.rionegro.com.ar/voy-turismo/quedan-10-dias-para-comprar-el-pase-residente-2027-de-cerro-catedral-todo-lo-que-tenes-que-saber-4844173/" rel="nofollow noopener" target="_blank">Diario Río Negro</a>. ChipCard 2026: <a href="https://www.diarioene.com/noticias/2026/05/27/15240-cuanto-cuesta-ir-al-cerro-catedral-en-2026-precios-pases-acceso-y-consejos-para-la-nieve" rel="nofollow noopener" target="_blank">Diario Ene</a>. Preventa y precios anteriores: <a href="https://www.iprofesional.com/negocios/446441-preventa-de-pases-diarios-para-el-mayor-centro-de-esqui-de-argentina-precios-2026" rel="nofollow noopener" target="_blank">iProfesional</a> y <a href="https://www.nevasport.com/noticias/art/70714/esquiar-en-catedral-alta-patagonia-volvera-a-ser-bastante-mas-caro/" rel="nofollow noopener" target="_blank">Nevasport</a>. Alquiler: <a href="https://www.airedesantafe.com.ar/turismo/temporada-nieve-2026-cuanto-sale-el-pase-diario-el-cerro-catedral-y-chapelco-este-invierno-n658640" rel="nofollow noopener" target="_blank">Aire de Santa Fe</a>. Clases: <a href="https://www.skitotal.com.ar/tarifas/" rel="nofollow noopener" target="_blank">Ski Total</a>. Otros centros: <a href="https://www.revista-airelibre.com/2026/06/19/precios-centros-esqui-argentina-principiantes/" rel="nofollow noopener" target="_blank">Revista Aire Libre</a>. Colectivo: <a href="https://www.elcordillerano.com.ar/noticias/2026/07/10/249835-aprobaron-un-nuevo-aumento-del-boleto-de-colectivo-en-bariloche-asi-quedaron-todas-las-tarifas" rel="nofollow noopener" target="_blank">El Cordillerano</a> (tarifa) y <a href="https://bariloche.org/horario-omnibus-linea-55/" rel="nofollow noopener" target="_blank">Bariloche.org</a> (horarios). Pistas y altura: <a href="https://barilocheturismo.gob.ar/cn/mount-catedral" rel="nofollow noopener" target="_blank">Bariloche Turismo</a>. Vacaciones 2027: <a href="https://www.aulita.com.ar/calendario-escolar-2027/" rel="nofollow noopener" target="_blank">Aulita</a>. Verano: <a href="https://catedralaltapatagonia.com/novedades/catedral-vuelve-a-abrir-la-montana-al-publico-peaton-para-disfrutar-del-verano/" rel="nofollow noopener" target="_blank">Catedral</a>. Consultadas el 21 de diciembre de 2026.</p>
+
+=== en
+title: Cerro Catedral ski pass prices: 2026 rates and what we know about 2027
+meta: How much a Cerro Catedral ski pass costs: 2026 skier and pedestrian rates, parking, rental and lessons, plus what is confirmed for the 2027 season.
+excerpt: What it cost to ski at Cerro Catedral, Bariloche, in 2026 and what is confirmed for 2027: day pass, pedestrian pass, ChipCard, parking, gear rental and lessons. With sample budgets to plan your trip.
+category: Practical tips
+read_time: 9
+---
+<p class="article-updated"><strong>Information updated in December 2026.</strong> Prices are in Argentine pesos (ARS) and correspond to the 2026 winter season unless marked 2027. As of this date we found no published 2027 day pass price for visitors: use these figures as a reference and confirm before you buy. Sources are listed at the end.</p>
+
+<h2>How much is a Cerro Catedral ski pass?</h2>
+<p>In winter 2026, a one-day ski pass cost <strong>ARS 160,000</strong> (about US$118 at April 2026 rates) and a one-day pedestrian pass, for riding up without skiing, cost <strong>ARS 90,000</strong>. Children aged 0 to 5 go free. The resort advertised the ski pass as a promotional price "from ARS 160,000" when paying in cash, so ask what it costs by card before deciding how to pay.</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Item</th><th>Price</th><th>Season</th></tr></thead>
+<tbody>
+<tr><td>One-day ski pass</td><td>ARS 160,000</td><td>2026</td></tr>
+<tr><td>One-day pedestrian pass (Tour Catedral)</td><td>ARS 90,000</td><td>2026</td></tr>
+<tr><td>Exclusive season pass</td><td>ARS 10,000,000</td><td>2026</td></tr>
+<tr><td>Children aged 0 to 5</td><td>Free, with ID at the ticket office</td><td>2026</td></tr>
+<tr><td>ChipCard (card for the lift gates)</td><td>ARS 7,000</td><td>2026</td></tr>
+<tr><td>Resident pass</td><td>ARS 640,000</td><td>2027</td></tr>
+<tr><td>ChipCard for the resident pass</td><td>ARS 10,000</td><td>2027</td></tr>
+</tbody>
+</table></div>
+<p>The ChipCard is not included in the pass price. Look after it: if you lose it, a replacement costs 14% of an adult day pass.</p>
+
+<h2>Is there a high and low season price?</h2>
+<p>In 2026 the day pass had a single rate: it cost the same during the July holidays as in September. Other Patagonian resorts do lower their prices outside peak weeks. At Catedral, then, what you save by going in August or September is on accommodation and time in line, not on the pass.</p>
+
+<h2>What we know about 2027 prices</h2>
+<ul>
+<li><strong>Day pass:</strong> no published price for visitors as of late December 2026.</li>
+<li><strong>A clue:</strong> the 2027 resident pass costs ARS 640,000, and the resort defines it as the equivalent of four adult high-season day passes. That works out at ARS 160,000 a day, the same as in 2026, but it is the reference used for that pass, not a price guarantee.</li>
+<li><strong>Track record:</strong> the day pass cost ARS 115,000 in 2024 and 2025 and rose to ARS 160,000 in 2026, almost 40% more.</li>
+<li><strong>Presale:</strong> for 2026, the ARS 160,000 price was offered in a presale from January. Check the official site during the southern summer in case it happens again.</li>
+</ul>
+
+<h2>When it opens: season dates</h2>
+<p>The resort says the 2027 season starts in July and ends in late September, depending on the weather. Treat that as a guide: in 2026 it opened on July 6, later than planned and at first with only the beginner area, and was extended to October 12. The slopes were open daily from 9:00 to 16:00.</p>
+<p>If you are travelling just to ski, avoid the first week of the season: it opens in stages, depending on snow. Keep Argentina's 2027 winter school holidays in mind too: July 12 to 23 in Río Negro, Neuquén, Córdoba and Santa Fe, among other provinces, and July 19 to 30 in Buenos Aires city and province. Those are the busiest weeks.</p>
+
+<h2>Where and how to buy your pass</h2>
+<ul>
+<li><strong>Online:</strong> from Catedral's official store. You get a QR code to pick up your ChipCard with less waiting. In late December 2026 the store shows as closed, reopening "soon".</li>
+<li><strong>At the base of the mountain:</strong> at the ticket offices.</li>
+<li><strong>At Bariloche airport:</strong> in 2026 it was open daily from 8:00 to 19:00. Handy if you land in the afternoon and want to ski the next morning.</li>
+<li><strong>In Buenos Aires:</strong> Reconquista 602 and, in 2026, also at the DOT shopping mall.</li>
+</ul>
+<p>You can pay in pesos or US dollars at the day's exchange rate. Two rules matter before you buy several days at once: <strong>there are no refunds for bad weather or unused days</strong>, and the pass is personal and cannot be shared.</p>
+
+<h2>Discounts and the resident pass</h2>
+<h3>Disability certificate</h3>
+<p>Argentine nationals with a valid disability certificate (CUD) pay half price for the day pass and Tour Catedral. If the certificate states that a permanent companion is needed, that person gets 30% off. They must buy and ride together.</p>
+<h3>2027 resident pass</h3>
+<p>This is for people who live in Bariloche, Dina Huapi or elsewhere in Río Negro province, with at least six months of residence. It costs ARS 640,000 and is <strong>on sale until December 31, 2026</strong>, with interest-free instalments from some banks. It is valid all season except for 16 consecutive days during the Buenos Aires winter holidays, on dates announced before opening. Bariloche and Dina Huapi residents over 70 and children up to 5 go free. Tourists are not eligible.</p>
+<h3>What about children aged 6 to 11?</h3>
+<p>We found no current reduced ski pass price published for them. If you are travelling as a family, ask at the ticket office before setting your budget.</p>
+
+<h2>Gear rental and lessons: what to add</h2>
+<p>The pass does not include gear or lessons. These are prices published for the 2026 season:</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Service</th><th>2026 price</th></tr></thead>
+<tbody>
+<tr><td>Standard adult gear, per day</td><td>About ARS 55,000</td></tr>
+<tr><td>High-end or snowboard gear, per day</td><td>ARS 69,000 to 82,300</td></tr>
+<tr><td>First-timer lesson with gear included (Ski Total school)</td><td>ARS 159,000</td></tr>
+<tr><td>2-hour small-group lesson with gear (Ski Total)</td><td>ARS 216,000</td></tr>
+<tr><td>3-hour private lesson, up to 3 people (Ski Total)</td><td>ARS 541,000</td></tr>
+<tr><td>Kids Club, ages 4 to 11, full / half day</td><td>ARS 140,000 / 115,000</td></tr>
+<tr><td>Kids Club, 45 days to 3 years, full / half day</td><td>ARS 160,000 / 125,000</td></tr>
+</tbody>
+</table></div>
+<p>Rental shops in downtown Bariloche are usually cheaper than those at the base, but you have to carry the gear to the mountain. If you have never skied, ask the school whether you need the full pass for your first lesson.</p>
+
+<h2>Getting there and parking costs</h2>
+<h3>By bus</h3>
+<p>Line 55 links the bus terminal and downtown with the base of the mountain, about 35 minutes from downtown. The fare has been <strong>ARS 8,049.37</strong> each way since July 2026; residents with a registered SUBE card pay less. According to the reference timetable published in June 2026, it passes through downtown every two hours from 7:15 to 19:15 and leaves Catedral from 8:10 to 20:10. To be there for opening time, take the 7:15: the next one arrives around 9:50.</p>
+<h3>By car</h3>
+<p>The mountain is about 20 km from downtown. In 2026, parking rates were ARS 70,000 a day at the paved Sur lot and ARS 35,000 in the paid section of the Valle lot, about 600 meters from the base. The other half of that lot, around 800 spaces, remained free.</p>
+
+<h2>Sample budgets per person</h2>
+<p>At 2026 prices, travelling by bus from downtown and excluding food and accommodation:</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Plan</th><th>What it includes</th><th>Approximate total</th></tr></thead>
+<tbody>
+<tr><td>One day of skiing</td><td>Pass 160,000 + ChipCard 7,000 + gear 55,000 + bus 16,100</td><td>ARS 238,100</td></tr>
+<tr><td>First time on snow</td><td>Pass 160,000 + ChipCard 7,000 + lesson with gear 159,000 + bus 16,100</td><td>ARS 342,100</td></tr>
+<tr><td>Riding up without skiing</td><td>Pedestrian pass 90,000 + ChipCard 7,000 + bus 16,100</td><td>ARS 113,100</td></tr>
+<tr><td>Five days of skiing</td><td>5 passes 800,000 + ChipCard 7,000 + gear 275,000 + bus 80,500</td><td>ARS 1,162,500</td></tr>
+</tbody>
+</table></div>
+<p>The ARS 10,000,000 Exclusive pass equals more than 62 day passes, so it makes no sense for a holiday.</p>
+
+<h2>Catedral or a cheaper resort?</h2>
+<p>Catedral is the largest in the area: according to Bariloche's tourism office, it has about 120 km of slopes over 600 hectares, with a base at around 1,000 meters and lifts reaching about 2,000. If you are learning, you may not use all of that. These were the adult day pass prices in 2026:</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Resort</th><th>High season</th><th>Low season</th></tr></thead>
+<tbody>
+<tr><td>Cerro Catedral (Bariloche)</td><td>ARS 160,000</td><td>Single rate</td></tr>
+<tr><td>Chapelco (San Martín de los Andes)</td><td>ARS 160,000</td><td>Single rate</td></tr>
+<tr><td>Cerro Castor (Ushuaia)</td><td>ARS 155,000</td><td>ARS 110,000</td></tr>
+<tr><td>Cerro Bayo (Villa La Angostura)</td><td>ARS 136,500</td><td>ARS 111,400</td></tr>
+<tr><td>La Hoya (Esquel)</td><td>ARS 100,000</td><td>Not available</td></tr>
+<tr><td>Laderas del Perito Moreno (El Bolsón)</td><td>ARS 98,800</td><td>ARS 76,570</td></tr>
+</tbody>
+</table></div>
+<p>A good mix for a week is three or four days at Catedral and one at Cerro Bayo, in Villa La Angostura.</p>
+
+<h2>Can you go up in summer?</h2>
+<p>Yes. Since December 14, 2026, pedestrians can ride up Monday to Friday from 9:15 to 16:00, and the resort has announced daily opening from January 2, 2027. The Séxtuple Express and Lynch chairlifts run, reaching areas up to 2,000 meters. Check the current summer price at the ticket office. More ideas in <a href="/en/blog/bariloche-en-verano-que-hacer.html">what to do in Bariloche in summer</a>.</p>
+
+<h2>Practical tips</h2>
+<ul>
+<li><strong>Buy a few days at a time:</strong> with no weather refunds, check the forecast before paying for the whole week.</li>
+<li><strong>Ask about the Flexi Pass:</strong> the resort offers a pass for consecutive or alternate days. We found no published price for it.</li>
+<li><strong>Mix it up:</strong> with kids, alternating a ski day with sledding or sightseeing works better. See our guide to <a href="/en/blog/bariloche-con-chicos.html">Bariloche with kids</a>.</li>
+<li><strong>Where to stay:</strong> the base saves you the ride; downtown has more restaurants and choice. Compare <a href="https://www.booking.com/city/ar/san-carlos-de-bariloche.html">places to stay in Bariloche on Booking</a> and book early for July.</li>
+<li><strong>If you don't ski:</strong> besides the pedestrian pass, there are <a href="https://www.getyourguide.com/san-carlos-de-bariloche-l531/">Bariloche tours on GetYourGuide</a> for your days off the snow.</li>
+<li><strong>Add up the rest of your trip:</strong> see budgets by destination in <a href="/en/blog/cuanto-cuesta-viajar-a-la-patagonia.html">how much a trip to Patagonia costs</a>.</li>
+</ul>
+
+<h2>Frequently asked questions</h2>
+<h3>How much does a day of skiing at Cerro Catedral cost?</h3>
+<p>At 2026 prices, about ARS 238,000 per person including pass, ChipCard, standard gear rental and bus.</p>
+<h3>How much is it to go up without skiing?</h3>
+<p>The one-day pedestrian pass cost ARS 90,000 in winter 2026. Children up to 5 go free.</p>
+<h3>Do you get a refund for wind or bad weather?</h3>
+<p>No. The resort gives no refunds for weather or unused services.</p>
+<h3>Can foreign visitors buy the resident pass?</h3>
+<p>Not as tourists: it requires at least six months of permanent residence in Río Negro province.</p>
+
+<h3>Sources</h3>
+<p class="article-sources">Pedestrian pass, Kids Club, discounts and ticket offices: <a href="https://catedralaltapatagonia.com/tarifas/" rel="nofollow noopener" target="_blank">Catedral Alta Patagonia rates</a>. 2027 season, refunds, ChipCard and pass types: <a href="https://catedralaltapatagonia.com/preguntas-frecuentes/" rel="nofollow noopener" target="_blank">Catedral FAQ</a>. Day pass: <a href="https://catedralaltapatagonia.com/novedades/catedral-lanza-la-venta-de-pases-2026/" rel="nofollow noopener" target="_blank">Catedral, 2026 pass sales</a>. Opening, points of sale and parking: <a href="https://www.rionegro.com.ar/voy-turismo/bariloche-abre-la-temporada-de-esqui-con-la-puesta-en-marcha-de-cerro-catedral-4637867/" rel="nofollow noopener" target="_blank">Diario Río Negro</a>, <a href="https://www.noticiasnqn.com.ar/noticias/2026/06/27/341407-habra-que-pagar-para-estacionar-en-el-cerro-catedral" rel="nofollow noopener" target="_blank">Noticias NQN</a> and <a href="https://www.economicasbariloche.com.ar/noticias/2026/06/23/25609-fin-del-estacionamiento-gratuito-en-cerro-catedral-cuanto-va-a-costar-dejar-el-auto-en-la-playa-de-ripio" rel="nofollow noopener" target="_blank">Económicas Bariloche</a>. 2026 closing date: <a href="https://catedralaltapatagonia.com/novedades/cerro-catedral-cierra-una-temporada-que-volvio-a-poner-en-el-centro-su-vinculo-con-bariloche/" rel="nofollow noopener" target="_blank">Catedral</a>. 2027 resident pass: <a href="https://www.rionegro.com.ar/voy-turismo/quedan-10-dias-para-comprar-el-pase-residente-2027-de-cerro-catedral-todo-lo-que-tenes-que-saber-4844173/" rel="nofollow noopener" target="_blank">Diario Río Negro</a>. 2026 ChipCard: <a href="https://www.diarioene.com/noticias/2026/05/27/15240-cuanto-cuesta-ir-al-cerro-catedral-en-2026-precios-pases-acceso-y-consejos-para-la-nieve" rel="nofollow noopener" target="_blank">Diario Ene</a>. Presale and earlier prices: <a href="https://www.iprofesional.com/negocios/446441-preventa-de-pases-diarios-para-el-mayor-centro-de-esqui-de-argentina-precios-2026" rel="nofollow noopener" target="_blank">iProfesional</a> and <a href="https://www.nevasport.com/noticias/art/70714/esquiar-en-catedral-alta-patagonia-volvera-a-ser-bastante-mas-caro/" rel="nofollow noopener" target="_blank">Nevasport</a>. Rental: <a href="https://www.airedesantafe.com.ar/turismo/temporada-nieve-2026-cuanto-sale-el-pase-diario-el-cerro-catedral-y-chapelco-este-invierno-n658640" rel="nofollow noopener" target="_blank">Aire de Santa Fe</a>. Lessons: <a href="https://www.skitotal.com.ar/tarifas/" rel="nofollow noopener" target="_blank">Ski Total</a>. Other resorts: <a href="https://www.revista-airelibre.com/2026/06/19/precios-centros-esqui-argentina-principiantes/" rel="nofollow noopener" target="_blank">Revista Aire Libre</a>. Bus: <a href="https://www.elcordillerano.com.ar/noticias/2026/07/10/249835-aprobaron-un-nuevo-aumento-del-boleto-de-colectivo-en-bariloche-asi-quedaron-todas-las-tarifas" rel="nofollow noopener" target="_blank">El Cordillerano</a> (fare) and <a href="https://bariloche.org/horario-omnibus-linea-55/" rel="nofollow noopener" target="_blank">Bariloche.org</a> (timetable). Slopes and altitude: <a href="https://barilocheturismo.gob.ar/cn/mount-catedral" rel="nofollow noopener" target="_blank">Bariloche Turismo</a>. 2027 school holidays: <a href="https://www.aulita.com.ar/calendario-escolar-2027/" rel="nofollow noopener" target="_blank">Aulita</a>. Summer: <a href="https://catedralaltapatagonia.com/novedades/catedral-vuelve-a-abrir-la-montana-al-publico-peaton-para-disfrutar-del-verano/" rel="nofollow noopener" target="_blank">Catedral</a>. All checked on December 21, 2026.</p>
+
+=== pt
+title: Cerro Catedral: preço do passe de esqui em 2026 e o que se sabe de 2027
+meta: Quanto custa o passe do Cerro Catedral, em Bariloche: valores de 2026 para esquiador e pedestre, estacionamento, aluguel e aulas, e o que há sobre 2027.
+excerpt: Quanto custou esquiar no Cerro Catedral, em Bariloche, em 2026 e o que está confirmado para 2027: passe diário, pedestre, ChipCard, estacionamento, aluguel de equipamento e aulas. Com exemplos de orçamento para planejar a viagem.
+category: Dicas práticas
+read_time: 9
+---
+<p class="article-updated"><strong>Dados atualizados em dezembro de 2026.</strong> Os preços estão em pesos argentinos (ARS) e são da temporada de inverno de 2026, salvo onde se indica 2027. Até esta data não encontramos publicada a tarifa do passe diário de 2027 para turistas: use estes valores como referência e confirme antes de comprar. As fontes estão no final.</p>
+
+<h2>Quanto custa o passe do Cerro Catedral</h2>
+<p>No inverno de 2026, o passe diário de esquiador custou <strong>ARS 160.000</strong> e o passe diário de pedestre, para subir sem esquiar, <strong>ARS 90.000</strong>. Crianças de 0 a 5 anos não pagam. A estação anunciou o passe de esqui como valor promocional "a partir de ARS 160.000" para pagamento em dinheiro, então pergunte quanto sai no cartão antes de decidir como pagar.</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Item</th><th>Preço</th><th>Temporada</th></tr></thead>
+<tbody>
+<tr><td>Passe diário de esquiador</td><td>ARS 160.000</td><td>2026</td></tr>
+<tr><td>Passe diário de pedestre (Tour Catedral)</td><td>ARS 90.000</td><td>2026</td></tr>
+<tr><td>Passe de temporada Exclusive</td><td>ARS 10.000.000</td><td>2026</td></tr>
+<tr><td>Crianças de 0 a 5 anos</td><td>Grátis, com documento na bilheteria</td><td>2026</td></tr>
+<tr><td>ChipCard (cartão das catracas)</td><td>ARS 7.000</td><td>2026</td></tr>
+<tr><td>Passe Residente</td><td>ARS 640.000</td><td>2027</td></tr>
+<tr><td>ChipCard do Passe Residente</td><td>ARS 10.000</td><td>2027</td></tr>
+</tbody>
+</table></div>
+<p>A ChipCard não está incluída no passe. Guarde bem: se você perder, a segunda via custa 14% do passe diário de adulto.</p>
+
+<h2>Existe alta e baixa temporada?</h2>
+<p>Em 2026 o passe diário teve tarifa única: custou o mesmo nas férias de julho e em setembro. Outras estações da Patagônia baixam o preço fora dos picos. Por isso, no Catedral, o que se economiza indo em agosto ou setembro está na hospedagem e nas filas, não no passe.</p>
+
+<h2>O que se sabe dos preços de 2027</h2>
+<ul>
+<li><strong>Passe diário:</strong> sem tarifa publicada para turistas no fim de dezembro de 2026.</li>
+<li><strong>Uma pista:</strong> o Passe Residente 2027 custa ARS 640.000 e a estação o define como o equivalente a quatro passes diários de adulto de alta temporada. A conta dá ARS 160.000 por dia, igual a 2026, mas é a referência usada para esse passe, não uma promessa de preço.</li>
+<li><strong>Histórico:</strong> o passe diário custou ARS 115.000 em 2024 e 2025 e passou a ARS 160.000 em 2026, quase 40% a mais.</li>
+<li><strong>Pré-venda:</strong> para 2026, o valor de ARS 160.000 foi oferecido em pré-venda desde janeiro. Vale acompanhar o site oficial durante o verão, caso se repita.</li>
+</ul>
+
+<h2>Quando abre: datas da temporada</h2>
+<p>A estação informa que a temporada 2027 começa em julho e termina no fim de setembro, conforme o clima. Use como guia: em 2026 abriu em 6 de julho, mais tarde do que o previsto e no início só com o setor de aprendizado, e foi estendida até 12 de outubro. O horário das pistas foi das 9h às 16h, todos os dias.</p>
+<p>Se você viaja só para esquiar, evite a primeira semana da temporada: a abertura é por etapas e depende da neve. Considere também as férias escolares argentinas de inverno de 2027: de 12 a 23 de julho em Río Negro, Neuquén, Córdoba e Santa Fe, entre outras províncias, e de 19 a 30 de julho na cidade e na província de Buenos Aires. São as semanas mais cheias.</p>
+
+<h2>Onde e como comprar o passe</h2>
+<ul>
+<li><strong>Online:</strong> na loja oficial do Catedral. Você recebe um QR code para retirar a ChipCard com menos espera. No fim de dezembro de 2026 a loja aparece fechada, com reabertura "em breve".</li>
+<li><strong>Na base da montanha:</strong> nas bilheterias.</li>
+<li><strong>No aeroporto de Bariloche:</strong> em 2026 atendeu todos os dias das 8h às 19h. É prático se você chega à tarde e quer esquiar na manhã seguinte.</li>
+<li><strong>Em Buenos Aires:</strong> Reconquista 602 e, em 2026, também no shopping DOT.</li>
+</ul>
+<p>É possível pagar em pesos ou em dólares, na cotação do dia. Duas regras importantes antes de comprar vários dias juntos: <strong>não há reembolso por mau tempo nem por dias não usados</strong>, e o passe é pessoal, não pode ser emprestado.</p>
+
+<h2>Descontos e passe para residentes</h2>
+<h3>Certificado de deficiência</h3>
+<p>Argentinos com Certificado Único de Discapacidad (CUD) vigente pagam metade no passe diário e no Tour Catedral. Se o certificado indicar acompanhante permanente, essa pessoa tem 30% de desconto. Os dois precisam comprar e subir juntos.</p>
+<h3>Passe Residente 2027</h3>
+<p>É para quem mora em Bariloche, Dina Huapi ou no resto da província de Río Negro, com pelo menos seis meses de residência. Custa ARS 640.000 e <strong>é vendido até 31 de dezembro de 2026</strong>, com parcelas sem juros de alguns bancos. Vale a temporada toda, menos 16 dias seguidos durante as férias de inverno de Buenos Aires, em datas anunciadas antes da abertura. Moradores de Bariloche e Dina Huapi com mais de 70 anos e crianças de até 5 anos não pagam. Turistas não têm direito a esse passe.</p>
+<h3>E as crianças de 6 a 11 anos?</h3>
+<p>Não encontramos publicada uma tarifa reduzida vigente para elas no passe de esqui. Se você viaja em família, consulte a bilheteria antes de fechar o orçamento.</p>
+
+<h2>Aluguel de equipamento e aulas: quanto somar</h2>
+<p>O passe não inclui equipamento nem aulas. Estes são valores publicados para a temporada 2026:</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Serviço</th><th>Preço 2026</th></tr></thead>
+<tbody>
+<tr><td>Equipamento padrão de adulto, por dia</td><td>Cerca de ARS 55.000</td></tr>
+<tr><td>Equipamento de linha superior ou snowboard, por dia</td><td>ARS 69.000 a 82.300</td></tr>
+<tr><td>Primeira aula com equipamento incluído (escola Ski Total)</td><td>ARS 159.000</td></tr>
+<tr><td>Aula em grupo pequeno de 2 horas com equipamento (Ski Total)</td><td>ARS 216.000</td></tr>
+<tr><td>Aula particular de 3 horas, até 3 pessoas (Ski Total)</td><td>ARS 541.000</td></tr>
+<tr><td>Kids Club, 4 a 11 anos, dia inteiro / meio dia</td><td>ARS 140.000 / 115.000</td></tr>
+<tr><td>Kids Club, 45 dias a 3 anos, dia inteiro / meio dia</td><td>ARS 160.000 / 125.000</td></tr>
+</tbody>
+</table></div>
+<p>Nas lojas do centro de Bariloche o equipamento costuma sair mais barato do que na base, mas é preciso carregá-lo até a montanha. Se você nunca esquiou, pergunte à escola se precisa do passe completo para a primeira aula.</p>
+
+<h2>Como chegar e quanto custa estacionar</h2>
+<h3>De ônibus</h3>
+<p>A linha 55 liga a rodoviária e o centro à base da montanha em cerca de 35 minutos a partir do centro. A passagem custa <strong>ARS 8.049,37</strong> por trecho desde julho de 2026; residentes com cartão SUBE registrado pagam tarifa reduzida. Segundo a tabela de horários publicada em junho de 2026, passa pelo centro a cada duas horas, das 7h15 às 19h15, e volta do Catedral das 8h10 às 20h10. Para chegar na abertura, pegue o das 7h15: o seguinte chega perto das 9h50.</p>
+<h3>De carro</h3>
+<p>A montanha fica a cerca de 20 km do centro. Em 2026 as tarifas de estacionamento foram de ARS 70.000 por dia na área Sur, asfaltada, e de ARS 35.000 no setor pago da área do Valle, a cerca de 600 metros da base. A outra metade dessa área, cerca de 800 vagas, continuou gratuita.</p>
+
+<h2>Exemplos de orçamento por pessoa</h2>
+<p>Com preços de 2026, indo de ônibus a partir do centro e sem contar comida nem hospedagem:</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Plano</th><th>O que inclui</th><th>Total aproximado</th></tr></thead>
+<tbody>
+<tr><td>Um dia de esqui</td><td>Passe 160.000 + ChipCard 7.000 + equipamento 55.000 + ônibus 16.100</td><td>ARS 238.100</td></tr>
+<tr><td>Primeira vez na neve</td><td>Passe 160.000 + ChipCard 7.000 + aula com equipamento 159.000 + ônibus 16.100</td><td>ARS 342.100</td></tr>
+<tr><td>Subir sem esquiar</td><td>Passe de pedestre 90.000 + ChipCard 7.000 + ônibus 16.100</td><td>ARS 113.100</td></tr>
+<tr><td>Cinco dias de esqui</td><td>5 passes 800.000 + ChipCard 7.000 + equipamento 275.000 + ônibus 80.500</td><td>ARS 1.162.500</td></tr>
+</tbody>
+</table></div>
+<p>O passe Exclusive de ARS 10.000.000 equivale a mais de 62 passes diários: para uma viagem de férias, não faz sentido.</p>
+
+<h2>Catedral ou uma estação mais barata?</h2>
+<p>O Catedral é a maior da região: segundo o órgão de turismo de Bariloche, tem cerca de 120 km de pistas em 600 hectares, com a base a uns 1.000 metros de altitude e meios de elevação que chegam a cerca de 2.000. Se você está aprendendo, talvez não aproveite tudo isso. Assim ficaram os passes diários de adulto em 2026:</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Estação</th><th>Alta temporada</th><th>Baixa temporada</th></tr></thead>
+<tbody>
+<tr><td>Cerro Catedral (Bariloche)</td><td>ARS 160.000</td><td>Tarifa única</td></tr>
+<tr><td>Chapelco (San Martín de los Andes)</td><td>ARS 160.000</td><td>Tarifa única</td></tr>
+<tr><td>Cerro Castor (Ushuaia)</td><td>ARS 155.000</td><td>ARS 110.000</td></tr>
+<tr><td>Cerro Bayo (Villa La Angostura)</td><td>ARS 136.500</td><td>ARS 111.400</td></tr>
+<tr><td>La Hoya (Esquel)</td><td>ARS 100.000</td><td>Sem dado</td></tr>
+<tr><td>Laderas del Perito Moreno (El Bolsón)</td><td>ARS 98.800</td><td>ARS 76.570</td></tr>
+</tbody>
+</table></div>
+<p>Uma boa combinação para uma semana é esquiar três ou quatro dias no Catedral e deixar um para o Cerro Bayo, em Villa La Angostura.</p>
+
+<h2>Dá para subir no verão?</h2>
+<p>Sim. Desde 14 de dezembro de 2026 há subidas para pedestres de segunda a sexta, das 9h15 às 16h, e a estação anunciou que abre todos os dias a partir de 2 de janeiro de 2027. Funcionam os teleféricos de cadeira Séxtuple Express e Lynch, que chegam a setores de até 2.000 metros. Consulte a tarifa vigente de verão na bilheteria. Mais ideias em <a href="/pt/blog/bariloche-en-verano-que-hacer.html">o que fazer em Bariloche no verão</a>.</p>
+
+<h2>Dicas práticas</h2>
+<ul>
+<li><strong>Compre os dias aos poucos:</strong> como não há reembolso por clima, veja a previsão antes de pagar a semana inteira.</li>
+<li><strong>Pergunte pelo Flexi Pass:</strong> a estação oferece um passe para usar em dias seguidos ou alternados. Não encontramos o preço publicado.</li>
+<li><strong>Alterne:</strong> com crianças, um dia de esqui e outro de trenó ou passeio rende mais. Veja o guia de <a href="/pt/blog/bariloche-con-chicos.html">Bariloche com crianças</a>.</li>
+<li><strong>Onde dormir:</strong> a base da montanha poupa o deslocamento; o centro tem mais restaurantes e opções. Compare as <a href="https://www.booking.com/city/ar/san-carlos-de-bariloche.html">hospedagens em Bariloche no Booking</a> e reserve cedo para julho.</li>
+<li><strong>Se você não esquia:</strong> além do passe de pedestre, há <a href="https://www.getyourguide.com/san-carlos-de-bariloche-l531/">passeios em Bariloche no GetYourGuide</a> para os dias sem neve.</li>
+<li><strong>Some o resto da viagem:</strong> em <a href="/pt/blog/cuanto-cuesta-viajar-a-la-patagonia.html">quanto custa viajar para a Patagônia</a> há orçamentos por destino.</li>
+</ul>
+
+<h2>Perguntas frequentes</h2>
+<h3>Quanto custa um dia de esqui no Cerro Catedral?</h3>
+<p>Com preços de 2026, cerca de ARS 238.000 por pessoa entre passe, ChipCard, aluguel de equipamento padrão e ônibus.</p>
+<h3>Quanto custa subir sem esquiar?</h3>
+<p>O passe diário de pedestre custou ARS 90.000 no inverno de 2026. Crianças de até 5 anos não pagam.</p>
+<h3>Há reembolso em caso de vento ou mau tempo?</h3>
+<p>Não. A estação não devolve o dinheiro por razões climáticas nem por serviços não usados.</p>
+<h3>Brasileiros podem comprar o Passe Residente?</h3>
+<p>Não como turistas: ele exige pelo menos seis meses de residência permanente na província de Río Negro.</p>
+
+<h3>Fontes</h3>
+<p class="article-sources">Passe de pedestre, Kids Club, descontos e bilheterias: <a href="https://catedralaltapatagonia.com/tarifas/" rel="nofollow noopener" target="_blank">Tarifas do Catedral Alta Patagonia</a>. Temporada 2027, reembolsos, ChipCard e tipos de passe: <a href="https://catedralaltapatagonia.com/preguntas-frecuentes/" rel="nofollow noopener" target="_blank">Perguntas frequentes do Catedral</a>. Passe diário: <a href="https://catedralaltapatagonia.com/novedades/catedral-lanza-la-venta-de-pases-2026/" rel="nofollow noopener" target="_blank">Catedral, venda de passes 2026</a>. Abertura, pontos de venda e estacionamento: <a href="https://www.rionegro.com.ar/voy-turismo/bariloche-abre-la-temporada-de-esqui-con-la-puesta-en-marcha-de-cerro-catedral-4637867/" rel="nofollow noopener" target="_blank">Diario Río Negro</a>, <a href="https://www.noticiasnqn.com.ar/noticias/2026/06/27/341407-habra-que-pagar-para-estacionar-en-el-cerro-catedral" rel="nofollow noopener" target="_blank">Noticias NQN</a> e <a href="https://www.economicasbariloche.com.ar/noticias/2026/06/23/25609-fin-del-estacionamiento-gratuito-en-cerro-catedral-cuanto-va-a-costar-dejar-el-auto-en-la-playa-de-ripio" rel="nofollow noopener" target="_blank">Económicas Bariloche</a>. Encerramento de 2026: <a href="https://catedralaltapatagonia.com/novedades/cerro-catedral-cierra-una-temporada-que-volvio-a-poner-en-el-centro-su-vinculo-con-bariloche/" rel="nofollow noopener" target="_blank">Catedral</a>. Passe Residente 2027: <a href="https://www.rionegro.com.ar/voy-turismo/quedan-10-dias-para-comprar-el-pase-residente-2027-de-cerro-catedral-todo-lo-que-tenes-que-saber-4844173/" rel="nofollow noopener" target="_blank">Diario Río Negro</a>. ChipCard 2026: <a href="https://www.diarioene.com/noticias/2026/05/27/15240-cuanto-cuesta-ir-al-cerro-catedral-en-2026-precios-pases-acceso-y-consejos-para-la-nieve" rel="nofollow noopener" target="_blank">Diario Ene</a>. Pré-venda e preços anteriores: <a href="https://www.iprofesional.com/negocios/446441-preventa-de-pases-diarios-para-el-mayor-centro-de-esqui-de-argentina-precios-2026" rel="nofollow noopener" target="_blank">iProfesional</a> e <a href="https://www.nevasport.com/noticias/art/70714/esquiar-en-catedral-alta-patagonia-volvera-a-ser-bastante-mas-caro/" rel="nofollow noopener" target="_blank">Nevasport</a>. Aluguel: <a href="https://www.airedesantafe.com.ar/turismo/temporada-nieve-2026-cuanto-sale-el-pase-diario-el-cerro-catedral-y-chapelco-este-invierno-n658640" rel="nofollow noopener" target="_blank">Aire de Santa Fe</a>. Aulas: <a href="https://www.skitotal.com.ar/tarifas/" rel="nofollow noopener" target="_blank">Ski Total</a>. Outras estações: <a href="https://www.revista-airelibre.com/2026/06/19/precios-centros-esqui-argentina-principiantes/" rel="nofollow noopener" target="_blank">Revista Aire Libre</a>. Ônibus: <a href="https://www.elcordillerano.com.ar/noticias/2026/07/10/249835-aprobaron-un-nuevo-aumento-del-boleto-de-colectivo-en-bariloche-asi-quedaron-todas-las-tarifas" rel="nofollow noopener" target="_blank">El Cordillerano</a> (tarifa) e <a href="https://bariloche.org/horario-omnibus-linea-55/" rel="nofollow noopener" target="_blank">Bariloche.org</a> (horários). Pistas e altitude: <a href="https://barilocheturismo.gob.ar/cn/mount-catedral" rel="nofollow noopener" target="_blank">Bariloche Turismo</a>. Férias escolares 2027: <a href="https://www.aulita.com.ar/calendario-escolar-2027/" rel="nofollow noopener" target="_blank">Aulita</a>. Verão: <a href="https://catedralaltapatagonia.com/novedades/catedral-vuelve-a-abrir-la-montana-al-publico-peaton-para-disfrutar-del-verano/" rel="nofollow noopener" target="_blank">Catedral</a>. Consultadas em 21 de dezembro de 2026.</p>
