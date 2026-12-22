@@ -1,0 +1,67 @@
+name: Publicar TodoPatagonia con Git de Hostinger
+description: Actualiza la rama generada y verifica el resultado público sin credenciales SSH o FTP.
+inputs:
+  token:
+    description: Token temporal de Actions con escritura en este repositorio
+    required: true
+runs:
+  using: composite
+  steps:
+    - name: Preparar y actualizar la rama de entrega
+      shell: bash
+      env:
+        GH_TOKEN: ${{ inputs.token }}
+      run: |
+        set -euo pipefail
+        test "$GITHUB_REPOSITORY" = aguscrivelli/todopatagonia
+        test "$GITHUB_REF" = refs/heads/main
+        source_sha="$(git rev-parse HEAD)"
+        remote="https://github.com/${GITHUB_REPOSITORY}.git"
+        target="release/hostinger"
+        current_main="$(git ls-remote --heads "$remote" refs/heads/main | cut -f1)"
+        if [[ "$source_sha" != "$current_main" ]]; then
+          echo "::error::main cambió desde la compilación; volver a generar desde main vigente"
+          exit 1
+        fi
+        tmp="$(mktemp -d)"
+        trap 'rm -rf -- "$tmp"' EXIT
+        python3 scripts/empaquetar_hostinger_git.py _public "$tmp/site" "$source_sha"
+        git clone --depth 1 --single-branch --branch "$target" "$remote" "$tmp/release"
+        git -C "$tmp/release" config user.name "TodoPatagonia Bot"
+        git -C "$tmp/release" config user.email "bot@todopatagonia.com"
+        git -C "$tmp/release" rm -rq -- .
+        cp -a "$tmp/site/." "$tmp/release/"
+        git -C "$tmp/release" add --all
+        if ! git -C "$tmp/release" diff --cached --quiet; then
+          test "$(git ls-remote --heads "$remote" refs/heads/main | cut -f1)" = "$source_sha"
+          git -C "$tmp/release" commit -qm "TodoPatagonia desde $source_sha"
+          gh auth setup-git --hostname github.com
+          git -C "$tmp/release" push "$remote" "HEAD:refs/heads/$target"
+        fi
+        printf 'Commit publicado en rama: %s\n' "$(git -C "$tmp/release" rev-parse HEAD)"
+        base="https://todopatagonia.com"
+        for ((n=1; n<=18; n++)); do
+          q="commit=$source_sha&check=$(date +%s%N)"
+          if curl -4 --proto '=https' --fail --silent --show-error --connect-timeout 4 --max-time 8 \
+              "$base/deployment-todopatagonia.json?$q" -o "$tmp/remote-marker" &&
+              cmp -s "$tmp/site/deployment-todopatagonia.json" "$tmp/remote-marker"; then
+            ok=yes
+            for path in index.html en/index.html pt/index.html sitemap.xml js/affiliate-clicks.js; do
+              url="$path"
+              case "$path" in index.html|en/index.html|pt/index.html) url="${path%index.html}" ;; esac
+              if ! curl -4 --proto '=https' --fail --silent --show-error --connect-timeout 4 --max-time 8 \
+                  "$base/$url?$q" -o "$tmp/remote-file" ||
+                  ! cmp -s "$tmp/site/$path" "$tmp/remote-file"; then
+                ok=no
+                break
+              fi
+            done
+            if [[ "$ok" = yes ]]; then
+              echo "Publicación verificada por HTTPS: marcador, tres portadas, sitemap y JS."
+              exit 0
+            fi
+          fi
+          sleep 6
+        done
+        echo "::error::No se pudo verificar el contenido nuevo por HTTPS; revisar historial de Hostinger y distinguir fallas de red y publicación"
+        exit 1

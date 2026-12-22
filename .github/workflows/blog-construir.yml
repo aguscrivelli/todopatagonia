@@ -43,7 +43,24 @@ jobs:
       - name: Preparar sitio público
         run: python3 scripts/preparar_publicacion.py
 
+      - name: Validar selector de publicación
+        if: github.ref == 'refs/heads/main'
+        env:
+          METODO: ${{ vars.TODOPATAGONIA_DEPLOY_METHOD }}
+        run: |
+          case "$METODO" in
+            ''|ftp|git) ;;
+            *) echo "::error::TODOPATAGONIA_DEPLOY_METHOD debe ser ftp o git"; exit 1 ;;
+          esac
+
+      - name: Publicar mediante Git de Hostinger
+        if: github.ref == 'refs/heads/main' && vars.TODOPATAGONIA_DEPLOY_METHOD == 'git'
+        uses: ./.github/actions/publicar-hostinger-git
+        with:
+          token: ${{ github.token }}
+
       - name: Deploy a Hostinger
+        if: github.ref == 'refs/heads/main' && (vars.TODOPATAGONIA_DEPLOY_METHOD == '' || vars.TODOPATAGONIA_DEPLOY_METHOD == 'ftp')
         uses: SamKirkland/FTP-Deploy-Action@v4.3.5
         with:
           server: ${{ secrets.FTP_HOST }}
@@ -60,5 +77,6 @@ jobs:
             scripts/**
 
       - name: Avisar a los buscadores (IndexNow)
+        if: github.ref == 'refs/heads/main'
         continue-on-error: true
         run: python3 scripts/indexnow.py
