@@ -34,7 +34,10 @@ jobs:
           bash = YAML.load_file(action).fetch('runs').fetch('steps').first.fetch('run')
           _, err, status = Open3.capture3('bash', '-n', stdin_data: bash)
           abort(err) unless status.success?
-          legacy = files.select { |f| File.read(f).include?('SamKirkland/FTP-Deploy-Action') }
+          legacy = files.select do |f|
+            YAML.load_file(f).fetch('jobs').values.flat_map { |j| j.fetch('steps', []) }
+                .any? { |step| step.fetch('uses', '').start_with?('SamKirkland/FTP-Deploy-Action@') }
+          end
           abort("Cantidad incorrecta: #{legacy}") unless legacy.size == 7
           legacy.each do |file|
             y = YAML.load_file(file)
