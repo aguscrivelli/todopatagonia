@@ -2,7 +2,7 @@ name: Deploy a Hostinger
 
 on:
   push:
-    branches: [main]
+    branches: ['fix/hostinger-ftps-explicito']
   workflow_dispatch:
     inputs:
       dry_run:
@@ -14,7 +14,7 @@ on:
     - cron: '7 9 * * 1'
 
 concurrency:
-  group: publicacion-hostinger
+  group: prueba-ftps-todopatagonia-pr12
   cancel-in-progress: false
 
 jobs:
