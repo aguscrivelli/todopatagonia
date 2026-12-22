@@ -1,0 +1,41 @@
+name: TodoPatagonia · preparar prueba mínima para Hostinger
+
+on:
+  push:
+    branches: [test/hostinger-git-build]
+    paths:
+      - '.github/workflows/hostinger-smoke-root.yml'
+
+permissions:
+  contents: write
+
+jobs:
+  preparar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: b9290f43bf4c85369a10c51bb3cf744a9f0da407
+          persist-credentials: false
+      - name: Crear rama con un único HTML no indexable
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          target="hostinger-smoke"
+          remote="https://github.com/${GITHUB_REPOSITORY}.git"
+          [[ -z "$(git ls-remote --heads "$remote" "refs/heads/$target")" ]]
+          dest="$(mktemp -d)"
+          install -m 0644 prueba-hostinger/index.html "$dest/index.html"
+          grep -Fq 'TP-GIT-20261222' "$dest/index.html"
+          grep -Fq 'noindex, nofollow' "$dest/index.html"
+          git -C "$dest" init -q -b "$target"
+          git -C "$dest" config user.name "TodoPatagonia Bot"
+          git -C "$dest" config user.email "bot@todopatagonia.com"
+          git -C "$dest" add -- index.html
+          test "$(git -C "$dest" ls-files)" = "index.html"
+          git -C "$dest" commit -qm "Prueba aislada de Git de Hostinger"
+          gh auth setup-git --hostname github.com
+          git -C "$dest" push "$remote" "HEAD:refs/heads/$target"
