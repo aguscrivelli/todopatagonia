@@ -1,0 +1,55 @@
+name: Validar publicación Git de TodoPatagonia
+
+on:
+  push:
+    branches: [plan/hostinger-git-cutover]
+  pull_request:
+    paths:
+      - '.github/actions/publicar-hostinger-git/**'
+      - '.github/workflows/**'
+      - 'scripts/*hostinger*'
+      - 'scripts/preparar_publicacion.py'
+      - 'AGENTS.md'
+
+permissions:
+  contents: read
+
+jobs:
+  probar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verificar las siete rutas y la exclusión mutua
+        run: |
+          ruby <<'RB'
+          require 'yaml'
+          require 'open3'
+          files = Dir.glob('.github/workflows/*.yml')
+          files.each { |f| YAML.parse_file(f) }
+          action = '.github/actions/publicar-hostinger-git/action.yml'
+          YAML.parse_file(action)
+          bash = YAML.load_file(action).fetch('runs').fetch('steps').first.fetch('run')
+          _, err, status = Open3.capture3('bash', '-n', stdin_data: bash)
+          abort(err) unless status.success?
+          legacy = files.select { |f| File.read(f).include?('SamKirkland/FTP-Deploy-Action') }
+          abort("Cantidad incorrecta: #{legacy}") unless legacy.size == 7
+          legacy.each do |file|
+            y = YAML.load_file(file)
+            abort(file) unless y.dig('concurrency', 'group') == 'publicacion-hostinger'
+            jobs = y.fetch('jobs').values
+            ftp = jobs.flat_map { |j| j.fetch('steps') }.find { |s| s.fetch('uses', '').include?('FTP-Deploy-Action') }
+            job = jobs.find { |j| j.fetch('steps').include?(ftp) }
+            git = job.fetch('steps').find { |s| s.fetch('uses', '') == './.github/actions/publicar-hostinger-git' }
+            abort("Ruta legacy incorrecta: #{file}") unless ftp.fetch('if') == "github.ref == 'refs/heads/main' && (vars.TODOPATAGONIA_DEPLOY_METHOD == '' || vars.TODOPATAGONIA_DEPLOY_METHOD == 'ftp')"
+            abort("Ruta Git incorrecta: #{file}") unless git && git.fetch('if') == "github.ref == 'refs/heads/main' && vars.TODOPATAGONIA_DEPLOY_METHOD == 'git'"
+            abort("Token incorrecto: #{file}") unless job.dig('permissions','contents') == 'write'
+            puts "#{file}: FTP o Git, nunca ambos"
+          end
+          RB
+      - name: Probar el empaquetado real sin credenciales y sin publicar
+        run: |
+          python3 -m unittest discover -s .github/tests -p 'test_hostinger_git.py' -v
+          python3 scripts/preparar_publicacion.py
+          python3 scripts/empaquetar_hostinger_git.py _public "$RUNNER_TEMP/todopatagonia-release" "$(git rev-parse HEAD)"
