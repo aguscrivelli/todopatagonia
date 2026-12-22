@@ -1,0 +1,78 @@
+{
+  "title": "Punta Arenas: la ciudad del Estrecho de Magallanes",
+  "meta_description": "Guía de Punta Arenas: pingüinos en Isla Magdalena y Seno Otway, Fuerte Bulnes, museos, cómo llegar y cómo usarla de base en Magallanes.",
+  "hero_subtitle": "Una ciudad portuaria frente al Estrecho de Magallanes, puerta a pingüineras, fiordos y Tierra del Fuego.",
+  "photo_alt": "Vista de Punta Arenas frente al Estrecho de Magallanes",
+  "why_visit": [
+    {
+      "emoji": "🐧",
+      "title": "Pingüinos de Magallanes",
+      "text": "En temporada, desde la ciudad salen navegaciones a Isla Magdalena y excursiones a la pingüinera de Seno Otway."
+    },
+    {
+      "emoji": "⚓",
+      "title": "Historia del Estrecho",
+      "text": "Fundada en 1848, la ciudad guarda palacios, museos y un cementerio histórico que cuentan su época de auge marítimo y ganadero."
+    },
+    {
+      "emoji": "🧭",
+      "title": "Base para Magallanes",
+      "text": "Es la principal puerta aérea del extremo sur de Chile, cerca de Puerto Natales, Torres del Paine y Tierra del Fuego."
+    }
+  ],
+  "activities": [
+    {
+      "title": "Plaza Muñoz Gamero y el centro",
+      "text": "El centro se recorre a pie: la plaza principal, palacios de principios del siglo XX y la costanera sobre el estrecho."
+    },
+    {
+      "title": "Isla Magdalena",
+      "text": "Una navegación de alrededor de dos horas por tramo lleva al Monumento Natural Los Pingüinos, donde la visita en la isla dura cerca de una hora por un sendero marcado."
+    },
+    {
+      "title": "Pingüinera de Seno Otway",
+      "text": "A unos 65 km de la ciudad, con pasarelas para ver la colonia de pingüinos de Magallanes en temporada."
+    },
+    {
+      "title": "Fuerte Bulnes y Puerto del Hambre",
+      "text": "Al sur, a unos 55 km por la costa, está la reconstrucción del fuerte fundado en 1843 y las ruinas del antiguo asentamiento de Puerto del Hambre."
+    },
+    {
+      "title": "Museos y cementerio",
+      "text": "El Museo Regional de Magallanes en el Palacio Braun Menéndez, el Museo Nao Victoria con réplicas de barcos históricos y el cementerio municipal, con sus avenidas de cipreses."
+    },
+    {
+      "title": "Reserva Nacional Magallanes",
+      "text": "A pocos kilómetros del centro, con bosques de lengas, senderos de distinta duración y miradores sobre la ciudad y el estrecho."
+    }
+  ],
+  "how_to_get_there": "<p><strong>En avión:</strong> el aeropuerto de Punta Arenas (PUQ) tiene vuelos directos desde Santiago y queda a unos 20 km del centro, con buses, taxis y traslados.</p><p><strong>En bus:</strong> desde Puerto Natales son unos 250 km por la Ruta 9, alrededor de tres horas; también hay buses binacionales desde Río Gallegos, en Argentina.</p><p><strong>En barco:</strong> un ferry cruza el estrecho hacia Porvenir, en Tierra del Fuego.</p><p><strong>Para moverte:</strong> el centro se camina; para Seno Otway, Fuerte Bulnes o Isla Magdalena conviene ir con excursión o en auto de alquiler.</p>",
+  "where_to_stay": {
+    "budget": "Hostels y hospedajes con habitaciones compartidas y cocina para huéspedes, la mayoría cerca del centro. Son la opción más económica y un buen lugar para armar excursiones con otros viajeros.",
+    "midrange": "Hostales, hoteles pequeños y departamentos, muchas veces con desayuno incluido. Los que tienen cocina convienen a familias y grupos.",
+    "luxury": "Hoteles de categoría en el centro o con vista al estrecho, con mejores servicios y habitaciones amplias. En temporada alta conviene reservarlos con anticipación."
+  },
+  "practical_tips": [
+    {
+      "emoji": "🐧",
+      "title": "Cuándo ir",
+      "text": "Los pingüinos están aproximadamente de octubre a marzo. En invierno la ciudad recibe menos visitantes y los días son muy cortos."
+    },
+    {
+      "emoji": "🌬️",
+      "title": "Viento y frío",
+      "text": "El clima es frío todo el año y el viento sopla fuerte. Vestite en capas y llevá rompeviento, impermeable y calzado cerrado."
+    },
+    {
+      "emoji": "🚫",
+      "title": "Normas en las pingüineras",
+      "text": "Quedate en el sendero, mantené distancia con los animales, no uses flash y no dejes residuos."
+    },
+    {
+      "emoji": "💵",
+      "title": "Precios y pagos",
+      "text": "En Chile se paga en pesos chilenos. Los precios cambian seguido: consultá las tarifas vigentes antes de viajar."
+    }
+  ],
+  "closing": "Punta Arenas mezcla historia, fauna y paisajes de borde del mundo. Con dos o tres días podés ver pingüinos, recorrer el estrecho y seguir viaje hacia Natales o Tierra del Fuego."
+}

@@ -1,0 +1,74 @@
+{
+  "title": "Cueva de las Manos: arte rupestre en el cañadón del río Pinturas",
+  "meta_description": "Guía de la Cueva de las Manos: qué ver, cómo llegar por la Ruta 40, la visita guiada y dónde dormir en el noroeste de Santa Cruz.",
+  "hero_subtitle": "Manos pintadas hace miles de años, en un cañadón de la estepa santacruceña.",
+  "photo_alt": "Pinturas rupestres de manos en la Cueva de las Manos",
+  "why_visit": [
+    {
+      "emoji": "🖐️",
+      "title": "Patrimonio de la Humanidad",
+      "text": "La UNESCO la declaró Patrimonio Mundial en 1999 por su conjunto excepcional de arte rupestre."
+    },
+    {
+      "emoji": "🎨",
+      "title": "Miles de años de historia",
+      "text": "Las pinturas más antiguas tienen más de 9.000 años: manos, guanacos y escenas de caza."
+    },
+    {
+      "emoji": "🏜️",
+      "title": "Un paisaje único",
+      "text": "El cañadón del río Pinturas corta la estepa con paredes de colores y un valle verde en el fondo."
+    }
+  ],
+  "activities": [
+    {
+      "title": "Visita guiada",
+      "text": "El recorrido se hace con guías del sitio, por una pasarela frente a las paredes pintadas."
+    },
+    {
+      "title": "Centro de interpretación",
+      "text": "Antes de la visita, un espacio explica quiénes pintaron la cueva y cómo se estudió."
+    },
+    {
+      "title": "Miradores del cañadón",
+      "text": "Desde el borde del cañadón hay vistas amplias sobre el río Pinturas."
+    },
+    {
+      "title": "Perito Moreno y Los Antiguos",
+      "text": "Los pueblos más cercanos, junto al Lago Buenos Aires. Los Antiguos es conocido por sus cerezas."
+    },
+    {
+      "title": "Ruta 40",
+      "text": "La cueva queda sobre uno de los tramos más solitarios de la ruta, que sigue al sur hacia El Chaltén."
+    }
+  ],
+  "how_to_get_there": "<p><strong>Por ruta:</strong> se llega desde la localidad de Perito Moreno, al sur por la Ruta 40 y luego por un camino de ripio. Calculá varias horas entre ida y vuelta.</p><p><strong>En avión:</strong> el aeropuerto grande más cercano es el de Comodoro Rivadavia, a varias horas por ruta.</p><p><strong>Excursiones:</strong> desde Perito Moreno y Los Antiguos salen excursiones con traslado, útiles si no tenés auto.</p>",
+  "where_to_stay": {
+    "budget": "Campings y hostels en Perito Moreno y Los Antiguos, con servicios básicos.",
+    "midrange": "Hosterías y cabañas en los pueblos cercanos. Sobre la Ruta 40 hay pocos alojamientos, así que conviene reservar.",
+    "luxury": "Algunas estancias de la zona ofrecen alojamiento y excursiones. Consultá disponibilidad con anticipación."
+  },
+  "practical_tips": [
+    {
+      "emoji": "📅",
+      "title": "Cuándo ir",
+      "text": "De primavera a otoño es más cómodo viajar. Confirmá los horarios de visita vigentes antes de salir."
+    },
+    {
+      "emoji": "⛽",
+      "title": "Combustible",
+      "text": "En este tramo de la Ruta 40 las estaciones de servicio están muy separadas. Cargá el tanque siempre que puedas."
+    },
+    {
+      "emoji": "🖐️",
+      "title": "No tocar las pinturas",
+      "text": "Las pinturas son frágiles: respetá la pasarela y las indicaciones de los guías."
+    },
+    {
+      "emoji": "🌬️",
+      "title": "Clima cambiante",
+      "text": "El viento y los cambios bruscos de tiempo son parte del viaje. Vestite en capas y llevá siempre un rompeviento."
+    }
+  ],
+  "closing": "La Cueva de las Manos vale el desvío por la Ruta 40. Combinala con Perito Moreno y Los Antiguos en un mismo viaje."
+}

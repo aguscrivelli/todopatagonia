@@ -1,0 +1,74 @@
+{
+  "title": "Esquel e Trevelin: La Trochita, Los Alerces e herança galesa",
+  "meta_description": "Guia de Esquel: o trem La Trochita, o Parque Nacional Los Alerces, Trevelin e suas casas de chá galesas, e a estação de esqui La Hoya.",
+  "hero_subtitle": "A cordilheira de Chubut, com trens a vapor, lagos e bosques milenares.",
+  "photo_alt": "Lago Futalaufquen no Parque Nacional Los Alerces, perto de Esquel",
+  "why_visit": [
+    {
+      "emoji": "🚂",
+      "title": "La Trochita",
+      "text": "O Velho Expresso Patagônico, um trem a vapor de bitola estreita que faz um percurso turístico desde Esquel."
+    },
+    {
+      "emoji": "🌲",
+      "title": "Parque Nacional Los Alerces",
+      "text": "Lagos, bosques e alerces milenares. É Patrimônio da Humanidade desde 2017."
+    },
+    {
+      "emoji": "🫖",
+      "title": "Herança galesa",
+      "text": "Em Trevelin, a cerca de 25 km, as casas de chá mantêm viva a memória dos colonos galeses."
+    }
+  ],
+  "activities": [
+    {
+      "title": "Viagem em La Trochita",
+      "text": "O trecho turístico sai da estação de Esquel. Consulte os dias de saída, que mudam conforme a temporada."
+    },
+    {
+      "title": "Lagos de Los Alerces",
+      "text": "Os lagos Futalaufquen, Verde e Menéndez são percorridos por trilhas, mirantes e passeios de barco."
+    },
+    {
+      "title": "Alerzal milenar",
+      "text": "Uma navegação pelo lago Menéndez leva a um bosque com alerces de centenas e milhares de anos."
+    },
+    {
+      "title": "Trevelin",
+      "text": "Casas de chá, museus sobre a colonização galesa e, na primavera, campos de tulipas floridos."
+    },
+    {
+      "title": "La Hoya",
+      "text": "Estação de esqui perto da cidade, com temporada longa; no verão, trekking e mirantes."
+    }
+  ],
+  "how_to_get_there": "<p><strong>De avião:</strong> Esquel tem aeroporto (EQS). Outra opção é voar para Bariloche e seguir de carro ou ônibus, cerca de quatro horas.</p><p><strong>De ônibus:</strong> serviços desde Bariloche, El Bolsón e o litoral de Chubut, além de linhas de longa distância desde Buenos Aires.</p><p><strong>Para se locomover:</strong> o carro é muito útil para Los Alerces e Trevelin; na temporada há transporte até o parque.</p>",
+  "where_to_stay": {
+    "budget": "Hostels com quartos compartilhados e cozinha para hóspedes, além de campings na temporada. São a opção mais econômica e um bom lugar para conhecer outros viajantes.",
+    "midrange": "Pousadas, cabanas e hotéis pequenos, muitas vezes com café da manhã incluído. As cabanas com cozinha são boas para famílias e grupos.",
+    "luxury": "Hotéis e lodges de alto padrão, com vista para a paisagem, spa ou passeios incluídos. Vale reservar com bastante antecedência."
+  },
+  "practical_tips": [
+    {
+      "emoji": "📅",
+      "title": "Quando ir",
+      "text": "O verão é a melhor época para Los Alerces e os lagos; o inverno, para esquiar em La Hoya. As tulipas de Trevelin florescem na primavera."
+    },
+    {
+      "emoji": "🎟️",
+      "title": "Reserve La Trochita",
+      "text": "Os lugares no trem são limitados e esgotam na alta temporada. Reserve assim que tiver as datas."
+    },
+    {
+      "emoji": "🔥",
+      "title": "No parque",
+      "text": "Respeite as proibições de fogo e registre-se antes de fazer trilhas longas."
+    },
+    {
+      "emoji": "🌬️",
+      "title": "Clima instável",
+      "text": "O vento e as mudanças bruscas de tempo fazem parte da viagem. Vista-se em camadas e leve sempre um corta-vento."
+    }
+  ],
+  "closing": "Esquel é uma base tranquila para conhecer a cordilheira de Chubut. Em três dias dá para fazer La Trochita, Los Alerces e Trevelin."
+}

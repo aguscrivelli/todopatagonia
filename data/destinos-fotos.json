@@ -1,0 +1,134 @@
+{
+  "bariloche": {
+    "url": "https://images.unsplash.com/photo-1641907593402-e4141cdd2acb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ0NzI2fDB8MXxzZWFyY2h8M3x8QmFyaWxvY2hlJTIwbGFrZSUyMG1vdW50YWlucyUyMEFyZ2VudGluYSUyME5haHVlbCUyMEh1YXBpfGVufDF8MHx8fDE3OTU2MzAxNTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+    "url_small": "https://images.unsplash.com/photo-1641907593402-e4141cdd2acb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ0NzI2fDB8MXxzZWFyY2h8M3x8QmFyaWxvY2hlJTIwbGFrZSUyMG1vdW50YWlucyUyMEFyZ2VudGluYSUyME5haHVlbCUyMEh1YXBpfGVufDF8MHx8fDE3OTU2MzAxNTF8MA&ixlib=rb-4.1.0&q=80&w=400",
+    "author_name": "Daniela Paola Alchapar",
+    "author_url": "https://unsplash.com/@paoalchapar",
+    "unsplash_url": "https://unsplash.com/photos/a-large-body-of-water-surrounded-by-mountains-vsRvLD6-q7M"
+  },
+  "el-calafate": {
+    "url": "https://images.unsplash.com/photo-1729476266005-b14af8894f5e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ0NzI2fDB8MXxzZWFyY2h8MXx8RWwlMjBDYWxhZmF0ZSUyMFBlcml0byUyME1vcmVubyUyMGdsYWNpZXIlMjBQYXRhZ29uaWF8ZW58MXwwfHx8MTc5NTYzMDIxNHww&ixlib=rb-4.1.0&q=80&w=1080",
+    "url_small": "https://images.unsplash.com/photo-1729476266005-b14af8894f5e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ0NzI2fDB8MXxzZWFyY2h8MXx8RWwlMjBDYWxhZmF0ZSUyMFBlcml0byUyME1vcmVubyUyMGdsYWNpZXIlMjBQYXRhZ29uaWF8ZW58MXwwfHx8MTc5NTYzMDIxNHww&ixlib=rb-4.1.0&q=80&w=400",
+    "author_name": "Venti Views",
+    "author_url": "https://unsplash.com/@ventiviews",
+    "unsplash_url": "https://unsplash.com/photos/a-group-of-people-standing-on-top-of-a-snow-covered-mountain-NBdoGYLn1mk"
+  },
+  "el-chalten": {
+    "url": "https://images.unsplash.com/photo-1520641082665-df9ec00b0953?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ0NzI2fDB8MXxzZWFyY2h8M3x8Rml0eiUyMFJveSUyMEVsJTIwQ2hhbHRlbiUyMHRyZWtraW5nJTIwUGF0YWdvbmlhfGVufDF8MHx8fDE3OTU2MzAzMzV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+    "url_small": "https://images.unsplash.com/photo-1520641082665-df9ec00b0953?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ0NzI2fDB8MXxzZWFyY2h8M3x8Rml0eiUyMFJveSUyMEVsJTIwQ2hhbHRlbiUyMHRyZWtraW5nJTIwUGF0YWdvbmlhfGVufDF8MHx8fDE3OTU2MzAzMzV8MA&ixlib=rb-4.1.0&q=80&w=400",
+    "author_name": "Sander Crombach",
+    "author_url": "https://unsplash.com/@sandercrombach",
+    "unsplash_url": "https://unsplash.com/photos/rocky-mountain-with-snow-IcRYaSigedM"
+  },
+  "peninsula-valdes": {
+    "url": "https://images.unsplash.com/photo-1634931407253-cc14c9320ee1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ0NzI2fDB8MXxzZWFyY2h8M3x8UGVuaW5zdWxhJTIwVmFsZGVzJTIwd2hhbGUlMjB3YXRjaGluZyUyMFBhdGFnb25pYSUyMEFyZ2VudGluYXxlbnwxfDB8fHwxNzk1NjMwNDAyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "url_small": "https://images.unsplash.com/photo-1634931407253-cc14c9320ee1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ0NzI2fDB8MXxzZWFyY2h8M3x8UGVuaW5zdWxhJTIwVmFsZGVzJTIwd2hhbGUlMjB3YXRjaGluZyUyMFBhdGFnb25pYSUyMEFyZ2VudGluYXxlbnwxfDB8fHwxNzk1NjMwNDAyfDA&ixlib=rb-4.1.0&q=80&w=400",
+    "author_name": "Cristian Tarzi",
+    "author_url": "https://unsplash.com/@ctarzi",
+    "unsplash_url": "https://unsplash.com/photos/a-whale-is-swimming-in-the-water-wFwqXGyBLdo"
+  },
+  "torres-del-paine": {
+    "url": "https://images.unsplash.com/photo-1558517286-6b7b81953cb5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ0NzI2fDB8MXxzZWFyY2h8Mnx8VG9ycmVzJTIwZGVsJTIwUGFpbmUlMjBuYXRpb25hbCUyMHBhcmslMjBDaGlsZSUyMHRyZWtraW5nfGVufDF8MHx8fDE3OTU2MzA0NjZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+    "url_small": "https://images.unsplash.com/photo-1558517286-6b7b81953cb5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ0NzI2fDB8MXxzZWFyY2h8Mnx8VG9ycmVzJTIwZGVsJTIwUGFpbmUlMjBuYXRpb25hbCUyMHBhcmslMjBDaGlsZSUyMHRyZWtraW5nfGVufDF8MHx8fDE3OTU2MzA0NjZ8MA&ixlib=rb-4.1.0&q=80&w=400",
+    "author_name": "Snowscat",
+    "author_url": "https://unsplash.com/@snowscat",
+    "unsplash_url": "https://unsplash.com/photos/body-of-water-and-mountain-EnFQmcTtsjo"
+  },
+  "ushuaia": {
+    "url": "https://images.unsplash.com/photo-1620145236362-e9cdd819bf6f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ0NzI2fDB8MXxzZWFyY2h8Mnx8VXNodWFpYSUyMFRpZXJyYSUyMGRlbCUyMEZ1ZWdvJTIwQXJnZW50aW5hJTIwZW5kJTIwb2YlMjB0aGUlMjB3b3JsZHxlbnwxfDB8fHwxNzk1NjMwMjc0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "url_small": "https://images.unsplash.com/photo-1620145236362-e9cdd819bf6f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ0NzI2fDB8MXxzZWFyY2h8Mnx8VXNodWFpYSUyMFRpZXJyYSUyMGRlbCUyMEZ1ZWdvJTIwQXJnZW50aW5hJTIwZW5kJTIwb2YlMjB0aGUlMjB3b3JsZHxlbnwxfDB8fHwxNzk1NjMwMjc0fDA&ixlib=rb-4.1.0&q=80&w=400",
+    "author_name": "Agus Buscaglia",
+    "author_url": "https://unsplash.com/@agusbusca",
+    "unsplash_url": "https://unsplash.com/photos/penguins-on-green-grass-field-during-daytime-zBVhMwd7g_A"
+  },
+  "puerto-madryn": {
+    "url": "/img/destinos/puerto-madryn.jpg",
+    "url_small": "/img/destinos/puerto-madryn.jpg",
+    "author_name": "Horacio_Fernandez (CC BY 3.0)",
+    "author_url": "https://commons.wikimedia.org/wiki/File:Costa_patag%C3%B3nica_del_Golfo_Nuevo_._-_panoramio_(1).jpg",
+    "fuente_nombre": "Wikimedia Commons",
+    "fuente_url": "https://commons.wikimedia.org/wiki/File:Costa_patag%C3%B3nica_del_Golfo_Nuevo_._-_panoramio_(1).jpg",
+    "titulo": "File:Costa patagónica del Golfo Nuevo . - panoramio (1).jpg"
+  },
+  "puerto-natales": {
+    "url": "/img/destinos/puerto-natales.jpg",
+    "url_small": "/img/destinos/puerto-natales.jpg",
+    "author_name": "Guglielmo Celata (CC BY-SA 2.0)",
+    "author_url": "https://commons.wikimedia.org/wiki/File:Seno_Ultima_Esperanza.jpg",
+    "fuente_nombre": "Wikimedia Commons",
+    "fuente_url": "https://commons.wikimedia.org/wiki/File:Seno_Ultima_Esperanza.jpg",
+    "titulo": "File:Seno Ultima Esperanza.jpg"
+  },
+  "el-bolson": {
+    "url": "/img/destinos/el-bolson.jpg",
+    "url_small": "/img/destinos/el-bolson.jpg",
+    "author_name": "Gastón Cuello (CC BY-SA 3.0)",
+    "author_url": "https://commons.wikimedia.org/wiki/File:Piltriquitron_desde_El_Bols%C3%B3n.jpg",
+    "fuente_nombre": "Wikimedia Commons",
+    "fuente_url": "https://commons.wikimedia.org/wiki/File:Piltriquitron_desde_El_Bols%C3%B3n.jpg",
+    "titulo": "File:Piltriquitron desde El Bolsón.jpg"
+  },
+  "esquel": {
+    "url": "/img/destinos/esquel.jpg",
+    "url_small": "/img/destinos/esquel.jpg",
+    "author_name": "Hiroki Ogawa (CC BY 3.0)",
+    "author_url": "https://commons.wikimedia.org/wiki/File:Lago_Futalaufque_Parque_Nacional_Los_Alerces_Argentina_-_panoramio_(2).jpg",
+    "fuente_nombre": "Wikimedia Commons",
+    "fuente_url": "https://commons.wikimedia.org/wiki/File:Lago_Futalaufque_Parque_Nacional_Los_Alerces_Argentina_-_panoramio_(2).jpg",
+    "titulo": "File:Lago Futalaufque Parque Nacional Los Alerces Argentina - panoramio (2).jpg"
+  },
+  "puerto-rio-tranquilo": {
+    "url": "/img/destinos/puerto-rio-tranquilo.jpg",
+    "url_small": "/img/destinos/puerto-rio-tranquilo.jpg",
+    "author_name": "Wescottm (CC BY 4.0)",
+    "author_url": "https://commons.wikimedia.org/wiki/File:Cuevas_de_M%C3%A1rmol_(Marble_Caves),_Patagonia,_Chile.jpg",
+    "fuente_nombre": "Wikimedia Commons",
+    "fuente_url": "https://commons.wikimedia.org/wiki/File:Cuevas_de_M%C3%A1rmol_(Marble_Caves),_Patagonia,_Chile.jpg",
+    "titulo": "File:Cuevas de Mármol (Marble Caves), Patagonia, Chile.jpg"
+  },
+  "cueva-de-las-manos": {
+    "url": "/img/destinos/cueva-de-las-manos.jpg",
+    "url_small": "/img/destinos/cueva-de-las-manos.jpg",
+    "author_name": "Mariano (Public domain)",
+    "author_url": "https://commons.wikimedia.org/wiki/File:SantaCruz-CuevaManos-P2210651b.jpg",
+    "fuente_nombre": "Wikimedia Commons",
+    "fuente_url": "https://commons.wikimedia.org/wiki/File:SantaCruz-CuevaManos-P2210651b.jpg",
+    "titulo": "File:SantaCruz-CuevaManos-P2210651b.jpg"
+  },
+  "villa-la-angostura": {
+    "url": "/img/destinos/villa-la-angostura.jpg",
+    "url_small": "/img/destinos/villa-la-angostura.jpg",
+    "author_name": "Linguayscriptura (CC BY-SA 4.0)",
+    "author_url": "https://commons.wikimedia.org/wiki/File:Mirador_Bosque_de_Arrayanes,_Villa_La_Angostura.jpg",
+    "fuente_nombre": "Wikimedia Commons",
+    "fuente_url": "https://commons.wikimedia.org/wiki/File:Mirador_Bosque_de_Arrayanes,_Villa_La_Angostura.jpg",
+    "titulo": "File:Mirador Bosque de Arrayanes, Villa La Angostura.jpg"
+  },
+  "san-martin-de-los-andes": {
+    "url": "/img/destinos/san-martin-de-los-andes.jpg",
+    "url_small": "/img/destinos/san-martin-de-los-andes.jpg",
+    "author_name": "Marco Antonio Correa Flores (CC BY-SA 4.0)",
+    "author_url": "https://commons.wikimedia.org/wiki/File:Lago_L%C3%A1car_en_San_Martin_de_los_Andes_Argentina.JPG",
+    "fuente_nombre": "Wikimedia Commons",
+    "fuente_url": "https://commons.wikimedia.org/wiki/File:Lago_L%C3%A1car_en_San_Martin_de_los_Andes_Argentina.JPG",
+    "titulo": "File:Lago Lácar en San Martin de los Andes Argentina.JPG"
+  },
+  "trevelin": {
+    "url": "/img/destinos/trevelin.jpg",
+    "url_small": "/img/destinos/trevelin.jpg",
+    "author_name": "Polarcito (CC BY-SA 4.0)",
+    "author_url": "https://commons.wikimedia.org/wiki/File:Campo_de_Tulipanes.jpg",
+    "fuente_nombre": "Wikimedia Commons",
+    "fuente_url": "https://commons.wikimedia.org/wiki/File:Campo_de_Tulipanes.jpg",
+    "titulo": "File:Campo de Tulipanes.jpg"
+  },
+  "punta-arenas": {
+    "url": "/img/destinos/punta-arenas.jpg",
+    "url_small": "/img/destinos/punta-arenas.jpg",
+    "author_name": "W. Bulach (CC BY-SA 4.0)",
+    "author_url": "https://commons.wikimedia.org/wiki/File:00_2521_Punta_Arenas_-_Chile.jpg",
+    "fuente_nombre": "Wikimedia Commons",
+    "fuente_url": "https://commons.wikimedia.org/wiki/File:00_2521_Punta_Arenas_-_Chile.jpg",
+    "titulo": "File:00 2521 Punta Arenas - Chile.jpg"
+  }
+}

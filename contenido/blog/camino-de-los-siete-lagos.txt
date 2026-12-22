@@ -1,0 +1,265 @@
+destination: San Martín de los Andes
+image: https://todopatagonia.com/img/portadas/lacar.jpg
+image_author: Marco Antonio Correa Flores (CC BY-SA 4.0)
+image_source: https://commons.wikimedia.org/wiki/File:Lago_L%C3%A1car_en_San_Martin_de_los_Andes_Argentina.JPG
+emoji: 🚗
+date: 2026-12-09
+updated: 2026-12-10
+
+=== es
+title: Camino de los Siete Lagos 2026-2027: recorrido, miradores, entradas y excursiones
+meta: Camino de los Siete Lagos entre Bariloche y San Martín de los Andes: recorrido por la Ruta 40, lagos y miradores, entradas a los parques 2026, excursiones y consejos.
+excerpt: Cómo recorrer el Camino de los Siete Lagos: cuáles son los lagos, distancias, entradas a los parques nacionales, precio de las excursiones desde Bariloche y consejos para manejarlo.
+category: Destinos
+read_time: 10
+---
+<p class="article-updated"><strong>Datos actualizados en diciembre de 2026.</strong> Precios en pesos argentinos: entradas a parques nacionales vigentes desde el 1 de junio de 2026 y tarifas de excursiones 2026-2027. Las fuentes están al final.</p>
+
+<h2>Qué es el Camino de los Siete Lagos</h2>
+<p>Es el tramo de la Ruta Nacional 40 que une Villa La Angostura con San Martín de los Andes, en Neuquén, entre bosques y lagos de origen glaciar. Atraviesa dos parques nacionales, el Nahuel Huapi y el Lanín, y hoy está asfaltado en su totalidad. Es uno de los recorridos en auto más lindos de la Argentina, y se suele hacer como excursión de día completo desde Bariloche o como parte de un viaje por la región.</p>
+
+<h2>Datos del recorrido</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Dato</th><th>Detalle</th></tr></thead>
+<tbody>
+<tr><td>Ruta</td><td>Ruta Nacional 40, entre Villa La Angostura y San Martín de los Andes</td></tr>
+<tr><td>Desde Bariloche</td><td>Unos 200 km hasta San Martín de los Andes; ida y vuelta, cerca de 400 km</td></tr>
+<tr><td>Estado</td><td>Asfaltado en todo el trayecto</td></tr>
+<tr><td>Parques nacionales</td><td>Nahuel Huapi y Lanín</td></tr>
+<tr><td>Tiempo</td><td>Excursión de día completo desde Bariloche: 10 a 11 horas</td></tr>
+</tbody>
+</table></div>
+
+<h2>Los siete lagos (y algunos más)</h2>
+<p>Los lagos que dan nombre al camino, de sur a norte, son el <strong>Correntoso</strong>, el <strong>Espejo</strong>, el <strong>Escondido</strong>, el <strong>Villarino</strong>, el <strong>Falkner</strong>, el <strong>Machónico</strong> y el <strong>Lácar</strong>, a orillas del cual está San Martín de los Andes. Muchas listas incluyen también el lago <strong>Hermoso</strong>, al que se llega por un desvío corto, y en el camino se ven otros como el Nahuel Huapi, al salir de Bariloche, y el Meliquina.</p>
+<ul>
+<li><strong>Correntoso y Espejo:</strong> cerca de Villa La Angostura; el Espejo tiene aguas transparentes y playas de piedra.</li>
+<li><strong>Escondido:</strong> se ve desde un mirador sobre la ruta, entre el bosque.</li>
+<li><strong>Villarino y Falkner:</strong> separados por un istmo, con playas de arena donde se puede parar a tomar mate.</li>
+<li><strong>Machónico y Hermoso:</strong> ya en el Parque Nacional Lanín, más tranquilos.</li>
+<li><strong>Lácar:</strong> el final del recorrido, con el mirador Arrayán sobre San Martín de los Andes.</li>
+</ul>
+
+<h2>Entradas a los parques nacionales</h2>
+<p>El camino cruza dos parques. El simple tránsito por la ruta no tiene cobro, pero si hacés paradas en sectores con cobro o excursiones dentro de las áreas protegidas, las tarifas del pase diario desde el 1 de junio de 2026 son:</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Parque</th><th>General (extranjeros)</th><th>Nacional</th><th>Residentes provinciales</th><th>Estudiantes</th></tr></thead>
+<tbody>
+<tr><td>Nahuel Huapi</td><td>$35.000</td><td>$15.000</td><td>$8.000</td><td>$12.000</td></tr>
+<tr><td>Lanín</td><td>$35.000</td><td>$15.000</td><td>$8.000</td><td>$12.000</td></tr>
+</tbody>
+</table></div>
+<p>Si vas a visitar varios parques de la región en pocos días, el Flexipass de 3 días para Nahuel Huapi, Los Arrayanes, Los Alerces, Lanín y Lago Puelo cuesta $70.000 (general) o $30.000 (nacional). Las excursiones desde Bariloche no suelen incluir la entrada: preguntá al reservar.</p>
+
+<h2>Excursión desde Bariloche: cuánto cuesta</h2>
+<p>Las agencias de Bariloche ofrecen la salida diaria de día completo, que va por la Ruta 40 hacia el norte, pasa por Villa La Angostura, recorre los lagos con paradas en los miradores, almuerza o da tiempo libre en San Martín de los Andes y vuelve a Bariloche, en general por el camino del Paso Córdoba o por la misma ruta.</p>
+<ul>
+<li><strong>Precio 2026-2027:</strong> desde $110.000 por persona con guía en español y desde unos $139.000 con guía en inglés o portugués, según un operador grande de Bariloche; otras agencias publican promociones algo más bajas.</li>
+<li><strong>Horario:</strong> sale alrededor de las 8:00 y vuelve entre las 18:30 y las 19:00.</li>
+<li><strong>No incluye:</strong> comidas ni, en general, la entrada a los parques.</li>
+</ul>
+<p>Podés comparar opciones en las <a href="https://www.getyourguide.com/san-carlos-de-bariloche-l531/">excursiones desde Bariloche en GetYourGuide</a>.</p>
+
+<h2>En auto: lo más recomendable</h2>
+<p>Manejarlo por tu cuenta te deja parar donde quieras, bajar a las playas de los lagos y dormir en San Martín de los Andes o en Villa La Angostura en lugar de volver en el día. Algunos consejos:</p>
+<ul>
+<li><strong>Combustible:</strong> cargá en Villa La Angostura o en San Martín; en el tramo central no hay estaciones de servicio.</li>
+<li><strong>Curvas y ciclistas:</strong> el camino es sinuoso y muy usado por ciclistas en verano. Manejá con calma.</li>
+<li><strong>Invierno:</strong> puede haber nieve y hielo; llevá cadenas y consultá el estado de la ruta antes de salir.</li>
+<li><strong>Señal:</strong> en buena parte del recorrido no hay cobertura de celular; descargá el mapa.</li>
+</ul>
+
+<h2>Cuándo ir</h2>
+<p>Se puede recorrer todo el año. El verano tiene días largos y lagos para bañarse; el otoño (abril y mayo) es la época más fotogénica, con los bosques de lengas y ñires en rojos y amarillos; el invierno trae nieve en los bordes del camino y la primavera, menos gente.</p>
+
+<h2>Cómo armarlo en dos días</h2>
+<ol>
+<li><strong>Día 1:</strong> Bariloche – Villa La Angostura (paseo por el centro y el lago Correntoso) – lagos Espejo, Escondido, Villarino y Falkner, con almuerzo en la playa – noche en San Martín de los Andes.</li>
+<li><strong>Día 2:</strong> mirador Arrayán y costanera del Lácar por la mañana; regreso a Bariloche por la Ruta 40 o por el Paso Córdoba.</li>
+</ol>
+<p>Para dormir, mirá el <a href="https://www.booking.com/city/ar/san-martin-de-los-andes.html">alojamiento en San Martín de los Andes en Booking</a> y nuestra <a href="/blog/alojamiento-en-san-martin-de-los-andes-guia-completa.html">guía de dónde dormir en San Martín de los Andes</a>.</p>
+
+<h2>Preguntas frecuentes</h2>
+<h3>¿El Camino de los Siete Lagos está asfaltado?</h3>
+<p>Sí, en toda su extensión.</p>
+<h3>¿Cuántos kilómetros son?</h3>
+<p>Desde Bariloche hasta San Martín de los Andes, unos 200 km; ida y vuelta en el día, cerca de 400 km.</p>
+<h3>¿Se paga entrada?</h3>
+<p>Transitar la ruta no tiene costo. Si visitás sectores con cobro dentro de los parques Nahuel Huapi o Lanín, el pase diario cuesta $35.000 para extranjeros y $15.000 para argentinos (desde junio de 2026).</p>
+<h3>¿Conviene excursión o auto?</h3>
+<p>El auto da más libertad y permite dormir en San Martín. La excursión es cómoda si no querés manejar y tenés un solo día.</p>
+
+<h3>Fuentes</h3>
+<p class="article-sources">Entradas y Flexipass: <a href="https://www.argentina.gob.ar/parquesnacionales/tarifas" rel="nofollow noopener" target="_blank">Parques Nacionales</a> (desde el 1/6/2026). Lagos, recorrido y estado de la ruta: operadores de excursiones de Bariloche (2026). Tarifas y horarios de la excursión: tarifarios 2026-2027 de agencias de Bariloche, consultados en diciembre de 2026.</p>
+
+=== en
+title: Seven Lakes Road 2026-2027: route, viewpoints, entry fees and tours
+meta: Seven Lakes Road between Bariloche and San Martín de los Andes: the Route 40 drive, lakes and viewpoints, 2026 park fees, tours from Bariloche and tips.
+excerpt: How to travel the Seven Lakes Road: which lakes you see, distances, national park fees, tour prices from Bariloche and tips for driving it.
+category: Destinations
+read_time: 10
+---
+<p class="article-updated"><strong>Information updated in December 2026.</strong> Prices in Argentine pesos (ARS): national park fees in force since June 1, 2026 and 2026-2027 tour rates. Sources are listed at the end.</p>
+
+<h2>What the Seven Lakes Road is</h2>
+<p>It is the stretch of National Route 40 linking Villa La Angostura and San Martín de los Andes, in Neuquén, through forests and glacial lakes. It crosses two national parks, Nahuel Huapi and Lanín, and is now paved all the way. It is one of Argentina's most beautiful drives, usually done as a full-day tour from Bariloche or as part of a road trip through the region.</p>
+
+<h2>Route facts</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Fact</th><th>Detail</th></tr></thead>
+<tbody>
+<tr><td>Road</td><td>National Route 40, between Villa La Angostura and San Martín de los Andes</td></tr>
+<tr><td>From Bariloche</td><td>About 200 km to San Martín de los Andes; about 400 km round trip</td></tr>
+<tr><td>Condition</td><td>Paved the whole way</td></tr>
+<tr><td>National parks</td><td>Nahuel Huapi and Lanín</td></tr>
+<tr><td>Time</td><td>Full-day tour from Bariloche: 10 to 11 hours</td></tr>
+</tbody>
+</table></div>
+
+<h2>The seven lakes (and a few more)</h2>
+<p>The lakes that give the road its name, from south to north, are <strong>Correntoso</strong>, <strong>Espejo</strong>, <strong>Escondido</strong>, <strong>Villarino</strong>, <strong>Falkner</strong>, <strong>Machónico</strong> and <strong>Lácar</strong>, on whose shore San Martín de los Andes sits. Many lists also include Lake <strong>Hermoso</strong>, reached by a short detour, and along the way you see others such as Nahuel Huapi leaving Bariloche and Meliquina.</p>
+<ul>
+<li><strong>Correntoso and Espejo:</strong> near Villa La Angostura; Espejo has crystal-clear water and pebble beaches.</li>
+<li><strong>Escondido:</strong> seen from a roadside viewpoint through the forest.</li>
+<li><strong>Villarino and Falkner:</strong> separated by an isthmus, with sandy beaches for a break.</li>
+<li><strong>Machónico and Hermoso:</strong> inside Lanín National Park, quieter.</li>
+<li><strong>Lácar:</strong> the end of the drive, with the Arrayán viewpoint above San Martín de los Andes.</li>
+</ul>
+
+<h2>National park fees</h2>
+<p>The road crosses two parks. Simply driving through is free, but if you stop at paid sectors or take excursions inside the protected areas, day-pass rates since June 1, 2026 are:</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Park</th><th>General (foreign visitors)</th><th>National</th><th>Provincial residents</th><th>Students</th></tr></thead>
+<tbody>
+<tr><td>Nahuel Huapi</td><td>ARS 35,000</td><td>ARS 15,000</td><td>ARS 8,000</td><td>ARS 12,000</td></tr>
+<tr><td>Lanín</td><td>ARS 35,000</td><td>ARS 15,000</td><td>ARS 8,000</td><td>ARS 12,000</td></tr>
+</tbody>
+</table></div>
+<p>If you will visit several parks in the region within a few days, the 3-day Flexipass for Nahuel Huapi, Los Arrayanes, Los Alerces, Lanín and Lago Puelo costs ARS 70,000 at the general rate. Tours from Bariloche usually exclude park entry: ask when you book.</p>
+
+<h2>Tour from Bariloche: what it costs</h2>
+<p>Bariloche agencies run a daily full-day trip north on Route 40, through Villa La Angostura, along the lakes with viewpoint stops, with lunch or free time in San Martín de los Andes and a return to Bariloche, usually via Paso Córdoba or the same road.</p>
+<ul>
+<li><strong>2026-2027 price:</strong> from ARS 110,000 per person with a Spanish-speaking guide and from about ARS 139,000 with an English or Portuguese guide, according to a large Bariloche operator; other agencies advertise slightly lower promotions.</li>
+<li><strong>Times:</strong> leaves around 8:00 and returns between 18:30 and 19:00.</li>
+<li><strong>Not included:</strong> meals and, usually, park entry.</li>
+</ul>
+<p>Compare options among the <a href="https://www.getyourguide.com/san-carlos-de-bariloche-l531/">tours from Bariloche on GetYourGuide</a>.</p>
+
+<h2>By car: the best way</h2>
+<p>Driving yourself lets you stop wherever you like, walk down to the lake beaches and spend the night in San Martín de los Andes or Villa La Angostura instead of returning the same day. Some tips:</p>
+<ul>
+<li><strong>Fuel:</strong> fill up in Villa La Angostura or San Martín; there are no gas stations on the central stretch.</li>
+<li><strong>Curves and cyclists:</strong> the road is winding and busy with cyclists in summer. Take it easy.</li>
+<li><strong>Winter:</strong> there may be snow and ice; carry chains and check road conditions before leaving.</li>
+<li><strong>Signal:</strong> much of the route has no mobile coverage; download the map.</li>
+</ul>
+
+<h2>When to go</h2>
+<p>You can drive it all year. Summer brings long days and lakes for swimming; autumn (April and May) is the most photogenic season, with lenga and ñire forests in reds and yellows; winter brings snow along the roadside and spring, fewer people.</p>
+
+<h2>A two-day plan</h2>
+<ol>
+<li><strong>Day 1:</strong> Bariloche – Villa La Angostura (town and Lake Correntoso) – lakes Espejo, Escondido, Villarino and Falkner, with lunch on the beach – night in San Martín de los Andes.</li>
+<li><strong>Day 2:</strong> Arrayán viewpoint and the Lácar waterfront in the morning; back to Bariloche on Route 40 or via Paso Córdoba.</li>
+</ol>
+<p>To stay, look at <a href="https://www.booking.com/city/ar/san-martin-de-los-andes.html">accommodation in San Martín de los Andes on Booking</a> and our <a href="/en/blog/alojamiento-en-san-martin-de-los-andes-guia-completa.html">guide to where to stay in San Martín de los Andes</a>.</p>
+
+<h2>Frequently asked questions</h2>
+<h3>Is the Seven Lakes Road paved?</h3>
+<p>Yes, all the way.</p>
+<h3>How long is it?</h3>
+<p>From Bariloche to San Martín de los Andes, about 200 km; about 400 km for a same-day round trip.</p>
+<h3>Is there an entry fee?</h3>
+<p>Driving the road is free. If you visit paid sectors inside Nahuel Huapi or Lanín parks, the day pass costs ARS 35,000 for foreign visitors (since June 2026).</p>
+<h3>Tour or car?</h3>
+<p>A car gives more freedom and lets you overnight in San Martín. A tour is easy if you do not want to drive and have just one day.</p>
+
+<h3>Sources</h3>
+<p class="article-sources">Fees and Flexipass: <a href="https://www.argentina.gob.ar/parquesnacionales/tarifas" rel="nofollow noopener" target="_blank">National Parks</a> (from June 1, 2026). Lakes, route and road condition: Bariloche tour operators (2026). Tour rates and times: 2026-2027 rate sheets of Bariloche agencies, checked in December 2026.</p>
+
+=== pt
+title: Caminho dos Sete Lagos 2026-2027: percurso, mirantes, entradas e passeios
+meta: Caminho dos Sete Lagos entre Bariloche e San Martín de los Andes: percurso pela Rota 40, lagos e mirantes, entradas dos parques 2026, passeios e dicas.
+excerpt: Como percorrer o Caminho dos Sete Lagos: quais são os lagos, distâncias, entradas dos parques nacionais, preço dos passeios saindo de Bariloche e dicas para dirigir.
+category: Destinos
+read_time: 10
+---
+<p class="article-updated"><strong>Informações atualizadas em dezembro de 2026.</strong> Preços em pesos argentinos (ARS): entradas dos parques nacionais em vigor desde 1º de junho de 2026 e tarifas de passeios 2026-2027. As fontes estão no final.</p>
+
+<h2>O que é o Caminho dos Sete Lagos</h2>
+<p>É o trecho da Rota Nacional 40 que liga Villa La Angostura a San Martín de los Andes, em Neuquén, entre bosques e lagos de origem glacial. Atravessa dois parques nacionais, o Nahuel Huapi e o Lanín, e hoje é todo asfaltado. É um dos percursos de carro mais bonitos da Argentina, feito em geral como passeio de dia inteiro saindo de Bariloche ou como parte de uma viagem pela região.</p>
+
+<h2>Dados do percurso</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Dado</th><th>Detalhe</th></tr></thead>
+<tbody>
+<tr><td>Estrada</td><td>Rota Nacional 40, entre Villa La Angostura e San Martín de los Andes</td></tr>
+<tr><td>Desde Bariloche</td><td>Cerca de 200 km até San Martín de los Andes; ida e volta, cerca de 400 km</td></tr>
+<tr><td>Estado</td><td>Asfaltado em todo o trajeto</td></tr>
+<tr><td>Parques nacionais</td><td>Nahuel Huapi e Lanín</td></tr>
+<tr><td>Tempo</td><td>Passeio de dia inteiro desde Bariloche: 10 a 11 horas</td></tr>
+</tbody>
+</table></div>
+
+<h2>Os sete lagos (e mais alguns)</h2>
+<p>Os lagos que dão nome ao caminho, de sul a norte, são o <strong>Correntoso</strong>, o <strong>Espejo</strong>, o <strong>Escondido</strong>, o <strong>Villarino</strong>, o <strong>Falkner</strong>, o <strong>Machónico</strong> e o <strong>Lácar</strong>, às margens do qual fica San Martín de los Andes. Muitas listas incluem também o lago <strong>Hermoso</strong>, acessado por um desvio curto, e no caminho se veem outros, como o Nahuel Huapi ao sair de Bariloche e o Meliquina.</p>
+<ul>
+<li><strong>Correntoso e Espejo:</strong> perto de Villa La Angostura; o Espejo tem águas transparentes e praias de pedra.</li>
+<li><strong>Escondido:</strong> visto de um mirante na estrada, entre o bosque.</li>
+<li><strong>Villarino e Falkner:</strong> separados por um istmo, com praias de areia para uma parada.</li>
+<li><strong>Machónico e Hermoso:</strong> já no Parque Nacional Lanín, mais tranquilos.</li>
+<li><strong>Lácar:</strong> o fim do percurso, com o mirante Arrayán sobre San Martín de los Andes.</li>
+</ul>
+
+<h2>Entradas dos parques nacionais</h2>
+<p>O caminho atravessa dois parques. Só passar pela estrada não é cobrado, mas se você parar em setores com cobrança ou fizer passeios dentro das áreas protegidas, as tarifas do passe diário desde 1º de junho de 2026 são:</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Parque</th><th>Geral (estrangeiros)</th><th>Nacional</th><th>Residentes provinciais</th><th>Estudantes</th></tr></thead>
+<tbody>
+<tr><td>Nahuel Huapi</td><td>ARS 35.000</td><td>ARS 15.000</td><td>ARS 8.000</td><td>ARS 12.000</td></tr>
+<tr><td>Lanín</td><td>ARS 35.000</td><td>ARS 15.000</td><td>ARS 8.000</td><td>ARS 12.000</td></tr>
+</tbody>
+</table></div>
+<p>Se você for visitar vários parques da região em poucos dias, o Flexipass de 3 dias para Nahuel Huapi, Los Arrayanes, Los Alerces, Lanín e Lago Puelo custa ARS 70.000 na tarifa geral. Os passeios desde Bariloche costumam não incluir a entrada: pergunte ao reservar.</p>
+
+<h2>Passeio desde Bariloche: quanto custa</h2>
+<p>As agências de Bariloche oferecem a saída diária de dia inteiro, que segue pela Rota 40 para o norte, passa por Villa La Angostura, percorre os lagos com paradas nos mirantes, tem almoço ou tempo livre em San Martín de los Andes e volta a Bariloche, em geral pelo Paso Córdoba ou pela mesma estrada.</p>
+<ul>
+<li><strong>Preço 2026-2027:</strong> a partir de ARS 110.000 por pessoa com guia em espanhol e a partir de cerca de ARS 139.000 com guia em inglês ou português, segundo um grande operador de Bariloche; outras agências anunciam promoções um pouco menores.</li>
+<li><strong>Horário:</strong> sai por volta das 8h e volta entre 18h30 e 19h.</li>
+<li><strong>Não inclui:</strong> refeições e, em geral, a entrada dos parques.</li>
+</ul>
+<p>Compare opções nos <a href="https://www.getyourguide.com/san-carlos-de-bariloche-l531/">passeios desde Bariloche no GetYourGuide</a>.</p>
+
+<h2>De carro: o mais recomendável</h2>
+<p>Dirigir por conta própria permite parar onde quiser, descer às praias dos lagos e dormir em San Martín de los Andes ou em Villa La Angostura em vez de voltar no mesmo dia. Algumas dicas:</p>
+<ul>
+<li><strong>Combustível:</strong> abasteça em Villa La Angostura ou em San Martín; no trecho central não há postos.</li>
+<li><strong>Curvas e ciclistas:</strong> a estrada é sinuosa e muito usada por ciclistas no verão. Dirija com calma.</li>
+<li><strong>Inverno:</strong> pode haver neve e gelo; leve correntes e consulte o estado da estrada antes de sair.</li>
+<li><strong>Sinal:</strong> em boa parte do percurso não há cobertura de celular; baixe o mapa.</li>
+</ul>
+
+<h2>Quando ir</h2>
+<p>Dá para fazer o ano todo. O verão tem dias longos e lagos para nadar; o outono (abril e maio) é a época mais fotogênica, com os bosques de lenga e ñire em vermelhos e amarelos; o inverno traz neve à beira da estrada e a primavera, menos gente.</p>
+
+<h2>Como montar em dois dias</h2>
+<ol>
+<li><strong>Dia 1:</strong> Bariloche – Villa La Angostura (centro e lago Correntoso) – lagos Espejo, Escondido, Villarino e Falkner, com almoço na praia – noite em San Martín de los Andes.</li>
+<li><strong>Dia 2:</strong> mirante Arrayán e orla do Lácar de manhã; volta a Bariloche pela Rota 40 ou pelo Paso Córdoba.</li>
+</ol>
+<p>Para dormir, veja as <a href="https://www.booking.com/city/ar/san-martin-de-los-andes.html">hospedagens em San Martín de los Andes no Booking</a> e nosso <a href="/pt/blog/alojamiento-en-san-martin-de-los-andes-guia-completa.html">guia de onde ficar em San Martín de los Andes</a>.</p>
+
+<h2>Perguntas frequentes</h2>
+<h3>O Caminho dos Sete Lagos é asfaltado?</h3>
+<p>Sim, em toda a extensão.</p>
+<h3>Quantos quilômetros são?</h3>
+<p>De Bariloche a San Martín de los Andes, cerca de 200 km; ida e volta no mesmo dia, cerca de 400 km.</p>
+<h3>Paga-se entrada?</h3>
+<p>Passar pela estrada não tem custo. Se visitar setores com cobrança dentro dos parques Nahuel Huapi ou Lanín, o passe diário custa ARS 35.000 para estrangeiros (desde junho de 2026).</p>
+<h3>Passeio ou carro?</h3>
+<p>O carro dá mais liberdade e permite dormir em San Martín. O passeio é cômodo se você não quer dirigir e tem só um dia.</p>
+
+<h3>Fontes</h3>
+<p class="article-sources">Entradas e Flexipass: <a href="https://www.argentina.gob.ar/parquesnacionales/tarifas" rel="nofollow noopener" target="_blank">Parques Nacionais</a> (desde 1º/6/2026). Lagos, percurso e estado da estrada: operadores de passeios de Bariloche (2026). Tarifas e horários do passeio: tabelas 2026-2027 de agências de Bariloche, consultadas em dezembro de 2026.</p>

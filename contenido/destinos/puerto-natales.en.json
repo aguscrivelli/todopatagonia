@@ -1,0 +1,74 @@
+{
+  "title": "Puerto Natales: the base for Torres del Paine",
+  "meta_description": "Puerto Natales guide: how to use it as a base for Torres del Paine, the Milodon Cave, glacier boat trips and how to get there.",
+  "hero_subtitle": "A town on the Última Esperanza Sound, gateway to Paine.",
+  "photo_alt": "Puerto Natales waterfront on the Última Esperanza Sound",
+  "why_visit": [
+    {
+      "emoji": "🏔️",
+      "title": "Gateway to Paine",
+      "text": "Most buses and tours to Torres del Paine leave from town."
+    },
+    {
+      "emoji": "🎒",
+      "title": "Trek preparation",
+      "text": "Agencies, gear rental and supermarkets to stock up before entering the park."
+    },
+    {
+      "emoji": "🦥",
+      "title": "History and wildlife",
+      "text": "Nearby is the Milodon Cave, linked to the discovery of remains of an extinct giant ground sloth."
+    }
+  ],
+  "activities": [
+    {
+      "title": "Torres del Paine",
+      "text": "Full-day tours or the start of multi-day circuits such as the W and the O."
+    },
+    {
+      "title": "Milodon Cave",
+      "text": "A natural monument a few kilometers from town, with a huge cave and short trails."
+    },
+    {
+      "title": "Glacier boat trip",
+      "text": "Trips along the Última Esperanza Sound to the Balmaceda and Serrano glaciers, in Bernardo O'Higgins National Park."
+    },
+    {
+      "title": "Waterfront",
+      "text": "A walk by the water with mountain views and birds such as the black-necked swan."
+    },
+    {
+      "title": "Combine with El Calafate",
+      "text": "Buses cross the border, so it is easy to join Paine and Perito Moreno in a single trip."
+    }
+  ],
+  "how_to_get_there": "<p><strong>By plane:</strong> Puerto Natales has an airport with seasonal flights. Year-round you can fly to Punta Arenas (PUQ) and continue by bus, about three hours.</p><p><strong>From Argentina:</strong> buses from El Calafate, with a border crossing. Bring your passport or the ID required.</p><p><strong>To the park:</strong> regular buses, tours or a rental car.</p>",
+  "where_to_stay": {
+    "budget": "Hostels with dorm rooms and guest kitchens, plus campsites in season. The cheapest option and a good way to meet other travelers.",
+    "midrange": "Inns, cabins and small hotels, often with breakfast included. Cabins with a kitchen suit families and groups.",
+    "luxury": "Upscale hotels and lodges with scenic views, spa or tours included. Book them well in advance."
+  },
+  "practical_tips": [
+    {
+      "emoji": "📅",
+      "title": "When to go",
+      "text": "Roughly October to April is trekking season. In winter there are fewer services and some trails close."
+    },
+    {
+      "emoji": "🎟️",
+      "title": "Park bookings",
+      "text": "Refuges and campsites in Torres del Paine must be booked in advance. Check the current rules before you travel."
+    },
+    {
+      "emoji": "🛃",
+      "title": "Border",
+      "text": "Chile strictly controls fruit, vegetables and animal products. Declare what you carry to avoid fines."
+    },
+    {
+      "emoji": "🌬️",
+      "title": "Changeable weather",
+      "text": "Wind and sudden weather changes are part of the trip. Dress in layers and always carry a windbreaker."
+    }
+  ],
+  "closing": "Puerto Natales is the essential starting point for Paine. Plan at least one night before and one after the park."
+}

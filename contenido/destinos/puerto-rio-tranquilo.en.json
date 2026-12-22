@@ -1,0 +1,74 @@
+{
+  "title": "Puerto Río Tranquilo and the Marble Caves",
+  "meta_description": "Puerto Río Tranquilo guide: the Marble Caves on Lake General Carrera, Exploradores Glacier and the Carretera Austral.",
+  "hero_subtitle": "A village on the Carretera Austral, on the shores of Chile's largest lake.",
+  "photo_alt": "Marble Caves on Lake General Carrera",
+  "why_visit": [
+    {
+      "emoji": "💎",
+      "title": "Marble Caves",
+      "text": "Caves and columns of marble carved by water, among the most photographed landscapes in Patagonia."
+    },
+    {
+      "emoji": "🧊",
+      "title": "Exploradores Glacier",
+      "text": "A road from the village leads to the Exploradores Valley, with guided hikes on the glacier."
+    },
+    {
+      "emoji": "🛣️",
+      "title": "Carretera Austral",
+      "text": "One of the best-known stops on the road through Chilean Patagonia."
+    }
+  ],
+  "activities": [
+    {
+      "title": "Boat trip to the caves",
+      "text": "Boats leave from the village shore and slip between the marble caves and columns."
+    },
+    {
+      "title": "Kayaking",
+      "text": "Another way to see the caves, closer to the water and at a calm pace, always with a guide."
+    },
+    {
+      "title": "Exploradores Glacier",
+      "text": "A full-day trip with a hike on the ice, done with guides and equipment."
+    },
+    {
+      "title": "Lake General Carrera",
+      "text": "On the Argentine side it is called Lago Buenos Aires. Its beaches and viewpoints line the whole lakeshore road."
+    },
+    {
+      "title": "Drive the Carretera Austral",
+      "text": "Río Tranquilo combines with Coyhaique, Chile Chico and, farther south, Caleta Tortel."
+    }
+  ],
+  "how_to_get_there": "<p><strong>By plane:</strong> the nearest airport is Balmaceda (BBA), near Coyhaique. From there it is several hours along the Carretera Austral.</p><p><strong>From Argentina:</strong> via Los Antiguos and Chile Chico, then around the lake. Bring your passport or the ID required.</p><p><strong>Getting around:</strong> rental car or buses along the Carretera Austral, with limited frequencies.</p>",
+  "where_to_stay": {
+    "budget": "Campsites and simple hostels, several with guest kitchens. The most common choice for travelers on the Carretera Austral.",
+    "midrange": "Family-run inns and cabins, many with breakfast included. Supply is small, so book ahead.",
+    "luxury": "There are few upscale lodges in the area. If you want more comfort, book well in advance."
+  },
+  "practical_tips": [
+    {
+      "emoji": "📅",
+      "title": "When to go",
+      "text": "Roughly November to March, when more services run. Off season, many trips do not operate."
+    },
+    {
+      "emoji": "🌬️",
+      "title": "Wind rules",
+      "text": "In strong wind, boat trips are cancelled. Leave a spare day so you don't miss the caves."
+    },
+    {
+      "emoji": "⛽",
+      "title": "Fuel and cash",
+      "text": "There are few gas stations and ATMs on the Carretera Austral. Fill up whenever you can and carry cash."
+    },
+    {
+      "emoji": "🛃",
+      "title": "Border",
+      "text": "Chile controls fruit, vegetables and animal products. Declare what you carry."
+    }
+  ],
+  "closing": "Puerto Río Tranquilo is a must on the Carretera Austral. In two days you can see the Marble Caves and Exploradores Glacier."
+}
