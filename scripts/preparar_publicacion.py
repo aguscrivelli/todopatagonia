@@ -74,7 +74,7 @@ def main():
     output = Path("_public")
     shutil.copytree(
         ".", output, dirs_exist_ok=True,
-        ignore=shutil.ignore_patterns(".git", ".github", "_public", "scripts", "instagram", "docs", "AGENTS.md", "README.md"),
+        ignore=shutil.ignore_patterns(".git", ".github", "_public", "scripts", "instagram", "docs", "AGENTS.md", "CLAUDE.md", "README.md"),
     )
     # Fotos de las guías para el listado de destinos, en /data/ (carpeta pública ya probada)
     shutil.copyfile("contenido/destinos/fotos.json", output / "data" / "destinos-fotos.json")

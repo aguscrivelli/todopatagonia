@@ -10,6 +10,7 @@ on:
       - 'scripts/*hostinger*'
       - 'scripts/preparar_publicacion.py'
       - 'AGENTS.md'
+      - 'CLAUDE.md'
 
 permissions:
   contents: read

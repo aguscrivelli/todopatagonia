@@ -25,7 +25,7 @@ class PackageTest(unittest.TestCase):
         path.write_text(text, encoding="utf-8")
 
     def test_excludes_operational_files_and_reproducible(self):
-        for name in (".gitignore", "docs/migration.md", "AGENTS.md", "scripts/secret.txt", "instagram/cola.json"):
+        for name in (".gitignore", "docs/migration.md", "AGENTS.md", "CLAUDE.md", "scripts/secret.txt", "instagram/cola.json"):
             self.put(name, "outside publication")
         a = pack.prepare(self.source, self.dest, "b" * 40)
         b = pack.prepare(self.source, self.root / "other", "b" * 40)

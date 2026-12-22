@@ -8,7 +8,7 @@ from pathlib import Path
 
 REQUIRED = ("index.html", "en/index.html", "pt/index.html", "robots.txt",
             "sitemap.xml", "js/affiliate-clicks.js", "affiliate-click.php")
-SKIP = {"node_modules", "scripts", "instagram", "docs", "AGENTS.md", "README.md"}
+SKIP = {"node_modules", "scripts", "instagram", "docs", "AGENTS.md", "CLAUDE.md", "README.md"}
 WEB_SUFFIXES = {".html", ".css", ".js", ".php", ".json", ".xml", ".txt", ".md",
                 ".webmanifest", ".png", ".jpg", ".jpeg", ".webp", ".avif",
                 ".gif", ".ico", ".svg", ".woff", ".woff2", ".pdf"}
