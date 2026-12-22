@@ -2403,7 +2403,7 @@
     "tipo": "carrusel",
     "link": "/blog/ruta-40-patagonia-como-planificar-el-viaje.html",
     "foto": {
-      "buscar": "Ruta 40 Santa Cruz"
+      "archivo": "Ruta_Nacional_40_km_1930.jpg"
     },
     "slides": [
       {
@@ -2416,7 +2416,7 @@
         "titulo": "El tramo de ripio",
         "texto": "Entre Tres Lagos y Gobernador Gregores queda ripio. Con lluvia puede cerrarse.",
         "foto": {
-          "buscar": "Lago Cardiel"
+          "archivo": "Ruta_Nacional_40_Santa_Cruz.jpg"
         }
       },
       {
@@ -2424,7 +2424,7 @@
         "titulo": "Cargá en cada estación",
         "texto": "Las estaciones están lejos entre sí y a veces se quedan sin combustible.",
         "foto": {
-          "buscar": "Bajo Caracoles"
+          "archivo": "Ruta_40,_Santa_Cruz.jpg"
         }
       },
       {
@@ -2432,7 +2432,7 @@
         "titulo": "Diez a catorce días",
         "texto": "Así parás en El Chaltén, la Cueva de las Manos y Los Alerces sin correr.",
         "foto": {
-          "buscar": "Cueva de las Manos"
+          "archivo": "SantaCruz-CuevaManos-P2210651b.jpg"
         }
       },
       {
@@ -2440,7 +2440,7 @@
         "titulo": "De diciembre a marzo",
         "texto": "Días largos, rutas más secas y servicios abiertos.",
         "foto": {
-          "buscar": "Patagonian steppe road"
+          "archivo": "Patagonia_view_(Unsplash).jpg"
         }
       }
     ],
@@ -2465,7 +2465,7 @@
     "tipo": "foto",
     "link": "/blog/ruta-40-patagonia-como-planificar-el-viaje.html",
     "foto": {
-      "buscar": "Lago Cardiel"
+      "archivo": "Lago_Cardiel_Argentina_-_panoramio.jpg"
     },
     "lugar": "Lago Cardiel",
     "texto": "El lago Cardiel aparece de golpe en medio de la estepa, sobre la Ruta 40. Una parada para estirar las piernas antes del ripio 💙\n\n👉 Cómo planificar la 40 en todopatagonia.com (link en la bio)",
@@ -2483,7 +2483,7 @@
     "tipo": "carrusel",
     "link": "/blog/laguna-esmeralda-ushuaia-como-llegar.html",
     "foto": {
-      "buscar": "Laguna Esmeralda Ushuaia"
+      "archivo": "Laguna_Esmeralda_en_otoño.JPG"
     },
     "slides": [
       {
@@ -2496,7 +2496,7 @@
         "titulo": "A unos 18 km del centro",
         "texto": "El sendero sale de la Ruta 3, rumbo a Tolhuin. No llega el colectivo urbano.",
         "foto": {
-          "buscar": "Valle Tierra Mayor"
+          "archivo": "Laguna_Esmeralda,_Ushuaia,_Tierra_del_Fuego,_Argentina.jpg"
         }
       },
       {
@@ -2504,7 +2504,7 @@
         "titulo": "Unos 9 km ida y vuelta",
         "texto": "Entre 4 y 5 horas en total, con desnivel suave.",
         "foto": {
-          "buscar": "Tierra del Fuego lenga forest"
+          "archivo": "Laguna_Esmeralda_Landscape.jpg"
         }
       },
       {
@@ -2512,7 +2512,7 @@
         "titulo": "El barro manda",
         "texto": "Hay turbales con pasarelas, pero igual vas a pisar barro. Calzado impermeable sí o sí.",
         "foto": {
-          "buscar": "Tierra del Fuego peat bog"
+          "archivo": "Laguna_Esmeralda_Landscape_2.jpg"
         }
       },
       {
@@ -2520,7 +2520,7 @@
         "titulo": "Salí temprano",
         "texto": "En otoño e invierno se recomienda no empezar después del mediodía.",
         "foto": {
-          "buscar": "Glaciar Ojo del Albino"
+          "archivo": "Laguna_Esmeralda,_Tierra_Del_Fuego_(26824413578).jpg"
         }
       }
     ],
@@ -2545,7 +2545,7 @@
     "tipo": "foto",
     "link": "/destinos/el-bolson.html",
     "foto": {
-      "buscar": "Lago Puelo"
+      "archivo": "Lago_Puelo._El_Bolsón,_Río_Negro,_Argentina.jpg"
     },
     "lugar": "Lago Puelo",
     "texto": "Lago Puelo, a pocos kilómetros de El Bolsón: agua turquesa y bosque hasta la orilla 🌲\n\n👉 Qué hacer en la comarca en todopatagonia.com (link en la bio)",
@@ -2563,7 +2563,7 @@
     "tipo": "carrusel",
     "link": "/blog/tren-del-fin-del-mundo.html",
     "foto": {
-      "buscar": "Tren del Fin del Mundo"
+      "archivo": "El_Tren_del_Fin_del_Mundo.jpg"
     },
     "slides": [
       {
@@ -2575,16 +2575,14 @@
         "numero": 1,
         "titulo": "Sobre la vía del presidio",
         "texto": "Recorre parte del trazado del tren que llevaba a los presos a cortar leña.",
-        "foto": {
-          "buscar": "Ferrocarril Austral Fueguino"
-        }
+        "foto": "portada"
       },
       {
         "numero": 2,
         "titulo": "Unos 7 km de recorrido",
         "texto": "Sale a unos 8 km del centro de Ushuaia y para en La Macarena.",
         "foto": {
-          "buscar": "Cascada La Macarena"
+          "archivo": "Estación_Fin_del_Mundo,_Tren_del_Fin_del_Mundo.jpg"
         }
       },
       {
@@ -2592,16 +2590,14 @@
         "titulo": "Termina en el parque",
         "texto": "Por eso, además del pasaje, se paga la entrada al Parque Nacional.",
         "foto": {
-          "buscar": "Parque Nacional Tierra del Fuego"
+          "archivo": "BaieLapataia.JPG"
         }
       },
       {
         "numero": 4,
         "titulo": "Todo el año",
         "texto": "Funciona todos los días. En temporada alta conviene reservar.",
-        "foto": {
-          "buscar": "Tren del Fin del Mundo locomotora"
-        }
+        "foto": "portada"
       }
     ],
     "cierre": {
@@ -2624,7 +2620,7 @@
     "tipo": "foto",
     "link": "/blog/navegacion-glaciares-upsala-spegazzini.html",
     "foto": {
-      "buscar": "Upsala Glacier"
+      "archivo": "Glaciar_Upsala_-_panoramio.jpg"
     },
     "lugar": "Glaciar Upsala",
     "texto": "El glaciar Upsala, en el brazo norte del lago Argentino. Se llega navegando desde El Calafate 🧊\n\n👉 La navegación, contada en todopatagonia.com (link en la bio)",
@@ -2642,7 +2638,7 @@
     "tipo": "carrusel",
     "link": "/blog/bariloche-con-chicos.html",
     "foto": {
-      "buscar": "Cerro Otto Bariloche"
+      "archivo": "Cerro_Otto_verano.jpg"
     },
     "slides": [
       {
@@ -2655,7 +2651,7 @@
         "titulo": "Cerros con aerosilla",
         "texto": "Otto, Campanario y Viejo: subir sin caminar y ver los lagos desde arriba.",
         "foto": {
-          "buscar": "Cerro Campanario"
+          "archivo": "Cerro_Campanario_Bariloche_Argentina_-_panoramio.jpg"
         }
       },
       {
@@ -2663,15 +2659,15 @@
         "titulo": "Senderos cortos",
         "texto": "Lago Escondido o la Cascada de los Duendes: unos 20 minutos de ida.",
         "foto": {
-          "buscar": "Lago Escondido Llao Llao"
+          "archivo": "Llao_Llao_Peninsula.jpg"
         }
       },
       {
         "numero": 3,
         "titulo": "Tarde de playa",
-        "texto": "Para meterse al agua, mejor el lago Gutiérrez o el Moreno, un poco más templados.",
+        "texto": "En verano, una tarde de lago entre excursiones. El agua es fría: el Gutiérrez y el Moreno son un poco más templados.",
         "foto": {
-          "buscar": "Lago Gutiérrez"
+          "archivo": "VistadelLagoNahuelHuapi.jpg"
         }
       },
       {
@@ -2679,7 +2675,7 @@
         "titulo": "Con nieve",
         "texto": "Trineo en el Cerro Otto y área de iniciación en el Catedral.",
         "foto": {
-          "buscar": "Cerro Catedral nieve"
+          "archivo": "Cerro_Otto_nevado.jpg"
         }
       }
     ],
@@ -2703,7 +2699,7 @@
     "tipo": "foto",
     "link": "/destinos/bariloche.html",
     "foto": {
-      "buscar": "Lago Gutiérrez"
+      "archivo": "Lago_Gutiérrez_completamente_plano_(Bariloche).jpg"
     },
     "lugar": "Lago Gutiérrez",
     "texto": "El lago Gutiérrez, a pocos kilómetros del centro de Bariloche. Más tranquilo que el Nahuel Huapi y con playas para una tarde lenta ☀️\n\n👉 Más de Bariloche en todopatagonia.com (link en la bio)",
@@ -2721,7 +2717,7 @@
     "tipo": "carrusel",
     "link": "/blog/el-calafate-o-el-chalten-donde-dormir.html",
     "foto": {
-      "buscar": "El Calafate Lago Argentino"
+      "archivo": "El_Chaltén,_panoramic_view.jpg"
     },
     "slides": [
       {
@@ -2734,7 +2730,7 @@
         "titulo": "El Calafate, para el glaciar",
         "texto": "Es la base para el Perito Moreno y las navegaciones del lago Argentino.",
         "foto": {
-          "buscar": "Perito Moreno Glacier"
+          "archivo": "Perito_Moreno_Glacier_Front.jpg"
         }
       },
       {
@@ -2742,23 +2738,21 @@
         "titulo": "El Chaltén, para caminar",
         "texto": "Los senderos del Fitz Roy y el Cerro Torre salen del pueblo.",
         "foto": {
-          "buscar": "El Chaltén"
+          "archivo": "Fitz_Roy_Chalten_Argentina_Todor_Bozhinov_2013.jpg"
         }
       },
       {
         "numero": 3,
         "titulo": "Unos 215 km entre ambos",
         "texto": "Alrededor de tres horas en colectivo.",
-        "foto": {
-          "buscar": "Ruta 23 El Chaltén"
-        }
+        "foto": "portada"
       },
       {
         "numero": 4,
         "titulo": "Tres noches en El Chaltén",
         "texto": "Cada sendero clásico ocupa un día y el clima cambia rápido.",
         "foto": {
-          "buscar": "Laguna Torre"
+          "archivo": "Cerro_torre_laguna_torre.jpg"
         }
       }
     ],
@@ -2783,7 +2777,7 @@
     "tipo": "foto",
     "link": "/blog/ruta-40-patagonia-como-planificar-el-viaje.html",
     "foto": {
-      "buscar": "Lago Buenos Aires Los Antiguos"
+      "archivo": "Los_Antiguos.JPG"
     },
     "lugar": "Lago Buenos Aires",
     "texto": "El lago Buenos Aires, frente a Los Antiguos. Del otro lado de la frontera se llama General Carrera 🌊\n\n👉 Paradas de la Ruta 40 en todopatagonia.com (link en la bio)",
@@ -2801,7 +2795,7 @@
     "tipo": "carrusel",
     "link": "/blog/que-llevar-a-torres-del-paine-en-invierno.html",
     "foto": {
-      "buscar": "Torres del Paine winter"
+      "archivo": "Torres_del_Paine_en_invierno.jpg"
     },
     "slides": [
       {
@@ -2813,16 +2807,14 @@
         "numero": 1,
         "titulo": "Microcrampones",
         "texto": "Es parte del equipo que CONAF pide en invierno. Y lo que más se olvida.",
-        "foto": {
-          "buscar": "Torres del Paine snow"
-        }
+        "foto": "portada"
       },
       {
         "numero": 2,
         "titulo": "Linterna frontal",
         "texto": "Hay pocas horas de luz: cualquier demora te deja caminando de noche.",
         "foto": {
-          "buscar": "Cuernos del Paine winter"
+          "archivo": "Cuernos_Del_Paine_-_panoramio.jpg"
         }
       },
       {
@@ -2830,7 +2822,7 @@
         "titulo": "Ropa en capas",
         "texto": "Térmica, polar, pluma y campera impermeable. Nada de algodón.",
         "foto": {
-          "buscar": "Lago Pehoé"
+          "archivo": "Cuernos_del_Paine_Lago_PEHOE_-_panoramio.jpg"
         }
       },
       {
@@ -2838,7 +2830,7 @@
         "titulo": "Guía en algunos senderos",
         "texto": "En invierno varios tramos solo se recorren con guía acreditado.",
         "foto": {
-          "buscar": "Torres del Paine Grey lake"
+          "archivo": "Torres_del_Paine,_Grey_04.jpg"
         }
       }
     ],
@@ -2880,7 +2872,7 @@
     "tipo": "carrusel",
     "link": "/blog/como-cruzar-de-el-calafate-a-torres-del-paine.html",
     "foto": {
-      "buscar": "Puerto Natales"
+      "archivo": "Puerto_Natales,_Chile1.jpg"
     },
     "slides": [
       {
@@ -2893,31 +2885,27 @@
         "titulo": "Entre 5 y 6 horas",
         "texto": "Es lo que tarda el bus a Puerto Natales, según la demora en la frontera.",
         "foto": {
-          "buscar": "Patagonian steppe Santa Cruz"
+          "archivo": "Ruta_40,_Santa_Cruz.jpg"
         }
       },
       {
         "numero": 2,
         "titulo": "Paso Cancha Carrera",
         "texto": "Del lado chileno, el control está junto a Cerro Castillo.",
-        "foto": {
-          "buscar": "Cerro Castillo Magallanes"
-        }
+        "foto": "portada"
       },
       {
         "numero": 3,
         "titulo": "Sin frutas ni fiambres",
         "texto": "Chile no deja pasar productos de origen animal ni vegetal sin declarar.",
-        "foto": {
-          "buscar": "Sierra del Toro"
-        }
+        "foto": "portada"
       },
       {
         "numero": 4,
         "titulo": "Una noche en Natales",
         "texto": "Lo habitual es dormir ahí y entrar al parque al día siguiente.",
         "foto": {
-          "buscar": "Puerto Natales Última Esperanza"
+          "archivo": "Boats_of_Puerto_Natales_(26355581088).jpg"
         }
       }
     ],
@@ -2942,7 +2930,7 @@
     "tipo": "foto",
     "link": "/blog/trekking-fitz-roy-el-chalten.html",
     "foto": {
-      "buscar": "Laguna Capri"
+      "archivo": "Fitz_Roy_group_-_Laguna_Capri_-_01.JPG"
     },
     "lugar": "Laguna Capri",
     "texto": "Laguna Capri, a mitad de camino a la Laguna de los Tres. Si el Fitz Roy se deja ver, es de las vistas más lindas del sendero 🏔️\n\n👉 El trekking completo en todopatagonia.com (link en la bio)",
