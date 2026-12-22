@@ -1,0 +1,47 @@
+name: TodoPatagonia · comprobar prueba Git por HTTPS
+
+on:
+  push:
+    branches: [check/todopatagonia-http]
+    paths:
+      - '.github/workflows/todopatagonia-http-check.yml'
+
+permissions: {}
+
+jobs:
+  verificar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - name: Verificar portada y página de prueba sin caché
+        run: |
+          python3 - <<'PY'
+          from urllib.request import Request, urlopen
+          from urllib.error import URLError
+          from urllib.parse import urlsplit
+          import time
+          base = 'https://todopatagonia.com'
+          marker = b'TP-GIT-20261222'
+          checks = [
+              ('portada', '/', lambda b: b'TodoPatagonia' in b and marker not in b),
+              ('prueba', '/prueba-git-tp-20261222/index.html', lambda b: marker in b and b'noindex, nofollow' in b),
+          ]
+          for n in range(5):
+              ok = []
+              for name, path, valid in checks:
+                  try:
+                      req = Request(f'{base}{path}?check={time.time_ns()}', headers={'Cache-Control': 'no-cache', 'User-Agent':'Mozilla/5.0'})
+                      with urlopen(req, timeout=12) as response:
+                          good = response.status == 200 and urlsplit(response.url).netloc in ('todopatagonia.com', 'www.todopatagonia.com') and valid(response.read())
+                          print(f'{name}: HTTP {response.status}; contenido esperado: {good}', flush=True)
+                          ok.append(good)
+                  except (OSError, URLError) as e:
+                      print(f'{name}: {e}', flush=True)
+                      ok.append(False)
+              if all(ok):
+                  break
+              if n < 4:
+                  time.sleep(5)
+          else:
+              raise SystemExit('Falta verificar al menos una de las páginas')
+          PY
