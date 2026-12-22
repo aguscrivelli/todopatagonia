@@ -21,47 +21,13 @@ jobs:
   deploy:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout código
-        uses: actions/checkout@v4
-        with:
-          # Siempre la última versión de main: si otro workflow (blog, destinos) subió páginas
-          # mientras este esperaba turno, no hay que publicar una copia vieja que las borre del servidor.
-          ref: main
-
-      - name: Preparar sitio público
-        run: python3 scripts/preparar_publicacion.py
-
-      - name: Verificar que el dominio lleva al servidor del panel
+      - name: Identificar nombre público para validar FTPS
         run: |
-          python3 - <<'PY'
-          import socket
-          addresses = {result[4][0] for result in socket.getaddrinfo("todopatagonia.com", 21, socket.AF_INET)}
-          if addresses != {"82.112.247.126"}:
-              raise SystemExit("El dominio no resuelve únicamente a la IP IPv4 informada por hPanel")
-          print("Destino IPv4 coincide con hPanel")
-          PY
-
-      - name: Deploy vía FTPS explícito a Hostinger
-        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
-        with:
-          server: todopatagonia.com
-          port: 21
-          username: ${{ secrets.FTP_USERNAME }}
-          password: ${{ secrets.FTP_PASSWORD }}
-          protocol: ftps
-          security: strict
-          dry-run: ${{ github.ref != 'refs/heads/main' || (github.event_name == 'workflow_dispatch' && inputs.dry_run) }}
-          server-dir: /public_html/
-          local-dir: ./_public/
-          exclude: |
-            **/.git*
-            **/.git*/**
-            **/node_modules/**
-            .github/**
-            README.md
-            scripts/**
-
-      - name: Avisar a los buscadores (IndexNow)
-        if: ${{ github.ref == 'refs/heads/main' && (github.event_name != 'workflow_dispatch' || !inputs.dry_run) }}
-        continue-on-error: true
-        run: python3 scripts/indexnow.py
+          set -euo pipefail
+          host_ip=82.112.247.126
+          printf 'DNS del dominio del panel:\n'
+          getent ahosts todopatagonia.com | awk '{print $1}' | sort -u || true
+          printf 'DNS inverso del servidor informado por hPanel:\n'
+          getent hosts "$host_ip" || true
+          printf 'Identidad pública anunciada por el servidor FTPS (sin autenticación):\n'
+          timeout 12 openssl s_client -starttls ftp -connect "$host_ip:21" -showcerts </dev/null 2>/dev/null | openssl x509 -noout -subject -ext subjectAltName
