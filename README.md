@@ -5,8 +5,8 @@ Sitio turístico sobre la Patagonia, generado automáticamente con IA.
 ## Stack
 
 - **Sitio:** HTML/CSS estático (sin frameworks)
-- **Deploy:** GitHub Actions → FTP → Hostinger
-- **Contenido:** Generado automáticamente por Claude AI (cada lunes)
+- **Deploy:** GitHub Actions → rama `release/hostinger` → Git de Hostinger (desde el 22/12/2026; ya no se usa FTP)
+- **Contenido:** artículos en `contenido/blog/` y destinos en `contenido/destinos/`, según `contenido/GUIA_EDITORIAL.md`
 - **Monetización:** Booking.com afiliados + GetYourGuide + Google AdSense
 
 ## Estructura
@@ -16,43 +16,48 @@ Sitio turístico sobre la Patagonia, generado automáticamente con IA.
 ├── blog/
 │   ├── index.html          # Listado de artículos
 │   ├── articles.json       # Base de datos de artículos
-│   └── [slug].html         # Artículos generados automáticamente
+│   └── [slug].html         # Artículos armados desde contenido/blog/
 ├── css/
 │   ├── style.css           # Estilos principales
 │   └── article.css         # Estilos de artículos
 ├── js/main.js              # JavaScript
 ├── scripts/
-│   └── generar_articulo.py # Generador automático de contenido
-└── .github/workflows/
-    ├── deploy.yml           # Deploy automático a Hostinger
-    └── generar-contenido.yml # Generación semanal de artículos
+│   ├── construir_blog.py   # Arma los artículos en ES, EN y PT
+│   ├── preparar_publicacion.py      # Arma el sitio público en _public
+│   └── empaquetar_hostinger_git.py  # Prepara la entrega para release/hostinger
+└── .github/
+    ├── actions/publicar-hostinger-git/  # Publicación por Git, común a todos los flujos
+    └── workflows/
+        ├── deploy.yml           # Publica con cada push a main y los lunes
+        ├── blog-construir.yml   # Arma y publica los artículos
+        └── destinos-construir.yml # Arma y publica los destinos
 ```
 
-## Secrets necesarios en GitHub
+## Configuración en GitHub
 
-Ir a Settings → Secrets and variables → Actions y crear:
+En Settings → Secrets and variables → Actions:
 
-| Secret | Valor |
-|--------|-------|
-| `FTP_HOST` | IP del servidor Hostinger |
-| `FTP_USERNAME` | Usuario FTP |
-| `FTP_PASSWORD` | Contraseña FTP |
-| `FTP_PATH` | `public_html` |
-| `ANTHROPIC_API_KEY` | API key de Anthropic (para generación de contenido) |
+| Tipo | Nombre | Valor |
+|------|--------|-------|
+| Variable | `TODOPATAGONIA_DEPLOY_METHOD` | `git`. **No borrarla ni cambiarla:** vacía o en `ftp`, los flujos vuelven a intentar por FTP |
+| Secret | `IG_ACCESS_TOKEN`, `IG_USER_ID` | Publicación en Instagram |
+| Secret | `ANTHROPIC_API_KEY`, `UNSPLASH_ACCESS_KEY` | Solo para los generadores manuales, hoy pausados |
 
-## Personalización pendiente
-
-Antes de lanzar, reemplazar en `scripts/generar_articulo.py`:
-- `BOOKING_AFFILIATE = "TUAFILIADO"` → tu ID de Booking.com
-- `GYG_AFFILIATE = "TUPARTNER"` → tu ID de GetYourGuide
-
-Y en `index.html`, los links de afiliado con `aid=TUAFILIADO` y `partner_id=TUPARTNER`.
+La publicación por Git no necesita credenciales de Hostinger. Los secrets `FTP_*` son del método anterior.
 
 ## Cómo funciona
 
-1. Cada push a `main` dispara el workflow `deploy.yml` → sube archivos a Hostinger vía FTP
-2. Cada lunes a las 9am UTC, `generar-contenido.yml` → llama a Claude AI → genera artículo → hace commit → dispara deploy
-3. El resultado: artículos nuevos se publican solos cada semana sin intervención manual
+1. Cada push a `main` dispara `deploy.yml`. Los flujos de blog, destinos e imágenes de Instagram publican por la misma vía.
+2. El flujo arma el sitio con `scripts/preparar_publicacion.py` y actualiza la rama `release/hostinger`. Esa rama es generada: no editarla a mano.
+3. Hostinger toma esa rama por Git y actualiza el sitio.
+4. El flujo comprueba por HTTPS el marcador `deployment-todopatagonia.json`, las tres portadas, el sitemap y un JS. Si no coinciden con lo armado, falla.
+5. Los lunes a las 9:07 UTC se republica el sitio y rota la foto de portada.
+
+Si aparece «main cambió desde la compilación», entró otro cambio mientras se armaba el sitio: es una
+protección para no publicar una versión vieja. Confirmar que haya publicado la corrida siguiente y, si no,
+volver a lanzar `deploy.yml`.
+
+Detalle y marcha atrás: [docs/hostinger-git-cutover.md](docs/hostinger-git-cutover.md).
 
 ### Verificación y clics de afiliados
 

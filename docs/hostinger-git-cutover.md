@@ -1,17 +1,23 @@
-# Migración de TodoPatagonia a Git de Hostinger
+# Publicación de TodoPatagonia por Git de Hostinger
 
-Documento de trabajo. No activa la publicación ni solicita permisos.
+## Estado: vigente desde el 22/12/2026
+
+- `TODOPATAGONIA_DEPLOY_METHOD` está en `git`. Los siete flujos publican con `.github/actions/publicar-hostinger-git`; el paso FTP queda salteado.
+- Primera publicación verificada: [corrida 51109793663](https://github.com/aguscrivelli/todopatagonia/actions/runs/51109793663), commit de origen `8d91c69`, entrega `cae9cfb` en `release/hostinger`. El marcador, las tres portadas, el sitemap y el JS coincidieron por HTTPS.
+- Los pasos FTP siguen escritos en los flujos, pero inactivos. No usarlos como marcha atrás: FTP deja de funcionar en Hostinger.
+
+Lo que sigue es el plan con el que se hizo la migración. Se conserva como referencia del diseño, los controles y la marcha atrás.
 
 ## Alcance
 
 Los workflows de despliegue general, blog, destinos, preparación de Instagram y los tres generadores manuales contienen pasos FTP directos. Eliminar o sustituir sólo el primero dejaría seis caminos usando FTP. Mantener aparte la publicación en Instagram, las capturas de contenido y los generadores pausados.
 
-## Diseño propuesto
+## Diseño
 
 1. Construir desde el último commit de main con scripts/preparar_publicacion.py y los controles de contenido vigentes. Mantener la corrida semanal y la rotación de portada.
 2. Mantener una única rama de entrega, aparte de main, con el árbol publicable en su raíz. Registrar el commit de origen y la huella de los archivos publicados. Excluir scripts operativos, material interno y estado FTP. Operar sin force push, con escritura limitada al job que actualiza la rama; tratar fallos de actualización como fallo de despliegue.
 3. Usar una sola acción local de publicación, llamada en el mismo job por los siete flujos al terminar sus pasos de construcción. Así no dependemos de que el push con GITHUB_TOKEN de un generador dispare otra Action. Sólo main puede publicar; la acción compara el HEAD construido con main remoto antes del push. Los siete flujos conservan el grupo de concurrencia común. Las PR y ramas de prueba sólo validan.
-4. Mantener FTP como opción inicial mientras la variable del repositorio TODOPATAGONIA_DEPLOY_METHOD esté vacía o sea ftp. El valor git habilita exclusivamente la vía nueva. No activar la variable en el PR. En el corte, bajo una única habilitación, sólo Git o sólo el método anterior puede escribir en producción; comprobar que no haya corridas de publicación activas o en cola. No pegar credenciales FTP o SSH del plan en la nueva cadena.
+4. (Etapa previa al corte, ya cumplida.) Mantener FTP como opción inicial mientras la variable del repositorio TODOPATAGONIA_DEPLOY_METHOD esté vacía o sea ftp. El valor git habilita exclusivamente la vía nueva. No activar la variable en el PR. En el corte, bajo una única habilitación, sólo Git o sólo el método anterior puede escribir en producción; comprobar que no haya corridas de publicación activas o en cola. No pegar credenciales FTP o SSH del plan en la nueva cadena.
 5. Ejecutar IndexNow después de verificar en HTTPS que el contenido que sirve producción corresponde a la entrega nueva. Un fallo de red se registra aparte; no equivale a sitio caído ni habilita notificar buscadores sin comprobar la actualización.
 
 ## Corte y marcha atrás
