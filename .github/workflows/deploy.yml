@@ -4,6 +4,11 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Probar FTPS sin publicar ni avisar a buscadores'
+        type: boolean
+        default: true
   schedule:
     # Cada lunes 6:07 (Buenos Aires): se republica el sitio y cambia la foto de portada.
     - cron: '7 9 * * 1'
@@ -26,12 +31,15 @@ jobs:
       - name: Preparar sitio público
         run: python3 scripts/preparar_publicacion.py
 
-      - name: Deploy vía FTP a Hostinger
+      - name: Deploy vía FTPS explícito a Hostinger
         uses: SamKirkland/FTP-Deploy-Action@v4.3.5
         with:
           server: ${{ secrets.FTP_HOST }}
           username: ${{ secrets.FTP_USERNAME }}
           password: ${{ secrets.FTP_PASSWORD }}
+          protocol: ftps
+          security: strict
+          dry-run: ${{ github.ref != 'refs/heads/main' || (github.event_name == 'workflow_dispatch' && inputs.dry_run) }}
           server-dir: /public_html/
           local-dir: ./_public/
           exclude: |
@@ -43,5 +51,6 @@ jobs:
             scripts/**
 
       - name: Avisar a los buscadores (IndexNow)
+        if: ${{ github.ref == 'refs/heads/main' && (github.event_name != 'workflow_dispatch' || !inputs.dry_run) }}
         continue-on-error: true
         run: python3 scripts/indexnow.py
