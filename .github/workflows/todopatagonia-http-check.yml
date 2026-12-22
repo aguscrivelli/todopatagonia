@@ -21,9 +21,9 @@ jobs:
           from urllib.parse import urlsplit
           import time
           base = 'https://todopatagonia.com'
-          marker = b'TP-GIT-20261222'
+          marker = b'TP-GIT-AUTO-20261222'
           checks = [
-              ('portada', '/', lambda b: b'TodoPatagonia' in b and marker not in b),
+              ('portada', '/', lambda b: b'TodoPatagonia' in b and b'Prueba Git de TodoPatagonia' not in b),
               ('prueba', '/prueba-git-tp-20261222/index.html', lambda b: marker in b and b'noindex, nofollow' in b),
           ]
           for n in range(5):
