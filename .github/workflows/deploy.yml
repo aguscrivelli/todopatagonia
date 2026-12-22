@@ -21,24 +21,48 @@ jobs:
   deploy:
     runs-on: ubuntu-latest
     steps:
-      - name: Leer identidad pública del servidor FTP
+      - name: Checkout código
+        uses: actions/checkout@v4
+        with:
+          # Siempre la última versión de main: si otro workflow (blog, destinos) subió páginas
+          # mientras este esperaba turno, no hay que publicar una copia vieja que las borre del servidor.
+          ref: main
+
+      - name: Preparar sitio público
+        run: python3 scripts/preparar_publicacion.py
+
+      - name: Cotejar nombre e IP del servidor antes de autenticar
         run: |
           python3 - <<'PY'
-          import ftplib, ssl, socket
-          address = '82.112.247.126'
-          ctx = ssl.create_default_context()
-          # Sólo lee el certificado público. No configura ni pasa credenciales.
-          ctx.check_hostname = False
-          with ftplib.FTP_TLS(context=ctx, timeout=12) as ftp:
-              ftp.connect(address, 21)
-              ftp.auth()
-              dns = [value for kind, value in ftp.sock.getpeercert().get('subjectAltName', ()) if kind == 'DNS']
-              for name in dns:
-                  print('SAN DNS:', name)
-          for name in ('srv1601.hstgr.io', 'server1601.hstgr.io'):
-              try:
-                  addrs = {row[4][0] for row in socket.getaddrinfo(name,21,type=socket.SOCK_STREAM)}
-              except socket.gaierror:
-                  continue
-              print(name, 'apunta sólo a la IP de hPanel:', addrs == {address})
+          import socket
+          host = 'srv1601.hstgr.io'
+          addresses = {row[4][0] for row in socket.getaddrinfo(host, 21, type=socket.SOCK_STREAM)}
+          if addresses != {'82.112.247.126'}:
+              raise SystemExit("El nombre del servidor no coincide con la IP de hPanel: " + ", ".join(sorted(addresses)))
+          print("Nombre e IP del servidor coinciden")
           PY
+
+      - name: Deploy vía FTPS explícito a Hostinger
+        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
+        with:
+          server: srv1601.hstgr.io
+          port: 21
+          username: ${{ secrets.FTP_USERNAME }}
+          password: ${{ secrets.FTP_PASSWORD }}
+          protocol: ftps
+          security: strict
+          dry-run: ${{ github.ref != 'refs/heads/main' || (github.event_name == 'workflow_dispatch' && inputs.dry_run) }}
+          server-dir: /public_html/
+          local-dir: ./_public/
+          exclude: |
+            **/.git*
+            **/.git*/**
+            **/node_modules/**
+            .github/**
+            README.md
+            scripts/**
+
+      - name: Avisar a los buscadores (IndexNow)
+        if: ${{ github.ref == 'refs/heads/main' && (github.event_name != 'workflow_dispatch' || !inputs.dry_run) }}
+        continue-on-error: true
+        run: python3 scripts/indexnow.py
