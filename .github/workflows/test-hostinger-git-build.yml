@@ -7,7 +7,7 @@ on:
       - '.github/workflows/test-hostinger-git-build.yml'
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   verificar:
@@ -53,3 +53,32 @@ jobs:
           print('Raíces:', ', '.join(sorted({p.relative_to(public).parts[0] for p in files})))
           print(f'Huella del árbol: sha256:{digest.hexdigest()}')
           PY
+
+      - name: Empaquetar en rama de prueba sin conectar Hostinger
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          target="preview/hostinger-git-todopatagonia"
+          remote="https://github.com/${GITHUB_REPOSITORY}.git"
+          if [[ -n "$(git ls-remote --heads "$remote" "refs/heads/$target")" ]]; then
+            echo "La rama ya existe: no se reescribe."
+            exit 1
+          fi
+          dest="$(mktemp -d)"
+          cp -a _public/. "$dest/"
+          # El workflow de producción ya excluye .git*.
+          rm -f "$dest/.gitignore"
+          git -C "$dest" init -q -b "$target"
+          git -C "$dest" config user.name "TodoPatagonia Bot"
+          git -C "$dest" config user.email "bot@todopatagonia.com"
+          git -C "$dest" add --all
+          test "$(git -C "$dest" ls-files | wc -l)" -eq "$(find "$dest" -name .git -prune -o -type f -print | wc -l)"
+          for entry in index.html en/index.html pt/index.html robots.txt sitemap.xml affiliate-click.php; do
+            git -C "$dest" cat-file -e ":$entry"
+          done
+          git -C "$dest" commit -qm "Sitio de prueba desde ${GITHUB_SHA}"
+          gh auth setup-git --hostname github.com
+          git -C "$dest" push "$remote" "HEAD:refs/heads/$target"
+          echo "Rama de prueba: $target ($(git -C "$dest" rev-parse HEAD))"
