@@ -1,0 +1,74 @@
+{
+  "title": "El Bolsón: mountains, rivers and a craft fair in the Comarca Andina",
+  "meta_description": "El Bolsón guide: the Regional Fair, Cerro Piltriquitrón, Cajón del Azul, Lago Puelo and how to get there from Bariloche.",
+  "hero_subtitle": "A mountain valley south of Bariloche, with clear rivers and a craft culture.",
+  "photo_alt": "El Bolsón valley with Cerro Piltriquitrón",
+  "why_visit": [
+    {
+      "emoji": "🛍️",
+      "title": "The Regional Fair",
+      "text": "Crafts, preserves, beer and local products in the center of town."
+    },
+    {
+      "emoji": "🥾",
+      "title": "Hiking and refuges",
+      "text": "A network of trails and mountain refuges for day hikes or multi-day treks."
+    },
+    {
+      "emoji": "🍓",
+      "title": "Local flavors",
+      "text": "Hops, craft beer and berries such as strawberries and raspberries are part of the local identity."
+    }
+  ],
+  "activities": [
+    {
+      "title": "Cerro Piltriquitrón",
+      "text": "Viewpoints over the whole valley and the Carved Forest, with sculptures made from tree trunks."
+    },
+    {
+      "title": "Cajón del Azul",
+      "text": "A classic hike along the Azul River, with walkways, suspension bridges and crystal-clear pools."
+    },
+    {
+      "title": "Lago Puelo National Park",
+      "text": "Close by, on the Chubut side: a lake, beaches, trails and boat trips."
+    },
+    {
+      "title": "Cabeza del Indio viewpoint",
+      "text": "A short walk to a rock formation overlooking the Azul River and the valley."
+    },
+    {
+      "title": "Fair and breweries",
+      "text": "The fair runs several days a week, with more stalls in season. Many breweries and farms are open to visitors."
+    }
+  ],
+  "how_to_get_there": "<p><strong>By plane:</strong> the nearest airport is Bariloche (BRC), about 120 km away. You can also arrive via Esquel.</p><p><strong>By bus:</strong> frequent services from Bariloche, about two hours on Route 40, and from Esquel.</p><p><strong>Getting around:</strong> many trails start near town; for Lago Puelo and the viewpoints a car or local transport is handy.</p>",
+  "where_to_stay": {
+    "budget": "Hostels with dorm rooms and guest kitchens, plus campsites in season. The cheapest option and a good way to meet other travelers.",
+    "midrange": "Inns, cabins and small hotels, often with breakfast included. Cabins with a kitchen suit families and groups.",
+    "luxury": "Upscale hotels and lodges with scenic views, spa or tours included. Book them well in advance."
+  },
+  "practical_tips": [
+    {
+      "emoji": "📅",
+      "title": "When to go",
+      "text": "Summer is ideal for rivers, hiking and the berry harvest. In autumn the valley's colors are spectacular."
+    },
+    {
+      "emoji": "🏕️",
+      "title": "Mountain refuges",
+      "text": "Before a multi-day trek, register in town and check trail conditions."
+    },
+    {
+      "emoji": "🔥",
+      "title": "Protect the forest",
+      "text": "Wildfires are a real risk in summer. Respect all fire bans."
+    },
+    {
+      "emoji": "💵",
+      "title": "Prices and payments",
+      "text": "Prices change often: check current rates before you travel and carry some cash as well as a card."
+    }
+  ],
+  "closing": "El Bolsón mixes mountains, rivers and small-town life. In three days you can do a hike, the fair and Lago Puelo."
+}

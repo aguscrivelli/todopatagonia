@@ -1,0 +1,418 @@
+destination: El Chaltén
+image: https://todopatagonia.com/img/actividades/seven-lakes-road.jpg
+image_author: Cinvir (CC BY-SA 4.0)
+image_source: https://commons.wikimedia.org/wiki/File:Rumbo_a_El_Chalt%C3%A9n.jpg
+emoji: 🛏️
+date: 2026-12-10
+updated: 2026-12-10
+
+=== es
+title: El Calafate o El Chaltén: dónde dormir y cuántas noches quedarte en cada uno (2026-2027)
+meta: ¿Conviene dormir en El Calafate o en El Chaltén? Cuántas noches en cada pueblo, itinerarios de 4 a 7 días, colectivos, entrada al parque y presupuesto 2026-2027.
+excerpt: Qué ofrece cada pueblo, cuántas noches necesitás en El Calafate y en El Chaltén, si sirve ir a El Chaltén en el día y cómo repartir 4, 5, 6 o 7 días. Con costos de transporte y entradas de la temporada 2026-2027.
+category: Alojamiento
+read_time: 10
+---
+<p class="article-updated"><strong>Datos actualizados en diciembre de 2026.</strong> Precios en pesos argentinos de la temporada 2026-2027: pasaje de colectivo publicado en diciembre de 2026 y entradas al Parque Nacional Los Glaciares vigentes desde el 1 de junio de 2026. Las fuentes están al final.</p>
+
+<h2>La respuesta corta</h2>
+<p>No hay que elegir: para la mayoría de los viajeros lo mejor es <strong>dormir en los dos</strong>. El Calafate es la base para el glaciar Perito Moreno y las navegaciones del lago Argentino; El Chaltén es la base para los senderos del Fitz Roy y el Cerro Torre. Los separan unos 215 km de ruta asfaltada, alrededor de tres horas de colectivo, así que ir y volver en el día se puede, pero alcanza para muy poco. Si tu viaje gira alrededor del trekking, quedate al menos tres noches en El Chaltén; si lo que más te interesa son los glaciares, dos o tres noches en El Calafate.</p>
+
+<h2>Cuántas noches en cada pueblo</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Tipo de viaje</th><th>El Calafate</th><th>El Chaltén</th></tr></thead>
+<tbody>
+<tr><td>Mínimo para ver lo principal</td><td>2 noches</td><td>2 noches</td></tr>
+<tr><td>Recomendado</td><td>3 noches</td><td>3 noches</td></tr>
+<tr><td>Viaje de trekking</td><td>2 noches</td><td>4 a 5 noches</td></tr>
+<tr><td>Viaje sin caminatas largas</td><td>3 noches</td><td>1 a 2 noches, o ir en el día</td></tr>
+</tbody>
+</table></div>
+<p><strong>Por qué tres noches en El Chaltén:</strong> los dos senderos clásicos, Laguna de los Tres (unos 20 km ida y vuelta, de 8 a 10 horas) y Laguna Torre (9 km de ida, unas 3 horas), ocupan un día entero cada uno. El clima cambia rápido y un día de viento o nubes bajas te deja sin ver el Fitz Roy. Con tres noches tenés dos días completos de caminata y uno de margen.</p>
+<p><strong>Por qué dos o tres noches en El Calafate:</strong> el Perito Moreno lleva medio día o un día completo, y la navegación a los glaciares Upsala y Spegazzini, otro día entero. Si llegás en avión a la tarde, la primera noche casi no cuenta.</p>
+
+<h2>Qué ofrece cada pueblo</h2>
+<div class="table-wrap"><table>
+<thead><tr><th></th><th>El Calafate</th><th>El Chaltén</th></tr></thead>
+<tbody>
+<tr><td>Para qué es base</td><td>Glaciar Perito Moreno, navegaciones (Upsala, Spegazzini), estancias</td><td>Trekking: Fitz Roy, Cerro Torre, miradores; Lago del Desierto</td></tr>
+<tr><td>Aeropuerto</td><td>Sí, Aeropuerto Internacional (FTE), a unos 20 km del centro</td><td>No; el más cercano es el de El Calafate</td></tr>
+<tr><td>Tamaño y servicios</td><td>Ciudad turística con más oferta de alojamiento, bancos, supermercados y agencias</td><td>Pueblo chico; todo se recorre a pie y los servicios son más limitados</td></tr>
+<tr><td>Acceso a las atracciones</td><td>Perito Moreno a unos 80 km; Puerto Punta Bandera a unos 45 km: siempre hace falta traslado</td><td>Los senderos salen caminando desde el pueblo</td></tr>
+<tr><td>Entrada al parque</td><td>Se paga en la portada (efectivo, tarjeta o por internet)</td><td>Solo por internet o con el código QR de la portada, y solo con tarjeta</td></tr>
+<tr><td>Ambiente</td><td>Avenida comercial, restaurantes, ritmo de excursiones organizadas</td><td>Ambiente de montaña y de caminantes; se madruga y se cena temprano</td></tr>
+<tr><td>Invierno</td><td>Funciona todo el año</td><td>Muchos alojamientos y comercios cierran</td></tr>
+</tbody>
+</table></div>
+
+<h2>¿Se puede ir a El Chaltén en el día desde El Calafate?</h2>
+<p>Se puede, en colectivo regular o con una excursión de día completo, pero son unas seis horas de viaje entre ida y vuelta. Con el colectivo de las 8:00 llegás alrededor de las 11:00 y te quedan unas seis o siete horas en el pueblo: alcanza para los miradores de los Cóndores y las Águilas, el Chorrillo del Salto o la Laguna Capri, <strong>no para la Laguna de los Tres ni la Laguna Torre</strong>. Además, si el día está nublado, viajaste seis horas para no ver el Fitz Roy.</p>
+<p>Ir en el día tiene sentido solo si no vas a hacer caminatas largas y tenés un único día libre. Quien llega en auto, traslado privado o excursión y no duerme en el pueblo paga la tasa municipal de uso urbano (unos $3.000 por persona, desde marzo de 2026, con un código QR en el acceso); con el colectivo regular ya está incluida en la tasa de terminal. Si preferís que te lleven, hay <a href="https://www.getyourguide.com/el-chalten-l2367/">excursiones a El Chaltén en GetYourGuide</a>.</p>
+
+<h2>¿Y al revés: ir al Perito Moreno desde El Chaltén?</h2>
+<p>No conviene. El glaciar queda a unos 80 km de El Calafate en la dirección opuesta, así que desde El Chaltén serían unos 300 km por tramo. Lo práctico es dormir en El Calafate al menos dos noches y hacer el glaciar desde ahí. Toda la información de la visita está en la <a href="/blog/glaciar-perito-moreno-guia-completa.html">guía del Perito Moreno</a>.</p>
+
+<h2>Cómo moverse entre los dos pueblos</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Dato</th><th>Detalle (diciembre de 2026)</th></tr></thead>
+<tbody>
+<tr><td>Distancia y tiempo</td><td>Unos 215 km, alrededor de 3 horas en colectivo</td></tr>
+<tr><td>Empresas</td><td>Cal Tur, Chaltén Travel y TAQSA, entre otras, desde la Terminal de Ómnibus de El Calafate</td></tr>
+<tr><td>Pasaje</td><td>Desde $70.000 por persona y por tramo, más las tasas de terminal</td></tr>
+<tr><td>Salidas en temporada alta</td><td>Varias por día, de la mañana temprano a la tarde-noche; todas paran en el aeropuerto</td></tr>
+<tr><td>Invierno (mayo a septiembre)</td><td>La grilla baja a un mínimo de dos salidas por día en cada sentido</td></tr>
+</tbody>
+</table></div>
+<p>Como los colectivos paran en el aeropuerto de El Calafate, podés bajar del avión y seguir directo a El Chaltén sin dormir en El Calafate. Los horarios completos por empresa y los consejos para la ruta están en <a href="/blog/como-ir-de-el-calafate-a-el-chalten.html">cómo ir de El Calafate a El Chaltén</a>.</p>
+
+<h2>En qué orden: ¿primero El Calafate o El Chaltén?</h2>
+<ul>
+<li><strong>Primero El Chaltén, después El Calafate (lo más cómodo):</strong> llegás en avión, tomás el colectivo en el aeropuerto y empezás por el trekking con energía. Terminás en El Calafate, a unos 20 km del aeropuerto, y el día del vuelo no dependés de tres horas de ruta.</li>
+<li><strong>Primero El Calafate:</strong> conviene si llegás de noche o si después seguís a Torres del Paine, ya que el colectivo a Puerto Natales sale de El Calafate. En ese caso, El Chaltén va en el medio. Mirá <a href="/blog/como-cruzar-de-el-calafate-a-torres-del-paine.html">cómo cruzar de El Calafate a Torres del Paine</a>.</li>
+<li><strong>Si tu vuelo de salida es temprano:</strong> dormí la última noche en El Calafate. Desde El Chaltén hay un colectivo de madrugada pensado para los primeros vuelos, pero el viento o la nieve pueden demorarlo.</li>
+</ul>
+
+<h2>Itinerarios según los días que tengas</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Días</th><th>Cómo repartirlos</th></tr></thead>
+<tbody>
+<tr><td>4 días</td><td>2 noches en El Chaltén (un día de trekking largo) y 2 en El Calafate (Perito Moreno). Ajustado: sin margen para el mal tiempo.</td></tr>
+<tr><td>5 días</td><td>3 noches en El Chaltén (Laguna de los Tres y Laguna Torre) y 2 en El Calafate (Perito Moreno).</td></tr>
+<tr><td>6 días</td><td>3 noches en El Chaltén y 3 en El Calafate (Perito Moreno y navegación a Upsala y Spegazzini).</td></tr>
+<tr><td>7 días o más</td><td>4 noches en El Chaltén (suma Piedras Blancas, Lago del Desierto o un día de margen) y 3 en El Calafate.</td></tr>
+</tbody>
+</table></div>
+<p>Si el viaje sigue por el resto del sur, mirá el itinerario de <a href="/blog/patagonia-en-10-dias.html">Patagonia en 10 días</a>.</p>
+
+<h2>Entrada al Parque Nacional Los Glaciares en los dos pueblos</h2>
+<p>El Perito Moreno y la navegación a Upsala y Spegazzini están en la zona sur del parque; los senderos de El Chaltén, en la zona norte. Las tarifas son las mismas en las dos zonas:</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Categoría</th><th>Pase diario</th></tr></thead>
+<tbody>
+<tr><td>General (extranjeros)</td><td>$50.000</td></tr>
+<tr><td>Residentes nacionales (argentinos)</td><td>$25.000</td></tr>
+<tr><td>Residentes provinciales</td><td>$8.000</td></tr>
+<tr><td>Estudiantes</td><td>$15.000</td></tr>
+</tbody>
+</table></div>
+<p>Si vas a entrar tres días o más (por ejemplo, el Perito Moreno y dos caminatas en El Chaltén), mirá el <strong>Flexipass</strong>: el de 3 días se paga como 2 y el de 7 días como 3,5, y se usa en Los Glaciares dentro de los seis meses, en días seguidos o salteados. Para un extranjero, el de 3 días sale $100.000 en lugar de $150.000. También hay un 50% de descuento en el segundo día si volvés dentro de las 72 horas. No pagan los chicos de hasta 6 años, los jubilados y pensionados con DNI argentino, las personas con CUD y los residentes locales.</p>
+<p>Ojo: en El Chaltén la entrada se compra <strong>solo por internet o con el QR de la portada, y solo con tarjeta</strong>. Comprala la noche anterior en el pueblo, porque la señal en la portada puede fallar.</p>
+
+<h2>Ejemplo de presupuesto por persona</h2>
+<p>Transporte entre pueblos y entradas al parque para un viaje de 6 días (3 noches en cada pueblo), sin contar alojamiento ni comidas:</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Concepto</th><th>Extranjero</th><th>Argentino</th></tr></thead>
+<tbody>
+<tr><td>Colectivo aeropuerto → El Chaltén → El Calafate (2 tramos)</td><td>$140.000</td><td>$140.000</td></tr>
+<tr><td>Flexipass 3 días (2 caminatas + Perito Moreno)</td><td>$100.000</td><td>$50.000</td></tr>
+<tr><td><strong>Subtotal</strong></td><td><strong>$240.000</strong></td><td><strong>$190.000</strong></td></tr>
+</tbody>
+</table></div>
+<p>A eso sumale las tasas de terminal, el traslado al Perito Moreno (precios en la <a href="/blog/glaciar-perito-moreno-guia-completa.html">guía del glaciar</a>) y, si la hacés, la <a href="/blog/navegacion-glaciares-upsala-spegazzini.html">navegación a Upsala y Spegazzini</a> (desde $330.000 por adulto, más un día de entrada).</p>
+<p>Comparado con dormir solo en El Calafate e ir a El Chaltén en el día, el gasto en colectivo es el mismo (dos tramos): lo que cambia es que pagás una noche de alojamiento por cada día que te quedás, a cambio de poder hacer los senderos largos.</p>
+
+<h2>Dónde buscar alojamiento</h2>
+<ul>
+<li><strong>En El Calafate:</strong> la mayor parte de la oferta está en el centro, cerca de la avenida principal y de la terminal, desde donde salen los colectivos y las excursiones. Buscá en el <a href="https://www.booking.com/city/ar/el-calafate.html">alojamiento en El Calafate en Booking</a>.</li>
+<li><strong>En El Chaltén:</strong> el pueblo es chico y todo queda a pocas cuadras de los senderos, así que la ubicación importa menos que reservar a tiempo. Mirá el <a href="https://www.booking.com/city/ar/el-chalten.html">alojamiento en El Chaltén en Booking</a>.</li>
+<li><strong>Enero y febrero:</strong> los dos pueblos se llenan. Reservá apenas tengas los pasajes, y antes que nada El Chaltén, que tiene menos plazas.</li>
+<li><strong>Invierno:</strong> en El Chaltén muchos alojamientos cierran; confirmá que esté abierto antes de armar el viaje.</li>
+</ul>
+
+<h2>Consejos prácticos</h2>
+<ul>
+<li><strong>Dejá un día de margen en El Chaltén:</strong> si el primer día amanece nublado, cambiá el orden y hacé el sendero corto.</li>
+<li><strong>Llevá efectivo y tarjeta:</strong> El Chaltén tiene menos servicios que El Calafate, y la entrada al parque allá solo se paga con tarjeta.</li>
+<li><strong>Comprá el colectivo con anticipación</strong> en enero y febrero, sobre todo si lo combinás con un vuelo.</li>
+<li><strong>Hacé las compras grandes en El Calafate</strong> si vas a cocinar o llevar viandas para varios días de trekking.</li>
+<li>Para el equipaje, mirá <a href="/blog/que-llevar-a-la-patagonia.html">qué llevar a la Patagonia</a>.</li>
+</ul>
+
+<h2>Preguntas frecuentes</h2>
+<h3>¿Conviene dormir en El Calafate o en El Chaltén?</h3>
+<p>En los dos: El Calafate para el Perito Moreno y las navegaciones, El Chaltén para el trekking. Si solo podés elegir uno, El Calafate si te interesan los glaciares y El Chaltén si te interesan las caminatas.</p>
+<h3>¿Cuántas noches hacen falta en El Chaltén?</h3>
+<p>Tres noches es lo recomendado: dos días completos de trekking y uno de margen por el clima. Con dos noches podés hacer un solo sendero largo.</p>
+<h3>¿Cuántas noches en El Calafate?</h3>
+<p>Dos para el Perito Moreno con tranquilidad; tres si sumás la navegación a Upsala y Spegazzini.</p>
+<h3>¿Puedo ir del aeropuerto de El Calafate directo a El Chaltén?</h3>
+<p>Sí. Los colectivos a El Chaltén paran en el aeropuerto, y el viaje lleva unas dos horas y media desde ahí.</p>
+<h3>¿Cuánto cuesta el colectivo entre los dos pueblos?</h3>
+<p>Desde $70.000 por persona y por tramo en diciembre de 2026, más las tasas de terminal.</p>
+
+<h3>Fuentes</h3>
+<p class="article-sources">Entradas, portadas, medios de pago y exenciones: <a href="https://www.argentina.gob.ar/parquesnacionales/losglaciares/tarifas" rel="nofollow noopener" target="_blank">Parque Nacional Los Glaciares</a> (vigentes desde el 1/6/2026). Flexipass y descuento del segundo día: <a href="https://www.infobae.com/sociedad/2026/05/15/nuevos-precios-para-ingresar-a-los-parques-nacionales-cuanto-cuesta-la-entrada-general-y-quienes-tienen-descuento/" rel="nofollow noopener" target="_blank">Infobae</a> (mayo de 2026). Pasaje de colectivo: <a href="https://www.unibus.com.ar/es/rutas/el-calafate-el-chalten-pasajes" rel="nofollow noopener" target="_blank">Unibus</a> (precio de referencia de diciembre de 2026). Empresas, parada en el aeropuerto y frecuencia en invierno: <a href="https://calafate.tours/en/blog/bus-el-calafate-el-chalten" rel="nofollow noopener" target="_blank">Calafate Tours</a>. Tasa de uso urbano de El Chaltén: <a href="https://www.infobae.com/sociedad/2026/03/03/uno-de-los-principales-centros-turisticos-de-la-patagonia-cobrara-un-impuesto-a-los-turistas-que-vayan-a-pasar-el-dia/" rel="nofollow noopener" target="_blank">Infobae</a> (marzo de 2026). Consultado en diciembre de 2026.</p>
+
+=== en
+title: El Calafate or El Chaltén: where to stay and how many nights in each (2026-2027)
+meta: Should you stay in El Calafate or El Chaltén? Nights in each town, 4 to 7-day itineraries, buses, park entry and a 2026-2027 budget.
+excerpt: What each town offers, how many nights you need in El Calafate and El Chaltén, whether a day trip to El Chaltén is worth it and how to split 4, 5, 6 or 7 days. With 2026-2027 transport and park entry costs.
+category: Accommodation
+read_time: 10
+---
+<p class="article-updated"><strong>Information updated in December 2026.</strong> Prices in Argentine pesos (ARS) for the 2026-2027 season: bus fare published in December 2026 and Los Glaciares National Park entry fees in force since June 1, 2026. Sources are listed at the end.</p>
+
+<h2>The short answer</h2>
+<p>You don't have to choose: for most travelers the best plan is to <strong>stay in both</strong>. El Calafate is the base for the Perito Moreno glacier and the Lake Argentino boat trips; El Chaltén is the base for the Fitz Roy and Cerro Torre trails. They are about 215 km apart on a paved road, around three hours by bus, so a day trip is possible but leaves very little time. If your trip is about hiking, spend at least three nights in El Chaltén; if glaciers are your priority, two or three nights in El Calafate.</p>
+
+<h2>How many nights in each town</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Type of trip</th><th>El Calafate</th><th>El Chaltén</th></tr></thead>
+<tbody>
+<tr><td>Minimum to see the highlights</td><td>2 nights</td><td>2 nights</td></tr>
+<tr><td>Recommended</td><td>3 nights</td><td>3 nights</td></tr>
+<tr><td>Hiking trip</td><td>2 nights</td><td>4 to 5 nights</td></tr>
+<tr><td>Trip without long hikes</td><td>3 nights</td><td>1 to 2 nights, or a day trip</td></tr>
+</tbody>
+</table></div>
+<p><strong>Why three nights in El Chaltén:</strong> the two classic trails, Laguna de los Tres (about 20 km round trip, 8 to 10 hours) and Laguna Torre (9 km each way, about 3 hours), each take a full day. The weather changes fast, and a windy day or low clouds can hide Fitz Roy completely. Three nights give you two full hiking days and one spare.</p>
+<p><strong>Why two or three nights in El Calafate:</strong> Perito Moreno takes half a day or a full day, and the Upsala and Spegazzini boat trip takes another full day. If your flight lands in the afternoon, the first night barely counts.</p>
+
+<h2>What each town offers</h2>
+<div class="table-wrap"><table>
+<thead><tr><th></th><th>El Calafate</th><th>El Chaltén</th></tr></thead>
+<tbody>
+<tr><td>Base for</td><td>Perito Moreno glacier, boat trips (Upsala, Spegazzini), estancias</td><td>Hiking: Fitz Roy, Cerro Torre, viewpoints; Lago del Desierto</td></tr>
+<tr><td>Airport</td><td>Yes, El Calafate International Airport (FTE), about 20 km from the center</td><td>No; the nearest is El Calafate</td></tr>
+<tr><td>Size and services</td><td>Tourist town with more lodging, banks, supermarkets and agencies</td><td>Small village; everything is walkable and services are more limited</td></tr>
+<tr><td>Getting to the sights</td><td>Perito Moreno is about 80 km away; Puerto Punta Bandera about 45 km: you always need transport</td><td>Trails start on foot from the village</td></tr>
+<tr><td>Park entry</td><td>Paid at the gate (cash, card or online)</td><td>Online or via the QR code at the trailhead only, card only</td></tr>
+<tr><td>Atmosphere</td><td>Main shopping street, restaurants, organized-tour rhythm</td><td>Mountain and hiker vibe; early starts and early dinners</td></tr>
+<tr><td>Winter</td><td>Open all year</td><td>Many lodgings and shops close</td></tr>
+</tbody>
+</table></div>
+
+<h2>Can you visit El Chaltén as a day trip from El Calafate?</h2>
+<p>You can, by regular bus or on a full-day tour, but it means about six hours of travel round trip. On the 8:00 bus you arrive around 11:00 and have six or seven hours in the village: enough for the Cóndores and Águilas viewpoints, Chorrillo del Salto waterfall or Laguna Capri, <strong>not for Laguna de los Tres or Laguna Torre</strong>. And if the day is cloudy, you have traveled six hours without seeing Fitz Roy.</p>
+<p>A day trip only makes sense if you won't do long hikes and have just one free day. Visitors arriving by car, private transfer or tour who don't stay overnight pay the municipal urban-use fee (about ARS 3,000 per person since March 2026, via a QR code at the entrance); on the regular bus it is already included in the terminal fee. If you'd rather be driven, see the <a href="https://www.getyourguide.com/el-chalten-l2367/">El Chaltén tours on GetYourGuide</a>.</p>
+
+<h2>What about visiting Perito Moreno from El Chaltén?</h2>
+<p>It isn't worth it. The glacier is about 80 km from El Calafate in the opposite direction, so from El Chaltén it would be about 300 km each way. The practical plan is to spend at least two nights in El Calafate and visit the glacier from there. Everything about the visit is in our <a href="/en/blog/glaciar-perito-moreno-guia-completa.html">Perito Moreno guide</a>.</p>
+
+<h2>Getting between the two towns</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Fact</th><th>Detail (December 2026)</th></tr></thead>
+<tbody>
+<tr><td>Distance and time</td><td>About 215 km, around 3 hours by bus</td></tr>
+<tr><td>Companies</td><td>Cal Tur, Chaltén Travel and TAQSA, among others, from the El Calafate bus terminal</td></tr>
+<tr><td>Fare</td><td>From ARS 70,000 per person each way, plus terminal fees</td></tr>
+<tr><td>High-season departures</td><td>Several a day, from early morning to early evening; all stop at the airport</td></tr>
+<tr><td>Winter (May to September)</td><td>The timetable drops to a minimum of two departures a day each way</td></tr>
+</tbody>
+</table></div>
+<p>Because buses stop at El Calafate airport, you can get off the plane and continue straight to El Chaltén without staying in El Calafate. Full timetables by company and tips for the road are in <a href="/en/blog/como-ir-de-el-calafate-a-el-chalten.html">how to get from El Calafate to El Chaltén</a>.</p>
+
+<h2>Which first: El Calafate or El Chaltén?</h2>
+<ul>
+<li><strong>El Chaltén first, then El Calafate (the easiest):</strong> you fly in, take the bus at the airport and start with the hiking while you are fresh. You end in El Calafate, about 20 km from the airport, so on flight day you don't depend on three hours of road.</li>
+<li><strong>El Calafate first:</strong> makes sense if you arrive at night or continue to Torres del Paine afterwards, since the bus to Puerto Natales leaves from El Calafate. In that case, put El Chaltén in the middle. See <a href="/en/blog/como-cruzar-de-el-calafate-a-torres-del-paine.html">how to cross from El Calafate to Torres del Paine</a>.</li>
+<li><strong>If your departing flight is early:</strong> spend the last night in El Calafate. There is a pre-dawn bus from El Chaltén timed for the first flights, but wind or snow can delay it.</li>
+</ul>
+
+<h2>Itineraries by number of days</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Days</th><th>How to split them</th></tr></thead>
+<tbody>
+<tr><td>4 days</td><td>2 nights in El Chaltén (one long hike) and 2 in El Calafate (Perito Moreno). Tight: no spare day for bad weather.</td></tr>
+<tr><td>5 days</td><td>3 nights in El Chaltén (Laguna de los Tres and Laguna Torre) and 2 in El Calafate (Perito Moreno).</td></tr>
+<tr><td>6 days</td><td>3 nights in El Chaltén and 3 in El Calafate (Perito Moreno and the Upsala and Spegazzini boat trip).</td></tr>
+<tr><td>7 days or more</td><td>4 nights in El Chaltén (add Piedras Blancas, Lago del Desierto or a spare day) and 3 in El Calafate.</td></tr>
+</tbody>
+</table></div>
+<p>If your trip continues through the rest of the south, see our <a href="/en/blog/patagonia-en-10-dias.html">Patagonia in 10 days</a> itinerary.</p>
+
+<h2>Los Glaciares National Park entry in both towns</h2>
+<p>Perito Moreno and the Upsala and Spegazzini boat trip are in the park's southern zone; the El Chaltén trails are in the northern zone. Fees are the same in both zones:</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Category</th><th>Day pass</th></tr></thead>
+<tbody>
+<tr><td>General (foreign visitors)</td><td>ARS 50,000</td></tr>
+<tr><td>Argentine residents</td><td>ARS 25,000</td></tr>
+<tr><td>Provincial residents</td><td>ARS 8,000</td></tr>
+<tr><td>Students</td><td>ARS 15,000</td></tr>
+</tbody>
+</table></div>
+<p>If you will enter on three days or more (for example, Perito Moreno and two hikes in El Chaltén), look at the <strong>Flexipass</strong>: the 3-day pass costs the same as 2 days and the 7-day pass the same as 3.5, and it can be used in Los Glaciares within six months, on consecutive or separate days. For a foreign visitor, the 3-day pass is ARS 100,000 instead of 150,000. There is also a 50% discount on a second day if you return within 72 hours. Children up to 6, Argentine retirees and pensioners, people with a disability certificate and local residents enter free.</p>
+<p>Note: in El Chaltén, entry is sold <strong>online or via the trailhead QR code only, and by card only</strong>. Buy it the night before in the village, as the signal at the trailhead can fail.</p>
+
+<h2>Sample budget per person</h2>
+<p>Transport between the towns and park entry for a 6-day trip (3 nights in each town), excluding lodging and meals:</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Item</th><th>Foreign visitor</th></tr></thead>
+<tbody>
+<tr><td>Bus airport → El Chaltén → El Calafate (2 legs)</td><td>ARS 140,000</td></tr>
+<tr><td>3-day Flexipass (2 hikes + Perito Moreno)</td><td>ARS 100,000</td></tr>
+<tr><td><strong>Subtotal</strong></td><td><strong>ARS 240,000</strong></td></tr>
+</tbody>
+</table></div>
+<p>Add the terminal fees, transport to Perito Moreno (prices in our <a href="/en/blog/glaciar-perito-moreno-guia-completa.html">glacier guide</a>) and, if you do it, the <a href="/en/blog/navegacion-glaciares-upsala-spegazzini.html">Upsala and Spegazzini boat trip</a> (from ARS 330,000 per adult, plus one day of park entry).</p>
+<p>Compared with staying only in El Calafate and day-tripping to El Chaltén, the bus cost is the same (two legs): the difference is one night of lodging for each day you stay, in exchange for being able to do the long trails.</p>
+
+<h2>Where to look for accommodation</h2>
+<ul>
+<li><strong>In El Calafate:</strong> most lodging is in the center, near the main avenue and the bus terminal, where buses and tours leave from. Browse <a href="https://www.booking.com/city/ar/el-calafate.html">accommodation in El Calafate on Booking</a>.</li>
+<li><strong>In El Chaltén:</strong> the village is small and everything is a few blocks from the trails, so location matters less than booking early. See <a href="https://www.booking.com/city/ar/el-chalten.html">accommodation in El Chaltén on Booking</a>.</li>
+<li><strong>January and February:</strong> both towns fill up. Book as soon as you have flights, and El Chaltén first, since it has fewer beds.</li>
+<li><strong>Winter:</strong> many places in El Chaltén close; check that yours is open before planning the trip.</li>
+</ul>
+
+<h2>Practical tips</h2>
+<ul>
+<li><strong>Keep a spare day in El Chaltén:</strong> if the first morning is cloudy, swap the order and do a short trail.</li>
+<li><strong>Carry cash and a card:</strong> El Chaltén has fewer services than El Calafate, and park entry there can only be paid by card.</li>
+<li><strong>Buy the bus ticket ahead</strong> in January and February, especially if it connects with a flight.</li>
+<li><strong>Do your big shopping in El Calafate</strong> if you plan to cook or carry food for several hiking days.</li>
+<li>For packing, see <a href="/en/blog/que-llevar-a-la-patagonia.html">what to pack for Patagonia</a>.</li>
+</ul>
+
+<h2>Frequently asked questions</h2>
+<h3>Is it better to stay in El Calafate or El Chaltén?</h3>
+<p>Both: El Calafate for Perito Moreno and the boat trips, El Chaltén for hiking. If you can only pick one, choose El Calafate for glaciers and El Chaltén for hiking.</p>
+<h3>How many nights do you need in El Chaltén?</h3>
+<p>Three nights is ideal: two full hiking days and one spare for the weather. With two nights you can do only one long trail.</p>
+<h3>How many nights in El Calafate?</h3>
+<p>Two for a relaxed Perito Moreno visit; three if you add the Upsala and Spegazzini boat trip.</p>
+<h3>Can I go straight from El Calafate airport to El Chaltén?</h3>
+<p>Yes. Buses to El Chaltén stop at the airport, and the ride takes about two and a half hours from there.</p>
+<h3>How much is the bus between the two towns?</h3>
+<p>From ARS 70,000 per person each way in December 2026, plus terminal fees.</p>
+
+<h3>Sources</h3>
+<p class="article-sources">Entry fees, gates, payment methods and exemptions: <a href="https://www.argentina.gob.ar/parquesnacionales/losglaciares/tarifas" rel="nofollow noopener" target="_blank">Los Glaciares National Park</a> (in force since June 1, 2026). Flexipass and second-day discount: <a href="https://www.infobae.com/sociedad/2026/05/15/nuevos-precios-para-ingresar-a-los-parques-nacionales-cuanto-cuesta-la-entrada-general-y-quienes-tienen-descuento/" rel="nofollow noopener" target="_blank">Infobae</a> (May 2026). Bus fare: <a href="https://www.unibus.com.ar/es/rutas/el-calafate-el-chalten-pasajes" rel="nofollow noopener" target="_blank">Unibus</a> (reference fare, December 2026). Companies, airport stop and winter frequency: <a href="https://calafate.tours/en/blog/bus-el-calafate-el-chalten" rel="nofollow noopener" target="_blank">Calafate Tours</a>. El Chaltén urban-use fee: <a href="https://www.infobae.com/sociedad/2026/03/03/uno-de-los-principales-centros-turisticos-de-la-patagonia-cobrara-un-impuesto-a-los-turistas-que-vayan-a-pasar-el-dia/" rel="nofollow noopener" target="_blank">Infobae</a> (March 2026). Checked in December 2026.</p>
+
+=== pt
+title: El Calafate ou El Chaltén: onde ficar e quantas noites em cada um (2026-2027)
+meta: Vale mais ficar em El Calafate ou em El Chaltén? Quantas noites em cada cidade, roteiros de 4 a 7 dias, ônibus, entrada do parque e orçamento 2026-2027.
+excerpt: O que cada cidade oferece, quantas noites você precisa em El Calafate e em El Chaltén, se vale ir a El Chaltén num bate-volta e como dividir 4, 5, 6 ou 7 dias. Com custos de transporte e entradas da temporada 2026-2027.
+category: Hospedagem
+read_time: 10
+---
+<p class="article-updated"><strong>Informações atualizadas em dezembro de 2026.</strong> Preços em pesos argentinos (ARS) da temporada 2026-2027: passagem de ônibus publicada em dezembro de 2026 e entradas do Parque Nacional Los Glaciares vigentes desde 1º de junho de 2026. As fontes estão no final.</p>
+
+<h2>A resposta curta</h2>
+<p>Não é preciso escolher: para a maioria dos viajantes o melhor é <strong>dormir nas duas</strong>. El Calafate é a base para o glaciar Perito Moreno e as navegações do lago Argentino; El Chaltén é a base para as trilhas do Fitz Roy e do Cerro Torre. As duas ficam a cerca de 215 km por estrada asfaltada, umas três horas de ônibus, então dá para fazer bate-volta, mas sobra muito pouco tempo. Se a viagem gira em torno do trekking, fique pelo menos três noites em El Chaltén; se o foco são os glaciares, duas ou três noites em El Calafate.</p>
+
+<h2>Quantas noites em cada cidade</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Tipo de viagem</th><th>El Calafate</th><th>El Chaltén</th></tr></thead>
+<tbody>
+<tr><td>Mínimo para ver o principal</td><td>2 noites</td><td>2 noites</td></tr>
+<tr><td>Recomendado</td><td>3 noites</td><td>3 noites</td></tr>
+<tr><td>Viagem de trekking</td><td>2 noites</td><td>4 a 5 noites</td></tr>
+<tr><td>Viagem sem trilhas longas</td><td>3 noites</td><td>1 a 2 noites, ou bate-volta</td></tr>
+</tbody>
+</table></div>
+<p><strong>Por que três noites em El Chaltén:</strong> as duas trilhas clássicas, Laguna de los Tres (cerca de 20 km ida e volta, de 8 a 10 horas) e Laguna Torre (9 km só de ida, umas 3 horas), ocupam um dia inteiro cada uma. O tempo muda rápido, e um dia de vento ou nuvens baixas pode esconder o Fitz Roy. Com três noites você tem dois dias inteiros de trilha e um de folga.</p>
+<p><strong>Por que duas ou três noites em El Calafate:</strong> o Perito Moreno leva meio dia ou um dia inteiro, e a navegação aos glaciares Upsala e Spegazzini, outro dia inteiro. Se o voo chega à tarde, a primeira noite quase não conta.</p>
+
+<h2>O que cada cidade oferece</h2>
+<div class="table-wrap"><table>
+<thead><tr><th></th><th>El Calafate</th><th>El Chaltén</th></tr></thead>
+<tbody>
+<tr><td>Base para</td><td>Glaciar Perito Moreno, navegações (Upsala, Spegazzini), estâncias</td><td>Trekking: Fitz Roy, Cerro Torre, mirantes; Lago del Desierto</td></tr>
+<tr><td>Aeroporto</td><td>Sim, Aeroporto Internacional (FTE), a cerca de 20 km do centro</td><td>Não; o mais próximo é o de El Calafate</td></tr>
+<tr><td>Tamanho e serviços</td><td>Cidade turística com mais hospedagem, bancos, supermercados e agências</td><td>Vilarejo pequeno; tudo se faz a pé e os serviços são mais limitados</td></tr>
+<tr><td>Acesso às atrações</td><td>Perito Moreno a cerca de 80 km; Puerto Punta Bandera a cerca de 45 km: sempre é preciso traslado</td><td>As trilhas saem a pé do vilarejo</td></tr>
+<tr><td>Entrada do parque</td><td>Paga na portaria (dinheiro, cartão ou pela internet)</td><td>Só pela internet ou pelo QR code da portaria, e só com cartão</td></tr>
+<tr><td>Clima do lugar</td><td>Avenida comercial, restaurantes, ritmo de passeios organizados</td><td>Clima de montanha e de trilheiros; acorda-se cedo e janta-se cedo</td></tr>
+<tr><td>Inverno</td><td>Funciona o ano todo</td><td>Muitas hospedagens e lojas fecham</td></tr>
+</tbody>
+</table></div>
+
+<h2>Dá para ir a El Chaltén num bate-volta saindo de El Calafate?</h2>
+<p>Dá, de ônibus regular ou com um passeio de dia inteiro, mas são cerca de seis horas de viagem entre ida e volta. Com o ônibus das 8h você chega por volta das 11h e fica umas seis ou sete horas no vilarejo: dá para os mirantes de los Cóndores e de las Águilas, a cachoeira Chorrillo del Salto ou a Laguna Capri, <strong>não para a Laguna de los Tres nem para a Laguna Torre</strong>. E, se o dia estiver nublado, você viajou seis horas sem ver o Fitz Roy.</p>
+<p>O bate-volta só faz sentido se você não vai fazer trilhas longas e tem um único dia livre. Quem chega de carro, traslado particular ou passeio e não dorme no vilarejo paga a taxa municipal de uso urbano (cerca de ARS 3.000 por pessoa, desde março de 2026, com um QR code na entrada); no ônibus regular ela já vem incluída na taxa do terminal. Se preferir ir com guia, veja os <a href="https://www.getyourguide.com/el-chalten-l2367/">passeios em El Chaltén no GetYourGuide</a>.</p>
+
+<h2>E o contrário: ir ao Perito Moreno saindo de El Chaltén?</h2>
+<p>Não vale a pena. O glaciar fica a cerca de 80 km de El Calafate na direção oposta, então de El Chaltén seriam uns 300 km por trecho. O prático é dormir pelo menos duas noites em El Calafate e visitar o glaciar de lá. Tudo sobre a visita está no <a href="/pt/blog/glaciar-perito-moreno-guia-completa.html">guia do Perito Moreno</a>.</p>
+
+<h2>Como ir de uma cidade à outra</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Dado</th><th>Detalhe (dezembro de 2026)</th></tr></thead>
+<tbody>
+<tr><td>Distância e tempo</td><td>Cerca de 215 km, umas 3 horas de ônibus</td></tr>
+<tr><td>Empresas</td><td>Cal Tur, Chaltén Travel e TAQSA, entre outras, a partir do terminal de ônibus de El Calafate</td></tr>
+<tr><td>Passagem</td><td>A partir de ARS 70.000 por pessoa e por trecho, mais as taxas de terminal</td></tr>
+<tr><td>Saídas na alta temporada</td><td>Várias por dia, do início da manhã ao começo da noite; todas param no aeroporto</td></tr>
+<tr><td>Inverno (maio a setembro)</td><td>A grade cai para um mínimo de duas saídas por dia em cada sentido</td></tr>
+</tbody>
+</table></div>
+<p>Como os ônibus param no aeroporto de El Calafate, você pode descer do avião e seguir direto para El Chaltén sem dormir em El Calafate. Os horários completos por empresa e as dicas para a estrada estão em <a href="/pt/blog/como-ir-de-el-calafate-a-el-chalten.html">como ir de El Calafate a El Chaltén</a>.</p>
+
+<h2>Em que ordem: primeiro El Calafate ou El Chaltén?</h2>
+<ul>
+<li><strong>Primeiro El Chaltén, depois El Calafate (o mais cômodo):</strong> você chega de avião, pega o ônibus no aeroporto e começa pelo trekking com energia. Termina em El Calafate, a cerca de 20 km do aeroporto, e no dia do voo não depende de três horas de estrada.</li>
+<li><strong>Primeiro El Calafate:</strong> vale se você chega à noite ou se depois segue para Torres del Paine, já que o ônibus para Puerto Natales sai de El Calafate. Nesse caso, El Chaltén fica no meio. Veja <a href="/pt/blog/como-cruzar-de-el-calafate-a-torres-del-paine.html">como cruzar de El Calafate a Torres del Paine</a>.</li>
+<li><strong>Se o voo de volta é cedo:</strong> durma a última noite em El Calafate. De El Chaltén há um ônibus de madrugada pensado para os primeiros voos, mas o vento ou a neve podem atrasá-lo.</li>
+</ul>
+
+<h2>Roteiros conforme os dias que você tem</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Dias</th><th>Como dividir</th></tr></thead>
+<tbody>
+<tr><td>4 dias</td><td>2 noites em El Chaltén (uma trilha longa) e 2 em El Calafate (Perito Moreno). Apertado: sem folga para o mau tempo.</td></tr>
+<tr><td>5 dias</td><td>3 noites em El Chaltén (Laguna de los Tres e Laguna Torre) e 2 em El Calafate (Perito Moreno).</td></tr>
+<tr><td>6 dias</td><td>3 noites em El Chaltén e 3 em El Calafate (Perito Moreno e navegação ao Upsala e ao Spegazzini).</td></tr>
+<tr><td>7 dias ou mais</td><td>4 noites em El Chaltén (some Piedras Blancas, Lago del Desierto ou um dia de folga) e 3 em El Calafate.</td></tr>
+</tbody>
+</table></div>
+<p>Se a viagem continua pelo resto do sul, veja o roteiro <a href="/pt/blog/patagonia-en-10-dias.html">Patagônia em 10 dias</a>.</p>
+
+<h2>Entrada do Parque Nacional Los Glaciares nas duas cidades</h2>
+<p>O Perito Moreno e a navegação ao Upsala e ao Spegazzini ficam na zona sul do parque; as trilhas de El Chaltén, na zona norte. As tarifas são as mesmas nas duas zonas:</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Categoria</th><th>Passe diário</th></tr></thead>
+<tbody>
+<tr><td>Geral (estrangeiros)</td><td>ARS 50.000</td></tr>
+<tr><td>Residentes argentinos</td><td>ARS 25.000</td></tr>
+<tr><td>Residentes da província</td><td>ARS 8.000</td></tr>
+<tr><td>Estudantes</td><td>ARS 15.000</td></tr>
+</tbody>
+</table></div>
+<p>Se você vai entrar três dias ou mais (por exemplo, o Perito Moreno e duas trilhas em El Chaltén), veja o <strong>Flexipass</strong>: o de 3 dias custa o mesmo que 2 e o de 7 dias o mesmo que 3,5, e pode ser usado em Los Glaciares dentro de seis meses, em dias seguidos ou alternados. Para um estrangeiro, o de 3 dias sai ARS 100.000 em vez de 150.000. Há também 50% de desconto no segundo dia se você voltar dentro de 72 horas. Não pagam crianças de até 6 anos, aposentados e pensionistas argentinos, pessoas com certificado de deficiência e residentes locais.</p>
+<p>Atenção: em El Chaltén a entrada é vendida <strong>só pela internet ou pelo QR code da portaria, e só com cartão</strong>. Compre na noite anterior, no vilarejo, porque o sinal na portaria pode falhar.</p>
+
+<h2>Exemplo de orçamento por pessoa</h2>
+<p>Transporte entre as cidades e entradas do parque para uma viagem de 6 dias (3 noites em cada cidade), sem hospedagem nem refeições:</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Item</th><th>Estrangeiro</th></tr></thead>
+<tbody>
+<tr><td>Ônibus aeroporto → El Chaltén → El Calafate (2 trechos)</td><td>ARS 140.000</td></tr>
+<tr><td>Flexipass 3 dias (2 trilhas + Perito Moreno)</td><td>ARS 100.000</td></tr>
+<tr><td><strong>Subtotal</strong></td><td><strong>ARS 240.000</strong></td></tr>
+</tbody>
+</table></div>
+<p>Some as taxas de terminal, o traslado ao Perito Moreno (preços no <a href="/pt/blog/glaciar-perito-moreno-guia-completa.html">guia do glaciar</a>) e, se fizer, a <a href="/pt/blog/navegacion-glaciares-upsala-spegazzini.html">navegação ao Upsala e ao Spegazzini</a> (a partir de ARS 330.000 por adulto, mais um dia de entrada).</p>
+<p>Comparado com ficar só em El Calafate e ir a El Chaltén num bate-volta, o gasto com ônibus é o mesmo (dois trechos): a diferença é uma noite de hospedagem por dia que você fica, em troca de poder fazer as trilhas longas.</p>
+
+<h2>Onde procurar hospedagem</h2>
+<ul>
+<li><strong>Em El Calafate:</strong> a maior parte da oferta fica no centro, perto da avenida principal e do terminal, de onde saem os ônibus e os passeios. Veja as <a href="https://www.booking.com/city/ar/el-calafate.html">hospedagens em El Calafate no Booking</a>.</li>
+<li><strong>Em El Chaltén:</strong> o vilarejo é pequeno e tudo fica a poucas quadras das trilhas, então a localização importa menos que reservar a tempo. Veja as <a href="https://www.booking.com/city/ar/el-chalten.html">hospedagens em El Chaltén no Booking</a>.</li>
+<li><strong>Janeiro e fevereiro:</strong> as duas cidades lotam. Reserve assim que tiver as passagens, e El Chaltén primeiro, que tem menos leitos.</li>
+<li><strong>Inverno:</strong> em El Chaltén muitas hospedagens fecham; confirme que a sua está aberta antes de montar a viagem.</li>
+</ul>
+
+<h2>Dicas práticas</h2>
+<ul>
+<li><strong>Deixe um dia de folga em El Chaltén:</strong> se o primeiro dia amanhecer nublado, inverta a ordem e faça a trilha curta.</li>
+<li><strong>Leve dinheiro e cartão:</strong> El Chaltén tem menos serviços que El Calafate, e lá a entrada do parque só se paga com cartão.</li>
+<li><strong>Compre o ônibus com antecedência</strong> em janeiro e fevereiro, principalmente se ele conecta com um voo.</li>
+<li><strong>Faça as compras grandes em El Calafate</strong> se for cozinhar ou levar lanches para vários dias de trilha.</li>
+<li>Para a mala, veja <a href="/pt/blog/que-llevar-a-la-patagonia.html">o que levar para a Patagônia</a>.</li>
+</ul>
+
+<h2>Perguntas frequentes</h2>
+<h3>É melhor ficar em El Calafate ou em El Chaltén?</h3>
+<p>Nas duas: El Calafate para o Perito Moreno e as navegações, El Chaltén para o trekking. Se só puder escolher uma, El Calafate se o foco são os glaciares e El Chaltén se o foco são as trilhas.</p>
+<h3>Quantas noites são necessárias em El Chaltén?</h3>
+<p>Três noites é o ideal: dois dias inteiros de trilha e um de folga por causa do tempo. Com duas noites dá para fazer só uma trilha longa.</p>
+<h3>Quantas noites em El Calafate?</h3>
+<p>Duas para o Perito Moreno com calma; três se você somar a navegação ao Upsala e ao Spegazzini.</p>
+<h3>Dá para ir do aeroporto de El Calafate direto a El Chaltén?</h3>
+<p>Sim. Os ônibus para El Chaltén param no aeroporto, e a viagem leva cerca de duas horas e meia a partir dali.</p>
+<h3>Quanto custa o ônibus entre as duas cidades?</h3>
+<p>A partir de ARS 70.000 por pessoa e por trecho em dezembro de 2026, mais as taxas de terminal.</p>
+
+<h3>Fontes</h3>
+<p class="article-sources">Entradas, portarias, formas de pagamento e isenções: <a href="https://www.argentina.gob.ar/parquesnacionales/losglaciares/tarifas" rel="nofollow noopener" target="_blank">Parque Nacional Los Glaciares</a> (vigentes desde 1º/6/2026). Flexipass e desconto do segundo dia: <a href="https://www.infobae.com/sociedad/2026/05/15/nuevos-precios-para-ingresar-a-los-parques-nacionales-cuanto-cuesta-la-entrada-general-y-quienes-tienen-descuento/" rel="nofollow noopener" target="_blank">Infobae</a> (maio de 2026). Passagem de ônibus: <a href="https://www.unibus.com.ar/es/rutas/el-calafate-el-chalten-pasajes" rel="nofollow noopener" target="_blank">Unibus</a> (preço de referência de dezembro de 2026). Empresas, parada no aeroporto e frequência no inverno: <a href="https://calafate.tours/en/blog/bus-el-calafate-el-chalten" rel="nofollow noopener" target="_blank">Calafate Tours</a>. Taxa de uso urbano de El Chaltén: <a href="https://www.infobae.com/sociedad/2026/03/03/uno-de-los-principales-centros-turisticos-de-la-patagonia-cobrara-un-impuesto-a-los-turistas-que-vayan-a-pasar-el-dia/" rel="nofollow noopener" target="_blank">Infobae</a> (março de 2026). Consultado em dezembro de 2026.</p>

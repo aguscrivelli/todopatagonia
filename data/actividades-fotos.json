@@ -1,0 +1,66 @@
+{
+ "Patagonia hiking": {
+  "imagen": "/img/actividades/patagonia-hiking.jpg",
+  "credito": "Chreownl · CC BY-SA 4.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Trekking_in_Chalt%C3%A9n_-_Argentina.jpg",
+  "es": "Trekking en El Chaltén",
+  "en": "Trekking in El Chaltén",
+  "pt": "Trekking em El Chaltén"
+ },
+ "Perito Moreno glacier": {
+  "imagen": "/img/actividades/perito-moreno-glacier.jpg",
+  "credito": "Liam Quinn from Canada · CC BY-SA 2.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Perito_Moreno_Glacier_(5470396234).jpg",
+  "es": "Pasarelas del glaciar Perito Moreno",
+  "en": "Perito Moreno Glacier walkways",
+  "pt": "Passarelas do glaciar Perito Moreno"
+ },
+ "Peninsula Valdes": {
+  "imagen": "/img/actividades/peninsula-valdes.jpg",
+  "credito": "Naturedata · CC0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Southern_Right_Whale_-_Golfo_Nuevo.jpg",
+  "es": "Ballena franca austral en el golfo Nuevo",
+  "en": "Southern right whale in Golfo Nuevo",
+  "pt": "Baleia-franca-austral no golfo Nuevo"
+ },
+ "Beagle Channel": {
+  "imagen": "/img/actividades/beagle-channel.jpg",
+  "credito": "Guillaume Bonastre · CC BY 2.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Man_kayaking_on_a_lake_(50950891107).jpg",
+  "es": "Kayak en un lago de montaña",
+  "en": "Kayaking on a mountain lake",
+  "pt": "Caiaque em um lago de montanha"
+ },
+ "Bariloche ski": {
+  "imagen": "/img/actividades/bariloche-ski.jpg",
+  "credito": "Fernandopascullo · CC BY 3.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Cerro_Catedral1.jpg",
+  "es": "Pistas del Cerro Catedral, Bariloche",
+  "en": "Cerro Catedral slopes, Bariloche",
+  "pt": "Pistas do Cerro Catedral, Bariloche"
+ },
+ "Seven Lakes Road": {
+  "imagen": "/img/actividades/seven-lakes-road.jpg",
+  "credito": "Cinvir · CC BY-SA 4.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Rumbo_a_El_Chalt%C3%A9n.jpg",
+  "es": "Ruta hacia El Chaltén y el Fitz Roy",
+  "en": "Road to El Chaltén and Mount Fitz Roy",
+  "pt": "Estrada para El Chaltén e o Fitz Roy"
+ },
+ "banner-tours": {
+  "imagen": "/img/actividades/banner-tours.jpg",
+  "credito": "David · CC BY 2.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Upsala_Glacier_2.jpg",
+  "es": "Navegación frente al glaciar",
+  "en": "Boat trip by the glacier",
+  "pt": "Navegação diante do glaciar"
+ },
+ "banner-alojamiento": {
+  "imagen": "/img/actividades/banner-alojamiento.jpg",
+  "credito": "davidw · CC BY 2.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Hotel_Llao_Llao,_Bariloche.jpg",
+  "es": "Hotel Llao Llao y cerro López, Bariloche",
+  "en": "Llao Llao Hotel and Cerro López, Bariloche",
+  "pt": "Hotel Llao Llao e cerro López, Bariloche"
+ }
+}

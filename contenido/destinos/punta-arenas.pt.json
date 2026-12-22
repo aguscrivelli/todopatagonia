@@ -1,0 +1,78 @@
+{
+  "title": "Punta Arenas: a cidade do Estreito de Magalhães",
+  "meta_description": "Guia de Punta Arenas: pinguins na Ilha Magdalena e em Seno Otway, Fuerte Bulnes, museus, como chegar e como usá-la de base em Magallanes.",
+  "hero_subtitle": "Uma cidade portuária diante do Estreito de Magalhães, porta para colônias de pinguins, fiordes e a Terra do Fogo.",
+  "photo_alt": "Vista de Punta Arenas diante do Estreito de Magalhães",
+  "why_visit": [
+    {
+      "emoji": "🐧",
+      "title": "Pinguins-de-magalhães",
+      "text": "Na temporada, saem da cidade navegações para a Ilha Magdalena e passeios para a colônia de pinguins de Seno Otway."
+    },
+    {
+      "emoji": "⚓",
+      "title": "História do estreito",
+      "text": "Fundada em 1848, a cidade guarda palacetes, museus e um cemitério histórico que contam sua época de auge marítimo e da criação de ovelhas."
+    },
+    {
+      "emoji": "🧭",
+      "title": "Base para Magallanes",
+      "text": "É a principal porta aérea do extremo sul do Chile, perto de Puerto Natales, Torres del Paine e da Terra do Fogo."
+    }
+  ],
+  "activities": [
+    {
+      "title": "Plaza Muñoz Gamero e o centro",
+      "text": "O centro se percorre a pé: a praça principal, palacetes do início do século XX e a orla sobre o estreito."
+    },
+    {
+      "title": "Ilha Magdalena",
+      "text": "Uma navegação de cerca de duas horas em cada trecho leva ao Monumento Natural Los Pingüinos, onde a visita na ilha dura em torno de uma hora por uma trilha demarcada."
+    },
+    {
+      "title": "Colônia de pinguins de Seno Otway",
+      "text": "A uns 65 km da cidade, com passarelas para ver a colônia de pinguins-de-magalhães na temporada."
+    },
+    {
+      "title": "Fuerte Bulnes e Puerto del Hambre",
+      "text": "Ao sul, a uns 55 km pela costa, fica a reconstrução do forte fundado em 1843 e as ruínas do antigo povoado de Puerto del Hambre."
+    },
+    {
+      "title": "Museus e cemitério",
+      "text": "O Museu Regional de Magallanes no Palácio Braun Menéndez, o Museu Nao Victoria com réplicas de navios históricos e o cemitério municipal, com suas alamedas de ciprestes."
+    },
+    {
+      "title": "Reserva Nacional Magallanes",
+      "text": "A poucos quilômetros do centro, com florestas de lenga, trilhas de diferentes durações e mirantes sobre a cidade e o estreito."
+    }
+  ],
+  "how_to_get_there": "<p><strong>De avião:</strong> o aeroporto de Punta Arenas (PUQ) tem voos diretos de Santiago e fica a uns 20 km do centro, com ônibus, táxis e traslados.</p><p><strong>De ônibus:</strong> de Puerto Natales são uns 250 km pela Ruta 9, cerca de três horas; também há ônibus binacionais de Río Gallegos, na Argentina.</p><p><strong>De barco:</strong> uma balsa cruza o estreito até Porvenir, na Terra do Fogo.</p><p><strong>Para se locomover:</strong> o centro dá para fazer a pé; para Seno Otway, Fuerte Bulnes ou a Ilha Magdalena, o melhor é ir com passeio ou de carro alugado.</p>",
+  "where_to_stay": {
+    "budget": "Hostels e pousadas simples com quartos compartilhados e cozinha para hóspedes, a maioria perto do centro. São a opção mais econômica e um bom lugar para combinar passeios com outros viajantes.",
+    "midrange": "Pousadas, hotéis pequenos e apartamentos, muitas vezes com café da manhã incluído. Os que têm cozinha são ótimos para famílias e grupos.",
+    "luxury": "Hotéis de alto padrão no centro ou com vista para o estreito, com mais serviços e quartos amplos. Na alta temporada, vale reservar com antecedência."
+  },
+  "practical_tips": [
+    {
+      "emoji": "🐧",
+      "title": "Quando ir",
+      "text": "Os pinguins ficam aproximadamente de outubro a março. No inverno a cidade recebe menos visitantes e os dias são muito curtos."
+    },
+    {
+      "emoji": "🌬️",
+      "title": "Vento e frio",
+      "text": "O clima é frio o ano todo e o vento sopra forte. Vista-se em camadas e leve corta-vento, capa de chuva e calçado fechado."
+    },
+    {
+      "emoji": "🚫",
+      "title": "Regras nas colônias de pinguins",
+      "text": "Fique na trilha, mantenha distância dos animais, não use flash e não deixe lixo."
+    },
+    {
+      "emoji": "💵",
+      "title": "Preços e pagamentos",
+      "text": "No Chile se paga em pesos chilenos. Os preços mudam com frequência: confira as tarifas vigentes antes de viajar."
+    }
+  ],
+  "closing": "Punta Arenas mistura história, fauna e paisagens do fim do mundo. Com dois ou três dias dá para ver pinguins, conhecer o estreito e seguir viagem para Natales ou a Terra do Fogo."
+}

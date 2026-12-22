@@ -1,0 +1,74 @@
+{
+  "title": "Puerto Natales: la base para Torres del Paine",
+  "meta_description": "Guía de Puerto Natales: cómo usarla de base para Torres del Paine, la Cueva del Milodón, navegaciones a glaciares y cómo llegar.",
+  "hero_subtitle": "Un pueblo sobre el seno Última Esperanza, puerta de entrada al Paine.",
+  "photo_alt": "Costanera de Puerto Natales sobre el seno Última Esperanza",
+  "why_visit": [
+    {
+      "emoji": "🏔️",
+      "title": "Puerta de entrada al Paine",
+      "text": "La mayoría de los buses y excursiones a Torres del Paine salen desde el pueblo."
+    },
+    {
+      "emoji": "🎒",
+      "title": "Para preparar el trekking",
+      "text": "Agencias, alquiler de equipo y supermercados para abastecerse antes de entrar al parque."
+    },
+    {
+      "emoji": "🦥",
+      "title": "Historia y fauna",
+      "text": "En las cercanías está la Cueva del Milodón, ligada al hallazgo de restos de un perezoso gigante extinguido."
+    }
+  ],
+  "activities": [
+    {
+      "title": "Torres del Paine",
+      "text": "Excursiones de día completo o el inicio de los circuitos de varios días, como la W y la O."
+    },
+    {
+      "title": "Cueva del Milodón",
+      "text": "Un monumento natural a pocos kilómetros del pueblo, con una gran cueva y senderos cortos."
+    },
+    {
+      "title": "Navegación a los glaciares",
+      "text": "Salidas por el seno Última Esperanza hacia los glaciares Balmaceda y Serrano, en el Parque Nacional Bernardo O'Higgins."
+    },
+    {
+      "title": "Costanera",
+      "text": "Un paseo frente al agua, con vistas a las montañas y aves como el cisne de cuello negro."
+    },
+    {
+      "title": "Combinación con El Calafate",
+      "text": "Hay buses que cruzan la frontera, así que es fácil unir el Paine con el Perito Moreno en un mismo viaje."
+    }
+  ],
+  "how_to_get_there": "<p><strong>En avión:</strong> Puerto Natales tiene aeropuerto con vuelos en temporada. Todo el año se puede volar a Punta Arenas (PUQ) y seguir en bus, unas tres horas.</p><p><strong>Desde Argentina:</strong> buses desde El Calafate, con cruce de frontera. Llevá el pasaporte o el documento que te pidan.</p><p><strong>Al parque:</strong> buses regulares, excursiones o auto de alquiler.</p>",
+  "where_to_stay": {
+    "budget": "Hostels con habitaciones compartidas y cocina para huéspedes, además de campings en temporada. Son la opción más económica y un buen lugar para conocer otros viajeros.",
+    "midrange": "Hosterías, cabañas y hoteles pequeños, muchas veces con desayuno incluido. Las cabañas con cocina convienen a familias y grupos.",
+    "luxury": "Hoteles y lodges de categoría, con vistas al paisaje, spa o excursiones incluidas. Conviene reservarlos con mucha anticipación."
+  },
+  "practical_tips": [
+    {
+      "emoji": "📅",
+      "title": "Cuándo ir",
+      "text": "De octubre a abril aproximadamente es la temporada de trekking. En invierno hay menos servicios y algunos senderos cierran."
+    },
+    {
+      "emoji": "🎟️",
+      "title": "Reservas en el parque",
+      "text": "Los refugios y campamentos de Torres del Paine se reservan con anticipación. Confirmá las reglas vigentes antes de viajar."
+    },
+    {
+      "emoji": "🛃",
+      "title": "Frontera",
+      "text": "Chile tiene controles estrictos sobre frutas, verduras y productos animales. Declará lo que lleves para evitar multas."
+    },
+    {
+      "emoji": "🌬️",
+      "title": "Clima cambiante",
+      "text": "El viento y los cambios bruscos de tiempo son parte del viaje. Vestite en capas y llevá siempre un rompeviento."
+    }
+  ],
+  "closing": "Puerto Natales es el punto de partida obligado para el Paine. Sumá al menos una noche antes y otra después del parque."
+}

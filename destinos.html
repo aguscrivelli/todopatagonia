@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explorá todos los destinos de la Patagonia: Bariloche, Ushuaia, El Calafate, El Chaltén, Península Valdés, Torres del Paine y más.">
+  <meta property="og:title" content="Destinos en la Patagonia — TodoPatagonia.com">
+  <meta property="og:description" content="Guías completas de los mejores destinos de la Patagonia argentina y chilena.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://todopatagonia.com/destinos.html">
+  <link rel="canonical" href="https://todopatagonia.com/destinos.html">
+  <link rel="alternate" hreflang="es" href="https://todopatagonia.com/destinos.html">
+  <link rel="alternate" hreflang="en" href="https://todopatagonia.com/en/destinos.html">
+  <link rel="alternate" hreflang="pt" href="https://todopatagonia.com/pt/destinos.html">
+  <title>Destinos en la Patagonia — TodoPatagonia.com</title>
+  <link rel="stylesheet" href="css/style.css?v=a6402eaa56">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    .destinos-hero {
+      background: linear-gradient(135deg, var(--azul-lago) 0%, var(--verde-bosque) 100%);
+      padding: 80px 0 60px;
+      text-align: center;
+      color: #fff;
+    }
+    .destinos-hero h1 {
+      font-family: var(--font-titulo);
+      font-size: clamp(2rem, 5vw, 3rem);
+      color: #fff;
+      margin-bottom: 16px;
+    }
+    .destinos-hero p {
+      font-size: 1.1rem;
+      opacity: 0.9;
+      max-width: 560px;
+      margin: 0 auto;
+    }
+    .destinos-main { padding: 56px 0 80px; }
+    .destinos-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: 28px;
+      margin-top: 40px;
+    }
+    .destino-card {
+      background: #fff;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+      transition: transform 0.2s, box-shadow 0.2s;
+      text-decoration: none;
+      color: inherit;
+      display: block;
+    }
+    .destino-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 8px 28px rgba(0,0,0,0.14);
+    }
+    .destino-card-img {
+      height: 180px;
+      background: linear-gradient(135deg, var(--azul-lago) 0%, var(--verde-bosque) 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 4rem;
+      position: relative;
+      overflow: hidden;
+    }
+    .destino-card-img img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .destino-card-img .emoji-fallback {
+      position: relative;
+      z-index: 1;
+    }
+    .destino-card-body { padding: 20px 24px 24px; }
+    .destino-card-body h2 {
+      font-family: var(--font-titulo);
+      font-size: 1.3rem;
+      color: var(--azul-lago);
+      margin-bottom: 8px;
+    }
+    .destino-card-body p {
+      font-size: 0.88rem;
+      color: var(--gris-texto);
+      line-height: 1.6;
+      margin-bottom: 16px;
+    }
+    .destino-card-link {
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--naranja-ocaso);
+    }
+    .loading-msg { text-align: center; color: var(--gris-texto); padding: 40px; }
+    .lang-switcher-page { text-align: right; margin-bottom: 8px; }
+    .lang-switcher-page a { margin-left: 10px; font-size: 0.85rem; color: var(--azul-lago); }
+    .lang-switcher-page a.active { font-weight: 700; }
+  </style>
+<link rel="stylesheet" href="/js/vendor/leaflet/leaflet.css">
+<link rel="stylesheet" href="/css/mapa.css?v=cca18b7e64">
+  <!-- GetYourGuide Analytics -->
+  <script async defer src="https://widget.getyourguide.com/dist/pa.umd.production.min.js" data-gyg-partner-id="FCJ97KZ"></script>
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#1a3a5c">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <div class="header-inner">
+        <a href="/" class="logo"><span class="logo-todo">Todo</span><span class="logo-patagonia">Patagonia</span></a>
+        <nav class="main-nav">
+          <a href="/destinos.html" class="active">Destinos</a>
+          <a href="/actividades.html">Actividades</a>
+          <a href="/como-llegar.html">Cómo llegar</a>
+          <a href="/blog/">Blog</a>
+        </nav>
+        <div class="lang-switcher">
+          <a href="/destinos.html" class="active">ES</a>
+          <a href="/en/destinos.html">EN</a>
+          <a href="/pt/destinos.html">PT</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section class="destinos-hero">
+    <div class="container">
+      <h1>Destinos en la Patagonia</h1>
+      <p>Guías completas para planificar tu viaje a los lugares más extraordinarios del sur del mundo.</p>
+    </div>
+  </section>
+
+  <main class="destinos-main">
+    <div class="container">
+      <div class="destinos-grid" id="destinos-grid" data-estatico="1">
+        <a href="/destinos/el-calafate.html" class="destino-card">
+          <div class="destino-card-img"><img src="https://images.unsplash.com/photo-1729476266005-b14af8894f5e?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMTQ0NzI2fDB8MXxzZWFyY2h8MXx8RWwlMjBDYWxhZmF0ZSUyMFBlcml0byUyME1vcmVubyUyMGdsYWNpZXIlMjBQYXRhZ29uaWF8ZW58MXwwfHx8MTc5NTYzMDIxNHww&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" alt="El Calafate" loading="lazy" decoding="async"></div>
+          <div class="destino-card-body">
+            <h2>🧊 El Calafate</h2>
+            <p>La puerta de entrada al Glaciar Perito Moreno, uno de los glaciares más accesibles del mundo.</p>
+            <span class="destino-card-link">Ver guía de El Calafate →</span>
+          </div>
+        </a>
+        <a href="/destinos/bariloche.html" class="destino-card">
+          <div class="destino-card-img"><img src="https://images.unsplash.com/photo-1641907593402-e4141cdd2acb?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMTQ0NzI2fDB8MXxzZWFyY2h8M3x8QmFyaWxvY2hlJTIwbGFrZSUyMG1vdW50YWlucyUyMEFyZ2VudGluYSUyME5haHVlbCUyMEh1YXBpfGVufDF8MHx8fDE3OTU2MzAxNTF8MA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" alt="Bariloche" loading="lazy" decoding="async"></div>
+          <div class="destino-card-body">
+            <h2>🏔️ Bariloche</h2>
+            <p>Montañas, lagos y nieve. La capital de la Patagonia andina, perfecta todo el año.</p>
+            <span class="destino-card-link">Ver guía de Bariloche →</span>
+          </div>
+        </a>
+        <a href="/destinos/ushuaia.html" class="destino-card">
+          <div class="destino-card-img"><img src="https://images.unsplash.com/photo-1620145236362-e9cdd819bf6f?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMTQ0NzI2fDB8MXxzZWFyY2h8Mnx8VXNodWFpYSUyMFRpZXJyYSUyMGRlbCUyMEZ1ZWdvJTIwQXJnZW50aW5hJTIwZW5kJTIwb2YlMjB0aGUlMjB3b3JsZHxlbnwxfDB8fHwxNzk1NjMwMjc0fDA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" alt="Ushuaia" loading="lazy" decoding="async"></div>
+          <div class="destino-card-body">
+            <h2>🐧 Ushuaia</h2>
+            <p>Una de las ciudades más australes del mundo: Canal Beagle, bosques y pingüinos.</p>
+            <span class="destino-card-link">Ver guía de Ushuaia →</span>
+          </div>
+        </a>
+        <a href="/destinos/el-chalten.html" class="destino-card">
+          <div class="destino-card-img"><img src="https://images.unsplash.com/photo-1520641082665-df9ec00b0953?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMTQ0NzI2fDB8MXxzZWFyY2h8M3x8Rml0eiUyMFJveSUyMEVsJTIwQ2hhbHRlbiUyMHRyZWtraW5nJTIwUGF0YWdvbmlhfGVufDF8MHx8fDE3OTU2MzAzMzV8MA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" alt="El Chaltén" loading="lazy" decoding="async"></div>
+          <div class="destino-card-body">
+            <h2>⛰️ El Chaltén</h2>
+            <p>La capital nacional del trekking, con senderos al Fitz Roy y al Cerro Torre que salen del pueblo.</p>
+            <span class="destino-card-link">Ver guía de El Chaltén →</span>
+          </div>
+        </a>
+        <a href="/destinos/peninsula-valdes.html" class="destino-card">
+          <div class="destino-card-img"><img src="https://images.unsplash.com/photo-1634931407253-cc14c9320ee1?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMTQ0NzI2fDB8MXxzZWFyY2h8M3x8UGVuaW5zdWxhJTIwVmFsZGVzJTIwd2hhbGUlMjB3YXRjaGluZyUyMFBhdGFnb25pYSUyMEFyZ2VudGluYXxlbnwxfDB8fHwxNzk1NjMwNDAyfDA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" alt="Península Valdés" loading="lazy" decoding="async"></div>
+          <div class="destino-card-body">
+            <h2>🐋 Península Valdés</h2>
+            <p>Ballenas francas, orcas, pingüinos y lobos marinos. Patrimonio Natural de la Humanidad.</p>
+            <span class="destino-card-link">Ver guía de Península Valdés →</span>
+          </div>
+        </a>
+        <a href="/destinos/torres-del-paine.html" class="destino-card">
+          <div class="destino-card-img"><img src="https://images.unsplash.com/photo-1558517286-6b7b81953cb5?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMTQ0NzI2fDB8MXxzZWFyY2h8Mnx8VG9ycmVzJTIwZGVsJTIwUGFpbmUlMjBuYXRpb25hbCUyMHBhcmslMjBDaGlsZSUyMHRyZWtraW5nfGVufDF8MHx8fDE3OTU2MzA0NjZ8MA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" alt="Torres del Paine" loading="lazy" decoding="async"></div>
+          <div class="destino-card-body">
+            <h2>🗻 Torres del Paine</h2>
+            <p>Uno de los parques más famosos de Chile. Circuitos W y O entre cumbres, glaciares y pumas.</p>
+            <span class="destino-card-link">Ver guía de Torres del Paine →</span>
+          </div>
+        </a>
+        <a href="/destinos/puerto-madryn.html" class="destino-card">
+          <div class="destino-card-img"><img src="/img/destinos/puerto-madryn.jpg" alt="Puerto Madryn" loading="lazy" decoding="async"></div>
+          <div class="destino-card-body">
+            <h2>🌊 Puerto Madryn</h2>
+            <p>Ciudad frente al golfo Nuevo y base para Península Valdés, con ballenas desde la costa en temporada.</p>
+            <span class="destino-card-link">Ver guía de Puerto Madryn →</span>
+          </div>
+        </a>
+        <a href="/destinos/villa-la-angostura.html" class="destino-card">
+          <div class="destino-card-img"><img src="/img/destinos/villa-la-angostura.jpg" alt="Villa La Angostura" loading="lazy" decoding="async"></div>
+          <div class="destino-card-body">
+            <h2>🌳 Villa La Angostura</h2>
+            <p>Pueblo de montaña sobre el Nahuel Huapi, con el Bosque de Arrayanes y el Camino de los Siete Lagos.</p>
+            <span class="destino-card-link">Ver guía de Villa La Angostura →</span>
+          </div>
+        </a>
+        <a href="/destinos/puerto-natales.html" class="destino-card">
+          <div class="destino-card-img"><img src="/img/destinos/puerto-natales.jpg" alt="Puerto Natales" loading="lazy" decoding="async"></div>
+          <div class="destino-card-body">
+            <h2>⛰️ Puerto Natales</h2>
+            <p>Pueblo sobre el seno Última Esperanza y base para recorrer Torres del Paine.</p>
+            <span class="destino-card-link">Ver guía de Puerto Natales →</span>
+          </div>
+        </a>
+        <a href="/destinos/el-bolson.html" class="destino-card">
+          <div class="destino-card-img"><img src="/img/destinos/el-bolson.jpg" alt="El Bolsón" loading="lazy" decoding="async"></div>
+          <div class="destino-card-body">
+            <h2>🍓 El Bolsón</h2>
+            <p>Valle de montaña en la Comarca Andina, con ríos, trekking y su famosa Feria Regional.</p>
+            <span class="destino-card-link">Ver guía de El Bolsón →</span>
+          </div>
+        </a>
+        <a href="/destinos/esquel.html" class="destino-card">
+          <div class="destino-card-img"><img src="/img/destinos/esquel.jpg" alt="Esquel" loading="lazy" decoding="async"></div>
+          <div class="destino-card-body">
+            <h2>🚂 Esquel</h2>
+            <p>Ciudad cordillerana de Chubut, con La Trochita, el Parque Nacional Los Alerces y Trevelin.</p>
+            <span class="destino-card-link">Ver guía de Esquel →</span>
+          </div>
+        </a>
+        <a href="/destinos/puerto-rio-tranquilo.html" class="destino-card">
+          <div class="destino-card-img"><img src="/img/destinos/puerto-rio-tranquilo.jpg" alt="Puerto Río Tranquilo" loading="lazy" decoding="async"></div>
+          <div class="destino-card-body">
+            <h2>💎 Puerto Río Tranquilo</h2>
+            <p>Pueblo de la Carretera Austral, punto de partida a las Capillas de Mármol del lago General Carrera.</p>
+            <span class="destino-card-link">Ver guía de Puerto Río Tranquilo →</span>
+          </div>
+        </a>
+        <a href="/destinos/cueva-de-las-manos.html" class="destino-card">
+          <div class="destino-card-img"><img src="/img/destinos/cueva-de-las-manos.jpg" alt="Cueva de las Manos" loading="lazy" decoding="async"></div>
+          <div class="destino-card-body">
+            <h2>🖐️ Cueva de las Manos</h2>
+            <p>Arte rupestre de más de 9.000 años en el cañadón del río Pinturas, Patrimonio de la Humanidad.</p>
+            <span class="destino-card-link">Ver guía de Cueva de las Manos →</span>
+          </div>
+        </a>
+        <a href="/destinos/san-martin-de-los-andes.html" class="destino-card">
+          <div class="destino-card-img"><img src="/img/destinos/san-martin-de-los-andes.jpg" alt="San Martín de los Andes" loading="lazy" decoding="async"></div>
+          <div class="destino-card-body">
+            <h2>🌲 San Martín de los Andes</h2>
+            <p>Pueblo de montaña a orillas del lago Lácar y puerta de entrada al Parque Nacional Lanín.</p>
+            <span class="destino-card-link">Ver guía de San Martín de los Andes →</span>
+          </div>
+        </a>
+        <a href="/destinos/trevelin.html" class="destino-card">
+          <div class="destino-card-img"><img src="/img/destinos/trevelin.jpg" alt="Trevelin" loading="lazy" decoding="async"></div>
+          <div class="destino-card-body">
+            <h2>🌷 Trevelin</h2>
+            <p>Pueblo de raíz galesa cerca de Esquel, con casas de té, campos de tulipanes y las cascadas de Nant y Fall.</p>
+            <span class="destino-card-link">Ver guía de Trevelin →</span>
+          </div>
+        </a>
+        <a href="/destinos/punta-arenas.html" class="destino-card">
+          <div class="destino-card-img"><img src="/img/destinos/punta-arenas.jpg" alt="Punta Arenas" loading="lazy" decoding="async"></div>
+          <div class="destino-card-body">
+            <h2>🐧 Punta Arenas</h2>
+            <p>Ciudad portuaria frente al Estrecho de Magallanes, con pingüinos en Isla Magdalena y Seno Otway y acceso a Tierra del Fuego.</p>
+            <span class="destino-card-link">Ver guía de Punta Arenas →</span>
+          </div>
+        </a>
+      </div><details><summary>Créditos de fotos</summary><ul><li><a href="https://unsplash.com/@ventiviews">El Calafate — Venti Views</a></li><li><a href="https://unsplash.com/@paoalchapar">Bariloche — Daniela Paola Alchapar</a></li><li><a href="https://unsplash.com/@agusbusca">Ushuaia — Agus Buscaglia</a></li><li><a href="https://unsplash.com/@sandercrombach">El Chaltén — Sander Crombach</a></li><li><a href="https://unsplash.com/@ctarzi">Península Valdés — Cristian Tarzi</a></li><li><a href="https://unsplash.com/@snowscat">Torres del Paine — Snowscat</a></li><li><a href="https://commons.wikimedia.org/wiki/File:Costa_patag%C3%B3nica_del_Golfo_Nuevo_._-_panoramio_(1).jpg">Puerto Madryn — Horacio_Fernandez (CC BY 3.0)</a></li><li><a href="https://commons.wikimedia.org/wiki/File:Mirador_Bosque_de_Arrayanes,_Villa_La_Angostura.jpg">Villa La Angostura — Linguayscriptura (CC BY-SA 4.0)</a></li><li><a href="https://commons.wikimedia.org/wiki/File:Seno_Ultima_Esperanza.jpg">Puerto Natales — Guglielmo Celata (CC BY-SA 2.0)</a></li><li><a href="https://commons.wikimedia.org/wiki/File:Piltriquitron_desde_El_Bols%C3%B3n.jpg">El Bolsón — Gastón Cuello (CC BY-SA 3.0)</a></li><li><a href="https://commons.wikimedia.org/wiki/File:Lago_Futalaufque_Parque_Nacional_Los_Alerces_Argentina_-_panoramio_(2).jpg">Esquel — Hiroki Ogawa (CC BY 3.0)</a></li><li><a href="https://commons.wikimedia.org/wiki/File:Cuevas_de_M%C3%A1rmol_(Marble_Caves),_Patagonia,_Chile.jpg">Puerto Río Tranquilo — Wescottm (CC BY 4.0)</a></li><li><a href="https://commons.wikimedia.org/wiki/File:SantaCruz-CuevaManos-P2210651b.jpg">Cueva de las Manos — Mariano (Public domain)</a></li><li><a href="https://commons.wikimedia.org/wiki/File:Lago_L%C3%A1car_en_San_Martin_de_los_Andes_Argentina.JPG">San Martín de los Andes — Marco Antonio Correa Flores (CC BY-SA 4.0)</a></li><li><a href="https://commons.wikimedia.org/wiki/File:Campo_de_Tulipanes.jpg">Trevelin — Polarcito (CC BY-SA 4.0)</a></li><li><a href="https://commons.wikimedia.org/wiki/File:00_2521_Punta_Arenas_-_Chile.jpg">Punta Arenas — W. Bulach (CC BY-SA 4.0)</a></li></ul></details>
+    </div>
+  </main>
+
+  <section class="section mapa-destinos">
+    <div class="container">
+      <h2 class="section-title" style="text-align:center">Mapa de destinos</h2>
+      <p class="section-subtitle">Ubicá cada destino y calculá distancias. Tocá un punto para ver su guía.</p>
+      <div id="mapa-patagonia" role="region" aria-label="Mapa de destinos"></div>
+    </div>
+  </section>
+
+  <section class="section booking-cta">
+    <div class="container">
+      <div class="booking-box">
+        <h2>Encontrá tu alojamiento en la Patagonia</h2>
+        <p>Miles de opciones de alojamiento en toda la Patagonia</p>
+        <a href="https://www.booking.com/region/ar/patagonia.html?aid=101940420&label=tp-destinos&lang=es-ar"
+           target="_blank" rel="noopener sponsored" class="btn-booking">
+          Buscar hoteles en Booking.com
+        </a>
+        <p class="disclaimer">* Podés recibir una comisión si reservás a través de este link, sin costo adicional para vos.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <p>© 2026 TodoPatagonia.com · <a href="/afiliados.html">Aviso de afiliados</a> · <a href="/privacidad.html">Privacidad</a> · <a href="/contacto.html">Contacto</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    async function cargarDestinos() {
+      const grid = document.getElementById('destinos-grid');
+      try {
+        const resp = await fetch('/data/destinos.json');
+        if (!resp.ok) throw new Error('No se pudo cargar destinos.json');
+        const data = await resp.json();
+        const activos = data.activos || [];
+        if (!activos.length) {
+          grid.innerHTML = '<p class="loading-msg">No hay destinos disponibles aún.</p>';
+          return;
+        }
+        // Intentar cargar fotos de destination-photos.json
+        let fotos = {};
+        try {
+          const fResp = await fetch('/data/destinos-fotos.json', { cache: 'no-cache' });
+          if (fResp.ok) fotos = await fResp.json();
+        } catch(e) {}
+
+        grid.innerHTML = activos.map(d => {
+          // Buscar foto por nombre del destino
+          // Misma foto que la portada de la guía de cada destino
+          const foto = fotos[d.slug] ? Object.assign(fotos[d.slug], { alt: d.nombre }) : null;
+          const imgHtml = foto
+            ? `<img src="${foto.url}" alt="${d.nombre}" loading="lazy" decoding="async"><span class="emoji-fallback" style="opacity:0">${d.emoji}</span>`
+            : `<span class="emoji-fallback">${d.emoji}</span>`;
+
+          return `<a href="/destinos/${d.slug}.html" class="destino-card">
+            <div class="destino-card-img">${imgHtml}</div>
+            <div class="destino-card-body">
+              <h2>${d.emoji} ${d.nombre}</h2>
+              <p>${d.descripcion_es}</p>
+              <span class="destino-card-link">Ver guía completa →</span>
+            </div>
+          </a>`;
+        }).join('');
+        if (typeof mostrarCreditosFotos === "function") {
+          mostrarCreditosFotos(grid, activos.map(d => fotos[d.slug]).filter(Boolean));
+        }
+      } catch(e) {
+        grid.innerHTML = '<p class="loading-msg">Error cargando destinos. Intentá de nuevo.</p>';
+        console.error(e);
+      }
+    }
+    if (!document.getElementById('destinos-grid').dataset.estatico) cargarDestinos();
+  </script>
+  <script src="js/main.js?v=46dafe51a5"></script>
+<script src="/js/vendor/leaflet/leaflet.js"></script>
+<script src="/js/mapa-destinos.js?v=c17d4f1f57" defer></script>
+<script src="/js/affiliate-clicks.js?v=ae6257c929" defer></script>
+</body>
+</html>

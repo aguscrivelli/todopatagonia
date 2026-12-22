@@ -1,0 +1,212 @@
+destination: El Calafate
+updated: 2026-12-10
+
+=== es
+title: Fauna de El Calafate: qué animales ver, dónde y cuándo (guía 2026-2027)
+meta: Fauna de El Calafate: flamencos y aves en Laguna Nimez, cóndores, guanacos y ñandúes en la estepa, y fauna del Parque Nacional Los Glaciares, con entradas y consejos.
+excerpt: Dónde ver flamencos, cóndores, guanacos, zorros y aves acuáticas en El Calafate y el Parque Nacional Los Glaciares, cuándo es la mejor época y cuánto cuesta entrar a cada lugar.
+category: Fauna
+read_time: 9
+---
+<p class="article-updated"><strong>Datos actualizados en diciembre de 2026.</strong> Las tarifas del Parque Nacional Los Glaciares rigen desde el 1 de junio de 2026. Las fuentes están al final.</p>
+
+<h2>Una fauna de estepa, lago y bosque</h2>
+<p>El Calafate está entre la estepa patagónica y el lago Argentino, a las puertas del Parque Nacional Los Glaciares. Esa mezcla de ambientes hace que, en un mismo viaje, se vean aves acuáticas en las lagunas, grandes rapaces en los cerros, guanacos y ñandúes en la ruta, y aves de bosque en las zonas cercanas a los glaciares. No hace falta una excursión especial: buena parte de esta fauna aparece en los paseos habituales.</p>
+
+<h2>Dónde ver cada especie</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Especie</th><th>Dónde</th><th>Cuándo</th></tr></thead>
+<tbody>
+<tr><td>Flamenco austral</td><td>Laguna Nimez y costas bajas del lago Argentino</td><td>Más frecuente en primavera y verano</td></tr>
+<tr><td>Cisne de cuello negro, cauquenes, patos</td><td>Laguna Nimez, bahía Redonda</td><td>Todo el año, con más actividad de primavera a otoño</td></tr>
+<tr><td>Cóndor andino</td><td>Cerros y bardas alrededor del lago; Ruta 40</td><td>Todo el año, en días con viento y térmicas</td></tr>
+<tr><td>Guanaco y ñandú</td><td>Estepa, rutas 40 y 11, camino a El Chaltén</td><td>Todo el año</td></tr>
+<tr><td>Zorro gris y colorado</td><td>Estepa y bordes del parque nacional</td><td>Todo el año, sobre todo al amanecer y atardecer</td></tr>
+<tr><td>Pájaro carpintero gigante, cachaña</td><td>Bosques de lenga del parque nacional (zona del Perito Moreno)</td><td>Todo el año</td></tr>
+</tbody>
+</table></div>
+
+<h2>Reserva Laguna Nimez: aves a pasos del centro</h2>
+<p>Es una reserva municipal de unas 70 hectáreas sobre la costa del lago Argentino, a un kilómetro y medio del centro: se llega caminando desde la avenida del Libertador. Tiene un sendero autoguiado de alrededor de una hora y media, con miradores y carteles para identificar especies. Es una de las primeras reservas naturales municipales creadas en el país, en 1986.</p>
+<p>Entre las especies que se ven están el flamenco austral, el cisne de cuello negro, la bandurria, el cauquén común, distintas especies de patos y, en la estepa que la rodea, el gavilán ceniciento. Tiene una entrada municipal: consultá el valor vigente en el ingreso. Llevá binoculares; los flamencos suelen quedar a cierta distancia.</p>
+
+<h2>En la ruta: guanacos, ñandúes y cóndores</h2>
+<p>En cualquier traslado por la estepa vas a cruzarte guanacos y ñandúes, a veces sobre el asfalto. El camino a El Chaltén por la Ruta 40, el desvío al lago Viedma y la ruta 11 hacia el Perito Moreno son buenos lugares. Manejá con cuidado, sobre todo al amanecer y al atardecer, y nunca les des de comer.</p>
+<p>El cóndor andino se ve planeando sobre las bardas y los cerros que rodean el lago. Los días de viento, cuando hay corrientes de aire, son los mejores para verlo. En El Chaltén, los miradores de los Cóndores y de las Águilas, a pocos minutos del pueblo, deben su nombre a estas aves.</p>
+
+<h2>En el Parque Nacional Los Glaciares</h2>
+<p>Camino al Perito Moreno, la ruta 11 entra en el bosque de lengas y ñires, donde vive el pájaro carpintero gigante (el macho tiene la cabeza roja), la cachaña (una cotorra austral) y el chucao. En las pasarelas del glaciar es común ver zorros y aves rapaces. El huemul, ciervo andino en peligro de extinción, habita en zonas remotas del parque y es muy difícil de ver.</p>
+<p>La entrada al parque cuesta $50.000 para extranjeros, $25.000 para argentinos, $8.000 para residentes de Santa Cruz y $15.000 para estudiantes argentinos (pase diario, desde el 1 de junio de 2026). Más detalles en la <a href="/blog/glaciar-perito-moreno-guia-completa.html">guía del Perito Moreno</a>.</p>
+
+<h2>Excursiones con foco en la fauna</h2>
+<ul>
+<li><strong>Estancias:</strong> las visitas a estancias de la zona permiten ver fauna de estepa, esquila y trabajo rural.</li>
+<li><strong>Navegaciones por el lago Argentino:</strong> además de los glaciares, se ven aves acuáticas y cormoranes.</li>
+<li><strong>Avistaje de aves guiado:</strong> algunos guías locales ofrecen salidas de observación de aves en Laguna Nimez y alrededores.</li>
+</ul>
+<p>Podés comparar excursiones en <a href="https://www.getyourguide.com/el-calafate-l544/">GetYourGuide en El Calafate</a>.</p>
+
+<h2>Cuándo ir</h2>
+<p>La primavera y el verano (de octubre a marzo) tienen más actividad: aves en época reproductiva, flamencos en las lagunas y crías de guanaco. En otoño e invierno hay menos aves acuáticas, pero los guanacos, ñandúes, cóndores y zorros se ven todo el año. Los días largos del verano dan más horas de luz para salir temprano y al atardecer, los mejores momentos para la fauna.</p>
+
+<h2>Cómo observar sin molestar</h2>
+<ul>
+<li>Mantené la distancia y usá binoculares o teleobjetivo.</li>
+<li>No alimentes a los zorros ni a ningún animal: se acostumbran y terminan en la ruta.</li>
+<li>Quedate en los senderos, sobre todo en Laguna Nimez, donde hay nidos en el suelo.</li>
+<li>En la ruta, bajá la velocidad cuando veas guanacos: cruzan de golpe y en grupo.</li>
+</ul>
+
+<h2>Preguntas frecuentes</h2>
+<h3>¿Dónde se ven flamencos en El Calafate?</h3>
+<p>En la Reserva Laguna Nimez y en las costas bajas del lago Argentino, sobre todo en primavera y verano.</p>
+<h3>¿Se pueden ver cóndores?</h3>
+<p>Sí, sobrevolando los cerros alrededor del lago y en la ruta a El Chaltén, sobre todo los días de viento.</p>
+<h3>¿Hay pumas cerca de El Calafate?</h3>
+<p>Habitan en la región, pero son esquivos y muy difíciles de ver. Para buscarlos, las excursiones especializadas en Torres del Paine son la opción más concreta.</p>
+
+<h2>Dónde dormir</h2>
+<p>Si te interesa la fauna, buscá alojamiento cerca de la costa o de Laguna Nimez para salir caminando al amanecer. Mirá el <a href="https://www.booking.com/city/ar/el-calafate.html">alojamiento en El Calafate en Booking</a>.</p>
+
+<h3>Fuentes</h3>
+<p class="article-sources">Entradas al Parque Nacional Los Glaciares: <a href="https://www.argentina.gob.ar/parquesnacionales/losglaciares/tarifas" rel="nofollow noopener" target="_blank">Parques Nacionales</a> (desde el 1/6/2026). Reserva Laguna Nimez (superficie, sendero autoguiado, año de creación y especies): información municipal publicada por la agencia Télam y guías de observación de aves. Especies del parque: Administración de Parques Nacionales.</p>
+
+=== en
+title: El Calafate wildlife: what animals to see, where and when (2026-2027 guide)
+meta: El Calafate wildlife: flamingos and birds at Laguna Nimez, condors, guanacos and rheas on the steppe, and Los Glaciares National Park wildlife, with fees and tips.
+excerpt: Where to see flamingos, condors, guanacos, foxes and waterbirds in El Calafate and Los Glaciares National Park, the best season and what each place costs to enter.
+category: Wildlife
+read_time: 9
+---
+<p class="article-updated"><strong>Information updated in December 2026.</strong> Los Glaciares National Park fees apply from June 1, 2026. Sources are listed at the end.</p>
+
+<h2>Steppe, lake and forest wildlife</h2>
+<p>El Calafate sits between the Patagonian steppe and Lake Argentino, at the gateway to Los Glaciares National Park. That mix of habitats means that on one trip you can see waterbirds in the lagoons, large raptors over the hills, guanacos and rheas along the road, and forest birds near the glaciers. You do not need a special tour: much of this wildlife appears on ordinary outings.</p>
+
+<h2>Where to see each species</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Species</th><th>Where</th><th>When</th></tr></thead>
+<tbody>
+<tr><td>Chilean flamingo</td><td>Laguna Nimez and the shallow shores of Lake Argentino</td><td>Most frequent in spring and summer</td></tr>
+<tr><td>Black-necked swan, upland geese, ducks</td><td>Laguna Nimez, Bahía Redonda</td><td>All year, most active spring to autumn</td></tr>
+<tr><td>Andean condor</td><td>Hills and cliffs around the lake; Route 40</td><td>All year, on windy days with thermals</td></tr>
+<tr><td>Guanaco and lesser rhea</td><td>Steppe, routes 40 and 11, road to El Chaltén</td><td>All year</td></tr>
+<tr><td>Grey and red fox</td><td>Steppe and park edges</td><td>All year, especially at dawn and dusk</td></tr>
+<tr><td>Magellanic woodpecker, austral parakeet</td><td>Lenga forests in the national park (Perito Moreno area)</td><td>All year</td></tr>
+</tbody>
+</table></div>
+
+<h2>Laguna Nimez Reserve: birds a short walk from downtown</h2>
+<p>A municipal reserve of about 70 hectares on the shore of Lake Argentino, a kilometer and a half from downtown: you can walk there from Avenida del Libertador. It has a self-guided trail of about an hour and a half, with viewpoints and signs to identify species. Created in 1986, it is one of the country's earliest municipal nature reserves.</p>
+<p>Species include the Chilean flamingo, black-necked swan, black-faced ibis, upland goose, several ducks and, on the surrounding steppe, the cinereous harrier. There is a municipal entry fee: check the current rate at the gate. Bring binoculars; flamingos are often some distance away.</p>
+
+<h2>On the road: guanacos, rheas and condors</h2>
+<p>On any drive across the steppe you will meet guanacos and rheas, sometimes on the asphalt. Route 40 to El Chaltén, the Lake Viedma turn-off and route 11 toward Perito Moreno are good spots. Drive carefully, especially at dawn and dusk, and never feed them.</p>
+<p>Andean condors glide over the cliffs and hills around the lake. Windy days, when there are updrafts, are the best for spotting them. In El Chaltén, the Cóndores and Águilas viewpoints, a few minutes from town, are named after these birds.</p>
+
+<h2>In Los Glaciares National Park</h2>
+<p>On the way to Perito Moreno, route 11 enters lenga and ñire forest, home to the Magellanic woodpecker (the male has a red head), the austral parakeet and the chucao tapaculo. Foxes and raptors are common around the glacier walkways. The huemul, an endangered Andean deer, lives in remote parts of the park and is very hard to see.</p>
+<p>Park entry costs ARS 50,000 for foreign visitors (day pass, since June 1, 2026). More in our <a href="/en/blog/glaciar-perito-moreno-guia-completa.html">Perito Moreno guide</a>.</p>
+
+<h2>Wildlife-focused outings</h2>
+<ul>
+<li><strong>Estancias:</strong> visits to local ranches show steppe wildlife, sheep shearing and rural work.</li>
+<li><strong>Lake Argentino cruises:</strong> besides the glaciers, you see waterbirds and cormorants.</li>
+<li><strong>Guided birdwatching:</strong> some local guides offer birding outings at Laguna Nimez and nearby.</li>
+</ul>
+<p>Compare tours on <a href="https://www.getyourguide.com/el-calafate-l544/">GetYourGuide in El Calafate</a>.</p>
+
+<h2>When to go</h2>
+<p>Spring and summer (October to March) are the most active: birds are breeding, flamingos are on the lagoons and guanaco young appear. In autumn and winter there are fewer waterbirds, but guanacos, rheas, condors and foxes can be seen all year. Long summer days give more light for early starts and evenings, the best times for wildlife.</p>
+
+<h2>Watching without disturbing</h2>
+<ul>
+<li>Keep your distance and use binoculars or a telephoto lens.</li>
+<li>Do not feed foxes or any animal: they get used to it and end up on the road.</li>
+<li>Stay on trails, especially at Laguna Nimez, where some birds nest on the ground.</li>
+<li>On the road, slow down when you see guanacos: they cross suddenly and in groups.</li>
+</ul>
+
+<h2>Frequently asked questions</h2>
+<h3>Where can I see flamingos in El Calafate?</h3>
+<p>At Laguna Nimez Reserve and on the shallow shores of Lake Argentino, mainly in spring and summer.</p>
+<h3>Can I see condors?</h3>
+<p>Yes, soaring over the hills around the lake and along the road to El Chaltén, especially on windy days.</p>
+<h3>Are there pumas near El Calafate?</h3>
+<p>They live in the region but are elusive and very hard to see. Specialized tours in Torres del Paine are the most realistic option.</p>
+
+<h2>Where to stay</h2>
+<p>If wildlife is your focus, stay near the shore or Laguna Nimez so you can walk out at dawn. See <a href="https://www.booking.com/city/ar/el-calafate.html">accommodation in El Calafate on Booking</a>.</p>
+
+<h3>Sources</h3>
+<p class="article-sources">Los Glaciares National Park fees: <a href="https://www.argentina.gob.ar/parquesnacionales/losglaciares/tarifas" rel="nofollow noopener" target="_blank">National Parks</a> (from June 1, 2026). Laguna Nimez Reserve (area, self-guided trail, year created and species): municipal information reported by the Télam agency and birding guides. Park species: National Parks Administration.</p>
+
+=== pt
+title: Fauna de El Calafate: que animais ver, onde e quando (guia 2026-2027)
+meta: Fauna de El Calafate: flamingos e aves na Laguna Nimez, condores, guanacos e emas na estepe, e fauna do Parque Nacional Los Glaciares, com entradas e dicas.
+excerpt: Onde ver flamingos, condores, guanacos, raposas e aves aquáticas em El Calafate e no Parque Nacional Los Glaciares, a melhor época e quanto custa entrar em cada lugar.
+category: Fauna
+read_time: 9
+---
+<p class="article-updated"><strong>Informações atualizadas em dezembro de 2026.</strong> As tarifas do Parque Nacional Los Glaciares valem desde 1º de junho de 2026. As fontes estão no final.</p>
+
+<h2>Uma fauna de estepe, lago e bosque</h2>
+<p>El Calafate fica entre a estepe patagônica e o lago Argentino, na entrada do Parque Nacional Los Glaciares. Essa mistura de ambientes faz com que, numa mesma viagem, se vejam aves aquáticas nas lagoas, grandes rapinantes nos morros, guanacos e emas na estrada, e aves de bosque perto dos glaciares. Não é preciso um passeio especial: boa parte dessa fauna aparece nos passeios de sempre.</p>
+
+<h2>Onde ver cada espécie</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Espécie</th><th>Onde</th><th>Quando</th></tr></thead>
+<tbody>
+<tr><td>Flamingo-chileno</td><td>Laguna Nimez e margens rasas do lago Argentino</td><td>Mais frequente na primavera e no verão</td></tr>
+<tr><td>Cisne-de-pescoço-preto, gansos, patos</td><td>Laguna Nimez, bahía Redonda</td><td>O ano todo, mais ativos da primavera ao outono</td></tr>
+<tr><td>Condor-andino</td><td>Morros e falésias ao redor do lago; Rota 40</td><td>O ano todo, em dias de vento e correntes térmicas</td></tr>
+<tr><td>Guanaco e ema</td><td>Estepe, rotas 40 e 11, caminho a El Chaltén</td><td>O ano todo</td></tr>
+<tr><td>Raposa-cinzenta e raposa-vermelha</td><td>Estepe e bordas do parque</td><td>O ano todo, sobretudo ao amanhecer e entardecer</td></tr>
+<tr><td>Pica-pau-gigante, periquito-austral</td><td>Bosques de lenga do parque nacional (área do Perito Moreno)</td><td>O ano todo</td></tr>
+</tbody>
+</table></div>
+
+<h2>Reserva Laguna Nimez: aves a poucos passos do centro</h2>
+<p>É uma reserva municipal de cerca de 70 hectares na margem do lago Argentino, a um quilômetro e meio do centro: dá para ir a pé desde a avenida del Libertador. Tem uma trilha autoguiada de cerca de uma hora e meia, com mirantes e placas para identificar as espécies. Criada em 1986, é uma das primeiras reservas naturais municipais do país.</p>
+<p>Entre as espécies estão o flamingo-chileno, o cisne-de-pescoço-preto, a curicaca, o ganso-de-magalhães, vários patos e, na estepe ao redor, o gavião-cinza. Há uma entrada municipal: confira o valor vigente na entrada. Leve binóculos; os flamingos costumam ficar a certa distância.</p>
+
+<h2>Na estrada: guanacos, emas e condores</h2>
+<p>Em qualquer trajeto pela estepe você vai cruzar com guanacos e emas, às vezes no asfalto. A Rota 40 até El Chaltén, o desvio ao lago Viedma e a rota 11 rumo ao Perito Moreno são bons lugares. Dirija com cuidado, sobretudo ao amanhecer e ao entardecer, e nunca dê comida a eles.</p>
+<p>O condor-andino plana sobre as falésias e os morros ao redor do lago. Os dias de vento, quando há correntes ascendentes, são os melhores para vê-lo. Em El Chaltén, os mirantes de los Cóndores e de las Águilas, a poucos minutos da cidade, devem o nome a essas aves.</p>
+
+<h2>No Parque Nacional Los Glaciares</h2>
+<p>A caminho do Perito Moreno, a rota 11 entra no bosque de lengas e ñires, onde vivem o pica-pau-gigante (o macho tem a cabeça vermelha), o periquito-austral e o chucao. Nas passarelas do glaciar é comum ver raposas e aves de rapina. O huemul, cervo andino em perigo de extinção, vive em áreas remotas do parque e é muito difícil de ver.</p>
+<p>A entrada do parque custa ARS 50.000 para estrangeiros (passe diário, desde 1º de junho de 2026). Mais detalhes no <a href="/pt/blog/glaciar-perito-moreno-guia-completa.html">guia do Perito Moreno</a>.</p>
+
+<h2>Passeios com foco na fauna</h2>
+<ul>
+<li><strong>Estâncias:</strong> as visitas a estâncias da região mostram a fauna da estepe, a tosquia e o trabalho rural.</li>
+<li><strong>Navegações pelo lago Argentino:</strong> além dos glaciares, veem-se aves aquáticas e cormorões.</li>
+<li><strong>Observação de aves guiada:</strong> alguns guias locais oferecem saídas de observação na Laguna Nimez e arredores.</li>
+</ul>
+<p>Compare passeios no <a href="https://www.getyourguide.com/el-calafate-l544/">GetYourGuide em El Calafate</a>.</p>
+
+<h2>Quando ir</h2>
+<p>A primavera e o verão (de outubro a março) têm mais atividade: aves em época de reprodução, flamingos nas lagoas e filhotes de guanaco. No outono e no inverno há menos aves aquáticas, mas guanacos, emas, condores e raposas são vistos o ano todo. Os dias longos do verão dão mais horas de luz para sair cedo e no fim da tarde, os melhores momentos para a fauna.</p>
+
+<h2>Como observar sem incomodar</h2>
+<ul>
+<li>Mantenha distância e use binóculos ou teleobjetiva.</li>
+<li>Não alimente raposas nem nenhum animal: eles se acostumam e acabam na estrada.</li>
+<li>Fique nas trilhas, sobretudo na Laguna Nimez, onde há ninhos no chão.</li>
+<li>Na estrada, reduza a velocidade ao ver guanacos: eles cruzam de repente e em grupo.</li>
+</ul>
+
+<h2>Perguntas frequentes</h2>
+<h3>Onde se veem flamingos em El Calafate?</h3>
+<p>Na Reserva Laguna Nimez e nas margens rasas do lago Argentino, principalmente na primavera e no verão.</p>
+<h3>Dá para ver condores?</h3>
+<p>Sim, sobrevoando os morros ao redor do lago e na estrada para El Chaltén, sobretudo em dias de vento.</p>
+<h3>Há pumas perto de El Calafate?</h3>
+<p>Eles vivem na região, mas são esquivos e muito difíceis de ver. Os passeios especializados em Torres del Paine são a opção mais concreta.</p>
+
+<h2>Onde ficar</h2>
+<p>Se o foco é a fauna, procure hospedagem perto da orla ou da Laguna Nimez para sair a pé ao amanhecer. Veja as <a href="https://www.booking.com/city/ar/el-calafate.html">hospedagens em El Calafate no Booking</a>.</p>
+
+<h3>Fontes</h3>
+<p class="article-sources">Entradas do Parque Nacional Los Glaciares: <a href="https://www.argentina.gob.ar/parquesnacionales/losglaciares/tarifas" rel="nofollow noopener" target="_blank">Parques Nacionais</a> (desde 1º/6/2026). Reserva Laguna Nimez (área, trilha autoguiada, ano de criação e espécies): informações municipais divulgadas pela agência Télam e guias de observação de aves. Espécies do parque: Administração de Parques Nacionais.</p>
