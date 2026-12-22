@@ -1,0 +1,51 @@
+name: Preparar la rama de entrega sin conectar producción
+
+on:
+  push:
+    branches: [check/todopatagonia-http]
+    paths:
+      - '.github/workflows/hostinger-release-seed.yml'
+
+permissions:
+  contents: write
+
+jobs:
+  preparar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: aecdab166093f6cd97ef2731b78b487eff454ab5
+          persist-credentials: false
+
+      - name: Generar el sitio desde el commit vigente de main
+        shell: bash
+        run: python3 scripts/preparar_publicacion.py
+
+      - uses: actions/checkout@v4
+        with:
+          ref: 7a729bc9fc1831197bfdb2b5cbf8708669d01668
+          path: packager
+          persist-credentials: false
+
+      - name: Crear la primera entrega sin contactar Hostinger
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          target="refs/heads/release/hostinger"
+          remote="https://github.com/${GITHUB_REPOSITORY}.git"
+          [[ -z "$(git ls-remote --heads "$remote" "$target")" ]]
+          test "$(git ls-remote --heads "$remote" refs/heads/main | cut -f1)" = "aecdab166093f6cd97ef2731b78b487eff454ab5"
+          dest="$(mktemp -d)"
+          trap 'rm -rf -- "$dest"' EXIT
+          python3 packager/scripts/empaquetar_hostinger_git.py _public "$dest" "aecdab166093f6cd97ef2731b78b487eff454ab5"
+          git -C "$dest" init -q -b release/hostinger
+          git -C "$dest" config user.name "TodoPatagonia Bot"
+          git -C "$dest" config user.email "bot@todopatagonia.com"
+          git -C "$dest" add --all
+          git -C "$dest" commit -qm "Primera entrega de TodoPatagonia desde aecdab166093f6cd97ef2731b78b487eff454ab5"
+          gh auth setup-git --hostname github.com
+          git -C "$dest" push "$remote" "HEAD:$target"
