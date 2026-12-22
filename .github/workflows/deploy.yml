@@ -2,7 +2,7 @@ name: Deploy a Hostinger
 
 on:
   push:
-    branches: [main]
+    branches: ['fix/hostinger-ftps-explicito']
   workflow_dispatch:
     inputs:
       dry_run:
@@ -14,7 +14,7 @@ on:
     - cron: '7 9 * * 1'
 
 concurrency:
-  group: publicacion-hostinger
+  group: prueba-ftps-todopatagonia-pr12
   cancel-in-progress: false
 
 jobs:
@@ -31,10 +31,21 @@ jobs:
       - name: Preparar sitio público
         run: python3 scripts/preparar_publicacion.py
 
+      - name: Verificar que el dominio lleva al servidor del panel
+        run: |
+          python3 - <<'PY'
+          import socket
+          addresses = {result[4][0] for result in socket.getaddrinfo("todopatagonia.com", 21, socket.AF_INET)}
+          if addresses != {"82.112.247.126"}:
+              raise SystemExit("El dominio no resuelve únicamente a la IP IPv4 informada por hPanel")
+          print("Destino IPv4 coincide con hPanel")
+          PY
+
       - name: Deploy vía FTPS explícito a Hostinger
         uses: SamKirkland/FTP-Deploy-Action@v4.3.5
         with:
-          server: ${{ secrets.FTP_HOST }}
+          server: todopatagonia.com
+          port: 21
           username: ${{ secrets.FTP_USERNAME }}
           password: ${{ secrets.FTP_PASSWORD }}
           protocol: ftps
