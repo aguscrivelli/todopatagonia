@@ -1,0 +1,78 @@
+name: TodoPatagonia · verificar autodespliegue desde Actions
+
+on:
+  push:
+    branches: [check/todopatagonia-http]
+    paths:
+      - '.github/workflows/todopatagonia-actions-delivery.yml'
+
+permissions:
+  contents: write
+
+jobs:
+  verificar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 7
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 40a1807936900a4166d1ddf45a8db41aab2fd863
+          persist-credentials: false
+
+      - name: Cambiar exclusivamente el texto en la subcarpeta de prueba
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          remote="https://github.com/${GITHUB_REPOSITORY}.git"
+          target="refs/heads/test/hostinger-git-build"
+          test "$(git ls-remote --heads "$remote" "$target" | cut -f1)" = "40a1807936900a4166d1ddf45a8db41aab2fd863"
+          python3 - <<'PY'
+          from pathlib import Path
+          p = Path('prueba-hostinger/index.html')
+          s = p.read_text()
+          assert s.count('TP-GIT-AUTO-20261222') == 1 and 'noindex, nofollow' in s
+          p.write_text(s.replace('TP-GIT-AUTO-20261222', 'TP-GIT-ACTIONS-20261222'))
+          PY
+          git config user.name "TodoPatagonia Bot"
+          git config user.email "bot@todopatagonia.com"
+          git add -- prueba-hostinger/index.html
+          test "$(git diff --cached --name-only)" = "prueba-hostinger/index.html"
+          git commit -qm "Probar entrega desde Actions sólo en la subcarpeta de prueba"
+          gh auth setup-git --hostname github.com
+          git push "$remote" "HEAD:$target"
+          echo "Commit de prueba: $(git rev-parse HEAD)"
+
+      - name: Verificar por HTTPS la portada y el marcador sin caché
+        run: |
+          python3 - <<'PY'
+          from urllib.request import Request, urlopen
+          from urllib.error import URLError
+          from urllib.parse import urlsplit
+          import time
+          base = 'https://todopatagonia.com'
+          marker = b'TP-GIT-ACTIONS-20261222'
+          checks = [
+              ('portada', '/', lambda b: b'TodoPatagonia' in b and b'Prueba Git de TodoPatagonia' not in b),
+              ('prueba', '/prueba-git-tp-20261222/index.html', lambda b: marker in b and b'noindex, nofollow' in b),
+          ]
+          for n in range(12):
+              ok = []
+              for name, path, valid in checks:
+                  try:
+                      req = Request(f'{base}{path}?check={time.time_ns()}', headers={'Cache-Control':'no-cache', 'User-Agent':'Mozilla/5.0'})
+                      with urlopen(req, timeout=10) as response:
+                          good = response.status == 200 and urlsplit(response.url).netloc in ('todopatagonia.com','www.todopatagonia.com') and valid(response.read())
+                          print(f'{name}: HTTP {response.status}; contenido esperado: {good}', flush=True)
+                          ok.append(good)
+                  except (OSError, URLError) as e:
+                      print(f'{name}: {e}', flush=True)
+                      ok.append(False)
+              if all(ok):
+                  break
+              if n < 11:
+                  time.sleep(6)
+          else:
+              raise SystemExit('No se verificó la actualización desde GitHub Actions')
+          PY
