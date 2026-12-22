@@ -2,7 +2,7 @@ name: Deploy a Hostinger
 
 on:
   push:
-    branches: ['fix/hostinger-ftps-explicito']
+    branches: [main]
   workflow_dispatch:
     inputs:
       dry_run:
@@ -14,7 +14,7 @@ on:
     - cron: '7 9 * * 1'
 
 concurrency:
-  group: prueba-ftps-todopatagonia-pr12
+  group: publicacion-hostinger
   cancel-in-progress: false
 
 jobs:
@@ -31,26 +31,10 @@ jobs:
       - name: Preparar sitio público
         run: python3 scripts/preparar_publicacion.py
 
-      - name: Cotejar nombre e IP del servidor antes de autenticar
-        run: |
-          python3 - <<'PY'
-          import ftplib, socket, ssl
-          host = 'br-asc-web1601.main-hosting.eu'
-          addresses = {row[4][0] for row in socket.getaddrinfo(host, 21, type=socket.SOCK_STREAM)}
-          if addresses != {'82.112.247.126'}:
-              raise SystemExit("El nombre del servidor no coincide con la IP de hPanel: " + ", ".join(sorted(addresses)))
-          with ftplib.FTP_TLS(context=ssl.create_default_context(), timeout=15) as ftp:
-              ftp.connect(host, 21)
-              ftp.auth()
-              print("TLS estricto verificado para " + host)
-              ftp.quit()
-          PY
-
       - name: Deploy vía FTPS explícito a Hostinger
         uses: SamKirkland/FTP-Deploy-Action@v4.3.5
         with:
-          server: br-asc-web1601.main-hosting.eu
-          port: 21
+          server: ${{ secrets.FTP_HOST }}
           username: ${{ secrets.FTP_USERNAME }}
           password: ${{ secrets.FTP_PASSWORD }}
           protocol: ftps
