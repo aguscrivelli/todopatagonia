@@ -2,7 +2,7 @@ name: Deploy a Hostinger
 
 on:
   push:
-    branches: [main]
+    branches: ['fix/hostinger-ftps-explicito']
   workflow_dispatch:
     inputs:
       dry_run:
@@ -14,43 +14,31 @@ on:
     - cron: '7 9 * * 1'
 
 concurrency:
-  group: publicacion-hostinger
+  group: prueba-ftps-todopatagonia-pr12
   cancel-in-progress: false
 
+permissions: {}
+
 jobs:
-  deploy:
+  verificar:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout código
-        uses: actions/checkout@v4
-        with:
-          # Siempre la última versión de main: si otro workflow (blog, destinos) subió páginas
-          # mientras este esperaba turno, no hay que publicar una copia vieja que las borre del servidor.
-          ref: main
-
-      - name: Preparar sitio público
-        run: python3 scripts/preparar_publicacion.py
-
-      - name: Deploy vía FTPS explícito a Hostinger
-        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
-        with:
-          server: ${{ secrets.FTP_HOST }}
-          username: ${{ secrets.FTP_USERNAME }}
-          password: ${{ secrets.FTP_PASSWORD }}
-          protocol: ftps
-          security: strict
-          dry-run: ${{ github.ref != 'refs/heads/main' || (github.event_name == 'workflow_dispatch' && inputs.dry_run) }}
-          server-dir: /public_html/
-          local-dir: ./_public/
-          exclude: |
-            **/.git*
-            **/.git*/**
-            **/node_modules/**
-            .github/**
-            README.md
-            scripts/**
-
-      - name: Avisar a los buscadores (IndexNow)
-        if: ${{ github.ref == 'refs/heads/main' && (github.event_name != 'workflow_dispatch' || !inputs.dry_run) }}
-        continue-on-error: true
-        run: python3 scripts/indexnow.py
+      - name: Verificar certificado FTP sin credenciales
+        run: |
+          python3 - <<'PY'
+          import ftplib, socket, ssl
+          ip = '82.112.247.126'
+          for name in ('innov.ar', 'br-asc-web1601.main-hosting.eu'):
+              try:
+                  print(f'DNS {name}: {sorted({row[4][0] for row in socket.getaddrinfo(name, 21, type=socket.SOCK_STREAM)})}', flush=True)
+              except OSError as error:
+                  print(f'DNS {name}: {error}', flush=True)
+              try:
+                  with ftplib.FTP_TLS(context=ssl.create_default_context(), timeout=12) as ftp:
+                      ftp.connect(ip, 21)
+                      ftp.host = name
+                      ftp.auth()
+                      print(f'TLS estricto validado para {name} en {ip}', flush=True)
+              except (OSError, ftplib.error_proto, ftplib.error_reply, ftplib.error_temp, ftplib.error_perm, EOFError) as error:
+                  print(f'TLS estricto falló para {name} en {ip}: {error}', flush=True)
+          PY
