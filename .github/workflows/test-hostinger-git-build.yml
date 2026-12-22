@@ -1,0 +1,55 @@
+name: TodoPatagonia · validar candidato para Git de Hostinger
+
+on:
+  push:
+    branches: [test/hostinger-git-build]
+    paths:
+      - '.github/workflows/test-hostinger-git-build.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  verificar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Generar el mismo sitio que publica producción
+        run: python3 scripts/preparar_publicacion.py
+
+      - name: Comprobar el árbol generado sin publicar
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import hashlib
+          from collections import Counter
+
+          public = Path('_public')
+          files = sorted(p for p in public.rglob('*') if p.is_file())
+          assert files, 'No se generaron archivos'
+          for name in ('index.html', 'en/index.html', 'pt/index.html', 'js/affiliate-clicks.js'):
+              assert (public / name).is_file(), f'Falta {name}'
+          for name in ('index.html', 'en/index.html', 'pt/index.html'):
+              data = (public / name).read_bytes()
+              assert b'/js/affiliate-clicks.js' in data, f'{name} no contiene el archivo de medición'
+              assert b'https://todopatagonia.com' in data, f'{name} no conserva el dominio canónico'
+          excluded = {'.git', '.github', 'scripts', 'instagram', 'node_modules', '_public'}
+          digest = hashlib.sha256()
+          extensions = Counter()
+          total = 0
+          for path in files:
+              rel = path.relative_to(public)
+              assert not path.is_symlink() and not excluded.intersection(rel.parts), f'Archivo no publicable: {rel}'
+              assert not any(part.startswith('.env') for part in rel.parts), f'Archivo de configuración local: {rel}'
+              data = path.read_bytes()
+              digest.update(str(rel).encode() + bytes([0]) + hashlib.sha256(data).digest())
+              extensions[path.suffix.casefold() or '(sin extensión)'] += 1
+              total += len(data)
+          print(f'Archivos: {len(files)}; bytes: {total}; HTML: {extensions[".html"]}')
+          print('Raíces:', ', '.join(sorted({p.relative_to(public).parts[0] for p in files})))
+          print(f'Huella del árbol: sha256:{digest.hexdigest()}')
+          PY
