@@ -1,0 +1,400 @@
+destination: Villa La Angostura
+image: https://todopatagonia.com/img/destinos/villa-la-angostura.jpg
+image_author: Linguayscriptura (CC BY-SA 4.0)
+image_source: https://commons.wikimedia.org/wiki/File:Mirador_Bosque_de_Arrayanes,_Villa_La_Angostura.jpg
+emoji: 🌳
+date: 2026-12-24
+updated: 2026-12-24
+
+=== es
+title: Qué hacer en Villa La Angostura: Bosque de Arrayanes, Cerro Bayo y 8 planes con precios
+meta: Qué hacer en Villa La Angostura: Bosque de Arrayanes a pie, en bici o en catamarán, horarios del sendero, entradas, Cerro Bayo, Isla Victoria y miradores.
+excerpt: Villa La Angostura da para tres o cuatro días de bosque, lago y montaña. Te contamos qué hacer, cuánto cuesta el catamarán al Bosque de Arrayanes, hasta qué hora se puede entrar al sendero y cómo armar los días.
+category: Destinos
+read_time: 9
+---
+<p class="article-updated"><strong>Datos actualizados en diciembre de 2026.</strong> Tarifas, horarios y senderos verificados con Parques Nacionales, la Secretaría de Turismo de Villa La Angostura y los operadores. Los precios en pesos cambian seguido: confirmalos antes de ir. Las fuentes están al final.</p>
+
+<h2>¿Qué hacer en Villa La Angostura?</h2>
+<p>Villa La Angostura es un pueblo de montaña sobre la costa norte del lago Nahuel Huapi, a 83 km de Bariloche (alrededor de una hora y media por ruta). Es más tranquilo que Bariloche, está rodeado de bosque andino y es la puerta del Parque Nacional Los Arrayanes, el único del país creado para proteger un bosque de arrayanes. También es una de las paradas del <a href="/blog/camino-de-los-siete-lagos.html">Camino de los Siete Lagos</a>.</p>
+<p>En verano el plan es bosque, lago y senderos; en invierno, esquí en el Cerro Bayo. Abajo tenés los mejores planes, con precios y horarios vigentes, y al final una propuesta para organizar dos o tres días.</p>
+
+<h2>1. Bosque de Arrayanes: a pie, en bici o en catamarán</h2>
+<p>Es la excursión obligada. El bosque está en la punta sur de la península de Quetrihué, dentro del Parque Nacional Los Arrayanes, y al final del recorrido una pasarela de madera atraviesa los arrayanes de troncos color canela. Hay tres formas de llegar.</p>
+<p><strong>A pie:</strong> el sendero arranca en el istmo de Quetrihué, junto al muelle de Bahía Brava, a pocos minutos del centro. Son unos 12 km por tramo, con alrededor de 113 m de desnivel y dificultad media. Se tarda unas tres horas de ida, según el ritmo y las paradas. El único estacionamiento está en el istmo, entre las bahías Mansa y Brava.</p>
+<p><strong>En bici:</strong> el mismo sendero está habilitado para bicicletas. Lleva unas dos horas de ida, tiene subidas, piedras y raíces, y el primer kilómetro es el más exigente. El casco es obligatorio y el peatón tiene prioridad. En septiembre de 2026, el alquiler rondaba los $30.000 el día completo y $15.000 el medio día, con casco y candado.</p>
+<p><strong>En catamarán:</strong> el Catamarán Futaleufú, de Greenleaf Turismo, sale de Bahía Mansa y cruza en unos 45 minutos hasta Puerto Quetrihué, junto al bosque. La excursión dura unas dos horas y media, con caminata guiada. La combinación más popular es ir caminando o en bici y volver en barco: el pasaje de vuelta se compra antes de empezar el sendero.</p>
+
+<div class="table-wrap"><table>
+<thead><tr><th>Catamarán al Bosque de Arrayanes (Greenleaf)</th><th>Dato</th></tr></thead>
+<tbody>
+<tr><td>Ida y vuelta</td><td>$75.000 (adultos, chicos de 4 a 12 y jubilados)</td></tr>
+<tr><td>Solo ida o solo vuelta</td><td>$60.000</td></tr>
+<tr><td>Menores de 3 años</td><td>Sin cargo</td></tr>
+<tr><td>Salidas desde Bahía Mansa</td><td>11:30 y 15:00 (con mínimo de pasajeros)</td></tr>
+<tr><td>Regreso desde el bosque</td><td>16:30</td></tr>
+<tr><td>Tasa de embarque</td><td>Incluida</td></tr>
+<tr><td>Entrada al parque</td><td>No incluida (se paga aparte)</td></tr>
+</tbody>
+</table></div>
+
+<h3>Hasta qué hora se puede entrar al sendero</h3>
+<p>Parques Nacionales fija un horario máximo de ingreso al sendero, distinto según cómo vuelvas. Es la hora límite para empezar a caminar o pedalear, no la de salida del barco.</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Modalidad</th><th>Verano (1/11 al 15/3)</th><th>Invierno (16/3 al 31/10)</th></tr></thead>
+<tbody>
+<tr><td>A pie, ida y vuelta</td><td>hasta las 14:00</td><td>hasta las 11:00</td></tr>
+<tr><td>A pie de ida, vuelta en barco</td><td>hasta las 15:00</td><td>hasta las 12:00</td></tr>
+<tr><td>En bici, ida y vuelta</td><td>hasta las 15:00</td><td>hasta las 12:00</td></tr>
+<tr><td>En bici de ida, vuelta en barco</td><td>hasta las 16:00</td><td>hasta las 13:00</td></tr>
+</tbody>
+</table></div>
+
+<h3>Cuánto cuesta la entrada al Parque Nacional Los Arrayanes</h3>
+<p>La entrada se paga aparte, tanto si vas por el sendero como en catamarán. Se puede comprar en línea en el sistema de venta de Parques Nacionales. Valores vigentes desde el 1 de junio de 2026:</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Categoría</th><th>Entrada</th></tr></thead>
+<tbody>
+<tr><td>General (extranjeros)</td><td>$35.000</td></tr>
+<tr><td>Residentes argentinos</td><td>$15.000</td></tr>
+<tr><td>Estudiantes en la Argentina</td><td>$12.000</td></tr>
+<tr><td>Residentes de Neuquén y Río Negro</td><td>$8.000</td></tr>
+<tr><td>Jubilados argentinos, personas con discapacidad y menores de 5 años</td><td>Sin cargo</td></tr>
+</tbody>
+</table></div>
+
+<h2>2. Isla Victoria desde Villa La Angostura</h2>
+<p>Desde noviembre de 2026 hay navegación propia a la Isla Victoria desde Villa La Angostura: el Catamarán Patagonia Argentina sale del muelle de Bahía Mansa, bordea la península de Quetrihué y llega a Puerto Gross, en el norte de la isla. La excursión dura unas cuatro horas y media (hora y media de navegación por tramo y hora y media en la isla) e incluye el arboreto, con especies de cinco continentes, la casa Anchorena y el bosque nativo, con guías del parque nacional. La tarifa general es de $100.000 para adultos y $75.000 para menores de 11 y jubilados. Arrancó con dos salidas semanales a las 14:00 y la idea del operador es llegar a una salida diaria en enero: confirmá los días antes de ir.</p>
+
+<h2>3. Mirador Belvedere y cascada Inacayal</h2>
+<p>Es la caminata corta más linda del pueblo. El portal del sendero está sobre la calle Cacique Antriao, a unos 3,5 km del centro (unos 10 minutos en auto o una hora a pie desde la avenida Arrayanes).</p>
+<ul>
+<li><strong>Mirador Belvedere:</strong> 3 km ida y vuelta, unas 2 horas, 235 m de desnivel y dificultad moderada. Desde los 1.093 m del mirador se ven el lago Correntoso, el río Correntoso y el Nahuel Huapi.</li>
+<li><strong>Cascada Inacayal:</strong> sale del mismo punto, hacia la derecha, con una pendiente más pronunciada. La caída de agua tiene unos 50 m. Haciendo las dos cosas, calculá unas 3 horas en total.</li>
+</ul>
+<p>El registro de trekking es obligatorio y gratuito: se hace en la oficina de Parques Nacionales o en línea en el sitio del Parque Nacional Nahuel Huapi. La senda se puede cerrar por nieve, crecidas o riesgo de incendio, así que consultá el estado ese mismo día. Llevá un litro y medio de agua por persona y rompeviento.</p>
+
+<h2>4. Cerro Bayo en verano y en invierno</h2>
+<p>El Cerro Bayo está a unos 9 km del centro (alrededor de 15 minutos). Su base está a 1.050 m y la cumbre a 1.803 m.</p>
+<ul>
+<li><strong>En verano:</strong> la telecabina Jean Pierre sube hasta unos 1.500 m, donde está el restaurante y mirador Milquinientos. Hay canopy de 8 tramos que cruza el río Bonito a más de 40 m de altura, bike park para ciclistas expertos, bajadas guiadas en bici por el camino, trekking y vuelos de parapente desde los 1.500 m. El cerro no publica las tarifas de verano en su web: consultalas en la boletería o en el sitio oficial.</li>
+<li><strong>En invierno:</strong> 24 pistas, 14 km esquiables y 11 medios de elevación. La nieve suele durar de junio a octubre. Como referencia, en el invierno de 2026 el pase peatón (para subir sin esquiar) costaba $68.300 para adultos y $55.400 para chicos de 6 a 11. Si te interesa el esquí en la zona, mirá también los <a href="/blog/cerro-catedral-pases-y-precios.html">pases del Cerro Catedral</a>.</li>
+</ul>
+
+<h2>5. Río Correntoso: uno de los ríos más cortos del país</h2>
+<p>El río Correntoso une el lago Correntoso con el Nahuel Huapi en apenas unos cientos de metros. Se cruza por un puente sobre la ruta y es un lugar clásico de pesca con mosca y de fotos al atardecer. La temporada de pesca deportiva en la zona va, en general, de noviembre a abril, y se necesita el permiso provincial.</p>
+
+<h2>6. Lago Espejo y el tramo norte de los Siete Lagos</h2>
+<p>Hacia el norte, por la ruta de los Siete Lagos, el lago Espejo tiene aguas muy transparentes y playas para pasar la tarde. En verano el colectivo urbano suma una línea hasta allá. Desde Villa La Angostura se puede hacer en el día el tramo hasta San Martín de los Andes, con paradas en los lagos y miradores: te lo contamos en la <a href="/blog/camino-de-los-siete-lagos.html">guía del Camino de los Siete Lagos</a>.</p>
+
+<h2>7. Puerto Manzano, playas y kayak</h2>
+<p>Puerto Manzano, a unos 7 km del centro camino a Bariloche, es una bahía protegida del Nahuel Huapi con aguas calmas. En verano las bahías del lago son ideales para kayak, paseos en bote y tardes de playa, aunque el agua está fría todo el año. Desde Puerto Manzano también sale el sendero al Cerro O'Connor, de 6 a 8 horas ida y vuelta y dificultad alta, sin guía obligatorio.</p>
+
+<h2>8. Trekkings largos para los que quieren más</h2>
+<ul>
+<li><strong>Cascadas Santa Ana y Dora:</strong> sobre la ruta 231, camino a Chile, a 12,7 km de la aduana argentina. Unas 4 a 5 horas ida y vuelta, dificultad media-alta, con guía recomendado.</li>
+<li><strong>Cerro O'Connor:</strong> desde Puerto Manzano, 6 a 8 horas ida y vuelta, exigente.</li>
+</ul>
+<p>Para todos, hacé el registro de trekking y salí temprano. Si preferís ir con guía, podés comparar <a href="https://www.getyourguide.com/villa-la-angostura-l146050/">actividades en Villa La Angostura en GetYourGuide</a>.</p>
+
+<h2>Cómo moverse en Villa La Angostura</h2>
+<ul>
+<li><strong>Desde Bariloche:</strong> hay micros regulares por la ruta 40; el viaje dura alrededor de una hora y media. Para fines de diciembre de 2026, las plataformas de venta mostraban pasajes desde unos $30.000. En auto son 83 km.</li>
+<li><strong>Colectivo urbano (Mi Bus):</strong> une el centro con el Cerro Bayo, Puerto Manzano, Bahía Mansa y el Correntoso; en verano suma el lago Espejo. En temporada alta pasa cada 30 a 60 minutos, de 7:00 a 21:00 o 22:00. Se paga con la tarjeta de la empresa o en efectivo.</li>
+<li><strong>Taxis:</strong> no hay Uber ni Cabify. Hay tarifas fijas para los trayectos habituales y una app municipal, Taxi VLA, para pedir y calcular el viaje.</li>
+<li><strong>Auto:</strong> el pueblo es muy extendido, así que con auto aprovechás mucho mejor la zona. El estacionamiento es gratuito en la mayoría de los atractivos.</li>
+</ul>
+
+<h2>Cuánto cuesta: ejemplo de presupuesto para el Bosque de Arrayanes</h2>
+<p>Para dos adultos extranjeros, con precios de diciembre de 2026:</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Opción</th><th>Cálculo</th><th>Total para dos</th></tr></thead>
+<tbody>
+<tr><td>Catamarán ida y vuelta</td><td>2 × $75.000 + 2 × $35.000 de entrada</td><td>$220.000</td></tr>
+<tr><td>Bici de ida, barco de vuelta</td><td>2 × $30.000 de bici + 2 × $60.000 + 2 × $35.000</td><td>$250.000</td></tr>
+<tr><td>A pie, ida y vuelta</td><td>2 × $35.000 de entrada</td><td>$70.000</td></tr>
+</tbody>
+</table></div>
+<p>Para residentes argentinos, la entrada baja a $15.000 por persona: el catamarán ida y vuelta para dos queda en $180.000. Para el presupuesto completo del viaje, mirá <a href="/blog/cuanto-cuesta-viajar-a-la-patagonia.html">cuánto cuesta viajar a la Patagonia</a>.</p>
+
+<h2>Cómo organizar dos o tres días</h2>
+<ul>
+<li><strong>Día 1:</strong> Bosque de Arrayanes a la mañana (a pie o en bici, con vuelta en barco) y atardecer en el río Correntoso.</li>
+<li><strong>Día 2:</strong> Mirador Belvedere y cascada Inacayal a la mañana; Cerro Bayo o la navegación a Isla Victoria a la tarde.</li>
+<li><strong>Día 3:</strong> lago Espejo y el tramo norte de los Siete Lagos, o un trekking largo.</li>
+</ul>
+<p>Para dormir, compará el <a href="https://www.booking.com/searchresults.html?ss=Villa%20La%20Angostura">alojamiento en Villa La Angostura en Booking</a>. Si viajás con chicos, te puede servir nuestra guía de <a href="/blog/bariloche-con-chicos.html">Bariloche con chicos</a>, que también incluye el Bosque de Arrayanes.</p>
+
+<h2>Consejos prácticos</h2>
+<ul>
+<li><strong>Salí temprano al bosque:</strong> en verano, antes de las 10 caminás con menos gente y te sobra margen con el horario límite de ingreso.</li>
+<li><strong>Comprá la vuelta en barco antes:</strong> si pensás volver en catamarán, sacá el pasaje antes de entrar al sendero; no lo dejes para el muelle.</li>
+<li><strong>Abrigo y agua:</strong> el clima cambia rápido junto al lago. Llevá capas, rompeviento y agua; en el sendero no hay dónde comprar.</li>
+<li><strong>Registrate:</strong> el registro de trekking es gratis y obligatorio para salir a la montaña.</li>
+<li><strong>Efectivo y tarjeta:</strong> llevá algo de efectivo para el colectivo y algunos servicios, además de tarjeta.</li>
+</ul>
+
+<h3>Fuentes</h3>
+<p class="article-sources">Entradas y horarios de ingreso al Parque Nacional Los Arrayanes: <a href="https://www.argentina.gob.ar/interior/ambiente/parquesnacionales/losarrayanes/como-llegar" rel="nofollow noopener" target="_blank">Parques Nacionales (horarios y cómo llegar)</a>, <a href="https://www.argentina.gob.ar/normativa/nacional/norma-425804/texto" rel="nofollow noopener" target="_blank">Resolución 132/2026</a> y <a href="https://www.mejorinformado.com/regionales/arrayanes-no-cierran-ingreso-misma-hora-todos-planificar-vuelta_1797708145" rel="nofollow noopener" target="_blank">Mejor Informado (diciembre de 2026)</a>. Catamarán al bosque: <a href="https://www.bosquelosarrayanes.com.ar/excursiones.php" rel="nofollow noopener" target="_blank">Greenleaf Turismo, Catamarán Futaleufú</a>. Sendero y alquiler de bicis: <a href="https://www.rionegro.com.ar/voy-turismo/corramos-al-bosque-tres-maneras-de-descubrir-los-arrayanes-de-villa-la-angostura-esta-primavera-4721372/" rel="nofollow noopener" target="_blank">Diario Río Negro (septiembre de 2026)</a>. Isla Victoria: <a href="https://www.laangosturadigital.com.ar/2026/11/12/villa-la-angostura-ya-tiene-su-propio-camino-a-isla-victoria-este-sabado-zarpa-el-catamaran-patagonia-argentina/" rel="nofollow noopener" target="_blank">La Angostura Digital (noviembre de 2026)</a>. Senderos, transporte y trekkings: <a href="https://villalaangosturaturismo.gob.ar/atractivo/senda-mirador-belvedere-y-cascada-inacayal-trekking-y-senderismo" rel="nofollow noopener" target="_blank">Turismo de Villa La Angostura (Belvedere e Inacayal)</a>, <a href="https://www.villalaangosturaturismo.gob.ar/info-util-como-moverse" rel="nofollow noopener" target="_blank">cómo moverse</a> y <a href="https://villalaangosturaturismo.gob.ar/wp-content/uploads/2025/09/guia_digital.pdf" rel="nofollow noopener" target="_blank">guía digital de trekking</a>. Cerro Bayo: <a href="https://villalaangostura.com.ar/cerro-bayo/" rel="nofollow noopener" target="_blank">villalaangostura.com.ar</a> y <a href="https://www.cerrobayo.com.ar/tarifas/pases.php" rel="nofollow noopener" target="_blank">tarifas de Cerro Bayo</a>. Micros desde Bariloche: <a href="https://www.plataforma10.com.ar/pasajes-en-micro/bariloche/villa-la-angostura" rel="nofollow noopener" target="_blank">Plataforma 10</a>.</p>
+
+=== en
+title: Things to do in Villa La Angostura: Arrayanes Forest, Cerro Bayo and 8 ideas with prices
+meta: Things to do in Villa La Angostura: Arrayanes Forest on foot, by bike or by boat, trail entry times, park fees, Cerro Bayo, Isla Victoria and viewpoints.
+excerpt: Villa La Angostura is worth three or four days of forest, lake and mountains. Here's what to do, what the boat to the Arrayanes Forest costs, how late you can start the trail and how to plan your days.
+category: Destinations
+read_time: 9
+---
+<p class="article-updated"><strong>Updated December 2026.</strong> Fees, times and trails checked against Argentina's National Parks, the Villa La Angostura tourism office and the operators. Prices in Argentine pesos change often, so confirm them before you go. Sources are listed at the end.</p>
+
+<h2>What to do in Villa La Angostura</h2>
+<p>Villa La Angostura is a mountain village on the north shore of Lake Nahuel Huapi, 83 km from Bariloche (about an hour and a half by road). It's quieter than Bariloche, wrapped in Andean forest, and it's the gateway to Los Arrayanes National Park, the only park in Argentina created to protect an arrayán forest. It's also one of the stops on the <a href="/en/blog/camino-de-los-siete-lagos.html">Seven Lakes Road</a>.</p>
+<p>In summer it's all forest, lake and trails; in winter, skiing at Cerro Bayo. Below are the best things to do, with current prices and times, and at the end a plan for two or three days.</p>
+
+<h2>1. Arrayanes Forest: on foot, by bike or by boat</h2>
+<p>This is the must-do. The forest sits at the southern tip of the Quetrihué peninsula, inside Los Arrayanes National Park, and at the end a wooden boardwalk winds through arrayán trees with cinnamon-colored trunks. There are three ways to get there.</p>
+<p><strong>On foot:</strong> the trail starts at the Quetrihué isthmus, next to the Bahía Brava pier, a few minutes from the center. It's about 12 km each way, with around 113 m of elevation gain and moderate difficulty. Allow about three hours one way, depending on your pace and stops. The only parking is at the isthmus, between Bahía Mansa and Bahía Brava.</p>
+<p><strong>By bike:</strong> the same trail is open to bikes. It takes about two hours one way, with climbs, rocks and roots, and the first kilometer is the toughest. Helmets are mandatory and walkers have right of way. In September 2026, bike hire was around ARS 30,000 for a full day and ARS 15,000 for half a day, helmet and lock included.</p>
+<p><strong>By boat:</strong> the Futaleufú catamaran, run by Greenleaf Turismo, leaves from Bahía Mansa and takes about 45 minutes to Puerto Quetrihué, next to the forest. The outing lasts about two and a half hours, with a guided walk. The most popular combo is to walk or ride in and come back by boat: buy the return ticket before you start the trail.</p>
+
+<div class="table-wrap"><table>
+<thead><tr><th>Boat to the Arrayanes Forest (Greenleaf)</th><th>Details</th></tr></thead>
+<tbody>
+<tr><td>Round trip</td><td>ARS 75,000 (adults, children 4 to 12 and retirees)</td></tr>
+<tr><td>One way</td><td>ARS 60,000</td></tr>
+<tr><td>Children under 3</td><td>Free</td></tr>
+<tr><td>Departures from Bahía Mansa</td><td>11:30 and 15:00 (minimum number of passengers)</td></tr>
+<tr><td>Return from the forest</td><td>16:30</td></tr>
+<tr><td>Boarding fee</td><td>Included</td></tr>
+<tr><td>Park entry</td><td>Not included (paid separately)</td></tr>
+</tbody>
+</table></div>
+
+<h3>How late you can start the trail</h3>
+<p>National Parks sets a latest entry time for the trail, which depends on how you're coming back. It's the deadline to start walking or riding, not the boat's departure time.</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Option</th><th>Summer (Nov 1 to Mar 15)</th><th>Winter (Mar 16 to Oct 31)</th></tr></thead>
+<tbody>
+<tr><td>Walking, round trip</td><td>until 14:00</td><td>until 11:00</td></tr>
+<tr><td>Walk in, boat back</td><td>until 15:00</td><td>until 12:00</td></tr>
+<tr><td>Biking, round trip</td><td>until 15:00</td><td>until 12:00</td></tr>
+<tr><td>Bike in, boat back</td><td>until 16:00</td><td>until 13:00</td></tr>
+</tbody>
+</table></div>
+
+<h3>Los Arrayanes National Park entry fee</h3>
+<p>Park entry is paid separately, whether you take the trail or the boat. You can buy it online through the National Parks ticketing system. Fees in force since June 1, 2026:</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Category</th><th>Fee</th></tr></thead>
+<tbody>
+<tr><td>General (foreign visitors)</td><td>ARS 35,000</td></tr>
+<tr><td>Argentine residents</td><td>ARS 15,000</td></tr>
+<tr><td>Students in Argentina</td><td>ARS 12,000</td></tr>
+<tr><td>Residents of Neuquén and Río Negro</td><td>ARS 8,000</td></tr>
+<tr><td>Argentine retirees, people with disabilities and children under 5</td><td>Free</td></tr>
+</tbody>
+</table></div>
+
+<h2>2. Isla Victoria from Villa La Angostura</h2>
+<p>Since November 2026 there's a boat trip to Isla Victoria straight from Villa La Angostura: the Patagonia Argentina catamaran leaves from the Bahía Mansa pier, skirts the Quetrihué peninsula and lands at Puerto Gross, on the north of the island. The trip takes about four and a half hours (an hour and a half of sailing each way and an hour and a half on the island) and covers the arboretum, with species from five continents, the Anchorena house and the native forest, with National Park guides. The general fare is ARS 100,000 for adults and ARS 75,000 for children under 11 and retirees. It started with two departures a week at 14:00 and the operator plans to reach one daily departure in January, so confirm the days before you go.</p>
+
+<h2>3. Mirador Belvedere and Inacayal waterfall</h2>
+<p>This is the best short hike in town. The trailhead is on Cacique Antriao street, about 3.5 km from the center (some 10 minutes by car, or an hour's walk from Avenida Arrayanes).</p>
+<ul>
+<li><strong>Mirador Belvedere:</strong> 3 km round trip, about 2 hours, 235 m of elevation gain, moderate. From the 1,093 m viewpoint you see Lake Correntoso, the Correntoso River and Nahuel Huapi.</li>
+<li><strong>Inacayal waterfall:</strong> branches off to the right from the same start, on a steeper path. The falls drop about 50 m. Doing both, allow around 3 hours in total.</li>
+</ul>
+<p>Trekking registration is mandatory and free: do it at the National Parks office or online on the Nahuel Huapi National Park website. The trail can close because of snow, floods or fire risk, so check its status on the day. Carry a liter and a half of water per person and a windbreaker.</p>
+
+<h2>4. Cerro Bayo in summer and winter</h2>
+<p>Cerro Bayo is about 9 km from the center (around 15 minutes). Its base is at 1,050 m and the summit at 1,803 m.</p>
+<ul>
+<li><strong>In summer:</strong> the Jean Pierre gondola climbs to about 1,500 m, home to the Milquinientos restaurant and viewpoint. There's an 8-section zip line crossing the Bonito River more than 40 m up, a bike park for expert riders, guided downhill rides on the access road, hiking and paragliding from 1,500 m. The mountain doesn't publish summer prices on its website, so ask at the ticket office or check the official site.</li>
+<li><strong>In winter:</strong> 24 runs, 14 km of skiable terrain and 11 lifts. Snow usually lasts from June to October. For reference, in winter 2026 the pedestrian pass (to ride up without skiing) cost ARS 68,300 for adults and ARS 55,400 for children 6 to 11. If you're into skiing in the area, also see the <a href="/en/blog/cerro-catedral-pases-y-precios.html">Cerro Catedral lift passes</a>.</li>
+</ul>
+
+<h2>5. Correntoso River: one of the shortest rivers in Argentina</h2>
+<p>The Correntoso River links Lake Correntoso with Nahuel Huapi in just a few hundred meters. A bridge on the road crosses it, and it's a classic fly-fishing spot and a lovely place for sunset photos. The sport-fishing season in the area generally runs from November to April, and you need a provincial permit.</p>
+
+<h2>6. Lake Espejo and the northern stretch of the Seven Lakes</h2>
+<p>Heading north on the Seven Lakes Road, Lake Espejo has very clear water and beaches for a lazy afternoon. In summer the local bus adds a line out there. From Villa La Angostura you can drive the stretch to San Martín de los Andes in a day, stopping at lakes and viewpoints: we cover it in our <a href="/en/blog/camino-de-los-siete-lagos.html">Seven Lakes Road guide</a>.</p>
+
+<h2>7. Puerto Manzano, beaches and kayaking</h2>
+<p>Puerto Manzano, about 7 km from the center toward Bariloche, is a sheltered bay of Nahuel Huapi with calm water. In summer the lake's bays are great for kayaking, boat rides and beach afternoons, though the water is cold all year. Puerto Manzano is also the start of the Cerro O'Connor trail, 6 to 8 hours round trip and demanding, with no guide required.</p>
+
+<h2>8. Longer hikes if you want more</h2>
+<ul>
+<li><strong>Santa Ana and Dora waterfalls:</strong> on Route 231, toward Chile, 12.7 km from the Argentine customs post. About 4 to 5 hours round trip, moderate to hard, guide recommended.</li>
+<li><strong>Cerro O'Connor:</strong> from Puerto Manzano, 6 to 8 hours round trip, demanding.</li>
+</ul>
+<p>For all of them, register your hike and start early. If you'd rather go with a guide, compare <a href="https://www.getyourguide.com/villa-la-angostura-l146050/">activities in Villa La Angostura on GetYourGuide</a>.</p>
+
+<h2>Getting around Villa La Angostura</h2>
+<ul>
+<li><strong>From Bariloche:</strong> regular buses run along Route 40; the trip takes about an hour and a half. For late December 2026, booking platforms showed fares from around ARS 30,000. By car it's 83 km.</li>
+<li><strong>Local bus (Mi Bus):</strong> links the center with Cerro Bayo, Puerto Manzano, Bahía Mansa and Correntoso; in summer it adds Lake Espejo. In high season buses run every 30 to 60 minutes, from 7:00 to 21:00 or 22:00. Pay with the company card or cash.</li>
+<li><strong>Taxis:</strong> there's no Uber or Cabify. Common trips have fixed fares, and there's a municipal app, Taxi VLA, to book a ride and estimate the fare.</li>
+<li><strong>Car:</strong> the village is very spread out, so a car lets you make the most of the area. Parking is free at most sights.</li>
+</ul>
+
+<h2>What it costs: sample budget for the Arrayanes Forest</h2>
+<p>For two foreign adults, at December 2026 prices:</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Option</th><th>Calculation</th><th>Total for two</th></tr></thead>
+<tbody>
+<tr><td>Boat round trip</td><td>2 × ARS 75,000 + 2 × ARS 35,000 entry</td><td>ARS 220,000</td></tr>
+<tr><td>Bike in, boat back</td><td>2 × ARS 30,000 bike + 2 × ARS 60,000 + 2 × ARS 35,000</td><td>ARS 250,000</td></tr>
+<tr><td>Walking, round trip</td><td>2 × ARS 35,000 entry</td><td>ARS 70,000</td></tr>
+</tbody>
+</table></div>
+<p>For Argentine residents, entry drops to ARS 15,000 per person, so the round-trip boat for two comes to ARS 180,000. For a full trip budget, see <a href="/en/blog/cuanto-cuesta-viajar-a-la-patagonia.html">how much a trip to Patagonia costs</a>.</p>
+
+<h2>How to plan two or three days</h2>
+<ul>
+<li><strong>Day 1:</strong> Arrayanes Forest in the morning (on foot or by bike, back by boat) and sunset at the Correntoso River.</li>
+<li><strong>Day 2:</strong> Mirador Belvedere and Inacayal waterfall in the morning; Cerro Bayo or the Isla Victoria boat trip in the afternoon.</li>
+<li><strong>Day 3:</strong> Lake Espejo and the northern stretch of the Seven Lakes, or a long hike.</li>
+</ul>
+<p>For a place to stay, compare <a href="https://www.booking.com/searchresults.html?ss=Villa%20La%20Angostura">accommodation in Villa La Angostura on Booking</a>. Traveling with kids? Our guide to <a href="/en/blog/bariloche-con-chicos.html">Bariloche with kids</a> also covers the Arrayanes Forest.</p>
+
+<h2>Practical tips</h2>
+<ul>
+<li><strong>Start early for the forest:</strong> in summer, before 10 you'll walk with fewer people and have plenty of margin before the entry cut-off.</li>
+<li><strong>Buy the boat back in advance:</strong> if you plan to return by catamaran, get the ticket before you enter the trail; don't leave it for the pier.</li>
+<li><strong>Layers and water:</strong> the weather by the lake changes fast. Bring layers, a windbreaker and water; there's nowhere to buy anything on the trail.</li>
+<li><strong>Register:</strong> trekking registration is free and mandatory for mountain hikes.</li>
+<li><strong>Cash and card:</strong> carry some cash for the bus and a few services, as well as a card.</li>
+</ul>
+
+<h3>Sources</h3>
+<p class="article-sources">Los Arrayanes National Park fees and entry times: <a href="https://www.argentina.gob.ar/interior/ambiente/parquesnacionales/losarrayanes/como-llegar" rel="nofollow noopener" target="_blank">National Parks (hours and getting there)</a>, <a href="https://www.argentina.gob.ar/normativa/nacional/norma-425804/texto" rel="nofollow noopener" target="_blank">Resolution 132/2026</a> and <a href="https://www.mejorinformado.com/regionales/arrayanes-no-cierran-ingreso-misma-hora-todos-planificar-vuelta_1797708145" rel="nofollow noopener" target="_blank">Mejor Informado (December 2026)</a>. Boat to the forest: <a href="https://www.bosquelosarrayanes.com.ar/excursiones.php" rel="nofollow noopener" target="_blank">Greenleaf Turismo, Futaleufú catamaran</a>. Trail and bike hire: <a href="https://www.rionegro.com.ar/voy-turismo/corramos-al-bosque-tres-maneras-de-descubrir-los-arrayanes-de-villa-la-angostura-esta-primavera-4721372/" rel="nofollow noopener" target="_blank">Diario Río Negro (September 2026)</a>. Isla Victoria: <a href="https://www.laangosturadigital.com.ar/2026/11/12/villa-la-angostura-ya-tiene-su-propio-camino-a-isla-victoria-este-sabado-zarpa-el-catamaran-patagonia-argentina/" rel="nofollow noopener" target="_blank">La Angostura Digital (November 2026)</a>. Trails, transport and hikes: <a href="https://villalaangosturaturismo.gob.ar/atractivo/senda-mirador-belvedere-y-cascada-inacayal-trekking-y-senderismo" rel="nofollow noopener" target="_blank">Villa La Angostura Tourism (Belvedere and Inacayal)</a>, <a href="https://www.villalaangosturaturismo.gob.ar/info-util-como-moverse" rel="nofollow noopener" target="_blank">getting around</a> and <a href="https://villalaangosturaturismo.gob.ar/wp-content/uploads/2025/09/guia_digital.pdf" rel="nofollow noopener" target="_blank">digital trekking guide</a>. Cerro Bayo: <a href="https://villalaangostura.com.ar/cerro-bayo/" rel="nofollow noopener" target="_blank">villalaangostura.com.ar</a> and <a href="https://www.cerrobayo.com.ar/tarifas/pases.php" rel="nofollow noopener" target="_blank">Cerro Bayo rates</a>. Buses from Bariloche: <a href="https://www.plataforma10.com.ar/pasajes-en-micro/bariloche/villa-la-angostura" rel="nofollow noopener" target="_blank">Plataforma 10</a>.</p>
+
+=== pt
+title: O que fazer em Villa La Angostura: Bosque de Arrayanes, Cerro Bayo e 8 passeios com preços
+meta: O que fazer em Villa La Angostura: Bosque de Arrayanes a pé, de bike ou de catamarã, horários da trilha, entradas, Cerro Bayo, Isla Victoria e mirantes.
+excerpt: Villa La Angostura rende três ou quatro dias de bosque, lago e montanha. Contamos o que fazer, quanto custa o catamarã até o Bosque de Arrayanes, até que horas dá para entrar na trilha e como montar os dias.
+category: Destinos
+read_time: 9
+---
+<p class="article-updated"><strong>Dados atualizados em dezembro de 2026.</strong> Tarifas, horários e trilhas conferidos com os Parques Nacionais da Argentina, a Secretaria de Turismo de Villa La Angostura e os operadores. Os preços em pesos argentinos mudam com frequência: confirme antes de ir. As fontes estão no final.</p>
+
+<h2>O que fazer em Villa La Angostura</h2>
+<p>Villa La Angostura é uma vila de montanha na margem norte do lago Nahuel Huapi, a 83 km de Bariloche (cerca de uma hora e meia de estrada). É mais tranquila que Bariloche, cercada de floresta andina, e é a porta de entrada do Parque Nacional Los Arrayanes, o único do país criado para proteger um bosque de arrayanes. Também é uma das paradas do <a href="/pt/blog/camino-de-los-siete-lagos.html">Caminho dos Sete Lagos</a>.</p>
+<p>No verão, o programa é bosque, lago e trilhas; no inverno, esqui no Cerro Bayo. Abaixo estão os melhores passeios, com preços e horários atuais, e no final uma sugestão para organizar dois ou três dias.</p>
+
+<h2>1. Bosque de Arrayanes: a pé, de bike ou de catamarã</h2>
+<p>É o passeio obrigatório. O bosque fica na ponta sul da península de Quetrihué, dentro do Parque Nacional Los Arrayanes, e no fim do percurso uma passarela de madeira atravessa os arrayanes de troncos cor de canela. Há três formas de chegar.</p>
+<p><strong>A pé:</strong> a trilha começa no istmo de Quetrihué, junto ao píer de Bahía Brava, a poucos minutos do centro. São cerca de 12 km por trecho, com uns 113 m de desnível e dificuldade média. Leva cerca de três horas na ida, conforme o ritmo e as paradas. O único estacionamento fica no istmo, entre as baías Mansa e Brava.</p>
+<p><strong>De bike:</strong> a mesma trilha é liberada para bicicletas. Leva cerca de duas horas na ida, tem subidas, pedras e raízes, e o primeiro quilômetro é o mais puxado. O capacete é obrigatório e o pedestre tem prioridade. Em setembro de 2026, o aluguel girava em torno de ARS 30.000 o dia inteiro e ARS 15.000 meio período, com capacete e cadeado.</p>
+<p><strong>De catamarã:</strong> o Catamarán Futaleufú, da Greenleaf Turismo, sai de Bahía Mansa e cruza em cerca de 45 minutos até Puerto Quetrihué, ao lado do bosque. O passeio dura cerca de duas horas e meia, com caminhada guiada. A combinação mais procurada é ir a pé ou de bike e voltar de barco: a passagem de volta é comprada antes de começar a trilha.</p>
+
+<div class="table-wrap"><table>
+<thead><tr><th>Catamarã ao Bosque de Arrayanes (Greenleaf)</th><th>Dado</th></tr></thead>
+<tbody>
+<tr><td>Ida e volta</td><td>ARS 75.000 (adultos, crianças de 4 a 12 e aposentados)</td></tr>
+<tr><td>Só ida ou só volta</td><td>ARS 60.000</td></tr>
+<tr><td>Menores de 3 anos</td><td>Grátis</td></tr>
+<tr><td>Saídas de Bahía Mansa</td><td>11h30 e 15h (com mínimo de passageiros)</td></tr>
+<tr><td>Volta do bosque</td><td>16h30</td></tr>
+<tr><td>Taxa de embarque</td><td>Incluída</td></tr>
+<tr><td>Entrada do parque</td><td>Não incluída (paga à parte)</td></tr>
+</tbody>
+</table></div>
+
+<h3>Até que horas dá para entrar na trilha</h3>
+<p>Os Parques Nacionais definem um horário máximo de entrada na trilha, que muda conforme a forma de volta. É o limite para começar a caminhar ou pedalar, não o horário de saída do barco.</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Modalidade</th><th>Verão (1/11 a 15/3)</th><th>Inverno (16/3 a 31/10)</th></tr></thead>
+<tbody>
+<tr><td>A pé, ida e volta</td><td>até as 14h</td><td>até as 11h</td></tr>
+<tr><td>A pé na ida, volta de barco</td><td>até as 15h</td><td>até as 12h</td></tr>
+<tr><td>De bike, ida e volta</td><td>até as 15h</td><td>até as 12h</td></tr>
+<tr><td>De bike na ida, volta de barco</td><td>até as 16h</td><td>até as 13h</td></tr>
+</tbody>
+</table></div>
+
+<h3>Quanto custa a entrada do Parque Nacional Los Arrayanes</h3>
+<p>A entrada é paga à parte, tanto pela trilha quanto de catamarã. Dá para comprar on-line no sistema de vendas dos Parques Nacionais. Valores em vigor desde 1º de junho de 2026:</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Categoria</th><th>Entrada</th></tr></thead>
+<tbody>
+<tr><td>Geral (estrangeiros)</td><td>ARS 35.000</td></tr>
+<tr><td>Residentes na Argentina</td><td>ARS 15.000</td></tr>
+<tr><td>Estudantes na Argentina</td><td>ARS 12.000</td></tr>
+<tr><td>Residentes de Neuquén e Río Negro</td><td>ARS 8.000</td></tr>
+<tr><td>Aposentados argentinos, pessoas com deficiência e menores de 5 anos</td><td>Grátis</td></tr>
+</tbody>
+</table></div>
+
+<h2>2. Isla Victoria saindo de Villa La Angostura</h2>
+<p>Desde novembro de 2026 existe navegação até a Isla Victoria saindo da própria Villa La Angostura: o Catamarán Patagonia Argentina parte do píer de Bahía Mansa, contorna a península de Quetrihué e chega a Puerto Gross, no norte da ilha. O passeio dura cerca de quatro horas e meia (uma hora e meia de navegação por trecho e uma hora e meia na ilha) e inclui o arboreto, com espécies de cinco continentes, a casa Anchorena e o bosque nativo, com guias do parque nacional. A tarifa geral é de ARS 100.000 para adultos e ARS 75.000 para menores de 11 anos e aposentados. Começou com duas saídas semanais às 14h e a ideia do operador é chegar a uma saída diária em janeiro: confirme os dias antes de ir.</p>
+
+<h2>3. Mirante Belvedere e cachoeira Inacayal</h2>
+<p>É a caminhada curta mais bonita da vila. A entrada da trilha fica na rua Cacique Antriao, a cerca de 3,5 km do centro (uns 10 minutos de carro ou uma hora a pé desde a avenida Arrayanes).</p>
+<ul>
+<li><strong>Mirante Belvedere:</strong> 3 km ida e volta, cerca de 2 horas, 235 m de desnível e dificuldade moderada. Dos 1.093 m do mirante se veem o lago Correntoso, o rio Correntoso e o Nahuel Huapi.</li>
+<li><strong>Cachoeira Inacayal:</strong> sai do mesmo ponto, para a direita, com subida mais íngreme. A queda d'água tem cerca de 50 m. Fazendo as duas, calcule umas 3 horas no total.</li>
+</ul>
+<p>O registro de trekking é obrigatório e gratuito: é feito no escritório dos Parques Nacionais ou on-line no site do Parque Nacional Nahuel Huapi. A trilha pode fechar por neve, cheias ou risco de incêndio, então confira a situação no mesmo dia. Leve um litro e meio de água por pessoa e corta-vento.</p>
+
+<h2>4. Cerro Bayo no verão e no inverno</h2>
+<p>O Cerro Bayo fica a cerca de 9 km do centro (uns 15 minutos). A base está a 1.050 m e o cume a 1.803 m.</p>
+<ul>
+<li><strong>No verão:</strong> a telecabine Jean Pierre sobe até cerca de 1.500 m, onde fica o restaurante e mirante Milquinientos. Há tirolesa de 8 trechos que cruza o rio Bonito a mais de 40 m de altura, bike park para ciclistas experientes, descidas guiadas de bike pela estrada, trekking e voos de parapente desde 1.500 m. O cerro não publica as tarifas de verão no site: consulte na bilheteria ou no site oficial.</li>
+<li><strong>No inverno:</strong> 24 pistas, 14 km esquiáveis e 11 meios de elevação. A neve costuma durar de junho a outubro. Como referência, no inverno de 2026 o passe de pedestre (para subir sem esquiar) custava ARS 68.300 para adultos e ARS 55.400 para crianças de 6 a 11 anos. Se o seu interesse é esqui na região, veja também os <a href="/pt/blog/cerro-catedral-pases-y-precios.html">passes do Cerro Catedral</a>.</li>
+</ul>
+
+<h2>5. Rio Correntoso: um dos rios mais curtos do país</h2>
+<p>O rio Correntoso liga o lago Correntoso ao Nahuel Huapi em apenas algumas centenas de metros. É cruzado por uma ponte na estrada e é um ponto clássico de pesca com mosca e de fotos ao pôr do sol. A temporada de pesca esportiva na região vai, em geral, de novembro a abril, e é preciso ter a licença provincial.</p>
+
+<h2>6. Lago Espejo e o trecho norte dos Sete Lagos</h2>
+<p>Rumo ao norte, pela estrada dos Sete Lagos, o lago Espejo tem águas muito transparentes e praias para passar a tarde. No verão, o ônibus urbano ganha uma linha até lá. De Villa La Angostura dá para fazer em um dia o trecho até San Martín de los Andes, com paradas nos lagos e mirantes: explicamos tudo no <a href="/pt/blog/camino-de-los-siete-lagos.html">guia do Caminho dos Sete Lagos</a>.</p>
+
+<h2>7. Puerto Manzano, praias e caiaque</h2>
+<p>Puerto Manzano, a cerca de 7 km do centro na direção de Bariloche, é uma baía protegida do Nahuel Huapi com águas calmas. No verão, as baías do lago são ótimas para caiaque, passeios de barco e tardes de praia, embora a água seja fria o ano todo. De Puerto Manzano também sai a trilha do Cerro O'Connor, de 6 a 8 horas ida e volta e dificuldade alta, sem guia obrigatório.</p>
+
+<h2>8. Trilhas longas para quem quer mais</h2>
+<ul>
+<li><strong>Cachoeiras Santa Ana e Dora:</strong> na rodovia 231, a caminho do Chile, a 12,7 km da aduana argentina. Cerca de 4 a 5 horas ida e volta, dificuldade média a alta, com guia recomendado.</li>
+<li><strong>Cerro O'Connor:</strong> saindo de Puerto Manzano, 6 a 8 horas ida e volta, puxada.</li>
+</ul>
+<p>Em todas, faça o registro de trekking e saia cedo. Se preferir ir com guia, compare as <a href="https://www.getyourguide.com/villa-la-angostura-l146050/">atividades em Villa La Angostura no GetYourGuide</a>.</p>
+
+<h2>Como se locomover em Villa La Angostura</h2>
+<ul>
+<li><strong>De Bariloche:</strong> há ônibus regulares pela rodovia 40; a viagem leva cerca de uma hora e meia. Para o fim de dezembro de 2026, as plataformas de venda mostravam passagens a partir de uns ARS 30.000. De carro são 83 km.</li>
+<li><strong>Ônibus urbano (Mi Bus):</strong> liga o centro ao Cerro Bayo, Puerto Manzano, Bahía Mansa e Correntoso; no verão acrescenta o lago Espejo. Na alta temporada passa a cada 30 a 60 minutos, das 7h às 21h ou 22h. Paga-se com o cartão da empresa ou em dinheiro.</li>
+<li><strong>Táxis:</strong> não há Uber nem Cabify. Há tarifas fixas para os trajetos mais comuns e um app municipal, Taxi VLA, para chamar o carro e calcular a corrida.</li>
+<li><strong>Carro:</strong> a vila é muito espalhada, então com carro você aproveita bem mais a região. O estacionamento é gratuito na maioria das atrações.</li>
+</ul>
+
+<h2>Quanto custa: exemplo de orçamento para o Bosque de Arrayanes</h2>
+<p>Para dois adultos estrangeiros, com preços de dezembro de 2026:</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Opção</th><th>Cálculo</th><th>Total para dois</th></tr></thead>
+<tbody>
+<tr><td>Catamarã ida e volta</td><td>2 × ARS 75.000 + 2 × ARS 35.000 de entrada</td><td>ARS 220.000</td></tr>
+<tr><td>Bike na ida, barco na volta</td><td>2 × ARS 30.000 de bike + 2 × ARS 60.000 + 2 × ARS 35.000</td><td>ARS 250.000</td></tr>
+<tr><td>A pé, ida e volta</td><td>2 × ARS 35.000 de entrada</td><td>ARS 70.000</td></tr>
+</tbody>
+</table></div>
+<p>Para residentes na Argentina, a entrada cai para ARS 15.000 por pessoa: o catamarã ida e volta para dois fica em ARS 180.000. Para o orçamento completo da viagem, veja <a href="/pt/blog/cuanto-cuesta-viajar-a-la-patagonia.html">quanto custa viajar para a Patagônia</a>.</p>
+
+<h2>Como organizar dois ou três dias</h2>
+<ul>
+<li><strong>Dia 1:</strong> Bosque de Arrayanes de manhã (a pé ou de bike, com volta de barco) e pôr do sol no rio Correntoso.</li>
+<li><strong>Dia 2:</strong> Mirante Belvedere e cachoeira Inacayal de manhã; Cerro Bayo ou a navegação até a Isla Victoria à tarde.</li>
+<li><strong>Dia 3:</strong> lago Espejo e o trecho norte dos Sete Lagos, ou uma trilha longa.</li>
+</ul>
+<p>Para dormir, compare as <a href="https://www.booking.com/searchresults.html?ss=Villa%20La%20Angostura">hospedagens em Villa La Angostura no Booking</a>. Se você viaja com crianças, nosso guia de <a href="/pt/blog/bariloche-con-chicos.html">Bariloche com crianças</a> também inclui o Bosque de Arrayanes.</p>
+
+<h2>Dicas práticas</h2>
+<ul>
+<li><strong>Saia cedo para o bosque:</strong> no verão, antes das 10h você caminha com menos gente e tem folga em relação ao horário limite de entrada.</li>
+<li><strong>Compre a volta de barco antes:</strong> se pretende voltar de catamarã, garanta a passagem antes de entrar na trilha; não deixe para o píer.</li>
+<li><strong>Agasalho e água:</strong> o tempo muda rápido perto do lago. Leve camadas, corta-vento e água; na trilha não há onde comprar.</li>
+<li><strong>Registre-se:</strong> o registro de trekking é gratuito e obrigatório para trilhas de montanha.</li>
+<li><strong>Dinheiro e cartão:</strong> leve algum dinheiro em espécie para o ônibus e alguns serviços, além do cartão.</li>
+</ul>
+
+<h3>Fontes</h3>
+<p class="article-sources">Entradas e horários de acesso ao Parque Nacional Los Arrayanes: <a href="https://www.argentina.gob.ar/interior/ambiente/parquesnacionales/losarrayanes/como-llegar" rel="nofollow noopener" target="_blank">Parques Nacionais (horários e como chegar)</a>, <a href="https://www.argentina.gob.ar/normativa/nacional/norma-425804/texto" rel="nofollow noopener" target="_blank">Resolução 132/2026</a> e <a href="https://www.mejorinformado.com/regionales/arrayanes-no-cierran-ingreso-misma-hora-todos-planificar-vuelta_1797708145" rel="nofollow noopener" target="_blank">Mejor Informado (dezembro de 2026)</a>. Catamarã ao bosque: <a href="https://www.bosquelosarrayanes.com.ar/excursiones.php" rel="nofollow noopener" target="_blank">Greenleaf Turismo, Catamarán Futaleufú</a>. Trilha e aluguel de bikes: <a href="https://www.rionegro.com.ar/voy-turismo/corramos-al-bosque-tres-maneras-de-descubrir-los-arrayanes-de-villa-la-angostura-esta-primavera-4721372/" rel="nofollow noopener" target="_blank">Diario Río Negro (setembro de 2026)</a>. Isla Victoria: <a href="https://www.laangosturadigital.com.ar/2026/11/12/villa-la-angostura-ya-tiene-su-propio-camino-a-isla-victoria-este-sabado-zarpa-el-catamaran-patagonia-argentina/" rel="nofollow noopener" target="_blank">La Angostura Digital (novembro de 2026)</a>. Trilhas, transporte e trekkings: <a href="https://villalaangosturaturismo.gob.ar/atractivo/senda-mirador-belvedere-y-cascada-inacayal-trekking-y-senderismo" rel="nofollow noopener" target="_blank">Turismo de Villa La Angostura (Belvedere e Inacayal)</a>, <a href="https://www.villalaangosturaturismo.gob.ar/info-util-como-moverse" rel="nofollow noopener" target="_blank">como se locomover</a> e <a href="https://villalaangosturaturismo.gob.ar/wp-content/uploads/2025/09/guia_digital.pdf" rel="nofollow noopener" target="_blank">guia digital de trekking</a>. Cerro Bayo: <a href="https://villalaangostura.com.ar/cerro-bayo/" rel="nofollow noopener" target="_blank">villalaangostura.com.ar</a> e <a href="https://www.cerrobayo.com.ar/tarifas/pases.php" rel="nofollow noopener" target="_blank">tarifas do Cerro Bayo</a>. Ônibus de Bariloche: <a href="https://www.plataforma10.com.ar/pasajes-en-micro/bariloche/villa-la-angostura" rel="nofollow noopener" target="_blank">Plataforma 10</a>.</p>
