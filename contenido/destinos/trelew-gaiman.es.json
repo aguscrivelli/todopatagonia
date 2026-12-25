@@ -1,0 +1,78 @@
+{
+  "title": "Trelew y Gaiman: dinosaurios y té galés en el valle del Chubut",
+  "meta_description": "Guía de Trelew y Gaiman: el museo de dinosaurios, las casas de té y capillas galesas, el valle del Chubut y Punta Tombo.",
+  "hero_subtitle": "Dos ciudades vecinas del valle inferior del río Chubut, con huella galesa y fósiles de dinosaurios.",
+  "photo_alt": "Paisaje de Gaiman en el valle del río Chubut",
+  "why_visit": [
+    {
+      "emoji": "🦕",
+      "title": "Capital de los dinosaurios",
+      "text": "Trelew tiene uno de los museos paleontológicos más importantes del país, con fósiles hallados en la Patagonia."
+    },
+    {
+      "emoji": "🫖",
+      "title": "El té galés",
+      "text": "Gaiman conserva la tradición de la merienda galesa, con torta negra y dulces caseros, en casas de té del pueblo."
+    },
+    {
+      "emoji": "🐧",
+      "title": "Base para la costa",
+      "text": "Desde Trelew se llega a la pingüinera de Punta Tombo, a Playa Unión y a Puerto Madryn."
+    }
+  ],
+  "activities": [
+    {
+      "title": "Museo Paleontológico Egidio Feruglio",
+      "text": "En el centro de Trelew, con esqueletos de dinosaurios patagónicos, laboratorios a la vista y salas sobre la historia de la vida en la región."
+    },
+    {
+      "title": "Centro histórico de Trelew",
+      "text": "La ciudad nació en 1886 alrededor del ferrocarril. La antigua estación alberga hoy el Museo Regional, dedicado a la colonización galesa."
+    },
+    {
+      "title": "Gaiman y sus capillas",
+      "text": "A unos 15 km de Trelew, el pueblo fundado en 1874 conserva la Primera Casa, capillas galesas como Capel Bethel y un túnel de ladrillo de 1914 del viejo tren."
+    },
+    {
+      "title": "Parque Paleontológico Bryn Gwyn",
+      "text": "A unos 10 km de Gaiman, un recorrido por las bardas del valle con fósiles y capas de millones de años a la vista."
+    },
+    {
+      "title": "Punta Tombo",
+      "text": "Una de las colonias de pingüinos de Magallanes más grandes del continente, a poco más de 100 km al sur. Se visita aproximadamente de mediados de septiembre a mediados de abril."
+    },
+    {
+      "title": "Playa Unión y Dolavon",
+      "text": "Hacia el mar, a unos 20 km, Playa Unión es la playa de Rawson y punto de salida para ver toninas overas. Hacia el oeste, Dolavon suma canales de riego y un antiguo molino harinero."
+    }
+  ],
+  "how_to_get_there": "<p><strong>En avión:</strong> el aeropuerto de Trelew (REL) recibe vuelos desde Buenos Aires y está a pocos kilómetros de la ciudad.</p><p><strong>En bus:</strong> la terminal de Trelew tiene servicios de larga distancia desde Buenos Aires y otras ciudades. Puerto Madryn queda a alrededor de una hora por ruta.</p><p><strong>Para moverte:</strong> hay colectivos entre Trelew, Gaiman y Rawson, pero un auto de alquiler o una excursión con traslado facilitan llegar a Punta Tombo y a los pueblos del valle.</p>",
+  "where_to_stay": {
+    "budget": "Hostels y hospedajes sencillos en Trelew, con buena ubicación cerca de la terminal. Son la opción más económica para recorrer la zona.",
+    "midrange": "Hoteles de ciudad en Trelew y hosterías o casas de campo en Gaiman, muchas veces con desayuno incluido. Las cabañas con cocina convienen a familias y grupos.",
+    "luxury": "La oferta de alta gama es acotada: hoteles de categoría en Trelew y alojamientos con encanto en las chacras del valle. Conviene reservarlos con anticipación."
+  },
+  "practical_tips": [
+    {
+      "emoji": "📅",
+      "title": "Cuándo ir",
+      "text": "De primavera a otoño se combinan el valle y Punta Tombo. En octubre se celebra el Eisteddfod del Chubut y en septiembre el de la juventud en Gaiman: confirmá las fechas de cada año."
+    },
+    {
+      "emoji": "🌬️",
+      "title": "Clima seco y ventoso",
+      "text": "El valle tiene veranos calurosos e inviernos fríos y secos, con viento frecuente. Llevá protector solar, gorro y un rompeviento."
+    },
+    {
+      "emoji": "🐧",
+      "title": "Normas en la pingüinera",
+      "text": "En Punta Tombo no se sale de los senderos, no se toca ni se alimenta a los pingüinos y se les deja paso. Si vas en auto, cargá combustible antes de salir."
+    },
+    {
+      "emoji": "💵",
+      "title": "Precios y pagos",
+      "text": "Las entradas y tarifas cambian seguido: consultá los valores vigentes antes de viajar y llevá algo de efectivo además de tarjeta."
+    }
+  ],
+  "closing": "Trelew y Gaiman muestran otra cara de la Patagonia: dinosaurios, historia galesa y una merienda que no se olvida. Con dos o tres días recorrés el valle y la costa."
+}

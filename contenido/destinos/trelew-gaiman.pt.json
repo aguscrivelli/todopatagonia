@@ -1,0 +1,78 @@
+{
+  "title": "Trelew e Gaiman: dinossauros e chá galês no vale do Chubut",
+  "meta_description": "Guia de Trelew e Gaiman: o museu de dinossauros, as casas de chá e capelas galesas, o vale do Chubut e Punta Tombo.",
+  "hero_subtitle": "Duas cidades vizinhas do baixo vale do rio Chubut, com herança galesa e fósseis de dinossauros.",
+  "photo_alt": "Paisagem de Gaiman no vale do rio Chubut",
+  "why_visit": [
+    {
+      "emoji": "🦕",
+      "title": "Capital dos dinossauros",
+      "text": "Trelew tem um dos museus paleontológicos mais importantes do país, com fósseis encontrados na Patagônia."
+    },
+    {
+      "emoji": "🫖",
+      "title": "O chá galês",
+      "text": "Gaiman mantém a tradição do lanche da tarde galês, com bolo preto e doces caseiros, nas casas de chá da cidade."
+    },
+    {
+      "emoji": "🐧",
+      "title": "Base para o litoral",
+      "text": "De Trelew dá para chegar à pinguinera de Punta Tombo, a Playa Unión e a Puerto Madryn."
+    }
+  ],
+  "activities": [
+    {
+      "title": "Museu Paleontológico Egidio Feruglio",
+      "text": "No centro de Trelew, com esqueletos de dinossauros patagônicos, laboratórios à vista e salas sobre a história da vida na região."
+    },
+    {
+      "title": "Centro histórico de Trelew",
+      "text": "A cidade nasceu em 1886 em volta da ferrovia. A antiga estação abriga hoje o Museu Regional, dedicado à colonização galesa."
+    },
+    {
+      "title": "Gaiman e suas capelas",
+      "text": "A uns 15 km de Trelew, a cidade fundada em 1874 conserva a Primeira Casa, capelas galesas como a Capel Bethel e um túnel de tijolos de 1914 do antigo trem."
+    },
+    {
+      "title": "Parque Paleontológico Bryn Gwyn",
+      "text": "A uns 10 km de Gaiman, um percurso pelas encostas do vale com fósseis e camadas de milhões de anos à vista."
+    },
+    {
+      "title": "Punta Tombo",
+      "text": "Uma das maiores colônias de pinguins-de-magalhães do continente, a pouco mais de 100 km ao sul. Pode ser visitada aproximadamente de meados de setembro a meados de abril."
+    },
+    {
+      "title": "Playa Unión e Dolavon",
+      "text": "Em direção ao mar, a uns 20 km, Playa Unión é a praia de Rawson e ponto de saída para ver golfinhos-de-commerson. A oeste, Dolavon tem canais de irrigação e um antigo moinho de farinha."
+    }
+  ],
+  "how_to_get_there": "<p><strong>De avião:</strong> o aeroporto de Trelew (REL) recebe voos de Buenos Aires e fica a poucos quilômetros da cidade.</p><p><strong>De ônibus:</strong> a rodoviária de Trelew tem linhas de longa distância de Buenos Aires e de outras cidades. Puerto Madryn fica a cerca de uma hora de estrada.</p><p><strong>Para se locomover:</strong> há ônibus entre Trelew, Gaiman e Rawson, mas um carro alugado ou um passeio com traslado facilitam chegar a Punta Tombo e às cidades do vale.</p>",
+  "where_to_stay": {
+    "budget": "Hostels e pousadas simples em Trelew, bem localizados perto da rodoviária. São a opção mais econômica para percorrer a região.",
+    "midrange": "Hotéis urbanos em Trelew e pousadas ou casas de campo em Gaiman, muitas vezes com café da manhã incluído. Os chalés com cozinha são ideais para famílias e grupos.",
+    "luxury": "A oferta de alto padrão é limitada: hotéis de categoria em Trelew e hospedagens charmosas nas chácaras do vale. Vale reservar com antecedência."
+  },
+  "practical_tips": [
+    {
+      "emoji": "📅",
+      "title": "Quando ir",
+      "text": "Da primavera ao outono dá para combinar o vale e Punta Tombo. Em outubro acontece o Eisteddfod do Chubut e em setembro o da juventude em Gaiman: confirme as datas de cada ano."
+    },
+    {
+      "emoji": "🌬️",
+      "title": "Clima seco e com vento",
+      "text": "O vale tem verões quentes e invernos frios e secos, com vento frequente. Leve protetor solar, chapéu e corta-vento."
+    },
+    {
+      "emoji": "🐧",
+      "title": "Regras na pinguinera",
+      "text": "Em Punta Tombo, não saia das trilhas, não toque nem alimente os pinguins e deixe-os passar. Se for de carro, abasteça antes de sair."
+    },
+    {
+      "emoji": "💵",
+      "title": "Preços e pagamentos",
+      "text": "Ingressos e tarifas mudam com frequência: consulte os valores atuais antes de viajar e leve algum dinheiro em espécie além do cartão."
+    }
+  ],
+  "closing": "Trelew e Gaiman mostram outro lado da Patagônia: dinossauros, história galesa e um chá da tarde inesquecível. Com dois ou três dias você percorre o vale e o litoral."
+}
