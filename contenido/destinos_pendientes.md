@@ -13,7 +13,7 @@ Formato: nombre (slug) — región.
 - [x] Trevelin (trevelin) — Cordillera, Chubut
 - [x] Punta Arenas (punta-arenas) — Magallanes, Chile
 - [x] Puerto Río Tranquilo y Capillas de Mármol (puerto-rio-tranquilo) — Aysén, Chile
-- [ ] Trelew y Gaiman (trelew-gaiman) — Valle del Chubut
+- [x] Trelew y Gaiman (trelew-gaiman) — Valle del Chubut
 - [ ] Las Grutas (las-grutas) — Costa atlántica, Río Negro
 - [ ] Puerto Deseado (puerto-deseado) — Costa atlántica, Santa Cruz
 - [x] Cueva de las Manos y Perito Moreno (cueva-de-las-manos) — Santa Cruz

@@ -186,6 +186,18 @@
       "lat": -53.1627,
       "lng": -70.9081,
       "foto_archivo": "00 2521 Punta Arenas - Chile.jpg"
+    },
+    {
+      "nombre": "Trelew y Gaiman",
+      "slug": "trelew-gaiman",
+      "emoji": "🦕",
+      "descripcion_es": "Ciudades vecinas del valle del Chubut, con un gran museo de dinosaurios, casas de té galesas y acceso a Punta Tombo.",
+      "descripcion_en": "Neighboring towns in the Chubut Valley, with a major dinosaur museum, Welsh tea houses and access to Punta Tombo.",
+      "descripcion_pt": "Cidades vizinhas do vale do Chubut, com um grande museu de dinossauros, casas de chá galesas e acesso a Punta Tombo.",
+      "fecha_agregado": "2026-12-24",
+      "lat": -43.25,
+      "lng": -65.305,
+      "foto_buscar": "Gaiman Chubut"
     }
   ],
   "pendientes": [
