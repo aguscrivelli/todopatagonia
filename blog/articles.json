@@ -460,5 +460,19 @@
     "image_url": "https://todopatagonia.com/img/destinos/villa-la-angostura.jpg",
     "image_author": "Linguayscriptura (CC BY-SA 4.0)",
     "image_source": "https://commons.wikimedia.org/wiki/File:Mirador_Bosque_de_Arrayanes,_Villa_La_Angostura.jpg"
+  },
+  {
+    "slug": "que-hacer-en-puerto-natales",
+    "title": "Qué hacer en Puerto Natales: 7 planes más allá de Torres del Paine",
+    "excerpt": "Puerto Natales es mucho más que la base para Torres del Paine. Te contamos qué hacer en el pueblo y sus alrededores, con distancias aproximadas y cómo armar los días libres.",
+    "category": "Destinos",
+    "emoji": "🦢",
+    "date": "2026-12-25",
+    "updated": "2026-12-25",
+    "destination": "Torres del Paine",
+    "lang": "es",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Mirador_Base_de_Las_Torres.jpg/1280px-Mirador_Base_de_Las_Torres.jpg",
+    "image_author": "Wikimedia Commons (CC BY-SA)",
+    "image_source": "https://commons.wikimedia.org/wiki/File:Mirador_Base_de_Las_Torres.jpg"
   }
 ]
