@@ -31,7 +31,7 @@ y lo marca con [x]. Prioridad: búsquedas concretas de viajeros sobre destinos q
 - [x] Ruta 40 en la Patagonia: cómo planificar el viaje (El Calafate)
 - [x] El Calafate: qué hacer además del Perito Moreno (El Calafate)
 - [x] Villa La Angostura: qué hacer (Bariloche)
-- [ ] Puerto Natales: qué hacer más allá del parque (Torres del Paine)
+- [x] Puerto Natales: qué hacer más allá del parque (Torres del Paine)
 - [ ] Trelew y Gaiman: la Patagonia galesa (Península Valdés)
 - [ ] Lago del Desierto y Glaciar Huemul (El Chaltén)
 - [ ] El Bolsón: qué hacer en la comarca andina (Bariloche)
