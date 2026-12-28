@@ -3,6 +3,7 @@ updated: 2026-12-10
 
 === es
 title: Trekking al Fitz Roy desde El Chaltén: Laguna de los Tres, entrada y consejos 2026-2027
+seo_title: Trekking Fitz Roy y Laguna de los Tres: entrada y consejos
 meta: Cómo hacer el trekking a Laguna de los Tres (Fitz Roy) desde El Chaltén: distancia, tiempos, entrada al parque 2026, alternativas más cortas y qué llevar.
 excerpt: Distancia, desnivel y tiempos del sendero a Laguna de los Tres, la entrada al parque que ahora se compra online, alternativas como Laguna Capri y Piedras Blancas y cómo planificar el día.
 category: Consejos prácticos
@@ -112,6 +113,7 @@ read_time: 10
 
 === en
 title: Fitz Roy trek from El Chaltén: Laguna de los Tres, entry fee and tips 2026-2027
+seo_title: Fitz Roy trek: Laguna de los Tres, entry fee and tips
 meta: How to hike to Laguna de los Tres (Fitz Roy) from El Chaltén: distance, times, 2026 park entry fee, shorter alternatives and what to pack.
 excerpt: Distance, climb and times on the trail to Laguna de los Tres, the park ticket now sold online, alternatives such as Laguna Capri and Piedras Blancas, and how to plan the day.
 category: Practical tips
@@ -221,6 +223,7 @@ read_time: 10
 
 === pt
 title: Trekking ao Fitz Roy saindo de El Chaltén: Laguna de los Tres, entrada e dicas 2026-2027
+seo_title: Trilha Fitz Roy e Laguna de los Tres: entrada e dicas
 meta: Como fazer a trilha até a Laguna de los Tres (Fitz Roy) saindo de El Chaltén: distância, tempos, entrada do parque 2026, alternativas mais curtas e o que levar.
 excerpt: Distância, subida e tempos da trilha até a Laguna de los Tres, a entrada do parque agora vendida online, alternativas como Laguna Capri e Piedras Blancas e como planejar o dia.
 category: Dicas práticas

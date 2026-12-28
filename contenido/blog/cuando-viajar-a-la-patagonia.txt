@@ -4,10 +4,11 @@ image_author: Almonroth (CC BY-SA 3.0)
 image_source: https://commons.wikimedia.org/wiki/File:Laguna_de_los_Tres_color.jpg
 emoji: 🗓️
 date: 2026-12-08
-updated: 2026-12-10
+updated: 2026-12-28
 
 === es
 title: Cuándo viajar a la Patagonia: mes por mes, temporadas de fauna y calendario 2026-2027
+seo_title: Cuándo viajar a la Patagonia: clima y temporadas mes a mes
 meta: Cuándo viajar a la Patagonia: calendario mes por mes con temporadas de ballenas, pingüinos y orcas, trekking, nieve, horarios de parques y fechas 2026-2027.
 excerpt: Qué se puede hacer en cada mes en la Patagonia, con las fechas oficiales de la temporada 2026-2027 para ballenas, pingüinos, Big Ice, senderos y nieve.
 category: Consejos prácticos
@@ -38,6 +39,27 @@ read_time: 11
 <tr><td>Nieve y esquí (Bariloche, Ushuaia)</td><td>Junio a septiembre</td></tr>
 </tbody>
 </table></div>
+
+<h2>Clima de la Patagonia mes a mes</h2>
+<p>Temperaturas mínima y máxima promedio de cada mes (período 1991-2020), en tres puntos del recorrido:</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Mes</th><th>El Calafate</th><th>Ushuaia</th><th>Bariloche</th><th>Horas de luz en Ushuaia</th></tr></thead>
+<tbody>
+<tr><td>Enero</td><td>7 / 19 °C</td><td>6 / 14 °C</td><td>7 / 23 °C</td><td>16 h 30</td></tr>
+<tr><td>Febrero</td><td>7 / 19 °C</td><td>6 / 14 °C</td><td>7 / 23 °C</td><td>14 h 35</td></tr>
+<tr><td>Marzo</td><td>5 / 17 °C</td><td>5 / 13 °C</td><td>5 / 20 °C</td><td>12 h 25</td></tr>
+<tr><td>Abril</td><td>1 / 13 °C</td><td>3 / 10 °C</td><td>2 / 15 °C</td><td>10 h 10</td></tr>
+<tr><td>Mayo</td><td>−2 / 9 °C</td><td>2 / 8 °C</td><td>1 / 11 °C</td><td>8 h 20</td></tr>
+<tr><td>Junio</td><td>−4 / 6 °C</td><td>0 / 5 °C</td><td>−1 / 7 °C</td><td>7 h 20</td></tr>
+<tr><td>Julio</td><td>−4 / 5 °C</td><td>−1 / 5 °C</td><td>−2 / 7 °C</td><td>7 h 55</td></tr>
+<tr><td>Agosto</td><td>−3 / 7 °C</td><td>0 / 6 °C</td><td>−1 / 8 °C</td><td>9 h 35</td></tr>
+<tr><td>Septiembre</td><td>−1 / 11 °C</td><td>1 / 9 °C</td><td>0 / 12 °C</td><td>11 h 50</td></tr>
+<tr><td>Octubre</td><td>1 / 14 °C</td><td>3 / 11 °C</td><td>2 / 15 °C</td><td>14 h 00</td></tr>
+<tr><td>Noviembre</td><td>4 / 16 °C</td><td>4 / 13 °C</td><td>4 / 18 °C</td><td>16 h 05</td></tr>
+<tr><td>Diciembre</td><td>6 / 18 °C</td><td>5 / 14 °C</td><td>6 / 21 °C</td><td>17 h 10</td></tr>
+</tbody>
+</table></div>
+<p><strong>El verano es la época más ventosa, no la más calma.</strong> En El Calafate el viento medio pasa de unos 5 km/h en junio a más de 18 km/h en enero, y en Ushuaia enero también es el mes con más viento (unos 25 km/h de promedio). Son promedios: las ráfagas pueden ser mucho más fuertes. Llevá siempre una campera cortaviento.</p>
 
 <h2>Mes por mes</h2>
 <h3>Enero y febrero: pleno verano</h3>
@@ -84,6 +106,10 @@ read_time: 11
 <h2>Preguntas frecuentes</h2>
 <h3>¿Cuál es el mejor mes para viajar a la Patagonia?</h3>
 <p>Depende de qué quieras hacer. Para trekking y glaciares, noviembre o marzo. Para ballenas y pingüinos, octubre o noviembre.</p>
+<h3>¿Cómo es el clima de la Patagonia en septiembre?</h3>
+<p>Frío, pero ya sin los días cortos del invierno. En El Calafate las temperaturas van en promedio de −1 a 11 °C, en Ushuaia de 1 a 9 °C y en Bariloche de 0 a 12 °C, y Ushuaia tiene casi 12 horas de luz. Es un gran mes para ver ballenas en Península Valdés y todavía temprano para los trekkings de montaña.</p>
+<h3>¿Cuál es el mes más frío?</h3>
+<p>Julio. El promedio va de −4 a 5 °C en El Calafate y de −2 a 7 °C en Bariloche. Ushuaia, por estar junto al mar, es más pareja: de −1 a 5 °C, aunque con poco más de 7 horas de luz en junio.</p>
 <h3>¿Vale la pena ir en invierno?</h3>
 <p>Sí, si buscás nieve (Bariloche, Ushuaia) o ballenas desde junio. Para el sur cordillerano hay menos servicios y días cortos.</p>
 <h3>¿Cuándo hay menos gente?</h3>
@@ -93,18 +119,19 @@ read_time: 11
 <p>Armá el recorrido con nuestro <a href="/blog/patagonia-en-10-dias.html">itinerario de 10 días</a> y revisá <a href="/blog/que-llevar-a-la-patagonia.html">qué llevar a la Patagonia</a> según la estación.</p>
 
 <h3>Fuentes</h3>
-<p class="article-sources">Horarios del Perito Moreno y tarifas de parques: <a href="https://www.argentina.gob.ar/parquesnacionales/tarifas" rel="nofollow noopener" target="_blank">Parques Nacionales</a>. Torres del Paine: <a href="https://www.pasesparques.cl/en/torres-del-paine-300/parque-nacional-torres-del-paine-3412" rel="nofollow noopener" target="_blank">Pases Parques (CONAF)</a> e información de CONAF publicada por guías del parque. Ballenas, Punta Tombo y orcas: Gobierno del Chubut y reservas provinciales (2026). Big Ice: Hielo &amp; Aventura (temporada 2026-2027). Senderos de Tierra del Fuego: Parque Nacional Tierra del Fuego.</p>
+<p class="article-sources">Horarios del Perito Moreno y tarifas de parques: <a href="https://www.argentina.gob.ar/parquesnacionales/tarifas" rel="nofollow noopener" target="_blank">Parques Nacionales</a>. Torres del Paine: <a href="https://www.pasesparques.cl/en/torres-del-paine-300/parque-nacional-torres-del-paine-3412" rel="nofollow noopener" target="_blank">Pases Parques (CONAF)</a> e información de CONAF publicada por guías del parque. Ballenas, Punta Tombo y orcas: Gobierno del Chubut y reservas provinciales (2026). Big Ice: Hielo &amp; Aventura (temporada 2026-2027). Senderos de Tierra del Fuego: Parque Nacional Tierra del Fuego. Temperaturas, viento y horas de luz: promedios 1991-2020 de <a href="https://www.climatestotravel.com/climate/argentina/el-calafate" rel="nofollow noopener" target="_blank">Climates to Travel</a>.</p>
 
 === en
-title: When to visit Patagonia: month by month, wildlife seasons and 2026-2027 calendar
-meta: When to visit Patagonia: a month-by-month calendar with whale, penguin and orca seasons, hiking, snow, park hours and 2026-2027 dates.
+title: Best time to visit Patagonia: weather, wildlife and a month-by-month calendar for 2026-2027
+seo_title: Best time to visit Patagonia: month by month (2026-2027)
+meta: The best time to visit Patagonia is November or March for hiking, September to December for whales and penguins. Weather and 2026-2027 dates by month.
 excerpt: What you can do each month in Patagonia, with official 2026-2027 season dates for whales, penguins, Big Ice, trails and snow.
 category: Practical tips
 read_time: 11
 ---
 <p class="article-updated"><strong>Information updated in December 2026.</strong> Season dates and hours are those published for 2026-2027 by National Parks, CONAF, Chubut's reserves and operators. Each section links to the guide with full sources.</p>
 
-<h2>The short answer</h2>
+<h2>The best time to visit Patagonia: short answer</h2>
 <ul>
 <li><strong>For hiking, glaciers and Torres del Paine:</strong> October to April, with November and March offering the best balance of weather, long days and crowds.</li>
 <li><strong>For whales and penguins together:</strong> September to mid-December in Puerto Madryn and Península Valdés.</li>
@@ -127,6 +154,27 @@ read_time: 11
 <tr><td>Snow and skiing (Bariloche, Ushuaia)</td><td>June to September</td></tr>
 </tbody>
 </table></div>
+
+<h2>Patagonia weather by month</h2>
+<p>Average low and high for each month (1991-2020) at three points along the usual route:</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Month</th><th>El Calafate</th><th>Ushuaia</th><th>Bariloche</th><th>Daylight in Ushuaia</th></tr></thead>
+<tbody>
+<tr><td>January</td><td>7 / 19 °C<br>45 / 66 °F</td><td>6 / 14 °C<br>43 / 58 °F</td><td>7 / 23 °C<br>45 / 74 °F</td><td>16 h 30</td></tr>
+<tr><td>February</td><td>7 / 19 °C<br>44 / 67 °F</td><td>6 / 14 °C<br>43 / 58 °F</td><td>7 / 23 °C<br>44 / 74 °F</td><td>14 h 35</td></tr>
+<tr><td>March</td><td>5 / 17 °C<br>40 / 62 °F</td><td>5 / 13 °C<br>41 / 55 °F</td><td>5 / 20 °C<br>41 / 68 °F</td><td>12 h 25</td></tr>
+<tr><td>April</td><td>1 / 13 °C<br>34 / 55 °F</td><td>3 / 10 °C<br>38 / 50 °F</td><td>2 / 15 °C<br>36 / 59 °F</td><td>10 h 10</td></tr>
+<tr><td>May</td><td>−2 / 9 °C<br>29 / 48 °F</td><td>2 / 8 °C<br>35 / 46 °F</td><td>1 / 11 °C<br>34 / 51 °F</td><td>8 h 20</td></tr>
+<tr><td>June</td><td>−4 / 6 °C<br>25 / 42 °F</td><td>0 / 5 °C<br>31 / 41 °F</td><td>−1 / 7 °C<br>31 / 45 °F</td><td>7 h 20</td></tr>
+<tr><td>July</td><td>−4 / 5 °C<br>24 / 41 °F</td><td>−1 / 5 °C<br>31 / 41 °F</td><td>−2 / 7 °C<br>29 / 44 °F</td><td>7 h 55</td></tr>
+<tr><td>August</td><td>−3 / 7 °C<br>27 / 44 °F</td><td>0 / 6 °C<br>32 / 43 °F</td><td>−1 / 8 °C<br>30 / 47 °F</td><td>9 h 35</td></tr>
+<tr><td>September</td><td>−1 / 11 °C<br>31 / 52 °F</td><td>1 / 9 °C<br>34 / 47 °F</td><td>0 / 12 °C<br>32 / 53 °F</td><td>11 h 50</td></tr>
+<tr><td>October</td><td>1 / 14 °C<br>34 / 56 °F</td><td>3 / 11 °C<br>37 / 52 °F</td><td>2 / 15 °C<br>35 / 58 °F</td><td>14 h 00</td></tr>
+<tr><td>November</td><td>4 / 16 °C<br>39 / 60 °F</td><td>4 / 13 °C<br>39 / 54 °F</td><td>4 / 18 °C<br>39 / 64 °F</td><td>16 h 05</td></tr>
+<tr><td>December</td><td>6 / 18 °C<br>43 / 64 °F</td><td>5 / 14 °C<br>41 / 56 °F</td><td>6 / 21 °C<br>43 / 69 °F</td><td>17 h 10</td></tr>
+</tbody>
+</table></div>
+<p><strong>Summer is the windiest season, not the calmest.</strong> In El Calafate the average wind rises from about 5 km/h in June to more than 18 km/h in January, and January is also the windiest month in Ushuaia (about 25 km/h on average). These are averages: gusts can be much stronger. Always pack a windproof jacket.</p>
 
 <h2>Month by month</h2>
 <h3>January and February: high summer</h3>
@@ -171,8 +219,12 @@ read_time: 11
 <p>Argentine national park fees are the same all year (since June 1, 2026, for example, ARS 50,000 for foreign visitors at Los Glaciares). What changes is the rest: whale watching has a lower rate from June 15 to August 31, some Ushuaia cruises cost more from January to March, and lodging rises sharply in January, February, Easter and winter holidays.</p>
 
 <h2>Frequently asked questions</h2>
-<h3>What is the best month to visit Patagonia?</h3>
+<h3>What is the best month to go to Patagonia?</h3>
 <p>It depends on what you want to do. For hiking and glaciers, November or March. For whales and penguins, October or November.</p>
+<h3>What is the weather like in Patagonia in September?</h3>
+<p>Cold, but without the short days of winter. Average temperatures run from −1 to 11 °C (31 to 52 °F) in El Calafate, 1 to 9 °C (34 to 47 °F) in Ushuaia and 0 to 12 °C (32 to 53 °F) in Bariloche, and Ushuaia gets almost 12 hours of daylight. It is a great month for whales at Península Valdés and still early for mountain hikes.</p>
+<h3>What is the coldest month in Patagonia?</h3>
+<p>July. Averages run from −4 to 5 °C (24 to 41 °F) in El Calafate and −2 to 7 °C (29 to 44 °F) in Bariloche. Ushuaia, by the sea, is steadier at about −1 to 5 °C (31 to 41 °F), though June has little more than 7 hours of daylight.</p>
 <h3>Is winter worth it?</h3>
 <p>Yes, for snow (Bariloche, Ushuaia) or whales from June. The Andean south has fewer services and short days.</p>
 <h3>When is it least crowded?</h3>
@@ -182,10 +234,11 @@ read_time: 11
 <p>Build your route with our <a href="/en/blog/patagonia-en-10-dias.html">10-day itinerary</a> and check <a href="/en/blog/que-llevar-a-la-patagonia.html">what to pack for Patagonia</a> by season.</p>
 
 <h3>Sources</h3>
-<p class="article-sources">Perito Moreno hours and park fees: <a href="https://www.argentina.gob.ar/parquesnacionales/tarifas" rel="nofollow noopener" target="_blank">National Parks</a>. Torres del Paine: <a href="https://www.pasesparques.cl/en/torres-del-paine-300/parque-nacional-torres-del-paine-3412" rel="nofollow noopener" target="_blank">Pases Parques (CONAF)</a> and CONAF information published by park guides. Whales, Punta Tombo and orcas: Chubut government and provincial reserves (2026). Big Ice: Hielo &amp; Aventura (2026-2027 season). Tierra del Fuego trails: Tierra del Fuego National Park.</p>
+<p class="article-sources">Perito Moreno hours and park fees: <a href="https://www.argentina.gob.ar/parquesnacionales/tarifas" rel="nofollow noopener" target="_blank">National Parks</a>. Torres del Paine: <a href="https://www.pasesparques.cl/en/torres-del-paine-300/parque-nacional-torres-del-paine-3412" rel="nofollow noopener" target="_blank">Pases Parques (CONAF)</a> and CONAF information published by park guides. Whales, Punta Tombo and orcas: Chubut government and provincial reserves (2026). Big Ice: Hielo &amp; Aventura (2026-2027 season). Tierra del Fuego trails: Tierra del Fuego National Park. Temperatures, wind and daylight: 1991-2020 averages from <a href="https://www.climatestotravel.com/climate/argentina/el-calafate" rel="nofollow noopener" target="_blank">Climates to Travel</a>.</p>
 
 === pt
 title: Quando viajar para a Patagônia: mês a mês, temporadas de fauna e calendário 2026-2027
+seo_title: Quando ir à Patagônia: clima e temporadas mês a mês
 meta: Quando viajar para a Patagônia: calendário mês a mês com temporadas de baleias, pinguins e orcas, trilhas, neve, horários dos parques e datas 2026-2027.
 excerpt: O que dá para fazer em cada mês na Patagônia, com as datas oficiais da temporada 2026-2027 para baleias, pinguins, Big Ice, trilhas e neve.
 category: Dicas práticas
@@ -216,6 +269,27 @@ read_time: 11
 <tr><td>Neve e esqui (Bariloche, Ushuaia)</td><td>Junho a setembro</td></tr>
 </tbody>
 </table></div>
+
+<h2>Clima da Patagônia mês a mês</h2>
+<p>Temperaturas mínima e máxima médias de cada mês (período 1991-2020), em três pontos do roteiro:</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Mês</th><th>El Calafate</th><th>Ushuaia</th><th>Bariloche</th><th>Horas de luz em Ushuaia</th></tr></thead>
+<tbody>
+<tr><td>Janeiro</td><td>7 / 19 °C</td><td>6 / 14 °C</td><td>7 / 23 °C</td><td>16 h 30</td></tr>
+<tr><td>Fevereiro</td><td>7 / 19 °C</td><td>6 / 14 °C</td><td>7 / 23 °C</td><td>14 h 35</td></tr>
+<tr><td>Março</td><td>5 / 17 °C</td><td>5 / 13 °C</td><td>5 / 20 °C</td><td>12 h 25</td></tr>
+<tr><td>Abril</td><td>1 / 13 °C</td><td>3 / 10 °C</td><td>2 / 15 °C</td><td>10 h 10</td></tr>
+<tr><td>Maio</td><td>−2 / 9 °C</td><td>2 / 8 °C</td><td>1 / 11 °C</td><td>8 h 20</td></tr>
+<tr><td>Junho</td><td>−4 / 6 °C</td><td>0 / 5 °C</td><td>−1 / 7 °C</td><td>7 h 20</td></tr>
+<tr><td>Julho</td><td>−4 / 5 °C</td><td>−1 / 5 °C</td><td>−2 / 7 °C</td><td>7 h 55</td></tr>
+<tr><td>Agosto</td><td>−3 / 7 °C</td><td>0 / 6 °C</td><td>−1 / 8 °C</td><td>9 h 35</td></tr>
+<tr><td>Setembro</td><td>−1 / 11 °C</td><td>1 / 9 °C</td><td>0 / 12 °C</td><td>11 h 50</td></tr>
+<tr><td>Outubro</td><td>1 / 14 °C</td><td>3 / 11 °C</td><td>2 / 15 °C</td><td>14 h 00</td></tr>
+<tr><td>Novembro</td><td>4 / 16 °C</td><td>4 / 13 °C</td><td>4 / 18 °C</td><td>16 h 05</td></tr>
+<tr><td>Dezembro</td><td>6 / 18 °C</td><td>5 / 14 °C</td><td>6 / 21 °C</td><td>17 h 10</td></tr>
+</tbody>
+</table></div>
+<p><strong>O verão é a época com mais vento, não a mais calma.</strong> Em El Calafate o vento médio passa de uns 5 km/h em junho para mais de 18 km/h em janeiro, e em Ushuaia janeiro também é o mês com mais vento (cerca de 25 km/h em média). São médias: as rajadas podem ser muito mais fortes. Leve sempre uma jaqueta corta-vento.</p>
 
 <h2>Mês a mês</h2>
 <h3>Janeiro e fevereiro: auge do verão</h3>
@@ -262,6 +336,10 @@ read_time: 11
 <h2>Perguntas frequentes</h2>
 <h3>Qual é o melhor mês para viajar para a Patagônia?</h3>
 <p>Depende do que você quer fazer. Para trilhas e glaciares, novembro ou março. Para baleias e pinguins, outubro ou novembro.</p>
+<h3>Como é o clima da Patagônia em setembro?</h3>
+<p>Frio, mas já sem os dias curtos do inverno. Em El Calafate as temperaturas vão em média de −1 a 11 °C, em Ushuaia de 1 a 9 °C e em Bariloche de 0 a 12 °C, e Ushuaia tem quase 12 horas de luz. É um ótimo mês para ver baleias na Península Valdés e ainda cedo para as trilhas de montanha.</p>
+<h3>Qual é o mês mais frio?</h3>
+<p>Julho. A média vai de −4 a 5 °C em El Calafate e de −2 a 7 °C em Bariloche. Ushuaia, por estar junto ao mar, varia menos: de −1 a 5 °C, embora junho tenha pouco mais de 7 horas de luz.</p>
 <h3>Vale a pena ir no inverno?</h3>
 <p>Sim, se você busca neve (Bariloche, Ushuaia) ou baleias a partir de junho. No sul andino há menos serviços e dias curtos.</p>
 <h3>Quando há menos gente?</h3>
@@ -271,4 +349,4 @@ read_time: 11
 <p>Monte o percurso com nosso <a href="/pt/blog/patagonia-en-10-dias.html">roteiro de 10 dias</a> e confira <a href="/pt/blog/que-llevar-a-la-patagonia.html">o que levar para a Patagônia</a> conforme a estação.</p>
 
 <h3>Fontes</h3>
-<p class="article-sources">Horários do Perito Moreno e tarifas dos parques: <a href="https://www.argentina.gob.ar/parquesnacionales/tarifas" rel="nofollow noopener" target="_blank">Parques Nacionais</a>. Torres del Paine: <a href="https://www.pasesparques.cl/en/torres-del-paine-300/parque-nacional-torres-del-paine-3412" rel="nofollow noopener" target="_blank">Pases Parques (CONAF)</a> e informações da CONAF publicadas por guias do parque. Baleias, Punta Tombo e orcas: Governo de Chubut e reservas provinciais (2026). Big Ice: Hielo &amp; Aventura (temporada 2026-2027). Trilhas da Terra do Fogo: Parque Nacional Tierra del Fuego.</p>
+<p class="article-sources">Horários do Perito Moreno e tarifas dos parques: <a href="https://www.argentina.gob.ar/parquesnacionales/tarifas" rel="nofollow noopener" target="_blank">Parques Nacionais</a>. Torres del Paine: <a href="https://www.pasesparques.cl/en/torres-del-paine-300/parque-nacional-torres-del-paine-3412" rel="nofollow noopener" target="_blank">Pases Parques (CONAF)</a> e informações da CONAF publicadas por guias do parque. Baleias, Punta Tombo e orcas: Governo de Chubut e reservas provinciais (2026). Big Ice: Hielo &amp; Aventura (temporada 2026-2027). Trilhas da Terra do Fogo: Parque Nacional Tierra del Fuego. Temperaturas, vento e horas de luz: médias 1991-2020 do <a href="https://www.climatestotravel.com/climate/argentina/el-calafate" rel="nofollow noopener" target="_blank">Climates to Travel</a>.</p>

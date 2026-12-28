@@ -5,6 +5,7 @@ updated: 2026-12-10
 
 === es
 title: Cómo ir de El Calafate a El Chaltén en colectivo: horarios y precios 2026-2027
+seo_title: El Calafate a El Chaltén en colectivo: horarios y precios
 meta: Colectivos de El Calafate a El Chaltén: horarios, empresas, precio del pasaje 2026-2027, tasas, parada en el aeropuerto, ir en auto y entrada al parque.
 excerpt: Horarios de las tres empresas, precio del pasaje, tasas de terminal y todo lo que conviene saber para hacer los 215 km entre El Calafate y El Chaltén, en colectivo o en auto.
 category: Consejos prácticos
@@ -126,6 +127,7 @@ read_time: 9
 
 === en
 title: El Calafate to El Chaltén by bus: 2026-2027 timetable and fares
+seo_title: El Calafate to El Chaltén by bus: timetable and fares 2027
 meta: Buses from El Calafate to El Chaltén: timetable, companies, 2026-2027 fare, terminal fees, airport pickup, driving tips and national park entry.
 excerpt: Departure times for the three bus companies, ticket prices, terminal fees and everything you need to know to cover the 215 km between El Calafate and El Chaltén by bus or car.
 category: Practical tips
@@ -247,6 +249,7 @@ read_time: 9
 
 === pt
 title: Como ir de El Calafate a El Chaltén de ônibus: horários e preços 2026-2027
+seo_title: El Calafate a El Chaltén de ônibus: horários e preços
 meta: Ônibus de El Calafate a El Chaltén: horários, empresas, preço da passagem 2026-2027, taxas, parada no aeroporto, ir de carro e entrada do parque.
 excerpt: Horários das três empresas, preço da passagem, taxas de terminal e tudo o que você precisa saber para fazer os 215 km entre El Calafate e El Chaltén de ônibus ou de carro.
 category: Dicas práticas

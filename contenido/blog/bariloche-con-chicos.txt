@@ -5,6 +5,7 @@ updated: 2026-12-16
 
 === es
 title: Bariloche con chicos: actividades para cada edad y consejos para el viaje en familia
+seo_title: Bariloche con chicos: actividades para cada edad
 meta: Bariloche con chicos: cerros con aerosilla, parque de dinosaurios, trineo, senderos cortos, playas y museos. Qué hacer según la edad y la temporada.
 excerpt: Qué hacer en Bariloche con chicos en verano y en invierno: cerros con teleférico, trineos, senderos cortos, playas de lago y planes para días de lluvia. Con consejos según la edad y cómo moverte sin auto.
 category: Consejos prácticos
@@ -80,6 +81,7 @@ read_time: 7
 
 === en
 title: Bariloche with kids: activities for every age and family travel tips
+seo_title: Bariloche with kids: activities for every age
 meta: Bariloche with kids: chairlifts and cable cars, a dinosaur park, sledding, short trails, lake beaches and museums. What to do by age and season.
 excerpt: What to do in Bariloche with kids in summer and winter: mountains with cable cars, sledding, short trails, lake beaches and rainy-day plans. With tips by age and how to get around without a car.
 category: Practical tips
@@ -155,6 +157,7 @@ read_time: 7
 
 === pt
 title: Bariloche com crianças: atividades para cada idade e dicas para a viagem em família
+seo_title: Bariloche com crianças: atividades para cada idade
 meta: Bariloche com crianças: teleférico e cadeirinha, parque de dinossauros, trenó, trilhas curtas, praias de lago e museus. O que fazer por idade e estação.
 excerpt: O que fazer em Bariloche com crianças no verão e no inverno: montanhas com teleférico, trenó, trilhas curtas, praias de lago e programas para dias de chuva. Com dicas por idade e como se locomover sem carro.
 category: Dicas práticas

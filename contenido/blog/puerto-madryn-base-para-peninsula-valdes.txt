@@ -5,6 +5,7 @@ updated: 2026-12-10
 
 === es
 title: Puerto Madryn 2026-2027: qué hacer, Península Valdés, Punta Tombo y precios
+seo_title: Qué hacer en Puerto Madryn: excursiones y precios 2027
 meta: Qué hacer en Puerto Madryn: entradas 2026 a Península Valdés, Punta Tombo y Punta Loma, avistaje de ballenas, temporadas de fauna e itinerario de 3 días.
 excerpt: Puerto Madryn es la base para ver ballenas, pingüinos y lobos marinos. Te contamos qué hacer, cuánto cuestan las entradas a cada reserva en 2026-2027 y cómo repartir los días.
 category: Destinos
@@ -100,6 +101,7 @@ read_time: 11
 
 === en
 title: Puerto Madryn 2026-2027: things to do, Península Valdés, Punta Tombo and prices
+seo_title: Things to do in Puerto Madryn: tours and prices 2027
 meta: Things to do in Puerto Madryn: 2026 entry fees for Península Valdés, Punta Tombo and Punta Loma, whale watching, wildlife seasons and a 3-day itinerary.
 excerpt: Puerto Madryn is the base for whales, penguins and sea lions. Here is what to do, what each reserve costs to enter in 2026-2027 and how to split your days.
 category: Destinations
@@ -194,6 +196,7 @@ read_time: 11
 
 === pt
 title: Puerto Madryn 2026-2027: o que fazer, Península Valdés, Punta Tombo e preços
+seo_title: O que fazer em Puerto Madryn: passeios e preços 2027
 meta: O que fazer em Puerto Madryn: entradas 2026 para Península Valdés, Punta Tombo e Punta Loma, observação de baleias, temporadas de fauna e roteiro de 3 dias.
 excerpt: Puerto Madryn é a base para ver baleias, pinguins e lobos-marinhos. Contamos o que fazer, quanto custa a entrada em cada reserva em 2026-2027 e como dividir os dias.
 category: Destinos

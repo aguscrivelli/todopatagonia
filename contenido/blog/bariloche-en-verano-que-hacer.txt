@@ -3,6 +3,7 @@ updated: 2026-12-10
 
 === es
 title: Qué hacer en Bariloche en verano: excursiones, precios 2026-2027 e itinerario
+seo_title: Qué hacer en Bariloche en verano: excursiones y precios
 meta: Bariloche en verano con precios 2026-2027: Circuito Chico, Cerro Campanario, Cerro Otto, Isla Victoria y Bosque de Arrayanes, playas, entradas e itinerario de 4 días.
 excerpt: Las mejores actividades de Bariloche en verano con precios de la temporada 2026-2027, cómo moverse en colectivo y un itinerario de cuatro días para aprovechar lagos y cerros.
 category: Destinos
@@ -93,6 +94,7 @@ read_time: 11
 
 === en
 title: Things to do in Bariloche in summer: tours, 2026-2027 prices and itinerary
+seo_title: Bariloche in summer: things to do, tours and prices
 meta: Bariloche in summer with 2026-2027 prices: Circuito Chico, Cerro Campanario, Cerro Otto, Victoria Island and Arrayanes Forest, beaches, entry fees and a 4-day itinerary.
 excerpt: The best summer activities in Bariloche with 2026-2027 season prices, how to get around by bus and a four-day itinerary to enjoy lakes and mountains.
 category: Destinations
@@ -183,6 +185,7 @@ read_time: 11
 
 === pt
 title: O que fazer em Bariloche no verão: passeios, preços 2026-2027 e roteiro
+seo_title: O que fazer em Bariloche no verão: passeios e preços
 meta: Bariloche no verão com preços 2026-2027: Circuito Chico, Cerro Campanario, Cerro Otto, Isla Victoria e Bosque de Arrayanes, praias, entradas e roteiro de 4 dias.
 excerpt: As melhores atividades de Bariloche no verão com preços da temporada 2026-2027, como se locomover de ônibus e um roteiro de quatro dias para aproveitar lagos e montanhas.
 category: Destinos

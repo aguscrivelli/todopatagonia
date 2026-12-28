@@ -5,6 +5,7 @@ updated: 2026-12-10
 
 === es
 title: Qué hacer en Ushuaia: excursiones, precios 2026-2027 e itinerario de 3 días
+seo_title: Qué hacer en Ushuaia en 3 días: excursiones y precios 2027
 meta: Qué hacer en Ushuaia con precios 2026-2027: Canal Beagle, Parque Nacional, Tren del Fin del Mundo, Museo del Presidio, Laguna Esmeralda e itinerario de 3 días.
 excerpt: Las excursiones imperdibles de Ushuaia con sus precios de la temporada 2026-2027, cuánto tiempo lleva cada una y un itinerario de tres días para aprovechar el fin del mundo.
 category: Destinos
@@ -104,6 +105,7 @@ read_time: 11
 
 === en
 title: Things to do in Ushuaia: tours, 2026-2027 prices and a 3-day itinerary
+seo_title: Things to do in Ushuaia: 3-day itinerary and prices 2027
 meta: Things to do in Ushuaia with 2026-2027 prices: Beagle Channel, national park, End of the World Train, Prison Museum, Laguna Esmeralda and a 3-day itinerary.
 excerpt: Ushuaia's must-do tours with their 2026-2027 season prices, how long each takes and a three-day itinerary to make the most of the end of the world.
 category: Destinations
@@ -202,6 +204,7 @@ read_time: 11
 
 === pt
 title: O que fazer em Ushuaia: passeios, preços 2026-2027 e roteiro de 3 dias
+seo_title: O que fazer em Ushuaia em 3 dias: passeios e preços 2027
 meta: O que fazer em Ushuaia com preços 2026-2027: Canal Beagle, Parque Nacional, Trem do Fim do Mundo, Museu do Presídio, Laguna Esmeralda e roteiro de 3 dias.
 excerpt: Os passeios imperdíveis de Ushuaia com preços da temporada 2026-2027, quanto tempo leva cada um e um roteiro de três dias para aproveitar o fim do mundo.
 category: Destinos

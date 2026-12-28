@@ -8,6 +8,7 @@ updated: 2026-12-10
 
 === es
 title: Camino de los Siete Lagos 2026-2027: recorrido, miradores, entradas y excursiones
+seo_title: Camino de los Siete Lagos: recorrido, miradores y entradas
 meta: Camino de los Siete Lagos entre Bariloche y San Martín de los Andes: recorrido por la Ruta 40, lagos y miradores, entradas a los parques 2026, excursiones y consejos.
 excerpt: Cómo recorrer el Camino de los Siete Lagos: cuáles son los lagos, distancias, entradas a los parques nacionales, precio de las excursiones desde Bariloche y consejos para manejarlo.
 category: Destinos
@@ -94,6 +95,7 @@ read_time: 10
 
 === en
 title: Seven Lakes Road 2026-2027: route, viewpoints, entry fees and tours
+seo_title: Seven Lakes Road, Patagonia: route, viewpoints and fees
 meta: Seven Lakes Road between Bariloche and San Martín de los Andes: the Route 40 drive, lakes and viewpoints, 2026 park fees, tours from Bariloche and tips.
 excerpt: How to travel the Seven Lakes Road: which lakes you see, distances, national park fees, tour prices from Bariloche and tips for driving it.
 category: Destinations
@@ -180,6 +182,7 @@ read_time: 10
 
 === pt
 title: Caminho dos Sete Lagos 2026-2027: percurso, mirantes, entradas e passeios
+seo_title: Caminho dos Sete Lagos: percurso, mirantes e entradas
 meta: Caminho dos Sete Lagos entre Bariloche e San Martín de los Andes: percurso pela Rota 40, lagos e mirantes, entradas dos parques 2026, passeios e dicas.
 excerpt: Como percorrer o Caminho dos Sete Lagos: quais são os lagos, distâncias, entradas dos parques nacionais, preço dos passeios saindo de Bariloche e dicas para dirigir.
 category: Destinos

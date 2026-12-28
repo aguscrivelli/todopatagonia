@@ -5,6 +5,7 @@ updated: 2026-12-21
 
 === es
 title: Ruta 40 en la Patagonia: cómo planificar el viaje de El Calafate a Bariloche
+seo_title: Ruta 40 en la Patagonia: de El Calafate a Bariloche
 meta: Cómo planificar la Ruta 40 en la Patagonia: tramos, distancias, ripio, nafta, cuántos días hacen falta, cuándo ir y qué paradas valen la pena entre El Calafate y Bariloche.
 excerpt: Cuántos kilómetros hay entre El Calafate y Bariloche por la Ruta 40, dónde quedan los tramos de ripio y cómo organizar la nafta. Una guía tramo por tramo para armar el viaje con días de margen.
 category: Consejos prácticos
@@ -69,6 +70,7 @@ read_time: 8
 
 === en
 title: Ruta 40 in Patagonia: how to plan the drive from El Calafate to Bariloche
+seo_title: Ruta 40, Patagonia: driving from El Calafate to Bariloche
 meta: How to plan Ruta 40 in Patagonia: sections, distances, gravel, fuel, how many days you need, when to go and which stops are worth it between El Calafate and Bariloche.
 excerpt: How many kilometers separate El Calafate and Bariloche on Ruta 40, where the gravel stretches are and how to plan your fuel stops. A section-by-section guide to build the trip with spare days.
 category: Practical tips
@@ -133,6 +135,7 @@ read_time: 8
 
 === pt
 title: Ruta 40 na Patagônia: como planejar a viagem de El Calafate a Bariloche
+seo_title: Ruta 40 na Patagônia: de El Calafate a Bariloche
 meta: Como planejar a Ruta 40 na Patagônia: trechos, distâncias, estrada de cascalho, combustível, quantos dias são necessários, quando ir e quais paradas valem a pena.
 excerpt: Quantos quilômetros separam El Calafate e Bariloche pela Ruta 40, onde ficam os trechos de cascalho e como planejar o abastecimento. Um guia trecho a trecho para montar a viagem com dias de folga.
 category: Dicas práticas

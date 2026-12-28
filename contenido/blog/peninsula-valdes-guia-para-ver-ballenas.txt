@@ -5,6 +5,7 @@ updated: 2026-12-10
 
 === es
 title: Ballenas en Península Valdés 2026: precios del avistaje, entrada y cuándo ir
+seo_title: Ballenas en Península Valdés: precios y cuándo ir
 meta: Avistaje de ballenas en Península Valdés: temporada, precio del avistaje embarcado y del semisumergible, entrada al área protegida 2026 y cómo llegar a Puerto Pirámides.
 excerpt: Cuándo ver ballenas francas en Península Valdés, cuánto cuesta el avistaje embarcado desde Puerto Pirámides, la entrada al área protegida y cómo armar el día desde Puerto Madryn.
 category: Fauna
@@ -89,6 +90,7 @@ read_time: 10
 
 === en
 title: Whale watching in Península Valdés 2026: tour prices, entry fee and when to go
+seo_title: Península Valdés whale watching: prices and when to go
 meta: Whale watching in Península Valdés: season, boat tour and semi-submarine prices, 2026 protected area entry fee and how to get to Puerto Pirámides.
 excerpt: When to see southern right whales in Península Valdés, how much a boat tour from Puerto Pirámides costs, the protected area entry fee and how to plan the day from Puerto Madryn.
 category: Wildlife
@@ -173,6 +175,7 @@ read_time: 10
 
 === pt
 title: Baleias na Península Valdés 2026: preços do passeio, entrada e quando ir
+seo_title: Baleias na Península Valdés: preços e quando ir
 meta: Observação de baleias na Península Valdés: temporada, preço do passeio de barco e do semissubmarino, entrada da área protegida 2026 e como chegar a Puerto Pirámides.
 excerpt: Quando ver baleias-francas na Península Valdés, quanto custa o passeio de barco saindo de Puerto Pirámides, a entrada da área protegida e como montar o dia a partir de Puerto Madryn.
 category: Fauna

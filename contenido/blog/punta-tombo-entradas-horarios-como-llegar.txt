@@ -5,6 +5,7 @@ updated: 2026-12-18
 
 === es
 title: Punta Tombo 2026-2027: entradas, horarios y cómo llegar a la pingüinera
+seo_title: Punta Tombo 2027: precio de entrada, horarios y cómo llegar
 meta: Punta Tombo 2026-2027: precio de la entrada por categoría, cómo comprarla, horarios, fechas de temporada, cómo llegar desde Trelew o Puerto Madryn y qué ver.
 excerpt: Cuánto cuesta la entrada a Punta Tombo en la temporada 2026-2027, dónde se compra, a qué hora abre y cómo llegar desde Trelew o Puerto Madryn. También qué vas a ver según el mes y cómo armar el día.
 category: Destinos
@@ -124,6 +125,7 @@ read_time: 8
 
 === en
 title: Punta Tombo 2026-2027: tickets, opening hours and how to get to the penguin colony
+seo_title: Punta Tombo 2027: ticket prices, hours and how to get there
 meta: Punta Tombo 2026-2027: ticket prices by category, how to buy them, opening hours, season dates, getting there from Trelew or Puerto Madryn and what you'll see.
 excerpt: How much Punta Tombo tickets cost in the 2026-2027 season, where to buy them, opening hours and how to get there from Trelew or Puerto Madryn. Plus what you'll see each month and how to plan the day.
 category: Destinations
@@ -243,6 +245,7 @@ read_time: 8
 
 === pt
 title: Punta Tombo 2026-2027: ingressos, horários e como chegar à pinguineira
+seo_title: Punta Tombo 2027: ingressos, horários e como chegar
 meta: Punta Tombo 2026-2027: preço do ingresso por categoria, como comprar, horários, datas da temporada, como chegar de Trelew ou Puerto Madryn e o que ver.
 excerpt: Quanto custa o ingresso de Punta Tombo na temporada 2026-2027, onde comprar, que horas abre e como chegar de Trelew ou Puerto Madryn. E também o que você vai ver em cada mês e como organizar o dia.
 category: Destinos

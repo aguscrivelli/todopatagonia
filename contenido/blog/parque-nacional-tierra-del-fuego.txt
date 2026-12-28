@@ -8,6 +8,7 @@ updated: 2026-12-10
 
 === es
 title: Parque Nacional Tierra del Fuego 2026-2027: entrada, senderos, tren y cómo llegar
+seo_title: Parque Nacional Tierra del Fuego: entrada y senderos 2027
 meta: Parque Nacional Tierra del Fuego: precio de la entrada 2026, senderos con distancias oficiales, Tren del Fin del Mundo, cómo llegar desde Ushuaia y qué ver en un día.
 excerpt: Cuánto cuesta entrar, qué senderos hacer según el tiempo que tengas, cuánto sale el Tren del Fin del Mundo y cómo llegar desde Ushuaia al parque donde termina la Ruta 3.
 category: Destinos
@@ -119,6 +120,7 @@ read_time: 11
 
 === en
 title: Tierra del Fuego National Park 2026-2027: entry fee, trails, train and getting there
+seo_title: Tierra del Fuego National Park: entry fee and trails 2027
 meta: Tierra del Fuego National Park: 2026 entry fee, trails with official distances, the End of the World Train, how to get there from Ushuaia and a one-day plan.
 excerpt: What entry costs, which trails to hike depending on your time, the End of the World Train fares and how to get from Ushuaia to the park where Route 3 ends.
 category: Destinations
@@ -229,6 +231,7 @@ read_time: 11
 
 === pt
 title: Parque Nacional Terra do Fogo 2026-2027: entrada, trilhas, trem e como chegar
+seo_title: Parque Nacional Terra do Fogo: entrada e trilhas 2027
 meta: Parque Nacional Terra do Fogo: preço da entrada 2026, trilhas com distâncias oficiais, Trem do Fim do Mundo, como chegar de Ushuaia e roteiro de um dia.
 excerpt: Quanto custa entrar, que trilhas fazer conforme o tempo disponível, quanto custa o Trem do Fim do Mundo e como chegar de Ushuaia ao parque onde termina a Rota 3.
 category: Destinos

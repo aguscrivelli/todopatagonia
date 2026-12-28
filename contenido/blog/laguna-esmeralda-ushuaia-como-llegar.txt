@@ -5,6 +5,7 @@ updated: 2026-12-14
 
 === es
 title: Laguna Esmeralda en Ushuaia: cómo llegar y hacer el trekking por tu cuenta
+seo_title: Laguna Esmeralda, Ushuaia: cómo llegar y trekking
 meta: Laguna Esmeralda en Ushuaia: cómo llegar al inicio del sendero, distancia, duración, dificultad, horarios límite para salir, qué llevar y cuándo ir con guía.
 excerpt: Cómo llegar al sendero de la Laguna Esmeralda desde Ushuaia, cuánto dura la caminata y qué tan difícil es. Todo lo que necesitás para hacerla por tu cuenta, y cuándo conviene ir con guía.
 category: Consejos prácticos
@@ -84,6 +85,7 @@ read_time: 7
 
 === en
 title: Laguna Esmeralda in Ushuaia: how to get there and do the hike on your own
+seo_title: Laguna Esmeralda, Ushuaia: how to get there and hike it
 meta: Laguna Esmeralda in Ushuaia: how to reach the trailhead, distance, hiking time, difficulty, latest start times, what to bring and when to hire a guide.
 excerpt: How to get to the Laguna Esmeralda trail from Ushuaia, how long the hike takes and how hard it is. Everything you need to do it on your own, and when it is better to go with a guide.
 category: Practical tips
@@ -163,6 +165,7 @@ read_time: 7
 
 === pt
 title: Laguna Esmeralda em Ushuaia: como chegar e fazer a trilha por conta própria
+seo_title: Laguna Esmeralda, Ushuaia: como chegar e fazer a trilha
 meta: Laguna Esmeralda em Ushuaia: como chegar ao início da trilha, distância, duração, dificuldade, horário limite para sair, o que levar e quando ir com guia.
 excerpt: Como chegar à trilha da Laguna Esmeralda saindo de Ushuaia, quanto tempo leva a caminhada e qual é a dificuldade. Tudo o que você precisa para fazer por conta própria, e quando vale a pena ir com guia.
 category: Dicas práticas

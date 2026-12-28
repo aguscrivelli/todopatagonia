@@ -8,6 +8,7 @@ updated: 2026-12-10
 
 === es
 title: Dónde ver pingüinos en la Patagonia: colonias, temporadas y precios 2026-2027
+seo_title: Pingüinos en la Patagonia: dónde verlos, cuándo y precios
 meta: Dónde ver pingüinos en la Patagonia: Punta Tombo, Isla Martillo en Ushuaia y Península Valdés, con temporadas, entradas y precios de excursiones 2026-2027.
 excerpt: Las mejores pingüineras de la Patagonia, cuándo hay pingüinos en cada una y cuánto cuestan las entradas y excursiones en la temporada 2026-2027.
 category: Fauna
@@ -98,6 +99,7 @@ read_time: 9
 
 === en
 title: Where to see penguins in Patagonia: colonies, seasons and 2026-2027 prices
+seo_title: Penguins in Patagonia: where and when to see them
 meta: Where to see penguins in Patagonia: Punta Tombo, Martillo Island in Ushuaia and Península Valdés, with seasons, entry fees and 2026-2027 tour prices.
 excerpt: Patagonia's best penguin colonies, when the penguins are at each one and what entry and tours cost in the 2026-2027 season.
 category: Wildlife
@@ -188,6 +190,7 @@ read_time: 9
 
 === pt
 title: Onde ver pinguins na Patagônia: colônias, temporadas e preços 2026-2027
+seo_title: Pinguins na Patagônia: onde ver, quando ir e preços
 meta: Onde ver pinguins na Patagônia: Punta Tombo, Isla Martillo em Ushuaia e Península Valdés, com temporadas, entradas e preços de passeios 2026-2027.
 excerpt: As melhores pinguineiras da Patagônia, quando há pinguins em cada uma e quanto custam as entradas e passeios na temporada 2026-2027.
 category: Fauna

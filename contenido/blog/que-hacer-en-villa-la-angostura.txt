@@ -8,6 +8,7 @@ updated: 2026-12-24
 
 === es
 title: Qué hacer en Villa La Angostura: Bosque de Arrayanes, Cerro Bayo y 8 planes con precios
+seo_title: Qué hacer en Villa La Angostura: 8 planes con precios
 meta: Qué hacer en Villa La Angostura: Bosque de Arrayanes a pie, en bici o en catamarán, horarios del sendero, entradas, Cerro Bayo, Isla Victoria y miradores.
 excerpt: Villa La Angostura da para tres o cuatro días de bosque, lago y montaña. Te contamos qué hacer, cuánto cuesta el catamarán al Bosque de Arrayanes, hasta qué hora se puede entrar al sendero y cómo armar los días.
 category: Destinos
@@ -139,6 +140,7 @@ read_time: 9
 
 === en
 title: Things to do in Villa La Angostura: Arrayanes Forest, Cerro Bayo and 8 ideas with prices
+seo_title: Things to do in Villa La Angostura: 8 ideas with prices
 meta: Things to do in Villa La Angostura: Arrayanes Forest on foot, by bike or by boat, trail entry times, park fees, Cerro Bayo, Isla Victoria and viewpoints.
 excerpt: Villa La Angostura is worth three or four days of forest, lake and mountains. Here's what to do, what the boat to the Arrayanes Forest costs, how late you can start the trail and how to plan your days.
 category: Destinations
@@ -270,6 +272,7 @@ read_time: 9
 
 === pt
 title: O que fazer em Villa La Angostura: Bosque de Arrayanes, Cerro Bayo e 8 passeios com preços
+seo_title: O que fazer em Villa La Angostura: 8 passeios com preços
 meta: O que fazer em Villa La Angostura: Bosque de Arrayanes a pé, de bike ou de catamarã, horários da trilha, entradas, Cerro Bayo, Isla Victoria e mirantes.
 excerpt: Villa La Angostura rende três ou quatro dias de bosque, lago e montanha. Contamos o que fazer, quanto custa o catamarã até o Bosque de Arrayanes, até que horas dá para entrar na trilha e como montar os dias.
 category: Destinos

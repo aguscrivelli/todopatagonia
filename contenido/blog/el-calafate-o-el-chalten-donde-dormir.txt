@@ -8,6 +8,7 @@ updated: 2026-12-10
 
 === es
 title: El Calafate o El Chaltén: dónde dormir y cuántas noches quedarte en cada uno (2026-2027)
+seo_title: El Calafate o El Chaltén: dónde dormir y cuántas noches
 meta: ¿Conviene dormir en El Calafate o en El Chaltén? Cuántas noches en cada pueblo, itinerarios de 4 a 7 días, colectivos, entrada al parque y presupuesto 2026-2027.
 excerpt: Qué ofrece cada pueblo, cuántas noches necesitás en El Calafate y en El Chaltén, si sirve ir a El Chaltén en el día y cómo repartir 4, 5, 6 o 7 días. Con costos de transporte y entradas de la temporada 2026-2027.
 category: Alojamiento
@@ -145,6 +146,7 @@ read_time: 10
 
 === en
 title: El Calafate or El Chaltén: where to stay and how many nights in each (2026-2027)
+seo_title: El Calafate or El Chaltén: where to stay and how long
 meta: Should you stay in El Calafate or El Chaltén? Nights in each town, 4 to 7-day itineraries, buses, park entry and a 2026-2027 budget.
 excerpt: What each town offers, how many nights you need in El Calafate and El Chaltén, whether a day trip to El Chaltén is worth it and how to split 4, 5, 6 or 7 days. With 2026-2027 transport and park entry costs.
 category: Accommodation
@@ -282,6 +284,7 @@ read_time: 10
 
 === pt
 title: El Calafate ou El Chaltén: onde ficar e quantas noites em cada um (2026-2027)
+seo_title: El Calafate ou El Chaltén: onde ficar e quantas noites
 meta: Vale mais ficar em El Calafate ou em El Chaltén? Quantas noites em cada cidade, roteiros de 4 a 7 dias, ônibus, entrada do parque e orçamento 2026-2027.
 excerpt: O que cada cidade oferece, quantas noites você precisa em El Calafate e em El Chaltén, se vale ir a El Chaltén num bate-volta e como dividir 4, 5, 6 ou 7 dias. Com custos de transporte e entradas da temporada 2026-2027.
 category: Hospedagem
