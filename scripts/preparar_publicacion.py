@@ -52,6 +52,18 @@ GYG_ANALYTICS = (
     'data-gyg-partner-id="FCJ97KZ"></script>\n'
 )
 
+# Contador de visitas de Rampify (sin cookies) y conversiones: va en el <head> de cada página.
+# El primer script deja en cola las conversiones que ocurran antes de que cargue el contador;
+# js/affiliate-clicks.js marca cada clic de afiliado como conversión (afiliado_booking, etc.).
+RAMPIFY_SITE_ID = "ea992020-2c30-4bfa-ae06-7a908c4b7006"
+RAMPIFY = (
+    '<!-- Rampify -->\n'
+    '  <script>window.rampify=window.rampify||{q:[]};["trackConversion","ready"].forEach(function(m){'
+    'window.rampify[m]=window.rampify[m]||function(){(window.rampify.q=window.rampify.q||[]).push([m,arguments]);};});'
+    'window.rampify.decorateUrl=window.rampify.decorateUrl||function(u){return u;};</script>\n'
+    f'  <script defer src="https://www.rampify.dev/tracker.js" data-site-id="{RAMPIFY_SITE_ID}"></script>\n'
+)
+
 
 # Versión de CSS y JS según su contenido: cuando un archivo cambia, cambia el ?v= y el navegador
 # lo baja de nuevo (el servidor permite guardarlos 7 días en caché).
@@ -98,6 +110,8 @@ def main():
         html = corregir_booking(html, idioma, etiqueta)
         if "data-gyg-partner-id" not in html and "</head>" in html:
             html = html.replace("</head>", "  " + GYG_ANALYTICS + "</head>", 1)
+        if RAMPIFY_SITE_ID not in html and "</head>" in html:
+            html = html.replace("</head>", "  " + RAMPIFY + "</head>", 1)
         if 'rel="icon"' not in html and "</head>" in html:
             html = html.replace("</head>", "  " + FAVICON + "</head>", 1)
         html = html.replace("</body>", '<script src="/js/affiliate-clicks.js" defer></script>\n</body>', 1)
