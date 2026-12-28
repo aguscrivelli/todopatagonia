@@ -44,8 +44,10 @@ def tarjeta_articulo(a, lang, titulo_tag="h3"):
     titulo = escape(a["title"])
     img = (f'<img src="{escape(a["image_url"])}" alt="{titulo}" class="blog-card-photo" loading="lazy">'
            if a.get("image_url") else f'<div class="blog-card-emoji">{a.get("emoji", "🏔️")}</div>')
+    licencia = (f' · <a href="{escape(a["image_license_url"])}">{escape(a["image_license"])}</a>'
+                if a.get("image_license") and a.get("image_license_url") else "")
     credito = (f'<small class="blog-card-credit"><a href="{escape(a["image_source"])}">'
-               f'{escape(a.get("image_author", ""))}</a></small>' if a.get("image_source") else "")
+               f'{escape(a.get("image_author", ""))}</a>{licencia}</small>' if a.get("image_source") else "")
     return f"""
         <article class="blog-card">
           <div class="blog-card-img">{img}</div>
