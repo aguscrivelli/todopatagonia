@@ -72,6 +72,12 @@ CSV de cada día UTC. Las columnas son fecha, socio, idioma, página y ubicació
 del enlace. El registro no guarda cookies, IP ni identificadores de visitantes.
 Los paneles de afiliados informan las reservas y comisiones.
 
+Además, cada página carga el contador de visitas de Rampify (sin cookies; guarda
+un identificador de visita en `sessionStorage`), que agrega `preparar_publicacion.py`
+en el `<head>`. `js/affiliate-clicks.js` marca cada clic de afiliado como conversión
+en Rampify con las etiquetas `afiliado_booking`, `afiliado_getyourguide` y
+`afiliado_bookaway`. Se ven en Rampify → Traffic → Conversions.
+
 ## Instagram: reglas de fotos
 
 Los posts se cargan en `instagram/cola.json`, los genera `scripts/instagram_render.py` y los publica
