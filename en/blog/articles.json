@@ -472,7 +472,9 @@
     "destination": "Torres del Paine",
     "lang": "en",
     "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Mirador_Base_de_Las_Torres.jpg/1280px-Mirador_Base_de_Las_Torres.jpg",
-    "image_author": "Wikimedia Commons (CC BY-SA)",
-    "image_source": "https://commons.wikimedia.org/wiki/File:Mirador_Base_de_Las_Torres.jpg"
+    "image_author": "RobertTarantino",
+    "image_source": "https://commons.wikimedia.org/wiki/File:Mirador_Base_de_Las_Torres.jpg",
+    "image_license": "CC BY-SA 4.0",
+    "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
   }
 ]
