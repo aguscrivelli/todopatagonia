@@ -10,6 +10,7 @@ import json
 import sys
 import types
 from datetime import date
+from html import escape
 from pathlib import Path
 
 # generar_articulo importa librerías que acá no hacen falta.
@@ -56,9 +57,12 @@ def fecha_texto(iso, lang):
 def hero(meta, lang, titulo):
     if not meta.get("image"):
         return ""
+    licencia = (f' · <a href="{escape(meta["image_license_url"])}" target="_blank" rel="noopener">'
+                f'{escape(meta["image_license"])}</a>'
+                if meta.get("image_license") and meta.get("image_license_url") else "")
     return f"""<figure class="article-hero-image">
           <img src="{meta['image']}" alt="{titulo}" loading="eager">
-          <figcaption>{FOTO[lang]}: <a href="{meta['image_source']}" target="_blank" rel="noopener">{meta['image_author']}</a> · Wikimedia Commons</figcaption>
+          <figcaption>{FOTO[lang]}: <a href="{meta['image_source']}" target="_blank" rel="noopener">{meta['image_author']}</a> · Wikimedia Commons{licencia}</figcaption>
         </figure>"""
 
 
@@ -120,6 +124,9 @@ def main():
                     "destination": meta["destination"], "lang": lang,
                     "image_url": meta["image"], "image_author": meta["image_author"],
                     "image_source": meta["image_source"],
+                    **({"image_license": meta["image_license"],
+                        "image_license_url": meta["image_license_url"]}
+                       if meta.get("image_license") and meta.get("image_license_url") else {}),
                 })
             elif slug in previos and (RAIZ / cfg["blog_dir"] / f"{slug}.html").exists():
                 salida.append(previos[slug])
