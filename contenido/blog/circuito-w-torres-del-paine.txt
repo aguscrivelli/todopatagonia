@@ -146,7 +146,7 @@ read_time: 12
 === en
 title: W Trek in Torres del Paine 2026-2027: days, sections, bookings and costs
 seo_title: W Trek Torres del Paine: days, bookings and costs 2027
-meta: How to hike the W Trek in Torres del Paine: sections with distances, 4 or 5-day itinerary, 2026 CONAF entry fee, catamaran, buses from Puerto Natales and bookings.
+meta: Plan the W Trek in Torres del Paine: sections with distances, a 4 or 5-day itinerary, the 2026 CONAF fee, catamaran, buses from Puerto Natales, bookings.
 excerpt: Official section distances and times, four and five-day itineraries, park entry, catamaran, buses and the cut-off times you need to know to plan the W.
 category: Practical tips
 read_time: 12

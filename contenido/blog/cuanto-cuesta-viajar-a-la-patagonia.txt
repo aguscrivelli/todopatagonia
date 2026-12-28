@@ -99,7 +99,7 @@ read_time: 11
 === en
 title: How much does a trip to Patagonia cost in 2026-2027? Budget by destination
 seo_title: How much does a trip to Patagonia cost in 2027?
-meta: Patagonia travel budget for 2026-2027: park fees, tours, transfers and lodging in El Calafate, Ushuaia, Bariloche, Puerto Madryn and Torres del Paine.
+meta: What Patagonia costs in 2026-2027, by destination: park fees, tours, transfers and lodging in El Calafate, Ushuaia, Bariloche, Madryn and Torres del Paine.
 excerpt: How much a trip to Patagonia costs in the 2026-2027 season, destination by destination. Park fees, tours, transfers and lodging ranges to plan your budget.
 category: Practical tips
 read_time: 11
@@ -192,7 +192,7 @@ read_time: 11
 === pt
 title: Quanto custa viajar para a Patagônia em 2026-2027: orçamento por destino
 seo_title: Quanto custa viajar para a Patagônia em 2027?
-meta: Orçamento para viajar à Patagônia em 2026-2027: entradas de parques, passeios, traslados e hospedagem em El Calafate, Ushuaia, Bariloche, Madryn e Torres del Paine.
+meta: Quanto custa a Patagônia em 2026-2027, destino por destino: parques, passeios, traslados e hospedagem em El Calafate, Ushuaia, Bariloche, Madryn e Paine.
 excerpt: Quanto custa viajar para a Patagônia na temporada 2026-2027, destino por destino. Entradas, passeios, traslados e faixas de hospedagem para montar seu orçamento.
 category: Dicas práticas
 read_time: 11

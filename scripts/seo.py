@@ -217,6 +217,9 @@ def procesar(salida):
                 extra.append(f'<link rel="alternate" hreflang="{l}" href="{url(r)}">')
             if "es" in grupos[clave]:
                 extra.append(f'<link rel="alternate" hreflang="x-default" href="{url(grupos[clave]["es"])}">')
+        elif "hreflang" in html and 'hreflang="x-default"' not in html and "es" in grupos[clave] and len(grupos[clave]) > 1:
+            # Páginas escritas a mano con sus idiomas pero sin la versión por defecto (como la portada en inglés).
+            extra.append(f'<link rel="alternate" hreflang="x-default" href="{url(grupos[clave]["es"])}">')
         if 'name="description"' not in html:
             extra.append(f'<meta name="description" content="{escape(DESCRIPCIONES[lang])}">')
         if "application/ld+json" not in html:
