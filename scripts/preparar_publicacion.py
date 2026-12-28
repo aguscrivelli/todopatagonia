@@ -6,6 +6,7 @@ from pathlib import Path
 
 from booking import corregir as corregir_booking
 from gyg import corregir as corregir_gyg
+from imagenes_webp import envolver as envolver_webp
 from enlazado import _datos as datos_enlaces, aplicar_enlaces
 from estaticos import _datos as datos_estaticos, aplicar_estaticos
 from mapa import agregar_mapa
@@ -115,6 +116,7 @@ def main():
         if 'rel="icon"' not in html and "</head>" in html:
             html = html.replace("</head>", "  " + FAVICON + "</head>", 1)
         html = html.replace("</body>", '<script src="/js/affiliate-clicks.js" defer></script>\n</body>', 1)
+        html = envolver_webp(html, output)
         html = versionar_recursos(html, output, versiones)
         page.write_bytes(html.encode())
     aplicar_seo(output)
