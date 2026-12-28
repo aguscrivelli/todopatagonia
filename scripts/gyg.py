@@ -45,6 +45,8 @@ UBICACIONES = {
     "puerto natales": "puerto-natales-l32145",
     "puerto madryn": "puerto-madryn-l1143",
     "peninsula valdes": "valdes-peninsula-l149565",
+    "trelew": "trelew-l101826",
+    "gaiman": "trelew-l101826",
     "villa la angostura": "villa-la-angostura-l146050",
     "san martin de los andes": "san-martin-de-los-andes-l32585",
     "seven lakes road": "san-martin-de-los-andes-l32585",
