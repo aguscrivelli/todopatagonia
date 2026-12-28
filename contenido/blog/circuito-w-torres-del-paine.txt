@@ -8,6 +8,7 @@ updated: 2026-12-10
 
 === es
 title: Circuito W en Torres del Paine 2026-2027: días, tramos, reservas y costos
+seo_title: Circuito W Torres del Paine: días, reservas y costos 2027
 meta: Cómo hacer el Circuito W en Torres del Paine: tramos con distancias, itinerario de 4 o 5 días, entrada CONAF 2026, catamarán, buses desde Puerto Natales y reservas.
 excerpt: Tramos con distancias y tiempos oficiales, itinerario de cuatro y cinco días, entrada al parque, catamarán, buses y los horarios límite que tenés que conocer para planificar la W.
 category: Consejos prácticos
@@ -144,6 +145,7 @@ read_time: 12
 
 === en
 title: W Trek in Torres del Paine 2026-2027: days, sections, bookings and costs
+seo_title: W Trek Torres del Paine: days, bookings and costs 2027
 meta: How to hike the W Trek in Torres del Paine: sections with distances, 4 or 5-day itinerary, 2026 CONAF entry fee, catamaran, buses from Puerto Natales and bookings.
 excerpt: Official section distances and times, four and five-day itineraries, park entry, catamaran, buses and the cut-off times you need to know to plan the W.
 category: Practical tips
@@ -280,6 +282,7 @@ read_time: 12
 
 === pt
 title: Circuito W em Torres del Paine 2026-2027: dias, trechos, reservas e custos
+seo_title: Circuito W Torres del Paine: dias, reservas e custos 2027
 meta: Como fazer o Circuito W em Torres del Paine: trechos com distâncias, roteiro de 4 ou 5 dias, entrada CONAF 2026, catamarã, ônibus de Puerto Natales e reservas.
 excerpt: Distâncias e tempos oficiais dos trechos, roteiros de quatro e cinco dias, entrada do parque, catamarã, ônibus e os horários-limite que você precisa conhecer para planejar o W.
 category: Dicas práticas

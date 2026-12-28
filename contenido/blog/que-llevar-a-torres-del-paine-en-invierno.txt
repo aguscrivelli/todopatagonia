@@ -5,6 +5,7 @@ updated: 2026-12-17
 
 === es
 title: Qué llevar a Torres del Paine en invierno: lista de equipo, ropa y reglas de CONAF
+seo_title: Qué llevar a Torres del Paine en invierno: ropa y equipo
 meta: Qué llevar a Torres del Paine en invierno: equipo obligatorio (microcrampones, bastones, frontal), ropa por capas, guía obligatorio, horarios y senderos abiertos.
 excerpt: La lista de ropa y equipo para visitar Torres del Paine de mayo a septiembre, con el equipo que CONAF exige para entrar a los senderos. También qué senderos abren, dónde hace falta guía y cuánto cuesta.
 category: Consejos prácticos
@@ -160,6 +161,7 @@ read_time: 10
 
 === en
 title: What to pack for Torres del Paine in winter: gear list, clothing and CONAF rules
+seo_title: Torres del Paine in winter: packing list and park rules
 meta: What to pack for Torres del Paine in winter: required gear (microspikes, poles, headlamp), layers, mandatory guides, trail hours and which trails are open.
 excerpt: The clothing and gear list for visiting Torres del Paine from May to September, including the equipment CONAF requires on the trails. Plus which trails open, where you need a guide and what it costs.
 category: Practical tips
@@ -315,6 +317,7 @@ read_time: 10
 
 === pt
 title: O que levar para Torres del Paine no inverno: lista de equipamento, roupas e regras da CONAF
+seo_title: O que levar para Torres del Paine no inverno: roupa e regras
 meta: O que levar para Torres del Paine no inverno: equipamento obrigatório (microcrampons, bastões, lanterna), roupas em camadas, guia obrigatório e trilhas abertas.
 excerpt: A lista de roupas e equipamento para visitar Torres del Paine de maio a setembro, com o que a CONAF exige para entrar nas trilhas. E também quais trilhas abrem, onde é preciso guia e quanto custa.
 category: Dicas práticas

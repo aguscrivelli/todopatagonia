@@ -3,6 +3,7 @@ updated: 2026-12-10
 
 === es
 title: Glaciar Perito Moreno 2026-2027: precios, cómo llegar y excursiones
+seo_title: Glaciar Perito Moreno 2027: precios, cómo llegar y tours
 meta: Cuánto cuesta ir al Perito Moreno en 2026-2027: entrada al parque, colectivos desde El Calafate, horarios, pasarelas, navegación, minitrekking y Big Ice.
 excerpt: Entrada al parque, colectivos, horarios y precios de la navegación, el minitrekking y el Big Ice para la temporada 2026-2027. Todo lo que necesitás para armar tu día en el glaciar.
 category: Destinos
@@ -144,6 +145,7 @@ read_time: 11
 
 === en
 title: Perito Moreno Glacier 2026-2027: prices, getting there and tours
+seo_title: Perito Moreno Glacier 2027: prices, tours, how to get there
 meta: How much a Perito Moreno visit costs in 2026-2027: park entry, buses from El Calafate, opening hours, walkways, boat trip, Minitrekking and Big Ice.
 excerpt: Park entry, buses, opening hours and prices for the boat trip, the Minitrekking and the Big Ice for the 2026-2027 season. Everything you need to plan your day at the glacier.
 category: Destinations
@@ -285,6 +287,7 @@ read_time: 11
 
 === pt
 title: Glaciar Perito Moreno 2026-2027: preços, como chegar e passeios
+seo_title: Glaciar Perito Moreno 2027: preços, passeios e como chegar
 meta: Quanto custa visitar o Perito Moreno em 2026-2027: entrada do parque, ônibus de El Calafate, horários, passarelas, navegação, Minitrekking e Big Ice.
 excerpt: Entrada do parque, ônibus, horários e preços da navegação, do Minitrekking e do Big Ice para a temporada 2026-2027. Tudo o que você precisa para planejar seu dia no glaciar.
 category: Destinos

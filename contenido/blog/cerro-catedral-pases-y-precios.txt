@@ -8,6 +8,7 @@ updated: 2026-12-21
 
 === es
 title: Cerro Catedral: precio del pase de esquí 2026 y qué se sabe de la temporada 2027
+seo_title: Cerro Catedral: precio del pase de esquí 2026 y 2027
 meta: Cuánto cuesta el pase de Cerro Catedral: valores 2026 de esquiador y peatón, estacionamiento, alquiler y clases, y lo confirmado para 2027.
 excerpt: Cuánto costó esquiar en Cerro Catedral en 2026 y qué está confirmado para 2027: pase diario, peatón, residentes, ChipCard, estacionamiento, alquiler de equipo y clases. Con presupuestos de ejemplo para armar el viaje.
 category: Consejos prácticos
@@ -141,6 +142,7 @@ read_time: 9
 
 === en
 title: Cerro Catedral ski pass prices: 2026 rates and what we know about 2027
+seo_title: Cerro Catedral ski pass prices: 2026 rates and 2027 news
 meta: How much a Cerro Catedral ski pass costs: 2026 skier and pedestrian rates, parking, rental and lessons, plus what is confirmed for the 2027 season.
 excerpt: What it cost to ski at Cerro Catedral, Bariloche, in 2026 and what is confirmed for 2027: day pass, pedestrian pass, ChipCard, parking, gear rental and lessons. With sample budgets to plan your trip.
 category: Practical tips
@@ -274,6 +276,7 @@ read_time: 9
 
 === pt
 title: Cerro Catedral: preço do passe de esqui em 2026 e o que se sabe de 2027
+seo_title: Cerro Catedral: preço do passe de esqui 2026 e 2027
 meta: Quanto custa o passe do Cerro Catedral, em Bariloche: valores de 2026 para esquiador e pedestre, estacionamento, aluguel e aulas, e o que há sobre 2027.
 excerpt: Quanto custou esquiar no Cerro Catedral, em Bariloche, em 2026 e o que está confirmado para 2027: passe diário, pedestre, ChipCard, estacionamento, aluguel de equipamento e aulas. Com exemplos de orçamento para planejar a viagem.
 category: Dicas práticas

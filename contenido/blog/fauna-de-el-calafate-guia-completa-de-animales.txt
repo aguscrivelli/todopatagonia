@@ -3,6 +3,7 @@ updated: 2026-12-10
 
 === es
 title: Fauna de El Calafate: qué animales ver, dónde y cuándo (guía 2026-2027)
+seo_title: Animales de El Calafate: qué fauna ver, dónde y cuándo
 meta: Fauna de El Calafate: flamencos y aves en Laguna Nimez, cóndores, guanacos y ñandúes en la estepa, y fauna del Parque Nacional Los Glaciares, con entradas y consejos.
 excerpt: Dónde ver flamencos, cóndores, guanacos, zorros y aves acuáticas en El Calafate y el Parque Nacional Los Glaciares, cuándo es la mejor época y cuánto cuesta entrar a cada lugar.
 category: Fauna
@@ -73,6 +74,7 @@ read_time: 9
 
 === en
 title: El Calafate wildlife: what animals to see, where and when (2026-2027 guide)
+seo_title: El Calafate wildlife: what animals to see and where
 meta: El Calafate wildlife: flamingos and birds at Laguna Nimez, condors, guanacos and rheas on the steppe, and Los Glaciares National Park wildlife, with fees and tips.
 excerpt: Where to see flamingos, condors, guanacos, foxes and waterbirds in El Calafate and Los Glaciares National Park, the best season and what each place costs to enter.
 category: Wildlife
@@ -143,6 +145,7 @@ read_time: 9
 
 === pt
 title: Fauna de El Calafate: que animais ver, onde e quando (guia 2026-2027)
+seo_title: Animais de El Calafate: que fauna ver, onde e quando
 meta: Fauna de El Calafate: flamingos e aves na Laguna Nimez, condores, guanacos e emas na estepe, e fauna do Parque Nacional Los Glaciares, com entradas e dicas.
 excerpt: Onde ver flamingos, condores, guanacos, raposas e aves aquáticas em El Calafate e no Parque Nacional Los Glaciares, a melhor época e quanto custa entrar em cada lugar.
 category: Fauna

@@ -5,6 +5,7 @@ updated: 2026-12-10
 
 === es
 title: Cómo ir de El Calafate a Puerto Natales y Torres del Paine: bus, frontera y precios 2026-2027
+seo_title: De El Calafate a Torres del Paine: bus, frontera y precios
 meta: Bus de El Calafate a Puerto Natales: horarios y precios 2026-2027, paso Cancha Carrera–Río Don Guillermo, qué no se puede llevar a Chile y cómo seguir a Torres del Paine.
 excerpt: Horarios y tarifas del bus internacional entre El Calafate y Puerto Natales, cómo es el cruce de frontera, qué alimentos no pasan a Chile y cómo conectar con Torres del Paine.
 category: Consejos prácticos
@@ -97,6 +98,7 @@ read_time: 10
 
 === en
 title: El Calafate to Puerto Natales and Torres del Paine: bus, border and 2026-2027 prices
+seo_title: El Calafate to Torres del Paine: bus, border and prices
 meta: Bus from El Calafate to Puerto Natales: 2026-2027 times and fares, the Cancha Carrera–Río Don Guillermo crossing, what you cannot bring into Chile and how to reach Torres del Paine.
 excerpt: Times and fares for the international bus between El Calafate and Puerto Natales, what the border crossing is like, which foods you cannot take into Chile and how to connect to Torres del Paine.
 category: Practical tips
@@ -189,6 +191,7 @@ read_time: 10
 
 === pt
 title: Como ir de El Calafate a Puerto Natales e Torres del Paine: ônibus, fronteira e preços 2026-2027
+seo_title: De El Calafate a Torres del Paine: ônibus e preços
 meta: Ônibus de El Calafate a Puerto Natales: horários e preços 2026-2027, passagem Cancha Carrera–Río Don Guillermo, o que não se pode levar ao Chile e como seguir a Torres del Paine.
 excerpt: Horários e tarifas do ônibus internacional entre El Calafate e Puerto Natales, como é a travessia da fronteira, que alimentos não entram no Chile e como conectar com Torres del Paine.
 category: Dicas práticas

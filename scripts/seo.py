@@ -2,6 +2,7 @@
 
 - Agrega canonical, hreflang y meta description donde falten.
 - Agrega datos estructurados (JSON-LD) a los artículos del blog y a la portada.
+- Acorta el <title> para que Google no lo corte y agrega las etiquetas de Twitter/X.
 - Genera sitemap.xml (con las versiones de cada idioma) y robots.txt.
 """
 import json
@@ -120,6 +121,42 @@ def migas(lang, pasos):
         {"@type": "ListItem", "position": i + 1, "name": n, "item": u} for i, (n, u) in enumerate(pasos)]}
 
 
+TITULO = re.compile(r"<title>(.*?)</title>", re.S)
+MAX_TITULO = 60  # lo que Google suele mostrar antes de cortar
+SUFIJO = " | TodoPatagonia.com"
+# Destinos cuyo nombre + bajada no entra en 60 caracteres (el título visible de la página no cambia).
+TITULOS_CORTOS = {
+    "destinos/cueva-de-las-manos.html": "Cueva de las Manos: arte rupestre en el río Pinturas",
+    "destinos/esquel.html": "Esquel y Trevelin: La Trochita y Los Alerces",
+    "destinos/trelew-gaiman.html": "Trelew y Gaiman: dinosaurios y té galés en Chubut",
+    "en/destinos/el-bolson.html": "El Bolsón: mountains, rivers and a craft fair",
+    "en/destinos/esquel.html": "Esquel and Trevelin: La Trochita and Los Alerces",
+    "en/destinos/trelew-gaiman.html": "Trelew and Gaiman: dinosaurs and Welsh tea in Chubut",
+}
+
+
+def titulo_corto(ruta, actual, info):
+    """Título para Google: el corto si hay uno; si no, el de siempre, sin el nombre del sitio cuando no entra."""
+    base = info.get("seo_title") or TITULOS_CORTOS.get(ruta)
+    if base:
+        return base + SUFIJO if len(base + SUFIJO) <= MAX_TITULO else base
+    if len(actual) > MAX_TITULO and actual.endswith(SUFIJO):
+        return actual[:-len(SUFIJO)]
+    return actual
+
+
+def etiquetas_twitter(html, titulo):
+    """Tarjeta de Twitter/X con los mismos datos que ya se comparten en otras redes."""
+    imagen = meta(html, "og:image", "property")
+    datos = {
+        "card": "summary_large_image" if imagen else "summary",
+        "title": meta(html, "og:title", "property") or titulo,
+        "description": meta(html, "og:description", "property") or meta(html, "description"),
+        "image": imagen,
+    }
+    return [f'<meta name="twitter:{k}" content="{escape(v)}">' for k, v in datos.items() if v]
+
+
 def _articulos():
     salida = {}
     for lang, carpeta in (("es", "blog"), ("en", "en/blog"), ("pt", "pt/blog")):
@@ -142,7 +179,7 @@ def procesar(salida):
     )
     existentes = set(paginas)
     articulos, destinos = _articulos(), _destinos()
-    grupos = {}
+    grupos, largos = {}, []
     for ruta in paginas:
         lang, clave = idioma_y_clave(ruta)
         grupos.setdefault(clave, {})[lang] = ruta
@@ -158,6 +195,19 @@ def procesar(salida):
             html = con_link
             archivo.write_text(html, encoding="utf-8")
         extra = []
+        m_art = ARTICULO.match(ruta)
+        info_art = articulos.get((lang, m_art.group(2)), {}) if m_art else {}
+        # El título completo (el que se lee en la página) queda en los datos estructurados.
+        m_tit = TITULO.search(html)
+        titulo = unescape(m_tit.group(1)).split(" | ")[0].strip() if m_tit else "TodoPatagonia"
+        if m_tit:
+            nuevo = titulo_corto(ruta, unescape(m_tit.group(1)).strip(), info_art)
+            if len(nuevo) > MAX_TITULO:
+                largos.append((len(nuevo), ruta))
+            html_nuevo = html[:m_tit.start()] + f"<title>{escape(nuevo, quote=False)}</title>" + html[m_tit.end():]
+            if html_nuevo != html:
+                html = html_nuevo
+                archivo.write_text(html, encoding="utf-8")
         if ruta == "index.html" and "google-site-verification" not in html:
             extra.append(GSC)
         if 'rel="canonical"' not in html:
@@ -170,8 +220,6 @@ def procesar(salida):
         if 'name="description"' not in html:
             extra.append(f'<meta name="description" content="{escape(DESCRIPCIONES[lang])}">')
         if "application/ld+json" not in html:
-            titulo = unescape(re.search(r"<title>(.*?)</title>", html, re.S).group(1).split(" | ")[0].strip()) \
-                if "<title>" in html else "TodoPatagonia"
             es_articulo = re.match(r"(en/|pt/)?blog/[^/]+\.html$", ruta) and not ruta.endswith("index.html")
             pref = "" if lang == "es" else f"/{lang}"
             if es_articulo:
@@ -215,6 +263,9 @@ def procesar(salida):
                     "@context": "https://schema.org", "@type": "WebSite", "name": "TodoPatagonia",
                     "url": url(ruta), "inLanguage": lang,
                 }))
+        if 'name="twitter:card"' not in html:
+            # La descripción puede haberse sumado recién en `extra`.
+            extra += etiquetas_twitter(html + "".join(extra), titulo)
         if extra:
             html = html.replace("</head>", "  " + "\n  ".join(extra) + "\n</head>", 1)
             archivo.write_text(html, encoding="utf-8")
@@ -251,5 +302,7 @@ def procesar(salida):
         "User-agent: *\nAllow: /\n\n"
         f"Sitemap: {SITIO}/sitemap.xml\n", encoding="utf-8",
     )
+    for largo, ruta in largos:
+        print(f"⚠️ Título de {largo} caracteres (máximo {MAX_TITULO}): {ruta}")
     print(f"SEO: {len(entradas)} páginas en sitemap.xml")
     return existentes

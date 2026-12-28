@@ -10,6 +10,7 @@ image_license_url: https://creativecommons.org/licenses/by-sa/4.0/
 
 === es
 title: Qué hacer en Puerto Natales: 7 planes más allá de Torres del Paine
+seo_title: Qué hacer en Puerto Natales: 7 planes además del parque
 meta: Qué hacer en Puerto Natales además del Paine: Cueva del Milodón, Cerro Dorotea, glaciares Balmaceda y Serrano, la costanera, Puerto Bories y el museo.
 excerpt: Puerto Natales es mucho más que la base para Torres del Paine. Te contamos qué hacer en el pueblo y sus alrededores, con distancias aproximadas y cómo armar los días libres.
 category: Destinos
@@ -72,6 +73,7 @@ read_time: 7
 
 === en
 title: Things to do in Puerto Natales: 7 ideas beyond Torres del Paine
+seo_title: Things to do in Puerto Natales beyond Torres del Paine
 meta: Things to do in Puerto Natales besides the Paine: Milodon Cave, Cerro Dorotea, the Balmaceda and Serrano glaciers, the waterfront, Puerto Bories and the museum.
 excerpt: Puerto Natales is much more than a base for Torres del Paine. Here is what to do in town and nearby, with approximate distances and how to plan your free days.
 category: Destinations
@@ -134,6 +136,7 @@ read_time: 7
 
 === pt
 title: O que fazer em Puerto Natales: 7 passeios além de Torres del Paine
+seo_title: O que fazer em Puerto Natales além de Torres del Paine
 meta: O que fazer em Puerto Natales além do Paine: Cueva del Milodón, Cerro Dorotea, geleiras Balmaceda e Serrano, a orla, Puerto Bories e o museu.
 excerpt: Puerto Natales é muito mais do que a base para Torres del Paine. Contamos o que fazer na cidade e arredores, com distâncias aproximadas e como organizar os dias livres.
 category: Destinos

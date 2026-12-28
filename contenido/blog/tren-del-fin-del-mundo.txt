@@ -5,6 +5,7 @@ updated: 2026-12-14
 
 === es
 title: Tren del Fin del Mundo 2026-2027: precio, horarios y si vale la pena
+seo_title: Tren del Fin del Mundo 2027: precio, horarios y opinión
 meta: Tren del Fin del Mundo en Ushuaia: precio 2026-2027 de clase Turista y Premium, horarios por temporada, entrada al parque, cómo llegar a la estación y si vale la pena.
 excerpt: Cuánto cuesta el Tren del Fin del Mundo en la temporada 2026-2027, a qué hora sale, cuánto dura y qué suma la entrada al parque. Y una respuesta honesta a la pregunta de siempre: ¿vale la pena?
 category: Destinos
@@ -135,6 +136,7 @@ read_time: 9
 
 === en
 title: End of the World Train 2026-2027: price, timetable and is it worth it?
+seo_title: End of the World Train, Ushuaia: prices and timetable 2027
 meta: End of the World Train in Ushuaia: 2026-2027 Tourist and Premium fares, timetable by season, park entry, getting to the station and whether it's worth it.
 excerpt: What the End of the World Train costs in 2026-2027, when it departs, how long it takes and what park entry adds. Plus an honest answer to the usual question: is it worth it?
 category: Destinations
@@ -265,6 +267,7 @@ read_time: 9
 
 === pt
 title: Trem do Fim do Mundo 2026-2027: preço, horários e se vale a pena
+seo_title: Trem do Fim do Mundo, Ushuaia: preço e horários 2027
 meta: Trem do Fim do Mundo em Ushuaia: preço 2026-2027 das classes Turista e Premium, horários por temporada, entrada do parque, como chegar à estação e se vale a pena.
 excerpt: Quanto custa o Trem do Fim do Mundo na temporada 2026-2027, a que horas sai, quanto dura e quanto a entrada do parque acrescenta. E uma resposta honesta à pergunta de sempre: vale a pena?
 category: Destinos
