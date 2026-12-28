@@ -30,8 +30,10 @@ def agregar_mapa(path, html):
   </section>
 
   """
-    ancla = '<section class="section booking-cta">'
-    if ancla not in html:
+    # La portada ya no tiene la franja de Booking: ahí el mapa va antes de las últimas guías.
+    anclas = ('<section class="section booking-cta">', '<section class="section blog-preview">')
+    ancla = next((a for a in anclas if a in html), None)
+    if ancla is None:
         return html
     html = html.replace(ancla, seccion + ancla, 1)
     html = html.replace("</head>", f'<link rel="stylesheet" href="/js/vendor/leaflet/leaflet.css">\n'
