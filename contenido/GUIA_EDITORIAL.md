@@ -49,6 +49,7 @@ destination: El Calafate
 
 === es
 title: ...
+seo_title: ... (el que muestra Google: máx. 60 caracteres, con la búsqueda objetivo adelante)
 meta: ... (máx. 155 caracteres)
 excerpt: ... (dos oraciones)
 category: Destinos | Alojamiento | Fauna | Gastronomía | Consejos prácticos

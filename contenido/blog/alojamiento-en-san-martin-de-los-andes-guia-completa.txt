@@ -3,6 +3,7 @@ updated: 2026-12-10
 
 === es
 title: Dónde dormir en San Martín de los Andes: zonas, precios y consejos 2026-2027
+seo_title: Dónde dormir en San Martín de los Andes: zonas y precios
 meta: Alojamiento en San Martín de los Andes: mejores zonas para dormir, rangos de precios de la temporada 2026-2027, cabañas, hoteles y apart, y cuándo reservar.
 excerpt: Qué zona elegir para dormir en San Martín de los Andes, cuánto cuesta una noche en la temporada 2026-2027 según el tipo de alojamiento y cuándo conviene reservar.
 category: Alojamiento
@@ -81,6 +82,7 @@ read_time: 9
 
 === en
 title: Where to stay in San Martín de los Andes: areas, prices and tips 2026-2027
+seo_title: Where to stay in San Martín de los Andes: areas and prices
 meta: Lodging in San Martín de los Andes: best areas to stay, 2026-2027 price ranges, cabins, hotels and aparthotels, and when to book.
 excerpt: Which area to choose in San Martín de los Andes, what a night costs in the 2026-2027 season by lodging type, and when to book.
 category: Accommodation
@@ -159,6 +161,7 @@ read_time: 9
 
 === pt
 title: Onde ficar em San Martín de los Andes: regiões, preços e dicas 2026-2027
+seo_title: Onde ficar em San Martín de los Andes: regiões e preços
 meta: Hospedagem em San Martín de los Andes: melhores regiões para ficar, faixas de preço da temporada 2026-2027, cabanas, hotéis e apart-hotéis, e quando reservar.
 excerpt: Que região escolher em San Martín de los Andes, quanto custa uma noite na temporada 2026-2027 conforme o tipo de hospedagem e quando reservar.
 category: Hospedagem

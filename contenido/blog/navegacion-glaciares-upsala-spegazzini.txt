@@ -5,6 +5,7 @@ updated: 2026-12-10
 
 === es
 title: Navegación a los glaciares Upsala y Spegazzini 2026-2027: precio, horarios y qué incluye
+seo_title: Glaciares Upsala y Spegazzini: precio y horarios 2027
 meta: Navegación Todo Glaciares desde El Calafate: precio 2026-2027, horarios, duración, desembarco en Base Spegazzini, entrada al parque y si conviene sumarla al Perito Moreno.
 excerpt: Cuánto cuesta la navegación a los glaciares Upsala y Spegazzini en la temporada 2026-2027, cómo es el día, qué incluye y cómo combinarla con el Perito Moreno.
 category: Destinos
@@ -93,6 +94,7 @@ read_time: 9
 
 === en
 title: Upsala and Spegazzini glacier boat trip 2026-2027: price, times and what's included
+seo_title: Upsala and Spegazzini glacier cruise: price and times 2027
 meta: Todo Glaciares boat trip from El Calafate: 2026-2027 price, times, length, Spegazzini landing, park entry and whether to add it to Perito Moreno.
 excerpt: What the Upsala and Spegazzini glacier boat trip costs in 2026-2027, what the day is like, what is included and how to combine it with Perito Moreno.
 category: Destinations
@@ -179,6 +181,7 @@ read_time: 9
 
 === pt
 title: Navegação aos glaciares Upsala e Spegazzini 2026-2027: preço, horários e o que inclui
+seo_title: Glaciares Upsala e Spegazzini: preço e horários 2027
 meta: Navegação Todo Glaciares saindo de El Calafate: preço 2026-2027, horários, duração, desembarque em Base Spegazzini, entrada do parque e se vale somar ao Perito Moreno.
 excerpt: Quanto custa a navegação aos glaciares Upsala e Spegazzini na temporada 2026-2027, como é o dia, o que inclui e como combiná-la com o Perito Moreno.
 category: Destinos

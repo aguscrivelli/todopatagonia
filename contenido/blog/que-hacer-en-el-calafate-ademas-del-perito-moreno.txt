@@ -5,6 +5,7 @@ updated: 2026-12-23
 
 === es
 title: Qué hacer en El Calafate además del Perito Moreno: 8 planes para tus días libres
+seo_title: Qué hacer en El Calafate además del Perito Moreno: 8 planes
 meta: Qué hacer en El Calafate además del glaciar: Laguna Nimez, Glaciarium, Punta Walichu, Lago Roca, el museo histórico y más, con distancias y consejos.
 excerpt: El glaciar ocupa un día, pero El Calafate da para mucho más. Estos son los mejores planes en el pueblo y sus alrededores, con distancias aproximadas y cómo organizarlos.
 category: Destinos
@@ -63,6 +64,7 @@ read_time: 7
 
 === en
 title: Things to do in El Calafate besides Perito Moreno: 8 ideas for your free days
+seo_title: Things to do in El Calafate besides Perito Moreno
 meta: Things to do in El Calafate beyond the glacier: Laguna Nimez, Glaciarium, Punta Walichu, Lago Roca, the history museum and more, with distances and tips.
 excerpt: The glacier takes one day, but El Calafate has plenty more to offer. These are the best plans in town and nearby, with approximate distances and how to fit them in.
 category: Destinations
@@ -121,6 +123,7 @@ read_time: 7
 
 === pt
 title: O que fazer em El Calafate além do Perito Moreno: 8 passeios para os seus dias livres
+seo_title: O que fazer em El Calafate além do Perito Moreno
 meta: O que fazer em El Calafate além da geleira: Laguna Nimez, Glaciarium, Punta Walichu, Lago Roca, o museu histórico e mais, com distâncias e dicas.
 excerpt: A geleira ocupa um dia, mas El Calafate tem muito mais. Estes são os melhores passeios na cidade e nos arredores, com distâncias aproximadas e como encaixá-los no roteiro.
 category: Destinos

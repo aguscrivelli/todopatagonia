@@ -3,6 +3,7 @@ updated: 2026-12-10
 
 === es
 title: Dónde dormir en Torres del Paine: refugios, campings y precios 2026-2027
+seo_title: Dónde dormir en Torres del Paine: refugios y precios 2027
 meta: Alojamiento en Torres del Paine 2026-2027: precios de refugios y campings de Vértice y Las Torres, cómo reservar, paquetes del Circuito W y dormir en Puerto Natales.
 excerpt: Cuánto cuestan los refugios y campings de Torres del Paine en la temporada 2026-2027, quién opera cada uno, cómo reservarlos y cuándo conviene dormir en Puerto Natales.
 category: Alojamiento
@@ -90,6 +91,7 @@ read_time: 10
 
 === en
 title: Where to stay in Torres del Paine: refuges, campsites and 2026-2027 prices
+seo_title: Torres del Paine accommodation: refuges, camping and prices
 meta: Torres del Paine lodging 2026-2027: Vértice and Las Torres refuge and campsite prices, how to book, W Trek packages and staying in Puerto Natales.
 excerpt: What Torres del Paine refuges and campsites cost in the 2026-2027 season, who runs each one, how to book and when it makes sense to stay in Puerto Natales.
 category: Accommodation
@@ -177,6 +179,7 @@ read_time: 10
 
 === pt
 title: Onde ficar em Torres del Paine: refúgios, campings e preços 2026-2027
+seo_title: Onde ficar em Torres del Paine: refúgios e preços 2027
 meta: Hospedagem em Torres del Paine 2026-2027: preços de refúgios e campings da Vértice e da Las Torres, como reservar, pacotes do Circuito W e ficar em Puerto Natales.
 excerpt: Quanto custam os refúgios e campings de Torres del Paine na temporada 2026-2027, quem opera cada um, como reservar e quando vale dormir em Puerto Natales.
 category: Hospedagem

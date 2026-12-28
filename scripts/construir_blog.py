@@ -118,7 +118,9 @@ def main():
                 meta, idiomas = por_slug[slug]
                 d = idiomas[lang]
                 salida.append({
-                    "slug": slug, "title": d["title"], "excerpt": d["excerpt"],
+                    "slug": slug, "title": d["title"],
+                    **({"seo_title": d["seo_title"]} if d.get("seo_title") else {}),
+                    "excerpt": d["excerpt"],
                     "category": d["category"], "emoji": meta["emoji"], "date": meta["date"],
                     **({"updated": meta["updated"]} if meta.get("updated") else {}),
                     "destination": meta["destination"], "lang": lang,

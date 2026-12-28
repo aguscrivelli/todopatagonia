@@ -4,10 +4,11 @@ image_author: Todor Bozhinov (CC BY-SA 4.0)
 image_source: https://commons.wikimedia.org/wiki/File:Fitz_Roy_Chalten_Argentina_Todor_Bozhinov_2013.jpg
 emoji: 🗺️
 date: 2026-12-09
-updated: 2026-12-10
+updated: 2026-12-28
 
 === es
 title: Patagonia en 10 días: itinerario día por día con costos 2026-2027
+seo_title: Patagonia en 10 días: itinerario día por día con costos
 meta: Itinerario de 10 días por la Patagonia sur: Perito Moreno, El Chaltén, Torres del Paine y Ushuaia, con traslados, horarios, entradas y presupuesto 2026-2027.
 excerpt: Un itinerario de diez días por El Calafate, El Chaltén, Torres del Paine y Ushuaia, con los traslados, horarios y entradas de la temporada 2026-2027 y un presupuesto de actividades.
 category: Consejos prácticos
@@ -92,6 +93,20 @@ read_time: 12
 <h2>Cuándo hacer este itinerario</h2>
 <p>De octubre a abril, con días largos y todos los servicios abiertos. Diciembre a febrero es la temporada más cara y concurrida; noviembre y marzo tienen un buen equilibrio. En invierno, El Chaltén y Torres del Paine tienen servicios y senderos limitados. Más detalles en <a href="/blog/cuando-viajar-a-la-patagonia.html">cuándo viajar a la Patagonia</a>.</p>
 
+<h2>Si tenés menos o más días</h2>
+<ul>
+<li><strong>7 días:</strong> hacé los días 1 a 5 (El Calafate y El Chaltén) y sumá Ushuaia en avión. Dejá Torres del Paine para otro viaje: el cruce de ida y vuelta se lleva casi dos días.</li>
+<li><strong>14 días:</strong> mantené este recorrido y agregá noches en vez de lugares: una más en El Chaltén por si el Fitz Roy está tapado, dos en Torres del Paine y una en Ushuaia.</li>
+</ul>
+
+<h2>Preguntas frecuentes</h2>
+<h3>¿Alcanzan 10 días para la Patagonia?</h3>
+<p>Para el sur, sí: alcanzan para ver el Perito Moreno, el Fitz Roy, Torres del Paine y Ushuaia a buen ritmo. No alcanzan para sumar también Bariloche o Península Valdés sin pasar buena parte del viaje en traslados.</p>
+<h3>¿Hace falta alquilar auto?</h3>
+<p>No. Todo este itinerario se hace en colectivo, excursiones y un vuelo.</p>
+<h3>¿Cuánto cuestan las actividades y los traslados terrestres?</h3>
+<p>Un adulto extranjero gasta entre ARS 535.000 y 580.000, más CLP 134.400 en Chile, sin contar el Safari Náutico, los vuelos, el alojamiento, las comidas ni una excursión en Torres del Paine.</p>
+
 <h2>Consejos prácticos</h2>
 <ul>
 <li><strong>Reservá primero lo que se agota:</strong> el vuelo El Calafate – Ushuaia, el Bus-Sur y el alojamiento en El Chaltén.</li>
@@ -104,7 +119,8 @@ read_time: 12
 <p class="article-sources">Entradas a parques argentinos y Flexipass: <a href="https://www.argentina.gob.ar/parquesnacionales/tarifas" rel="nofollow noopener" target="_blank">Parques Nacionales</a> (desde el 1/6/2026). Torres del Paine: <a href="https://www.pasesparques.cl/en/torres-del-paine-300/parque-nacional-torres-del-paine-3412" rel="nofollow noopener" target="_blank">Pases Parques (CONAF)</a>. Bus-Sur: <a href="https://www.bussur.com/destinos/" rel="nofollow noopener" target="_blank">catálogo 2026-2027</a>. Colectivos a El Chaltén: portal de turismo de El Chaltén (octubre de 2026). Excursiones, museo y navegaciones: ver las fuentes de cada guía enlazada.</p>
 
 === en
-title: Patagonia in 10 days: day-by-day itinerary with 2026-2027 costs
+title: Patagonia itinerary: 10 days, day by day, with 2026-2027 costs
+seo_title: Patagonia itinerary: 10 days, day by day, with costs
 meta: A 10-day southern Patagonia itinerary: Perito Moreno, El Chaltén, Torres del Paine and Ushuaia, with transfers, times, entry fees and a 2026-2027 budget.
 excerpt: A ten-day itinerary through El Calafate, El Chaltén, Torres del Paine and Ushuaia, with 2026-2027 transfers, times and entry fees and an activity budget.
 category: Practical tips
@@ -115,7 +131,7 @@ read_time: 12
 <h2>How to approach the trip</h2>
 <p>Patagonia is huge and distances are deceptive on the map. With ten days it makes sense to focus on one region. This itinerary covers the south: fly into El Calafate, travel overland between El Calafate, El Chaltén and Puerto Natales, and fly to Ushuaia to finish. It works best from October to April.</p>
 
-<h2>The itinerary at a glance</h2>
+<h2>10-day Patagonia itinerary at a glance</h2>
 <div class="table-wrap"><table>
 <thead><tr><th>Day</th><th>Plan</th><th>Overnight</th></tr></thead>
 <tbody>
@@ -189,6 +205,20 @@ read_time: 12
 <h2>When to do this itinerary</h2>
 <p>October to April, with long days and all services open. December to February is the priciest and busiest season; November and March offer a good balance. In winter, El Chaltén and Torres del Paine have limited services and trails. More in <a href="/en/blog/cuando-viajar-a-la-patagonia.html">when to visit Patagonia</a>.</p>
 
+<h2>If you have fewer or more days</h2>
+<ul>
+<li><strong>7 days in Patagonia:</strong> do days 1 to 5 (El Calafate and El Chaltén) and add Ushuaia by plane. Save Torres del Paine for another trip: crossing over and back takes almost two days.</li>
+<li><strong>14 days in Patagonia:</strong> keep this route and add nights rather than places: one more in El Chaltén in case Fitz Roy is clouded over, two in Torres del Paine and one in Ushuaia.</li>
+</ul>
+
+<h2>Frequently asked questions</h2>
+<h3>Is 10 days enough for Patagonia?</h3>
+<p>For the south, yes: it is enough to see Perito Moreno, Fitz Roy, Torres del Paine and Ushuaia at a brisk pace. It is not enough to add Bariloche or Península Valdés as well without spending much of the trip in transit.</p>
+<h3>Do you need to rent a car?</h3>
+<p>No. This whole itinerary works with buses, tours and one flight.</p>
+<h3>How much do activities and ground transport cost?</h3>
+<p>A foreign adult spends between ARS 535,000 and 580,000, plus CLP 134,400 in Chile, not counting the Safari Náutico, flights, lodging, meals or a tour in Torres del Paine.</p>
+
 <h2>Practical tips</h2>
 <ul>
 <li><strong>Book what sells out first:</strong> the El Calafate – Ushuaia flight, Bus-Sur and lodging in El Chaltén.</li>
@@ -202,6 +232,7 @@ read_time: 12
 
 === pt
 title: Patagônia em 10 dias: roteiro dia a dia com custos 2026-2027
+seo_title: Patagônia em 10 dias: roteiro dia a dia com custos
 meta: Roteiro de 10 dias pela Patagônia sul: Perito Moreno, El Chaltén, Torres del Paine e Ushuaia, com traslados, horários, entradas e orçamento 2026-2027.
 excerpt: Um roteiro de dez dias por El Calafate, El Chaltén, Torres del Paine e Ushuaia, com traslados, horários e entradas da temporada 2026-2027 e um orçamento de atividades.
 category: Dicas práticas
@@ -285,6 +316,20 @@ read_time: 12
 
 <h2>Quando fazer este roteiro</h2>
 <p>De outubro a abril, com dias longos e todos os serviços abertos. De dezembro a fevereiro é a temporada mais cara e movimentada; novembro e março têm um bom equilíbrio. No inverno, El Chaltén e Torres del Paine têm serviços e trilhas limitados. Mais em <a href="/pt/blog/cuando-viajar-a-la-patagonia.html">quando viajar para a Patagônia</a>.</p>
+
+<h2>Se você tem menos ou mais dias</h2>
+<ul>
+<li><strong>7 dias:</strong> faça os dias 1 a 5 (El Calafate e El Chaltén) e some Ushuaia de avião. Deixe Torres del Paine para outra viagem: a travessia de ida e volta leva quase dois dias.</li>
+<li><strong>14 dias:</strong> mantenha este roteiro e acrescente noites em vez de lugares: mais uma em El Chaltén caso o Fitz Roy esteja encoberto, duas em Torres del Paine e uma em Ushuaia.</li>
+</ul>
+
+<h2>Perguntas frequentes</h2>
+<h3>10 dias são suficientes para a Patagônia?</h3>
+<p>Para o sul, sim: dá para ver o Perito Moreno, o Fitz Roy, Torres del Paine e Ushuaia em bom ritmo. Não dá para incluir também Bariloche ou a Península Valdés sem passar boa parte da viagem em deslocamentos.</p>
+<h3>É preciso alugar carro?</h3>
+<p>Não. Todo este roteiro se faz de ônibus, com passeios e um voo.</p>
+<h3>Quanto custam as atividades e os traslados terrestres?</h3>
+<p>Um adulto estrangeiro gasta entre ARS 535.000 e 580.000, mais CLP 134.400 no Chile, sem contar o Safari Náutico, os voos, a hospedagem, as refeições nem um passeio em Torres del Paine.</p>
 
 <h2>Dicas práticas</h2>
 <ul>

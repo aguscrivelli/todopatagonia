@@ -3,6 +3,7 @@ updated: 2026-12-10
 
 === es
 title: Fauna en Torres del Paine: pumas, guanacos, cóndores y dónde verlos (2026-2027)
+seo_title: Fauna en Torres del Paine: dónde ver pumas y cóndores
 meta: Fauna de Torres del Paine: dónde y cuándo ver pumas, guanacos, cóndores, ñandúes, zorros y huemules, precios de las excursiones de rastreo de pumas y reglas del parque.
 excerpt: Qué animales se ven en Torres del Paine, en qué sectores y épocas, cuánto cuestan las salidas de rastreo de pumas y cómo observar fauna sin ponerte en riesgo.
 category: Fauna
@@ -81,6 +82,7 @@ read_time: 9
 
 === en
 title: Torres del Paine wildlife: pumas, guanacos, condors and where to see them (2026-2027)
+seo_title: Torres del Paine wildlife: where to see pumas and condors
 meta: Torres del Paine wildlife: where and when to see pumas, guanacos, condors, rheas, foxes and huemul, puma-tracking tour prices and park rules.
 excerpt: Which animals you can see in Torres del Paine, in which sectors and seasons, what puma-tracking outings cost and how to watch wildlife safely.
 category: Wildlife
@@ -159,6 +161,7 @@ read_time: 9
 
 === pt
 title: Fauna em Torres del Paine: pumas, guanacos, condores e onde vê-los (2026-2027)
+seo_title: Fauna em Torres del Paine: onde ver pumas e condores
 meta: Fauna de Torres del Paine: onde e quando ver pumas, guanacos, condores, emas, raposas e huemuls, preços dos passeios de rastreamento de pumas e regras do parque.
 excerpt: Que animais se veem em Torres del Paine, em que setores e épocas, quanto custam as saídas de rastreamento de pumas e como observar a fauna com segurança.
 category: Fauna

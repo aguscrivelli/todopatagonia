@@ -8,6 +8,7 @@ updated: 2026-12-10
 
 === es
 title: Qué llevar a la Patagonia: lista completa por estación y actividad (2026-2027)
+seo_title: Qué llevar a la Patagonia: lista por estación y actividad
 meta: Qué llevar a la Patagonia: lista de ropa por capas, calzado, equipo de trekking, documentos, entradas online, efectivo y lo que no podés pasar a Chile.
 excerpt: La lista completa para armar la valija a la Patagonia: ropa en capas, calzado, equipo para trekking y glaciares, documentos, qué comprar online antes de viajar y qué no cruzar a Chile.
 category: Consejos prácticos
@@ -117,6 +118,7 @@ read_time: 10
 
 === en
 title: What to pack for Patagonia: full list by season and activity (2026-2027)
+seo_title: What to pack for Patagonia: full list by season
 meta: What to pack for Patagonia: layered clothing, footwear, hiking gear, documents, tickets to buy online, cash and what you cannot bring into Chile.
 excerpt: The complete packing list for Patagonia: layers, footwear, gear for hiking and glaciers, documents, what to buy online before you go and what not to take into Chile.
 category: Practical tips
@@ -226,6 +228,7 @@ read_time: 10
 
 === pt
 title: O que levar para a Patagônia: lista completa por estação e atividade (2026-2027)
+seo_title: O que levar para a Patagônia: lista por estação
 meta: O que levar para a Patagônia: roupas em camadas, calçado, equipamento de trilha, documentos, entradas online, dinheiro e o que não pode entrar no Chile.
 excerpt: A lista completa para fazer a mala para a Patagônia: camadas, calçado, equipamento para trilhas e glaciares, documentos, o que comprar online antes e o que não levar ao Chile.
 category: Dicas práticas

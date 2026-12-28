@@ -3,6 +3,7 @@ updated: 2026-12-10
 
 === es
 title: Qué comer en Comodoro Rivadavia: mariscos de Caleta Córdova, langostino y cordero (precios 2026)
+seo_title: Qué comer en Comodoro Rivadavia: mariscos y cordero
 meta: Gastronomía de Comodoro Rivadavia: langostino del golfo San Jorge, mariscos en Caleta Córdova con precios 2026, cordero patagónico, cocina de colectividades y el Festín de Sabores.
 excerpt: Qué comer en Comodoro Rivadavia, cuánto cuesta una picada de mariscos en Caleta Córdova, qué productos de la región probar y cuándo es el Festín de Sabores.
 category: Gastronomía
@@ -84,6 +85,7 @@ read_time: 8
 
 === en
 title: What to eat in Comodoro Rivadavia: Caleta Córdova seafood, prawns and lamb (2026 prices)
+seo_title: What to eat in Comodoro Rivadavia: seafood and lamb
 meta: Comodoro Rivadavia food: San Jorge Gulf prawns, Caleta Córdova seafood with 2026 prices, Patagonian lamb, immigrant community cooking and the Festín de Sabores.
 excerpt: What to eat in Comodoro Rivadavia, what a seafood platter costs at Caleta Córdova, which regional products to try and when the Festín de Sabores food festival takes place.
 category: Food
@@ -165,6 +167,7 @@ read_time: 8
 
 === pt
 title: O que comer em Comodoro Rivadavia: frutos do mar de Caleta Córdova, camarão e cordeiro (preços 2026)
+seo_title: O que comer em Comodoro Rivadavia: frutos do mar e cordeiro
 meta: Gastronomia de Comodoro Rivadavia: camarão do golfo San Jorge, frutos do mar em Caleta Córdova com preços 2026, cordeiro patagônico, cozinha das colônias e o Festín de Sabores.
 excerpt: O que comer em Comodoro Rivadavia, quanto custa uma porção de frutos do mar em Caleta Córdova, que produtos regionais provar e quando acontece o Festín de Sabores.
 category: Gastronomia
