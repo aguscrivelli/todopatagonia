@@ -100,7 +100,7 @@ read_time: 9
 === en
 title: Where to see penguins in Patagonia: colonies, seasons and 2026-2027 prices
 seo_title: Penguins in Patagonia: where and when to see them
-meta: Where to see penguins in Patagonia: Punta Tombo, Martillo Island in Ushuaia and Península Valdés, with seasons, entry fees and 2026-2027 tour prices.
+meta: Where to see penguins in Patagonia: Punta Tombo, Martillo Island (Ushuaia) and Península Valdés, the months they are there, fees and 2026-2027 tour prices.
 excerpt: Patagonia's best penguin colonies, when the penguins are at each one and what entry and tours cost in the 2026-2027 season.
 category: Wildlife
 read_time: 9

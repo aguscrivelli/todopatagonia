@@ -119,7 +119,7 @@ read_time: 10
 === en
 title: What to pack for Patagonia: full list by season and activity (2026-2027)
 seo_title: What to pack for Patagonia: full list by season
-meta: What to pack for Patagonia: layered clothing, footwear, hiking gear, documents, tickets to buy online, cash and what you cannot bring into Chile.
+meta: Patagonia packing list by season: clothing layers, boots, hiking gear, documents, tickets to buy online, cash and what you cannot bring into Chile.
 excerpt: The complete packing list for Patagonia: layers, footwear, gear for hiking and glaciers, documents, what to buy online before you go and what not to take into Chile.
 category: Practical tips
 read_time: 10

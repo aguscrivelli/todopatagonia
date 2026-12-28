@@ -14,11 +14,13 @@
   <link rel="alternate" hreflang="en" href="https://todopatagonia.com/en/">
   <link rel="alternate" hreflang="pt" href="https://todopatagonia.com/pt/">
   <title>Todo Patagonia — Patagonia Travel Guide</title>
-  <link rel="stylesheet" href="/css/style.css?v=a6402eaa56">
+  <link rel="stylesheet" href="/css/style.css?v=f5fd92f126">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/css/portada-actividades.css?v=17e08b9ab0">
+<link rel="stylesheet" href="/js/vendor/leaflet/leaflet.css">
+<link rel="stylesheet" href="/css/mapa.css?v=cca18b7e64">
   <!-- GetYourGuide Analytics -->
   <script async defer src="https://widget.getyourguide.com/dist/pa.umd.production.min.js" data-gyg-partner-id="FCJ97KZ"></script>
   <!-- Rampify -->
@@ -29,6 +31,7 @@
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="manifest" href="/site.webmanifest">
   <meta name="theme-color" content="#1a3a5c">
+  <link rel="alternate" hreflang="x-default" href="https://todopatagonia.com/">
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "TodoPatagonia", "url": "https://todopatagonia.com/en/", "inLanguage": "en"}</script>
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="Todo Patagonia — Patagonia Travel Guide">
@@ -59,7 +62,7 @@
   </header>
 
   <!-- HERO -->
-  <section class="hero hero-fotografica"><img src="/img/portadas/lacar.jpg" alt="Lake Lácar, San Martín de los Andes" class="hero-foto" fetchpriority="high">
+  <section class="hero hero-fotografica"><picture><source srcset="/img/portadas/lacar.webp" type="image/webp"><img src="/img/portadas/lacar.jpg" alt="Lake Lácar, San Martín de los Andes" class="hero-foto" fetchpriority="high"></picture>
     <div class="hero-overlay"></div>
     <div class="container hero-content">
       <h1>Patagonia Awaits You</h1>
@@ -162,36 +165,36 @@
     <div class="container">
       <h2 class="section-title">What to Do in Patagonia?</h2>
       <div class="activities-grid">
-        <div class="activity-item">
-          <div class="activity-foto"><img src="/img/actividades/patagonia-hiking.jpg" alt="Trekking in El Chaltén" loading="lazy" decoding="async"><span class="activity-icon">🏔️</span></div>
+        <a class="activity-item" href="/en/blog/trekking-fitz-roy-el-chalten.html">
+          <div class="activity-foto"><picture><source srcset="/img/actividades/patagonia-hiking.webp" type="image/webp"><img src="/img/actividades/patagonia-hiking.jpg" alt="Trekking in El Chaltén" loading="lazy" decoding="async"></picture><span class="activity-icon">🏔️</span></div>
           <h3>Trekking</h3>
           <p>From family-friendly walks to multi-day expeditions in the world's wildest parks.</p>
-        </div>
-        <div class="activity-item">
-          <div class="activity-foto"><img src="/img/actividades/perito-moreno-glacier.jpg" alt="Perito Moreno Glacier walkways" loading="lazy" decoding="async"><span class="activity-icon">🧊</span></div>
+        </a>
+        <a class="activity-item" href="/en/blog/glaciar-perito-moreno-guia-completa.html">
+          <div class="activity-foto"><picture><source srcset="/img/actividades/perito-moreno-glacier.webp" type="image/webp"><img src="/img/actividades/perito-moreno-glacier.jpg" alt="Perito Moreno Glacier walkways" loading="lazy" decoding="async"></picture><span class="activity-icon">🧊</span></div>
           <h3>Glaciers</h3>
           <p>Walk on ancient ice or sail among icebergs in El Calafate and Torres del Paine.</p>
-        </div>
-        <div class="activity-item">
-          <div class="activity-foto"><img src="/img/actividades/peninsula-valdes.jpg" alt="Southern right whale in Golfo Nuevo" loading="lazy" decoding="async"><span class="activity-icon">🐋</span></div>
+        </a>
+        <a class="activity-item" href="/en/blog/peninsula-valdes-guia-para-ver-ballenas.html">
+          <div class="activity-foto"><picture><source srcset="/img/actividades/peninsula-valdes.webp" type="image/webp"><img src="/img/actividades/peninsula-valdes.jpg" alt="Southern right whale in Golfo Nuevo" loading="lazy" decoding="async"></picture><span class="activity-icon">🐋</span></div>
           <h3>Wildlife Watching</h3>
           <p>Whales, orcas, penguins and pumas in their natural habitat. Patagonia is a wildlife sanctuary.</p>
-        </div>
-        <div class="activity-item">
-          <div class="activity-foto"><img src="/img/actividades/bariloche-ski.jpg" alt="Cerro Catedral slopes, Bariloche" loading="lazy" decoding="async"><span class="activity-icon">🎿</span></div>
+        </a>
+        <a class="activity-item" href="/en/blog/cerro-catedral-pases-y-precios.html">
+          <div class="activity-foto"><picture><source srcset="/img/actividades/bariloche-ski.webp" type="image/webp"><img src="/img/actividades/bariloche-ski.jpg" alt="Cerro Catedral slopes, Bariloche" loading="lazy" decoding="async"></picture><span class="activity-icon">🎿</span></div>
           <h3>Ski & Snowboard</h3>
           <p>Patagonia's ski resorts: Cerro Catedral, Chapelco and Cerro Castor.</p>
-        </div>
-        <div class="activity-item">
-          <div class="activity-foto"><img src="/img/actividades/beagle-channel.jpg" alt="Kayaking on a mountain lake" loading="lazy" decoding="async"><span class="activity-icon">🚣</span></div>
+        </a>
+        <a class="activity-item" href="/en/activities.html">
+          <div class="activity-foto"><picture><source srcset="/img/actividades/beagle-channel.webp" type="image/webp"><img src="/img/actividades/beagle-channel.jpg" alt="Kayaking on a mountain lake" loading="lazy" decoding="async"></picture><span class="activity-icon">🚣</span></div>
           <h3>Kayak & Rafting</h3>
           <p>Crystal-clear rivers and impossibly colored lakes. Patagonia's water is another world.</p>
-        </div>
-        <div class="activity-item">
-          <div class="activity-foto"><img src="/img/actividades/fotografia.jpg" alt="Mount Fitz Roy, El Chaltén" loading="lazy" decoding="async"><span class="activity-icon">📸</span></div>
+        </a>
+        <a class="activity-item" href="/en/destinos/el-chalten.html">
+          <div class="activity-foto"><picture><source srcset="/img/actividades/fotografia.webp" type="image/webp"><img src="/img/actividades/fotografia.jpg" alt="Mount Fitz Roy, El Chaltén" loading="lazy" decoding="async"></picture><span class="activity-icon">📸</span></div>
           <h3>Photography</h3>
           <p>Breathtaking landscapes around every corner. An ideal destination for photography.</p>
-        </div>
+        </a>
       </div>
     </div>
   </section>
@@ -204,6 +207,14 @@
   </section>
 
   <!-- BLOG RECIENTE -->
+  <section class="section mapa-destinos">
+    <div class="container">
+      <h2 class="section-title" style="text-align:center">Destinations map</h2>
+      <p class="section-subtitle">See where each destination is and how far apart they are. Tap a point to open its guide.</p>
+      <div id="mapa-patagonia" role="region" aria-label="Destinations map"></div>
+    </div>
+  </section>
+
   <section class="section blog-preview">
     <div class="container">
       <h2 class="section-title">Latest Guides</h2>
@@ -219,7 +230,7 @@
           </div>
         </article>
         <article class="blog-card">
-          <div class="blog-card-img"><img src="https://todopatagonia.com/img/destinos/villa-la-angostura.jpg" alt="Things to do in Villa La Angostura: Arrayanes Forest, Cerro Bayo and 8 ideas with prices" class="blog-card-photo" loading="lazy"></div>
+          <div class="blog-card-img"><picture><source srcset="https://todopatagonia.com/img/destinos/villa-la-angostura.webp" type="image/webp"><img src="https://todopatagonia.com/img/destinos/villa-la-angostura.jpg" alt="Things to do in Villa La Angostura: Arrayanes Forest, Cerro Bayo and 8 ideas with prices" class="blog-card-photo" loading="lazy"></picture></div>
           <div class="blog-card-body">
             <div class="blog-card-category">Destinations</div>
             <h3><a href="/en/blog/que-hacer-en-villa-la-angostura.html">Things to do in Villa La Angostura: Arrayanes Forest, Cerro Bayo and 8 ideas with prices</a></h3>
@@ -253,21 +264,21 @@
       <div class="tours-grid">
         <a href="https://www.getyourguide.com/el-calafate-l544/?partner_id=FCJ97KZ&cmp=tp-en-inicio"
            target="_blank" rel="noopener sponsored" class="tour-card">
-          <div class="tour-foto"><img src="/img/actividades/tour-el-calafate.jpg" alt="Perito Moreno Glacier, El Calafate" loading="lazy" decoding="async"><span class="tour-icon">🧊</span></div>
+          <div class="tour-foto"><picture><source srcset="/img/actividades/tour-el-calafate.webp" type="image/webp"><img src="/img/actividades/tour-el-calafate.jpg" alt="Perito Moreno Glacier, El Calafate" loading="lazy" decoding="async"></picture><span class="tour-icon">🧊</span></div>
           <h3>Perito Moreno Glacier Trek</h3>
           <p>Guided walk on the glacier with an expert</p>
           <span class="tour-cta">View tours →</span>
         </a>
         <a href="https://www.getyourguide.com/san-carlos-de-bariloche-l531/?partner_id=FCJ97KZ&cmp=tp-en-inicio"
            target="_blank" rel="noopener sponsored" class="tour-card">
-          <div class="tour-foto"><img src="/img/actividades/tour-bariloche.jpg" alt="View from Cerro Campanario, Bariloche" loading="lazy" decoding="async"><span class="tour-icon">🏔️</span></div>
+          <div class="tour-foto"><picture><source srcset="/img/actividades/tour-bariloche.webp" type="image/webp"><img src="/img/actividades/tour-bariloche.jpg" alt="View from Cerro Campanario, Bariloche" loading="lazy" decoding="async"></picture><span class="tour-icon">🏔️</span></div>
           <h3>Bariloche Adventure</h3>
           <p>Trekking, kayak and skiing with local instructors</p>
           <span class="tour-cta">View tours →</span>
         </a>
         <a href="https://www.getyourguide.com/ushuaia-department-l137178/?partner_id=FCJ97KZ&cmp=tp-en-inicio"
            target="_blank" rel="noopener sponsored" class="tour-card">
-          <div class="tour-foto"><img src="/img/actividades/tour-ushuaia.jpg" alt="Ushuaia and the Beagle Channel" loading="lazy" decoding="async"><span class="tour-icon">🐧</span></div>
+          <div class="tour-foto"><picture><source srcset="/img/actividades/tour-ushuaia.webp" type="image/webp"><img src="/img/actividades/tour-ushuaia.jpg" alt="Ushuaia and the Beagle Channel" loading="lazy" decoding="async"></picture><span class="tour-icon">🐧</span></div>
           <h3>End of the World & Penguins</h3>
           <p>Excursions from Ushuaia to the Beagle Channel</p>
           <span class="tour-cta">View tours →</span>
@@ -323,6 +334,8 @@
     const BLOG_BASE = '/en/blog/';
   </script>
   <script src="/js/main.js?v=46dafe51a5"></script>
+<script src="/js/vendor/leaflet/leaflet.js"></script>
+<script src="/js/mapa-destinos.js?v=c17d4f1f57" defer></script>
 <script src="/js/affiliate-clicks.js?v=29dac4fc92" defer></script>
 </body>
 </html>

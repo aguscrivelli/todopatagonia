@@ -120,8 +120,8 @@ read_time: 12
 
 === en
 title: Patagonia itinerary: 10 days, day by day, with 2026-2027 costs
-seo_title: Patagonia itinerary: 10 days, day by day, with costs
-meta: A 10-day southern Patagonia itinerary: Perito Moreno, El Chaltén, Torres del Paine and Ushuaia, with transfers, times, entry fees and a 2026-2027 budget.
+seo_title: 10-day Patagonia itinerary: El Calafate to Ushuaia
+meta: Day by day for 10 days: Perito Moreno, El Chaltén hikes, Torres del Paine and Ushuaia, with buses, flights, entry fees and a 2026-2027 budget.
 excerpt: A ten-day itinerary through El Calafate, El Chaltén, Torres del Paine and Ushuaia, with 2026-2027 transfers, times and entry fees and an activity budget.
 category: Practical tips
 read_time: 12
@@ -232,8 +232,8 @@ read_time: 12
 
 === pt
 title: Patagônia em 10 dias: roteiro dia a dia com custos 2026-2027
-seo_title: Patagônia em 10 dias: roteiro dia a dia com custos
-meta: Roteiro de 10 dias pela Patagônia sul: Perito Moreno, El Chaltén, Torres del Paine e Ushuaia, com traslados, horários, entradas e orçamento 2026-2027.
+seo_title: Patagônia em 10 dias: Calafate, Chaltén, Paine e Ushuaia
+meta: Roteiro dia a dia de 10 dias: Perito Moreno, trilhas em El Chaltén, Torres del Paine e Ushuaia, com ônibus, voos, entradas e orçamento 2026-2027.
 excerpt: Um roteiro de dez dias por El Calafate, El Chaltén, Torres del Paine e Ushuaia, com traslados, horários e entradas da temporada 2026-2027 e um orçamento de atividades.
 category: Dicas práticas
 read_time: 12
