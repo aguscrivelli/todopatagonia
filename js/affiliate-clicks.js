@@ -17,6 +17,11 @@ function recordAffiliateClick(event) {
   const provider = bookaway ? 'bookaway' : partner?.[2];
   if (!provider) return;
 
+  // Conversión en Rampify, con una etiqueta por socio para distinguirlos.
+  try {
+    window.rampify?.trackConversion?.({ label: 'afiliado_' + provider });
+  } catch (_) {}
+
   const section = link.closest('[class*=-cta], section, article, aside, footer, header');
   const placement = section?.id || section?.classList[0] || section?.localName || 'body';
   const payload = JSON.stringify({
