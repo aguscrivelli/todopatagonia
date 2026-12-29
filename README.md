@@ -39,11 +39,11 @@ En Settings → Secrets and variables → Actions:
 
 | Tipo | Nombre | Valor |
 |------|--------|-------|
-| Variable | `TODOPATAGONIA_DEPLOY_METHOD` | `git`. **No borrarla ni cambiarla:** vacía o en `ftp`, los flujos vuelven a intentar por FTP |
+| Variable | `TODOPATAGONIA_DEPLOY_METHOD` | `git`. **No borrarla ni cambiarla:** con cualquier otro valor, los flujos fallan y no publican |
 | Secret | `IG_ACCESS_TOKEN`, `IG_USER_ID` | Publicación en Instagram |
 | Secret | `ANTHROPIC_API_KEY`, `UNSPLASH_ACCESS_KEY` | Solo para los generadores manuales, hoy pausados |
 
-La publicación por Git no necesita credenciales de Hostinger. Los secrets `FTP_*` son del método anterior.
+La publicación por Git no necesita credenciales de Hostinger. FTP se retiró el 29/12/2026: ningún flujo usa los secrets `FTP_*`.
 
 ## Cómo funciona
 
