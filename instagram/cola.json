@@ -3002,7 +3002,7 @@
     "tipo": "foto",
     "link": "/blog/lago-del-desierto-y-glaciar-huemul.html",
     "foto": {
-      "buscar": "Salto del Chorrillo"
+      "archivo": "El_Chalten-Sendero_Salto_del_Chorrillo_(39263722472).jpg"
     },
     "lugar": "Chorrillo del Salto",
     "texto": "El Chorrillo del Salto, a pocos kilómetros de El Chaltén: una cascada en el bosque, ideal para la primera tarde 💧\n\n👉 Cómo sumarla al camino al Lago del Desierto (link en la bio)",
@@ -3020,7 +3020,7 @@
     "tipo": "carrusel",
     "link": "/blog/gaiman-y-trelew-patagonia-galesa.html",
     "foto": {
-      "buscar": "Gaiman Chubut"
+      "archivo": "Capilla_Bryn_Crwn,_Gaiman,_Chubut.jpg"
     },
     "slides": [
       {
@@ -3038,9 +3038,7 @@
         "numero": 2,
         "titulo": "Capillas entre chacras",
         "texto": "Bryn Crwn, Bethel, Moriah y otras capillas de ladrillo cuentan la historia de la colonia.",
-        "foto": {
-          "archivo": "Capilla_Bryn_Crwn,_Gaiman,_Chubut.jpg"
-        }
+        "foto": "portada"
       },
       {
         "numero": 3,
@@ -3076,7 +3074,7 @@
     "tipo": "foto",
     "link": "/blog/navegacion-glaciares-upsala-spegazzini.html",
     "foto": {
-      "buscar": "Spegazzini Glacier"
+      "archivo": "Spegazzini_Glacier_Parque_Nacional_Los_Glaciares_Patagonia_Argentina_Luca_Galuzzi_2005.JPG"
     },
     "lugar": "Glaciar Spegazzini",
     "texto": "El Spegazzini, uno de los glaciares que se ven navegando el brazo norte del Lago Argentino 🧊\n\n👉 Cómo es la navegación desde El Calafate (link en la bio)",
@@ -3165,7 +3163,7 @@
     "tipo": "carrusel",
     "link": "/destinos/punta-arenas.html",
     "foto": {
-      "buscar": "Punta Arenas Estrecho de Magallanes"
+      "archivo": "00_2521_Punta_Arenas_-_Chile.jpg"
     },
     "slides": [
       {
@@ -3183,9 +3181,7 @@
         "numero": 2,
         "titulo": "Isla Magdalena",
         "texto": "En temporada, una navegación lleva al Monumento Natural Los Pingüinos.",
-        "foto": {
-          "buscar": "Isla Magdalena Chile"
-        }
+        "foto": "portada"
       },
       {
         "numero": 3,
@@ -3293,14 +3289,14 @@
     "tipo": "foto",
     "link": "/blog/que-hacer-en-el-calafate-ademas-del-perito-moreno.html",
     "foto": {
-      "buscar": "Lago Roca Santa Cruz"
+      "archivo": "Los_Glaciares_National_Park_(16109593674).jpg"
     },
-    "lugar": "Lago Roca",
-    "texto": "El Lago Roca, el sector del Parque Nacional Los Glaciares que casi nadie visita, a unos 50 km de El Calafate 🏔️\n\n👉 Más planes en El Calafate (link en la bio)",
+    "lugar": "Parque Nacional Los Glaciares",
+    "texto": "El Parque Nacional Los Glaciares es mucho más que el Perito Moreno: lagos, bosques y estepa para quedarse varios días 🏔️\n\n👉 Qué hacer en El Calafate además del glaciar (link en la bio)",
     "hashtags": [
-      "LagoRoca",
       "LosGlaciares",
       "ElCalafate",
+      "ParqueNacional",
       "Patagonia",
       "SantaCruz",
       "Argentina"
@@ -3311,7 +3307,7 @@
     "tipo": "carrusel",
     "link": "/blog/parque-nacional-tierra-del-fuego.html",
     "foto": {
-      "buscar": "Tierra del Fuego National Park"
+      "archivo": "Lapataia_Bay,_Tierra_del_Fuego_National_Park_(5536617808).jpg"
     },
     "slides": [
       {
@@ -3329,9 +3325,7 @@
         "numero": 2,
         "titulo": "Hito XXIV",
         "texto": "Bordea el lago Acigami hasta el mojón de la frontera con Chile. Plana y muy agradable.",
-        "foto": {
-          "buscar": "Lago Acigami"
-        }
+        "foto": "portada"
       },
       {
         "numero": 3,
@@ -3385,7 +3379,7 @@
     "tipo": "carrusel",
     "link": "/blog/lago-del-desierto-y-glaciar-huemul.html",
     "foto": {
-      "buscar": "Lake O'Higgins"
+      "archivo": "Lago_O'Higgins_3.jpg"
     },
     "slides": [
       {
