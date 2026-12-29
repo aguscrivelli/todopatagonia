@@ -2948,7 +2948,7 @@
     "tipo": "carrusel",
     "link": "/blog/lago-del-desierto-y-glaciar-huemul.html",
     "foto": {
-      "buscar": "Lago del Desierto"
+      "buscar": "Lago Desierto"
     },
     "slides": [
       {
@@ -2966,9 +2966,7 @@
         "numero": 2,
         "titulo": "Parada en el Chorrillo del Salto",
         "texto": "Una cascada de unos 20 metros, a pocos minutos a pie del estacionamiento sobre la ruta.",
-        "foto": {
-          "buscar": "Chorrillo del Salto"
-        }
+        "foto": "portada"
       },
       {
         "numero": 3,
@@ -3004,7 +3002,7 @@
     "tipo": "foto",
     "link": "/blog/lago-del-desierto-y-glaciar-huemul.html",
     "foto": {
-      "buscar": "Chorrillo del Salto"
+      "buscar": "Salto del Chorrillo"
     },
     "lugar": "Chorrillo del Salto",
     "texto": "El Chorrillo del Salto, a pocos kilómetros de El Chaltén: una cascada en el bosque, ideal para la primera tarde 💧\n\n👉 Cómo sumarla al camino al Lago del Desierto (link en la bio)",
@@ -3039,9 +3037,9 @@
       {
         "numero": 2,
         "titulo": "Capillas entre chacras",
-        "texto": "Bethel, Salem, Moriah y otras capillas de ladrillo cuentan la historia de la colonia.",
+        "texto": "Bryn Crwn, Bethel, Moriah y otras capillas de ladrillo cuentan la historia de la colonia.",
         "foto": {
-          "buscar": "Capilla Bethel Gaiman"
+          "archivo": "Capilla_Bryn_Crwn,_Gaiman,_Chubut.jpg"
         }
       },
       {
@@ -3078,7 +3076,7 @@
     "tipo": "foto",
     "link": "/blog/navegacion-glaciares-upsala-spegazzini.html",
     "foto": {
-      "buscar": "Glaciar Spegazzini"
+      "buscar": "Spegazzini Glacier"
     },
     "lugar": "Glaciar Spegazzini",
     "texto": "El Spegazzini, uno de los glaciares que se ven navegando el brazo norte del Lago Argentino 🧊\n\n👉 Cómo es la navegación desde El Calafate (link en la bio)",
@@ -3186,7 +3184,7 @@
         "titulo": "Isla Magdalena",
         "texto": "En temporada, una navegación lleva al Monumento Natural Los Pingüinos.",
         "foto": {
-          "buscar": "Isla Magdalena pingüinos"
+          "buscar": "Isla Magdalena Chile"
         }
       },
       {
@@ -3241,7 +3239,7 @@
     "tipo": "carrusel",
     "link": "/blog/cerro-catedral-pases-y-precios.html",
     "foto": {
-      "buscar": "Cerro Catedral Bariloche"
+      "buscar": "Cerro Catedral ski"
     },
     "slides": [
       {
@@ -3295,7 +3293,7 @@
     "tipo": "foto",
     "link": "/blog/que-hacer-en-el-calafate-ademas-del-perito-moreno.html",
     "foto": {
-      "buscar": "Lago Roca Los Glaciares"
+      "buscar": "Lago Roca Santa Cruz"
     },
     "lugar": "Lago Roca",
     "texto": "El Lago Roca, el sector del Parque Nacional Los Glaciares que casi nadie visita, a unos 50 km de El Calafate 🏔️\n\n👉 Más planes en El Calafate (link en la bio)",
@@ -3313,7 +3311,7 @@
     "tipo": "carrusel",
     "link": "/blog/parque-nacional-tierra-del-fuego.html",
     "foto": {
-      "buscar": "Parque Nacional Tierra del Fuego"
+      "buscar": "Tierra del Fuego National Park"
     },
     "slides": [
       {
@@ -3332,7 +3330,7 @@
         "titulo": "Hito XXIV",
         "texto": "Bordea el lago Acigami hasta el mojón de la frontera con Chile. Plana y muy agradable.",
         "foto": {
-          "buscar": "Lago Roca Tierra del Fuego"
+          "buscar": "Lago Acigami"
         }
       },
       {
@@ -3387,7 +3385,7 @@
     "tipo": "carrusel",
     "link": "/blog/lago-del-desierto-y-glaciar-huemul.html",
     "foto": {
-      "buscar": "Lago O'Higgins"
+      "buscar": "Lake O'Higgins"
     },
     "slides": [
       {
