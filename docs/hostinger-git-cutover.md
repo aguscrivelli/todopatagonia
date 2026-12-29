@@ -2,9 +2,10 @@
 
 ## Estado: vigente desde el 22/12/2026
 
-- `TODOPATAGONIA_DEPLOY_METHOD` está en `git`. Los siete flujos publican con `.github/actions/publicar-hostinger-git`; el paso FTP queda salteado.
+- `TODOPATAGONIA_DEPLOY_METHOD` está en `git`. Los siete flujos publican con `.github/actions/publicar-hostinger-git`, su única vía.
 - Primera publicación verificada: [corrida 51109793663](https://github.com/aguscrivelli/todopatagonia/actions/runs/51109793663), commit de origen `8d91c69`, entrega `cae9cfb` en `release/hostinger`. El marcador, las tres portadas, el sitemap y el JS coincidieron por HTTPS.
-- Los pasos FTP siguen escritos en los flujos, pero inactivos. No usarlos como marcha atrás: FTP deja de funcionar en Hostinger.
+- FTP se retiró el 29/12/2026, después de comprobar por Git notas, destinos, imágenes de Instagram y la [publicación semanal](https://github.com/aguscrivelli/todopatagonia/actions/runs/52373700638). Con la variable vacía o en otro valor, los flujos fallan sin publicar.
+- Marcha atrás de un cambio del sitio: revertir el commit en `main` y dejar que se publique de nuevo. FTP no es una alternativa.
 
 Lo que sigue es el plan con el que se hizo la migración. Se conserva como referencia del diseño, los controles y la marcha atrás.
 

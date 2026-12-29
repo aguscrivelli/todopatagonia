@@ -1,8 +1,6 @@
 name: Validar publicación Git de TodoPatagonia
 
 on:
-  push:
-    branches: [plan/hostinger-git-cutover]
   pull_request:
     paths:
       - '.github/actions/publicar-hostinger-git/**'
@@ -22,9 +20,10 @@ jobs:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
-      - name: Verificar las siete rutas y la exclusión mutua
+      - name: Verificar que las siete rutas publiquen solo por Git
         run: |
           ruby <<'RB'
+          # encoding: utf-8
           require 'yaml'
           require 'open3'
           files = Dir.glob('.github/workflows/*.yml')
@@ -34,22 +33,28 @@ jobs:
           bash = YAML.load_file(action).fetch('runs').fetch('steps').first.fetch('run')
           _, err, status = Open3.capture3('bash', '-n', stdin_data: bash)
           abort(err) unless status.success?
-          legacy = files.select do |f|
+          abort('Quedan restos de FTP en los flujos') if (files - ['.github/workflows/verificar-hostinger-git.yml']).any? { |f| File.binread(f).match?(/FTP-Deploy-Action|secrets\.FTP_/) }
+          accion = './.github/actions/publicar-hostinger-git'
+          publican = files.select do |f|
             YAML.load_file(f).fetch('jobs').values.flat_map { |j| j.fetch('steps', []) }
-                .any? { |step| step.fetch('uses', '').start_with?('SamKirkland/FTP-Deploy-Action@') }
+                .any? { |step| step.fetch('uses', '') == accion }
           end
-          abort("Cantidad incorrecta: #{legacy}") unless legacy.size == 7
-          legacy.each do |file|
+          abort("Cantidad incorrecta: #{publican}") unless publican.size == 7
+          publican.each do |file|
             y = YAML.load_file(file)
             abort(file) unless y.dig('concurrency', 'group') == 'publicacion-hostinger'
-            jobs = y.fetch('jobs').values
-            ftp = jobs.flat_map { |j| j.fetch('steps') }.find { |s| s.fetch('uses', '').include?('FTP-Deploy-Action') }
-            job = jobs.find { |j| j.fetch('steps').include?(ftp) }
-            git = job.fetch('steps').find { |s| s.fetch('uses', '') == './.github/actions/publicar-hostinger-git' }
-            abort("Ruta legacy incorrecta: #{file}") unless ftp.fetch('if') == "github.ref == 'refs/heads/main' && (vars.TODOPATAGONIA_DEPLOY_METHOD == '' || vars.TODOPATAGONIA_DEPLOY_METHOD == 'ftp')"
-            abort("Ruta Git incorrecta: #{file}") unless git && git.fetch('if') == "github.ref == 'refs/heads/main' && vars.TODOPATAGONIA_DEPLOY_METHOD == 'git'"
+            job = y.fetch('jobs').values.find { |j| j.fetch('steps').any? { |s| s.fetch('uses', '') == accion } }
+            pasos = job.fetch('steps')
+            git = pasos.index { |s| s.fetch('uses', '') == accion }
+            selector = pasos.index { |s| s.fetch('name', '') == 'Validar selector de publicación' }
+            abort("Ruta Git incorrecta: #{file}") unless pasos[git].fetch('if') == "github.ref == 'refs/heads/main' && vars.TODOPATAGONIA_DEPLOY_METHOD == 'git'"
+            abort("Selector ausente o tardío: #{file}") unless selector && selector < git
+            { 'git' => true, '' => false, 'ftp' => false }.each do |valor, pasa|
+              _, st = Open3.capture2e({ 'METODO' => valor }, 'bash', '-e', stdin_data: pasos[selector].fetch('run'))
+              abort("Selector mal con '#{valor}': #{file}") unless st.success? == pasa
+            end
             abort("Token incorrecto: #{file}") unless job.dig('permissions','contents') == 'write'
-            puts "#{file}: FTP o Git, nunca ambos"
+            puts "#{file}: publica solo por Git"
           end
           RB
       - name: Probar el empaquetado real sin credenciales y sin publicar

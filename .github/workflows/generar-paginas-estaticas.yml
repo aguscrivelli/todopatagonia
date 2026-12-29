@@ -52,8 +52,8 @@ jobs:
           METODO: ${{ vars.TODOPATAGONIA_DEPLOY_METHOD }}
         run: |
           case "$METODO" in
-            ''|ftp|git) ;;
-            *) echo "::error::TODOPATAGONIA_DEPLOY_METHOD debe ser ftp o git"; exit 1 ;;
+            git) ;;
+            *) echo "::error::TODOPATAGONIA_DEPLOY_METHOD debe ser git (FTP se retiró); no se publicó nada"; exit 1 ;;
           esac
 
       - name: Publicar mediante Git de Hostinger
@@ -61,20 +61,3 @@ jobs:
         uses: ./.github/actions/publicar-hostinger-git
         with:
           token: ${{ github.token }}
-
-      - name: Deploy a Hostinger
-        if: github.ref == 'refs/heads/main' && (vars.TODOPATAGONIA_DEPLOY_METHOD == '' || vars.TODOPATAGONIA_DEPLOY_METHOD == 'ftp')
-        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
-        with:
-          server: ${{ secrets.FTP_HOST }}
-          username: ${{ secrets.FTP_USERNAME }}
-          password: ${{ secrets.FTP_PASSWORD }}
-          server-dir: /public_html/
-          local-dir: ./_public/
-          exclude: |
-            **/.git*
-            **/.git*/**
-            **/node_modules/**
-            .github/**
-            README.md
-            scripts/**
