@@ -1310,5 +1310,25 @@
     ],
     "curado": true,
     "historia": "ig/f25-capilla-moriah/historia.jpg"
+  },
+  "50-lago-del-desierto": {
+    "titulo": "File:Ferry on Lago Desierto (3260825014).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Ferry_on_Lago_Desierto_%283260825014%29.jpg/1920px-Ferry_on_Lago_Desierto_%283260825014%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Ferry_on_Lago_Desierto_(3260825014).jpg",
+    "credito": "Jason Hollinger / Wikimedia Commons (CC BY 2.0)",
+    "titulos": [
+      "File:Ferry on Lago Desierto (3260825014).jpg"
+    ],
+    "estilo": 5,
+    "imagenes": [
+      "ig/50-lago-del-desierto/1.jpg",
+      "ig/50-lago-del-desierto/2.jpg",
+      "ig/50-lago-del-desierto/3.jpg",
+      "ig/50-lago-del-desierto/4.jpg",
+      "ig/50-lago-del-desierto/5.jpg",
+      "ig/50-lago-del-desierto/6.jpg"
+    ],
+    "curado": true,
+    "historia": "ig/50-lago-del-desierto/historia.jpg"
   }
 }
