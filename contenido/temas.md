@@ -33,7 +33,7 @@ y lo marca con [x]. Prioridad: búsquedas concretas de viajeros sobre destinos q
 - [x] Villa La Angostura: qué hacer (Bariloche)
 - [x] Puerto Natales: qué hacer más allá del parque (Torres del Paine)
 - [x] Trelew y Gaiman: la Patagonia galesa (Península Valdés)
-- [ ] Lago del Desierto y Glaciar Huemul (El Chaltén)
+- [x] Lago del Desierto y Glaciar Huemul (El Chaltén)
 - [ ] El Bolsón: qué hacer en la comarca andina (Bariloche)
 - [ ] Gastronomía de Ushuaia: centolla y cocina fueguina (Ushuaia)
 - [ ] Gastronomía de Bariloche: chocolate, cerveza y cocina de montaña (Bariloche)
