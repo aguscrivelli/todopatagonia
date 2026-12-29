@@ -50,7 +50,8 @@ La publicación por Git no necesita credenciales de Hostinger. FTP se retiró el
 1. Cada push a `main` dispara `deploy.yml`. Los flujos de blog, destinos e imágenes de Instagram publican por la misma vía.
 2. El flujo arma el sitio con `scripts/preparar_publicacion.py` y actualiza la rama `release/hostinger`. Esa rama es generada: no editarla a mano.
 3. Hostinger toma esa rama por Git y actualiza el sitio.
-4. El flujo comprueba por HTTPS el marcador `deployment-todopatagonia.json`, las tres portadas, el sitemap y un JS. Si no coinciden con lo armado, falla.
+4. El flujo comprueba por HTTPS el marcador `deployment-todopatagonia.json`, las tres portadas, el sitemap y un JS. Si el sitio responde con otra cosa, falla.
+   Si Hostinger no le responde a la máquina de GitHub (pasa de a ratos), queda la advertencia «Publicación sin comprobar» y no falla.
 5. Los lunes a las 9:07 UTC se republica el sitio y rota la foto de portada.
 
 Si aparece «main cambió desde la compilación», entró otro cambio mientras se armaba el sitio: es una

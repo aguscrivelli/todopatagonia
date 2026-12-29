@@ -59,6 +59,6 @@ jobs:
           RB
       - name: Probar el empaquetado real sin credenciales y sin publicar
         run: |
-          python3 -m unittest discover -s .github/tests -p 'test_hostinger_git.py' -v
+          python3 -m unittest discover -s .github/tests -p 'test_*.py' -v
           python3 scripts/preparar_publicacion.py
           python3 scripts/empaquetar_hostinger_git.py _public "$RUNNER_TEMP/todopatagonia-release" "$(git rev-parse HEAD)"

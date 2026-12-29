@@ -4,10 +4,15 @@ inputs:
   token:
     description: Token temporal de Actions con escritura en este repositorio
     required: true
+outputs:
+  resultado:
+    description: verificado o sin_conexion; si el sitio responde con otra versión, el paso falla
+    value: ${{ steps.entrega.outputs.resultado }}
 runs:
   using: composite
   steps:
     - name: Preparar y actualizar la rama de entrega
+      id: entrega
       shell: bash
       env:
         GH_TOKEN: ${{ inputs.token }}
@@ -39,29 +44,4 @@ runs:
           git -C "$tmp/release" push "$remote" "HEAD:refs/heads/$target"
         fi
         printf 'Commit publicado en rama: %s\n' "$(git -C "$tmp/release" rev-parse HEAD)"
-        base="https://todopatagonia.com"
-        for ((n=1; n<=18; n++)); do
-          q="commit=$source_sha&check=$(date +%s%N)"
-          if curl -4 --proto '=https' --fail --silent --show-error --connect-timeout 4 --max-time 8 \
-              "$base/deployment-todopatagonia.json?$q" -o "$tmp/remote-marker" &&
-              cmp -s "$tmp/site/deployment-todopatagonia.json" "$tmp/remote-marker"; then
-            ok=yes
-            for path in index.html en/index.html pt/index.html sitemap.xml js/affiliate-clicks.js; do
-              url="$path"
-              case "$path" in index.html|en/index.html|pt/index.html) url="${path%index.html}" ;; esac
-              if ! curl -4 --proto '=https' --fail --silent --show-error --connect-timeout 4 --max-time 8 \
-                  "$base/$url?$q" -o "$tmp/remote-file" ||
-                  ! cmp -s "$tmp/site/$path" "$tmp/remote-file"; then
-                ok=no
-                break
-              fi
-            done
-            if [[ "$ok" = yes ]]; then
-              echo "Publicación verificada por HTTPS: marcador, tres portadas, sitemap y JS."
-              exit 0
-            fi
-          fi
-          sleep 6
-        done
-        echo "::error::No se pudo verificar el contenido nuevo por HTTPS; revisar historial de Hostinger y distinguir fallas de red y publicación"
-        exit 1
+        python3 "$GITHUB_ACTION_PATH/verificar_https.py" "$tmp/site" "$source_sha"
