@@ -1246,5 +1246,69 @@
     ],
     "curado": true,
     "historia": "ig/f18-laguna-capri/historia.jpg"
+  },
+  "52-calafate-dias-libres": {
+    "titulo": "File:Laguna Nimez 2.JPG",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Laguna_Nimez_2.JPG/1920px-Laguna_Nimez_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Laguna_Nimez_2.JPG",
+    "credito": "Ccarosio / Wikimedia Commons (CC BY-SA 4.0)",
+    "titulos": [
+      "File:Laguna Nimez 2.JPG"
+    ],
+    "estilo": 5,
+    "imagenes": [
+      "ig/52-calafate-dias-libres/1.jpg",
+      "ig/52-calafate-dias-libres/2.jpg",
+      "ig/52-calafate-dias-libres/3.jpg",
+      "ig/52-calafate-dias-libres/4.jpg",
+      "ig/52-calafate-dias-libres/5.jpg",
+      "ig/52-calafate-dias-libres/6.jpg"
+    ],
+    "curado": true,
+    "historia": "ig/52-calafate-dias-libres/historia.jpg"
+  },
+  "f21-condor-andino": {
+    "titulo": "File:Vultur gryphus -Colca Canyon, Peru -flying-8 (3).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Vultur_gryphus_-Colca_Canyon%2C_Peru_-flying-8_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Vultur_gryphus_-Colca_Canyon,_Peru_-flying-8_(3).jpg",
+    "credito": "pululante / Wikimedia Commons (CC BY 2.0)",
+    "imagenes": [
+      "ig/f21-condor-andino/1.jpg"
+    ],
+    "curado": true,
+    "historia": "ig/f21-condor-andino/historia.jpg"
+  },
+  "f22-volcan-lanin": {
+    "titulo": "File:Laguna Huenfuica y Volcán Lanín.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Laguna_Huenfuica_y_Volc%C3%A1n_Lan%C3%ADn.jpg/1920px-Laguna_Huenfuica_y_Volc%C3%A1n_Lan%C3%ADn.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Laguna_Huenfuica_y_Volc%C3%A1n_Lan%C3%ADn.jpg",
+    "credito": "Rodrigo Yuraszeck / Wikimedia Commons (CC BY-SA 4.0)",
+    "imagenes": [
+      "ig/f22-volcan-lanin/1.jpg"
+    ],
+    "curado": true,
+    "historia": "ig/f22-volcan-lanin/historia.jpg"
+  },
+  "f24-lago-viedma": {
+    "titulo": "File:Lago Viedma 2015.JPG",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Lago_Viedma_2015.JPG/1920px-Lago_Viedma_2015.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Lago_Viedma_2015.JPG",
+    "credito": "Fredlyfish4 / Wikimedia Commons (CC BY-SA 4.0)",
+    "imagenes": [
+      "ig/f24-lago-viedma/1.jpg"
+    ],
+    "curado": true,
+    "historia": "ig/f24-lago-viedma/historia.jpg"
+  },
+  "f25-capilla-moriah": {
+    "titulo": "File:Capel Moriah, Trelew 09.JPG",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Capel_Moriah%2C_Trelew_09.JPG/1920px-Capel_Moriah%2C_Trelew_09.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Capel_Moriah,_Trelew_09.JPG",
+    "credito": "Gastón Cuello / Wikimedia Commons (CC BY-SA 4.0)",
+    "imagenes": [
+      "ig/f25-capilla-moriah/1.jpg"
+    ],
+    "curado": true,
+    "historia": "ig/f25-capilla-moriah/historia.jpg"
   }
 }
