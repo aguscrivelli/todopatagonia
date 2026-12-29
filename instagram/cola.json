@@ -2942,5 +2942,516 @@
       "Patagonia",
       "LosGlaciares"
     ]
+  },
+  {
+    "id": "50-lago-del-desierto",
+    "tipo": "carrusel",
+    "link": "/blog/lago-del-desierto-y-glaciar-huemul.html",
+    "foto": {
+      "buscar": "Lago del Desierto"
+    },
+    "slides": [
+      {
+        "antetitulo": "El Chaltén",
+        "titulo": "Lago del Desierto y Glaciar Huemul",
+        "texto": "El plan ideal para un día de descanso entre trekkings largos."
+      },
+      {
+        "numero": 1,
+        "titulo": "Unos 37 km al norte",
+        "texto": "Se llega desde El Chaltén por la ruta 41, de tierra y ripio, siguiendo el valle del río de las Vueltas.",
+        "foto": "portada"
+      },
+      {
+        "numero": 2,
+        "titulo": "Parada en el Chorrillo del Salto",
+        "texto": "Una cascada de unos 20 metros, a pocos minutos a pie del estacionamiento sobre la ruta.",
+        "foto": {
+          "buscar": "Chorrillo del Salto"
+        }
+      },
+      {
+        "numero": 3,
+        "titulo": "Glaciar Huemul",
+        "texto": "Unos 4 km ida y vuelta, con un tramo empinado, hasta una laguna verde al pie del hielo. Es campo privado y se paga entrada.",
+        "foto": "portada"
+      },
+      {
+        "numero": 4,
+        "titulo": "Navegación a Punta Norte",
+        "texto": "En primavera y verano se cruza el lago a lo largo, con los glaciares colgantes del cordón Vespignani a un costado.",
+        "foto": "portada"
+      }
+    ],
+    "cierre": {
+      "titulo": "La guía del Lago del Desierto",
+      "texto": "Cómo llegar, el sendero al Huemul, la navegación y el cruce a Chile.",
+      "foto": "portada"
+    },
+    "texto": "🏞️ Si en El Chaltén tenés un día de piernas cansadas, el Lago del Desierto es tu plan.\n\nTe contamos cómo llegar, cómo es el sendero al Glaciar Huemul y qué hay en Punta Norte.\n\n👉 La guía completa en todopatagonia.com (link en la bio)",
+    "hashtags": [
+      "LagoDelDesierto",
+      "GlaciarHuemul",
+      "ElChalten",
+      "Patagonia",
+      "SantaCruz",
+      "Trekking",
+      "ViajarPorArgentina"
+    ]
+  },
+  {
+    "id": "f19-chorrillo-del-salto",
+    "tipo": "foto",
+    "link": "/blog/lago-del-desierto-y-glaciar-huemul.html",
+    "foto": {
+      "buscar": "Chorrillo del Salto"
+    },
+    "lugar": "Chorrillo del Salto",
+    "texto": "El Chorrillo del Salto, a pocos kilómetros de El Chaltén: una cascada en el bosque, ideal para la primera tarde 💧\n\n👉 Cómo sumarla al camino al Lago del Desierto (link en la bio)",
+    "hashtags": [
+      "ChorrilloDelSalto",
+      "ElChalten",
+      "LosGlaciares",
+      "Patagonia",
+      "Cascada",
+      "Argentina"
+    ]
+  },
+  {
+    "id": "51-patagonia-galesa",
+    "tipo": "carrusel",
+    "link": "/blog/gaiman-y-trelew-patagonia-galesa.html",
+    "foto": {
+      "buscar": "Gaiman Chubut"
+    },
+    "slides": [
+      {
+        "antetitulo": "Chubut",
+        "titulo": "La Patagonia galesa",
+        "texto": "Qué ver en Trelew y Gaiman, a un paso de Puerto Madryn."
+      },
+      {
+        "numero": 1,
+        "titulo": "Llegaron en 1865",
+        "texto": "El velero Mimosa trajo a 153 colonos galeses al golfo Nuevo. Se instalaron en el valle inferior del río Chubut.",
+        "foto": "portada"
+      },
+      {
+        "numero": 2,
+        "titulo": "Capillas entre chacras",
+        "texto": "Bethel, Salem, Moriah y otras capillas de ladrillo cuentan la historia de la colonia.",
+        "foto": {
+          "buscar": "Capilla Bethel Gaiman"
+        }
+      },
+      {
+        "numero": 3,
+        "titulo": "El túnel de Gaiman",
+        "texto": "Lo construyó el ferrocarril en 1914 y se recorre a pie. Llevá linterna: adentro está oscuro.",
+        "foto": "portada"
+      },
+      {
+        "numero": 4,
+        "titulo": "Té galés con torta negra",
+        "texto": "Es la razón por la que casi todos van a Gaiman. Mejor ir con hambre.",
+        "foto": "portada"
+      }
+    ],
+    "cierre": {
+      "titulo": "La guía de la Patagonia galesa",
+      "texto": "Qué hacer en Trelew y Gaiman y cómo llegar desde Madryn.",
+      "foto": "portada"
+    },
+    "texto": "🫖 Capillas de ladrillo, canales de riego y té con torta negra: la Patagonia galesa es el plan perfecto para un día sin fauna marina.\n\n👉 Te contamos qué ver en Trelew y Gaiman (link en la bio)",
+    "hashtags": [
+      "Gaiman",
+      "Trelew",
+      "PatagoniaGalesa",
+      "Chubut",
+      "TeGales",
+      "Patagonia",
+      "ViajarPorArgentina"
+    ]
+  },
+  {
+    "id": "f20-glaciar-spegazzini",
+    "tipo": "foto",
+    "link": "/blog/navegacion-glaciares-upsala-spegazzini.html",
+    "foto": {
+      "buscar": "Glaciar Spegazzini"
+    },
+    "lugar": "Glaciar Spegazzini",
+    "texto": "El Spegazzini, uno de los glaciares que se ven navegando el brazo norte del Lago Argentino 🧊\n\n👉 Cómo es la navegación desde El Calafate (link en la bio)",
+    "hashtags": [
+      "GlaciarSpegazzini",
+      "LagoArgentino",
+      "ElCalafate",
+      "LosGlaciares",
+      "Patagonia",
+      "Glaciares"
+    ]
+  },
+  {
+    "id": "52-calafate-dias-libres",
+    "tipo": "carrusel",
+    "link": "/blog/que-hacer-en-el-calafate-ademas-del-perito-moreno.html",
+    "foto": {
+      "buscar": "Laguna Nimez"
+    },
+    "slides": [
+      {
+        "antetitulo": "El Calafate",
+        "titulo": "Más allá del Perito Moreno",
+        "texto": "Planes para tus días libres en El Calafate."
+      },
+      {
+        "numero": 1,
+        "titulo": "Reserva Laguna Nimez",
+        "texto": "A un kilómetro del centro, un sendero rodea la laguna. Se registraron más de 70 especies de aves.",
+        "foto": "portada"
+      },
+      {
+        "numero": 2,
+        "titulo": "Glaciarium",
+        "texto": "Un centro de interpretación sobre los glaciares. Ideal para un día de lluvia o de viento fuerte.",
+        "foto": "portada"
+      },
+      {
+        "numero": 3,
+        "titulo": "Punta Walichu",
+        "texto": "Pinturas rupestres en aleros de roca, a unos 8 km del centro sobre la costa del lago.",
+        "foto": "portada"
+      },
+      {
+        "numero": 4,
+        "titulo": "Un día de estancia",
+        "texto": "Vida rural en la estepa: ovejas, cabalgatas y el clásico cordero al asador.",
+        "foto": "portada"
+      }
+    ],
+    "cierre": {
+      "titulo": "8 planes en El Calafate",
+      "texto": "Distancias, cómo moverte y cómo organizar tus días.",
+      "foto": "portada"
+    },
+    "texto": "🦩 El glaciar ocupa un día, pero El Calafate da para mucho más.\n\nArmamos los mejores planes para tus días libres, en el pueblo y alrededores.\n\n👉 La guía completa en todopatagonia.com (link en la bio)",
+    "hashtags": [
+      "ElCalafate",
+      "LagunaNimez",
+      "Patagonia",
+      "SantaCruz",
+      "LagoArgentino",
+      "ViajarPorArgentina"
+    ]
+  },
+  {
+    "id": "f21-condor-andino",
+    "tipo": "foto",
+    "link": "/blog/fauna-de-el-calafate-guia-completa-de-animales.html",
+    "foto": {
+      "buscar": "Vultur gryphus flying"
+    },
+    "lugar": "Cóndor andino",
+    "texto": "Los días de viento son los mejores para ver cóndores planeando sobre las bardas 🦅 ¿Ya viste uno?\n\n👉 Dónde ver fauna en El Calafate (link en la bio)",
+    "hashtags": [
+      "CondorAndino",
+      "Fauna",
+      "ElCalafate",
+      "Patagonia",
+      "Aves",
+      "Argentina"
+    ]
+  },
+  {
+    "id": "53-punta-arenas",
+    "tipo": "carrusel",
+    "link": "/destinos/punta-arenas.html",
+    "foto": {
+      "buscar": "Punta Arenas Estrecho de Magallanes"
+    },
+    "slides": [
+      {
+        "antetitulo": "Chile",
+        "titulo": "Punta Arenas",
+        "texto": "La ciudad del Estrecho de Magallanes."
+      },
+      {
+        "numero": 1,
+        "titulo": "Fundada en 1848",
+        "texto": "Palacios, museos y un cementerio histórico cuentan su época de auge marítimo y ganadero.",
+        "foto": "portada"
+      },
+      {
+        "numero": 2,
+        "titulo": "Isla Magdalena",
+        "texto": "En temporada, una navegación lleva al Monumento Natural Los Pingüinos.",
+        "foto": {
+          "buscar": "Isla Magdalena pingüinos"
+        }
+      },
+      {
+        "numero": 3,
+        "titulo": "Fuerte Bulnes",
+        "texto": "A unos 55 km al sur por la costa, la reconstrucción del fuerte fundado en 1843.",
+        "foto": "portada"
+      },
+      {
+        "numero": 4,
+        "titulo": "Base para Magallanes",
+        "texto": "Desde acá seguís a Puerto Natales, Torres del Paine o Tierra del Fuego.",
+        "foto": "portada"
+      }
+    ],
+    "cierre": {
+      "titulo": "La guía de Punta Arenas",
+      "texto": "Qué ver, cuándo ir y cómo usarla de base.",
+      "foto": "portada"
+    },
+    "texto": "⚓ Punta Arenas mezcla historia, pingüinos y paisajes de borde del mundo.\n\nCon dos o tres días ves el estrecho y seguís viaje hacia Natales o Tierra del Fuego.\n\n👉 La guía en todopatagonia.com (link en la bio)",
+    "hashtags": [
+      "PuntaArenas",
+      "EstrechoDeMagallanes",
+      "Magallanes",
+      "Chile",
+      "Patagonia",
+      "Pinguinos",
+      "ViajarPorChile"
+    ]
+  },
+  {
+    "id": "f22-volcan-lanin",
+    "tipo": "foto",
+    "link": "/destinos/san-martin-de-los-andes.html",
+    "foto": {
+      "buscar": "Volcán Lanín"
+    },
+    "lugar": "Volcán Lanín",
+    "texto": "El Lanín, el gran volcán del norte de la Patagonia, se ve desde muchos rincones del parque nacional que lleva su nombre 🌋\n\n👉 San Martín de los Andes, la base para conocerlo (link en la bio)",
+    "hashtags": [
+      "VolcanLanin",
+      "ParqueNacionalLanin",
+      "Neuquen",
+      "SanMartinDeLosAndes",
+      "Patagonia",
+      "Argentina"
+    ]
+  },
+  {
+    "id": "54-catedral-temporada",
+    "tipo": "carrusel",
+    "link": "/blog/cerro-catedral-pases-y-precios.html",
+    "foto": {
+      "buscar": "Cerro Catedral Bariloche"
+    },
+    "slides": [
+      {
+        "antetitulo": "Bariloche",
+        "titulo": "Esquiar en Cerro Catedral",
+        "texto": "Lo que conviene saber antes de armar el viaje de invierno."
+      },
+      {
+        "numero": 1,
+        "titulo": "De julio a septiembre",
+        "texto": "La temporada depende de la nieve y la apertura es por etapas: evitá la primera semana si vas solo a esquiar.",
+        "foto": "portada"
+      },
+      {
+        "numero": 2,
+        "titulo": "El pase es personal",
+        "texto": "No se puede prestar y no hay devoluciones por mal clima ni por días sin usar.",
+        "foto": "portada"
+      },
+      {
+        "numero": 3,
+        "titulo": "Equipo y clases aparte",
+        "texto": "El pase no los incluye. En el centro de Bariloche el alquiler suele salir menos que en la base.",
+        "foto": "portada"
+      },
+      {
+        "numero": 4,
+        "titulo": "Ojo con las vacaciones",
+        "texto": "En las vacaciones de invierno hay más gente en el cerro y el alojamiento se reserva antes.",
+        "foto": "portada"
+      }
+    ],
+    "cierre": {
+      "titulo": "La guía de Catedral",
+      "texto": "Pases, temporada, cómo llegar y cómo armar el presupuesto.",
+      "foto": "portada"
+    },
+    "texto": "⛷️ ¿Pensando en esquiar en Bariloche el próximo invierno?\n\nTe contamos cómo funciona la temporada en Cerro Catedral y qué conviene saber antes de comprar el pase.\n\n👉 La guía completa en todopatagonia.com (link en la bio)",
+    "hashtags": [
+      "CerroCatedral",
+      "Bariloche",
+      "Esqui",
+      "Invierno",
+      "Patagonia",
+      "RioNegro",
+      "ViajarPorArgentina"
+    ]
+  },
+  {
+    "id": "f23-lago-roca",
+    "tipo": "foto",
+    "link": "/blog/que-hacer-en-el-calafate-ademas-del-perito-moreno.html",
+    "foto": {
+      "buscar": "Lago Roca Los Glaciares"
+    },
+    "lugar": "Lago Roca",
+    "texto": "El Lago Roca, el sector del Parque Nacional Los Glaciares que casi nadie visita, a unos 50 km de El Calafate 🏔️\n\n👉 Más planes en El Calafate (link en la bio)",
+    "hashtags": [
+      "LagoRoca",
+      "LosGlaciares",
+      "ElCalafate",
+      "Patagonia",
+      "SantaCruz",
+      "Argentina"
+    ]
+  },
+  {
+    "id": "55-senderos-tierra-del-fuego",
+    "tipo": "carrusel",
+    "link": "/blog/parque-nacional-tierra-del-fuego.html",
+    "foto": {
+      "buscar": "Parque Nacional Tierra del Fuego"
+    },
+    "slides": [
+      {
+        "antetitulo": "Ushuaia",
+        "titulo": "Senderos de Tierra del Fuego",
+        "texto": "Cuál hacer según el tiempo que tengas."
+      },
+      {
+        "numero": 1,
+        "titulo": "Senda Costera",
+        "texto": "Unos 8 km por la orilla del Beagle, entre bosques y playas de canto rodado. Habilitada de noviembre a abril.",
+        "foto": "portada"
+      },
+      {
+        "numero": 2,
+        "titulo": "Hito XXIV",
+        "texto": "Bordea el lago Acigami hasta el mojón de la frontera con Chile. Plana y muy agradable.",
+        "foto": {
+          "buscar": "Lago Roca Tierra del Fuego"
+        }
+      },
+      {
+        "numero": 3,
+        "titulo": "Cerro Guanaco",
+        "texto": "Subida empinada hasta casi 1.000 metros. Es exigente y el registro es obligatorio.",
+        "foto": "portada"
+      },
+      {
+        "numero": 4,
+        "titulo": "Laguna Negra y Lapataia",
+        "texto": "Caminatas cortas para todas las edades, donde termina la Ruta 3.",
+        "foto": "portada"
+      }
+    ],
+    "cierre": {
+      "titulo": "La guía del parque",
+      "texto": "Entrada, senderos, tren y cómo llegar desde Ushuaia.",
+      "foto": "portada"
+    },
+    "texto": "🌲 El parque donde termina la Ruta 3 tiene senderos para todos: desde paseos cortos hasta una subida exigente.\n\n👉 Cuál elegir y cómo armar el día (link en la bio)",
+    "hashtags": [
+      "TierraDelFuego",
+      "Ushuaia",
+      "ParqueNacional",
+      "Trekking",
+      "Patagonia",
+      "FinDelMundo",
+      "ViajarPorArgentina"
+    ]
+  },
+  {
+    "id": "f24-lago-viedma",
+    "tipo": "foto",
+    "link": "/blog/como-ir-de-el-calafate-a-el-chalten.html",
+    "foto": {
+      "buscar": "Lago Viedma"
+    },
+    "lugar": "Lago Viedma",
+    "texto": "El Lago Viedma acompaña buena parte del camino de El Calafate a El Chaltén. Sentate del lado de la ventana 🚌\n\n👉 Cómo hacer el viaje (link en la bio)",
+    "hashtags": [
+      "LagoViedma",
+      "ElChalten",
+      "ElCalafate",
+      "Ruta40",
+      "Patagonia",
+      "SantaCruz"
+    ]
+  },
+  {
+    "id": "56-cruce-villa-ohiggins",
+    "tipo": "carrusel",
+    "link": "/blog/lago-del-desierto-y-glaciar-huemul.html",
+    "foto": {
+      "buscar": "Lago O'Higgins"
+    },
+    "slides": [
+      {
+        "antetitulo": "Frontera",
+        "titulo": "A pie de El Chaltén a Chile",
+        "texto": "El cruce por el Lago del Desierto hasta Villa O'Higgins."
+      },
+      {
+        "numero": 1,
+        "titulo": "Solo a pie o en bici",
+        "texto": "No hay camino para autos: se combinan senderos con dos navegaciones.",
+        "foto": "portada"
+      },
+      {
+        "numero": 2,
+        "titulo": "Salida en Punta Norte",
+        "texto": "Gendarmería hace los trámites de salida de la Argentina en la punta norte del Lago del Desierto.",
+        "foto": "portada"
+      },
+      {
+        "numero": 3,
+        "titulo": "Hasta Candelario Mancilla",
+        "texto": "Unos 6 km al hito y unos 16 km más del lado chileno, donde se hace la entrada a Chile.",
+        "foto": "portada"
+      },
+      {
+        "numero": 4,
+        "titulo": "Lancha por el lago O'Higgins",
+        "texto": "Unos 52 km de navegación hasta Puerto Bahamondez, cerca de Villa O'Higgins.",
+        "foto": "portada"
+      }
+    ],
+    "cierre": {
+      "titulo": "Dejá días de margen",
+      "texto": "Con viento fuerte las lanchas pueden no salir durante varios días.",
+      "foto": "portada"
+    },
+    "texto": "🥾 Uno de los cruces de frontera más lindos de la Patagonia se hace caminando.\n\nFunciona en primavera y verano: te contamos las etapas y qué llevar.\n\n👉 Todo en la guía del Lago del Desierto (link en la bio)",
+    "hashtags": [
+      "VillaOHiggins",
+      "LagoDelDesierto",
+      "ElChalten",
+      "CarreteraAustral",
+      "Patagonia",
+      "Trekking",
+      "Frontera"
+    ]
+  },
+  {
+    "id": "f25-capilla-moriah",
+    "tipo": "foto",
+    "link": "/blog/gaiman-y-trelew-patagonia-galesa.html",
+    "foto": {
+      "buscar": "Capilla Moriah Trelew"
+    },
+    "lugar": "Capilla Moriah",
+    "texto": "La capilla Moriah, en las afueras de Trelew: su primer servicio fue en 1880 y en su cementerio descansan colonos llegados en el Mimosa ⛪\n\n👉 La historia de la Patagonia galesa (link en la bio)",
+    "hashtags": [
+      "CapillaMoriah",
+      "Trelew",
+      "PatagoniaGalesa",
+      "Chubut",
+      "Patagonia",
+      "Historia"
+    ]
   }
 ]
