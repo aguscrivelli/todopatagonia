@@ -1350,5 +1350,118 @@
     ],
     "curado": true,
     "historia": "ig/54-catedral-temporada/historia.jpg"
+  },
+  "f19-chorrillo-del-salto": {
+    "titulo": "File:El Chalten-Sendero Salto del Chorrillo (39263722472).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/El_Chalten-Sendero_Salto_del_Chorrillo_%2839263722472%29.jpg/1920px-El_Chalten-Sendero_Salto_del_Chorrillo_%2839263722472%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "fuente": "https://commons.wikimedia.org/wiki/File:El_Chalten-Sendero_Salto_del_Chorrillo_(39263722472).jpg",
+    "credito": "Miguel / Wikimedia Commons (CC BY-SA 2.0)",
+    "imagenes": [
+      "ig/f19-chorrillo-del-salto/1.jpg"
+    ],
+    "curado": true,
+    "historia": "ig/f19-chorrillo-del-salto/historia.jpg"
+  },
+  "51-patagonia-galesa": {
+    "titulo": "File:Capilla Bryn Crwn, Gaiman, Chubut.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Capilla_Bryn_Crwn%2C_Gaiman%2C_Chubut.jpg/1920px-Capilla_Bryn_Crwn%2C_Gaiman%2C_Chubut.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Capilla_Bryn_Crwn,_Gaiman,_Chubut.jpg",
+    "credito": "Ministerio de Cultura de la Nación / Wikimedia Commons (CC BY-SA 2.0)",
+    "titulos": [
+      "File:Capilla Bryn Crwn, Gaiman, Chubut.jpg"
+    ],
+    "estilo": 5,
+    "imagenes": [
+      "ig/51-patagonia-galesa/1.jpg",
+      "ig/51-patagonia-galesa/2.jpg",
+      "ig/51-patagonia-galesa/3.jpg",
+      "ig/51-patagonia-galesa/4.jpg",
+      "ig/51-patagonia-galesa/5.jpg",
+      "ig/51-patagonia-galesa/6.jpg"
+    ],
+    "curado": true,
+    "historia": "ig/51-patagonia-galesa/historia.jpg"
+  },
+  "f20-glaciar-spegazzini": {
+    "titulo": "File:Spegazzini Glacier Parque Nacional Los Glaciares Patagonia Argentina Luca Galuzzi 2005.JPG",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Spegazzini_Glacier_Parque_Nacional_Los_Glaciares_Patagonia_Argentina_Luca_Galuzzi_2005.JPG/1920px-Spegazzini_Glacier_Parque_Nacional_Los_Glaciares_Patagonia_Argentina_Luca_Galuzzi_2005.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Spegazzini_Glacier_Parque_Nacional_Los_Glaciares_Patagonia_Argentina_Luca_Galuzzi_2005.JPG",
+    "credito": "Luca Galuzzi (Lucag) / Wikimedia Commons (CC BY-SA 2.5)",
+    "imagenes": [
+      "ig/f20-glaciar-spegazzini/1.jpg"
+    ],
+    "curado": true,
+    "historia": "ig/f20-glaciar-spegazzini/historia.jpg"
+  },
+  "53-punta-arenas": {
+    "titulo": "File:00 2521 Punta Arenas - Chile.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/00_2521_Punta_Arenas_-_Chile.jpg/1920px-00_2521_Punta_Arenas_-_Chile.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "fuente": "https://commons.wikimedia.org/wiki/File:00_2521_Punta_Arenas_-_Chile.jpg",
+    "credito": "W. Bulach / Wikimedia Commons (CC BY-SA 4.0)",
+    "titulos": [
+      "File:00 2521 Punta Arenas - Chile.jpg"
+    ],
+    "estilo": 5,
+    "imagenes": [
+      "ig/53-punta-arenas/1.jpg",
+      "ig/53-punta-arenas/2.jpg",
+      "ig/53-punta-arenas/3.jpg",
+      "ig/53-punta-arenas/4.jpg",
+      "ig/53-punta-arenas/5.jpg",
+      "ig/53-punta-arenas/6.jpg"
+    ],
+    "curado": true,
+    "historia": "ig/53-punta-arenas/historia.jpg"
+  },
+  "f23-lago-roca": {
+    "titulo": "File:Los Glaciares National Park (16109593674).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Los_Glaciares_National_Park_%2816109593674%29.jpg/1920px-Los_Glaciares_National_Park_%2816109593674%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Los_Glaciares_National_Park_(16109593674).jpg",
+    "credito": "Jorge Láscar from Melbourne, Australia / Wikimedia Commons (CC BY 2.0)",
+    "imagenes": [
+      "ig/f23-lago-roca/1.jpg"
+    ],
+    "curado": true,
+    "historia": "ig/f23-lago-roca/historia.jpg"
+  },
+  "55-senderos-tierra-del-fuego": {
+    "titulo": "File:Lapataia Bay, Tierra del Fuego National Park (5536617808).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Lapataia_Bay%2C_Tierra_del_Fuego_National_Park_%285536617808%29.jpg/1920px-Lapataia_Bay%2C_Tierra_del_Fuego_National_Park_%285536617808%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Lapataia_Bay,_Tierra_del_Fuego_National_Park_(5536617808).jpg",
+    "credito": "Liam Quinn from Canada / Wikimedia Commons (CC BY-SA 2.0)",
+    "titulos": [
+      "File:Lapataia Bay, Tierra del Fuego National Park (5536617808).jpg"
+    ],
+    "estilo": 5,
+    "imagenes": [
+      "ig/55-senderos-tierra-del-fuego/1.jpg",
+      "ig/55-senderos-tierra-del-fuego/2.jpg",
+      "ig/55-senderos-tierra-del-fuego/3.jpg",
+      "ig/55-senderos-tierra-del-fuego/4.jpg",
+      "ig/55-senderos-tierra-del-fuego/5.jpg",
+      "ig/55-senderos-tierra-del-fuego/6.jpg"
+    ],
+    "curado": true,
+    "historia": "ig/55-senderos-tierra-del-fuego/historia.jpg"
+  },
+  "56-cruce-villa-ohiggins": {
+    "titulo": "File:Lago O'Higgins 3.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Lago_O%27Higgins_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Lago_O%27Higgins_3.jpg",
+    "credito": "betoscopio / Wikimedia Commons (CC BY-SA 2.0)",
+    "titulos": [
+      "File:Lago O'Higgins 3.jpg"
+    ],
+    "estilo": 5,
+    "imagenes": [
+      "ig/56-cruce-villa-ohiggins/1.jpg",
+      "ig/56-cruce-villa-ohiggins/2.jpg",
+      "ig/56-cruce-villa-ohiggins/3.jpg",
+      "ig/56-cruce-villa-ohiggins/4.jpg",
+      "ig/56-cruce-villa-ohiggins/5.jpg",
+      "ig/56-cruce-villa-ohiggins/6.jpg"
+    ],
+    "curado": true,
+    "historia": "ig/56-cruce-villa-ohiggins/historia.jpg"
   }
 }
