@@ -34,7 +34,7 @@ y lo marca con [x]. Prioridad: búsquedas concretas de viajeros sobre destinos q
 - [x] Puerto Natales: qué hacer más allá del parque (Torres del Paine)
 - [x] Trelew y Gaiman: la Patagonia galesa (Península Valdés)
 - [x] Lago del Desierto y Glaciar Huemul (El Chaltén)
-- [ ] El Bolsón: qué hacer en la comarca andina (Bariloche)
+- [x] El Bolsón: qué hacer en la comarca andina (Bariloche)
 - [ ] Gastronomía de Ushuaia: centolla y cocina fueguina (Ushuaia)
 - [ ] Gastronomía de Bariloche: chocolate, cerveza y cocina de montaña (Bariloche)
 - [ ] El Chaltén en otoño: colores y senderos (El Chaltén)
