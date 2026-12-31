@@ -35,7 +35,7 @@ y lo marca con [x]. Prioridad: búsquedas concretas de viajeros sobre destinos q
 - [x] Trelew y Gaiman: la Patagonia galesa (Península Valdés)
 - [x] Lago del Desierto y Glaciar Huemul (El Chaltén)
 - [x] El Bolsón: qué hacer en la comarca andina (Bariloche)
-- [ ] Gastronomía de Ushuaia: centolla y cocina fueguina (Ushuaia)
+- [x] Gastronomía de Ushuaia: centolla y cocina fueguina (Ushuaia)
 - [ ] Gastronomía de Bariloche: chocolate, cerveza y cocina de montaña (Bariloche)
 - [ ] El Chaltén en otoño: colores y senderos (El Chaltén)
 - [ ] Viajar a la Patagonia en auto: consejos de ruta (El Calafate)
