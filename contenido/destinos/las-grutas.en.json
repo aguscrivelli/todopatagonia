@@ -1,0 +1,78 @@
+{
+  "title": "Las Grutas: the warmest sea in Patagonia",
+  "meta_description": "Las Grutas guide: cliff-backed beaches with huge tides, tide pools, Piedras Coloradas, diving, Salinas del Gualicho and how to get there.",
+  "hero_subtitle": "A beach town on the San Matías Gulf, with huge tides and warmer water than the rest of the Patagonian coast.",
+  "photo_alt": "Cliffs and beach at Las Grutas on the San Matías Gulf",
+  "why_visit": [
+    {
+      "emoji": "🌊",
+      "title": "Warmer water",
+      "text": "The San Matías Gulf is almost enclosed, and at low tide the sun heats the sand and rocks, so the water is warmer than at other Patagonian beaches."
+    },
+    {
+      "emoji": "🪨",
+      "title": "Sea caves and tide pools",
+      "text": "The sea carved the caves in the cliffs that give the town its name, and low tide leaves natural pools that warm up in the sun."
+    },
+    {
+      "emoji": "👨‍👩‍👧",
+      "title": "Great for families",
+      "text": "At low tide, wide beaches and shallow water appear, which makes it very easy to go with kids."
+    }
+  ],
+  "activities": [
+    {
+      "title": "Beaches and access ramps",
+      "text": "You reach the sea through a series of numbered access points along the cliff. The best-known caves and tide pools are near access point Zero."
+    },
+    {
+      "title": "Piedras Coloradas",
+      "text": "About 5 km south, a quieter beach among reddish rocks, with shallow, clear water."
+    },
+    {
+      "title": "Diving and snorkeling",
+      "text": "Offshore there is an underwater park with sunken boats, with trips for beginners and experienced divers."
+    },
+    {
+      "title": "Fuerte Argentino and El Sótano",
+      "text": "Heading south along the beach, 4x4 tours reach cliffs, sea caves and viewpoints over the gulf."
+    },
+    {
+      "title": "Salinas del Gualicho",
+      "text": "A vast salt flat about 60 km away, one of the lowest points in the country. Independent access is restricted, so you visit it on a tour."
+    },
+    {
+      "title": "Birds and marine wildlife",
+      "text": "San Antonio Bay is a key protected area for migratory shorebirds, and in the gulf you can see sea lions, dolphins and, in season, southern right whales."
+    }
+  ],
+  "how_to_get_there": "<p><strong>By plane:</strong> the closest airport with scheduled flights is Viedma (VDM), about 180 km away. You can also fly into Puerto Madryn or Trelew and continue by road (270 to 350 km).</p><p><strong>By bus:</strong> long-distance services run from Buenos Aires (a little over 1,100 km), Bahía Blanca, the Alto Valle and other cities. Many arrive in San Antonio Oeste, about 15 km away, linked to Las Grutas by local transport.</p><p><strong>By car:</strong> on National Route 3 from the north or south, and on National Route 23 from the Andes. The Tren Patagónico between Viedma and Bariloche stops in San Antonio Oeste: check that it is running before you plan around it.</p>",
+  "where_to_stay": {
+    "budget": "Campgrounds, hostels and simple apartments. They are the cheapest option, especially outside January and February.",
+    "midrange": "Apartments, cabins and small hotels, many a few blocks from the cliff. Those with a kitchen suit families and groups.",
+    "luxury": "Upscale hotels and apartments with views of the gulf, in the higher parts of town. In summer, book them well in advance."
+  },
+  "practical_tips": [
+    {
+      "emoji": "🌊",
+      "title": "Check the tide table",
+      "text": "The difference between high and low tide is several meters, and the sea reaches the foot of the cliff. Check the tide table, don't get trapped against the rock and don't sit right under the cliff."
+    },
+    {
+      "emoji": "☀️",
+      "title": "When to go",
+      "text": "January and February are peak season and the town is packed. March is quieter, and in late winter and spring whales arrive in the gulf."
+    },
+    {
+      "emoji": "🧴",
+      "title": "Sun and wind",
+      "text": "The summer sun is strong and there is little shade on the beach. Bring sunscreen, a hat, water and a layer for the afternoon."
+    },
+    {
+      "emoji": "💵",
+      "title": "Prices and payments",
+      "text": "Prices change often: check current rates before you travel and carry some cash as well as a card."
+    }
+  ],
+  "closing": "Las Grutas is a Patagonian beach with warm water and tides that reshape the landscape twice a day. Three or four days are enough to enjoy the town and the nearby beaches."
+}

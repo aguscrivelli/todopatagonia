@@ -198,6 +198,18 @@
       "lat": -43.25,
       "lng": -65.305,
       "foto_archivo": "Capilla Bryn Crwn, Gaiman, Chubut.jpg"
+    },
+    {
+      "nombre": "Las Grutas",
+      "slug": "las-grutas",
+      "emoji": "🏖️",
+      "descripcion_es": "Balneario sobre el golfo San Matías, con grutas en los acantilados, grandes mareas y el agua más templada de la Patagonia.",
+      "descripcion_en": "A beach town on the San Matías Gulf, with sea caves in the cliffs, huge tides and the warmest water in Patagonia.",
+      "descripcion_pt": "Balneário no golfo San Matías, com grutas nas falésias, grandes marés e a água mais morna da Patagônia.",
+      "fecha_agregado": "2026-12-31",
+      "lat": -40.8083,
+      "lng": -65.0867,
+      "foto_buscar": "Las Grutas Río Negro playa"
     }
   ],
   "pendientes": [

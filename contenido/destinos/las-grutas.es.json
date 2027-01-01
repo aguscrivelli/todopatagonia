@@ -1,0 +1,78 @@
+{
+  "title": "Las Grutas: el mar más templado de la Patagonia",
+  "meta_description": "Guía de Las Grutas: playas con acantilados y grandes mareas, piletones, Piedras Coloradas, buceo, Salinas del Gualicho y cómo llegar.",
+  "hero_subtitle": "Un balneario sobre el golfo San Matías, con mareas enormes y agua más tibia que en el resto de la costa patagónica.",
+  "photo_alt": "Acantilados y playa de Las Grutas sobre el golfo San Matías",
+  "why_visit": [
+    {
+      "emoji": "🌊",
+      "title": "Agua templada",
+      "text": "El golfo San Matías es casi cerrado y, en bajamar, el sol calienta la arena y las rocas: por eso el agua es más templada que en otras playas de la Patagonia."
+    },
+    {
+      "emoji": "🪨",
+      "title": "Grutas y piletones",
+      "text": "El mar talló cuevas en los acantilados que le dan nombre al pueblo, y en bajamar quedan piletones naturales que se entibian al sol."
+    },
+    {
+      "emoji": "👨‍👩‍👧",
+      "title": "Ideal para familias",
+      "text": "Con la marea baja se forman playas amplias y aguas poco profundas, muy cómodas para ir con chicos."
+    }
+  ],
+  "activities": [
+    {
+      "title": "Playas y bajadas",
+      "text": "Al mar se baja por una serie de bajadas numeradas a lo largo del acantilado. Cerca de la bajada Cero están las grutas y los piletones más conocidos."
+    },
+    {
+      "title": "Piedras Coloradas",
+      "text": "A unos 5 km al sur, una playa más tranquila entre rocas rojizas, con aguas bajas y transparentes."
+    },
+    {
+      "title": "Buceo y snorkel",
+      "text": "Frente a la costa hay un parque submarino con barcos hundidos, con salidas para principiantes y buzos con experiencia."
+    },
+    {
+      "title": "Fuerte Argentino y El Sótano",
+      "text": "Hacia el sur, por la playa, se llega en excursiones 4x4 a acantilados, cuevas marinas y miradores sobre el golfo."
+    },
+    {
+      "title": "Salinas del Gualicho",
+      "text": "Un gran salar a unos 60 km, una de las depresiones más bajas del país. El acceso por cuenta propia está restringido, así que se visita con excursión."
+    },
+    {
+      "title": "Aves y fauna marina",
+      "text": "La bahía de San Antonio es un área protegida clave para aves playeras migratorias, y en el golfo se ven lobos marinos, delfines y, en temporada, ballenas francas."
+    }
+  ],
+  "how_to_get_there": "<p><strong>En avión:</strong> el aeropuerto más cercano con vuelos regulares es el de Viedma (VDM), a unos 180 km. Otra opción es volar a Puerto Madryn o Trelew y seguir por ruta (entre 270 y 350 km).</p><p><strong>En bus:</strong> hay servicios de larga distancia desde Buenos Aires (a algo más de 1.100 km), Bahía Blanca, el Alto Valle y otras ciudades. Muchos llegan a San Antonio Oeste, a unos 15 km, conectado con Las Grutas por transporte local.</p><p><strong>En auto:</strong> por la Ruta Nacional 3 desde el norte o el sur, y por la Ruta Nacional 23 desde la cordillera. El Tren Patagónico entre Viedma y Bariloche para en San Antonio Oeste: confirmá que el servicio esté funcionando antes de planearlo.</p>",
+  "where_to_stay": {
+    "budget": "Campings, hostels y departamentos sencillos. Son la opción más económica, sobre todo fuera de enero y febrero.",
+    "midrange": "Departamentos, cabañas y hoteles pequeños, muchos a pocas cuadras del acantilado. Los que tienen cocina convienen a familias y grupos.",
+    "luxury": "Hoteles de categoría y departamentos con vista al golfo, en las zonas más altas del pueblo. En verano conviene reservarlos con mucha anticipación."
+  },
+  "practical_tips": [
+    {
+      "emoji": "🌊",
+      "title": "Mirá la tabla de mareas",
+      "text": "La diferencia entre marea alta y baja es de varios metros y el mar llega hasta el pie del acantilado. Consultá la tabla de mareas, no te quedes encerrado contra la roca y no te sientes debajo del acantilado."
+    },
+    {
+      "emoji": "☀️",
+      "title": "Cuándo ir",
+      "text": "Enero y febrero son temporada alta, con el pueblo lleno. Marzo es más tranquilo, y a fines del invierno y en primavera aparecen las ballenas en el golfo."
+    },
+    {
+      "emoji": "🧴",
+      "title": "Sol y viento",
+      "text": "En verano el sol pega fuerte y hay poca sombra en la playa. Llevá protector, gorro, agua y algo de abrigo para la tarde."
+    },
+    {
+      "emoji": "💵",
+      "title": "Precios y pagos",
+      "text": "Los precios cambian seguido: consultá las tarifas vigentes antes de viajar y llevá algo de efectivo además de tarjeta."
+    }
+  ],
+  "closing": "Las Grutas es playa patagónica con agua templada y mareas que cambian el paisaje dos veces por día. Con tres o cuatro días disfrutás del pueblo y de las playas vecinas."
+}

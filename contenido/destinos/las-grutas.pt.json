@@ -1,0 +1,78 @@
+{
+  "title": "Las Grutas: o mar mais morno da Patagônia",
+  "meta_description": "Guia de Las Grutas: praias com falésias e grandes marés, piscinas naturais, Piedras Coloradas, mergulho, Salinas del Gualicho e como chegar.",
+  "hero_subtitle": "Um balneário no golfo San Matías, com marés enormes e água mais morna que no resto da costa patagônica.",
+  "photo_alt": "Falésias e praia de Las Grutas no golfo San Matías",
+  "why_visit": [
+    {
+      "emoji": "🌊",
+      "title": "Água mais morna",
+      "text": "O golfo San Matías é quase fechado e, na maré baixa, o sol esquenta a areia e as rochas: por isso a água é mais morna que em outras praias da Patagônia."
+    },
+    {
+      "emoji": "🪨",
+      "title": "Grutas e piscinas naturais",
+      "text": "O mar esculpiu nas falésias as grutas que dão nome à cidade, e na maré baixa ficam piscinas naturais que esquentam ao sol."
+    },
+    {
+      "emoji": "👨‍👩‍👧",
+      "title": "Ótima para famílias",
+      "text": "Com a maré baixa surgem praias amplas e águas rasas, muito cômodas para ir com crianças."
+    }
+  ],
+  "activities": [
+    {
+      "title": "Praias e descidas",
+      "text": "Chega-se ao mar por uma série de descidas numeradas ao longo da falésia. Perto da descida Zero ficam as grutas e as piscinas naturais mais conhecidas."
+    },
+    {
+      "title": "Piedras Coloradas",
+      "text": "A uns 5 km ao sul, uma praia mais tranquila entre rochas avermelhadas, com águas rasas e transparentes."
+    },
+    {
+      "title": "Mergulho e snorkel",
+      "text": "Diante da costa há um parque subaquático com barcos afundados, com saídas para iniciantes e mergulhadores experientes."
+    },
+    {
+      "title": "Fuerte Argentino e El Sótano",
+      "text": "Rumo ao sul, pela praia, passeios de 4x4 chegam a falésias, cavernas marinhas e mirantes sobre o golfo."
+    },
+    {
+      "title": "Salinas del Gualicho",
+      "text": "Uma grande salina a uns 60 km, uma das depressões mais baixas do país. O acesso por conta própria é restrito, então a visita é feita com passeio."
+    },
+    {
+      "title": "Aves e fauna marinha",
+      "text": "A baía de San Antonio é uma área protegida importante para aves limícolas migratórias, e no golfo aparecem lobos-marinhos, golfinhos e, na temporada, baleias-francas."
+    }
+  ],
+  "how_to_get_there": "<p><strong>De avião:</strong> o aeroporto mais próximo com voos regulares é o de Viedma (VDM), a uns 180 km. Outra opção é voar para Puerto Madryn ou Trelew e seguir por estrada (entre 270 e 350 km).</p><p><strong>De ônibus:</strong> há linhas de longa distância de Buenos Aires (a pouco mais de 1.100 km), Bahía Blanca, o Alto Valle e outras cidades. Muitas chegam a San Antonio Oeste, a uns 15 km, ligada a Las Grutas por transporte local.</p><p><strong>De carro:</strong> pela Ruta Nacional 3 vindo do norte ou do sul, e pela Ruta Nacional 23 vindo da cordilheira. O Tren Patagónico entre Viedma e Bariloche para em San Antonio Oeste: confirme se o serviço está funcionando antes de contar com ele.</p>",
+  "where_to_stay": {
+    "budget": "Campings, hostels e apartamentos simples. São a opção mais econômica, principalmente fora de janeiro e fevereiro.",
+    "midrange": "Apartamentos, chalés e hotéis pequenos, muitos a poucas quadras da falésia. Os que têm cozinha são ideais para famílias e grupos.",
+    "luxury": "Hotéis de categoria e apartamentos com vista para o golfo, nas partes mais altas da cidade. No verão, vale reservar com bastante antecedência."
+  },
+  "practical_tips": [
+    {
+      "emoji": "🌊",
+      "title": "Consulte a tábua de marés",
+      "text": "A diferença entre maré alta e baixa é de vários metros, e o mar chega ao pé da falésia. Consulte a tábua de marés, não fique encurralado contra a rocha e não sente logo abaixo da falésia."
+    },
+    {
+      "emoji": "☀️",
+      "title": "Quando ir",
+      "text": "Janeiro e fevereiro são alta temporada, com a cidade lotada. Março é mais tranquilo, e no fim do inverno e na primavera as baleias chegam ao golfo."
+    },
+    {
+      "emoji": "🧴",
+      "title": "Sol e vento",
+      "text": "No verão o sol é forte e há pouca sombra na praia. Leve protetor solar, chapéu, água e um agasalho para a tarde."
+    },
+    {
+      "emoji": "💵",
+      "title": "Preços e pagamentos",
+      "text": "Os preços mudam com frequência: confira as tarifas vigentes antes de viajar e leve algum dinheiro em espécie além do cartão."
+    }
+  ],
+  "closing": "Las Grutas é praia patagônica com água morna e marés que mudam a paisagem duas vezes por dia. Com três ou quatro dias dá para curtir a cidade e as praias vizinhas."
+}
